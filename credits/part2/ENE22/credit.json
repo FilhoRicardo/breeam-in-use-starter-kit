@@ -1,0 +1,224 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 2,
+  "part_name": "Management Performance"
+ },
+ "code": "ENE 22",
+ "title": "Energy audit",
+ "category": "ENE",
+ "max_credits": 4,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "single",
+ "manual": {
+  "section": "Ene 22 Energy audit",
+  "manual_pages": "309-310",
+  "find_in_text_file": "Ene 22 Energy audit",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Uncover and act on cost-effective operational energy savings.",
+ "question": "Has an energy audit been carried out for the asset?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No energy audit has been carried out",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Yes, an energy audit has been carried out",
+   "credits": 2
+  },
+  {
+   "letter": "D",
+   "label": "Yes, an energy audit has been carried out, and all measures with a payback time of 5 years or less have been implemented.",
+   "credits": 3
+  },
+  {
+   "letter": "E",
+   "label": "Yes, an energy audit has been carried out, and all measures with a payback time of 10 years or less have been implemented.",
+   "credits": 4
+  }
+ ],
+ "answer_rule": "Select a single answer option. Award C (2 credits) only if Criteria 1-3 and the manual's minimum energy audit methodology are met. Award D (3 credits) only if C is met, payback calculations are validated, and ALL measures with a payback of 5 years or less are proved implemented. Award E (4 credits) only if C is met, payback calculations are validated, and ALL measures with a payback of 10 years or less are proved implemented. Lower option wins if proof for any qualifying measure is missing or incomplete.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "All",
+   "summary": "The energy audit must be dated within four years of the assessment."
+  },
+  {
+   "n": 2,
+   "applies": "All",
+   "summary": "The energy audit and its identified improvement measures must specifically relate to the assessed asset."
+  },
+  {
+   "n": 3,
+   "applies": "All",
+   "summary": "The energy audit must be conducted in accordance with ISO 50002:2014 or an equivalent standard."
+  }
+ ],
+ "evidence_required": [
+  "Energy audit report containing recommendations for energy efficiency improvement measures.",
+  "Detailed and validated payback period calculations (Simple Payback Period or life cycle cost analysis) for the improvement measures identified in the audit.",
+  "Photographic proof or documentation demonstrating that all measures within the claimed payback threshold (5 years or less for D; 10 years or less for E) have been implemented.",
+  "Documentation demonstrating the standard, procedure, or guidance (ISO 50002:2014 or equivalent) with which the energy audit complies."
+ ],
+ "documents_required": [
+  {
+   "document": "Energy audit report",
+   "must_show": "Issue or completion date within four years of the assessment, explicit scope covering the assessed asset, detailed review of up-to-date measured traceable operational energy consumption data and electricity load profiles, and specific improvement recommendations."
+  },
+  {
+   "document": "Standard compliance documentation",
+   "must_show": "Confirmation that the audit followed ISO 50002:2014 or an equivalent standard/procedure, meeting the manual's minimum methodology (measured data, load profiles, consumption profile review, SPP or LCCA, proportionate and representative scope)."
+  },
+  {
+   "document": "Payback period calculation schedule",
+   "must_show": "Detailed, validated Simple Payback Period (SPP) or life cycle cost analysis (LCCA) calculations for every recommended measure, clearly identifying which measures have payback <=5 years and <=10 years (required for C-E payback assessment; implementation proof required for D and E)."
+  },
+  {
+   "document": "Implementation proof for qualifying measures (required for D or E)",
+   "must_show": "Dated photographs, commissioning records, contractor invoices, or BMS/maintenance logs proving every measure in the <=5-year tier (D) or <=10-year tier (E) is physically installed and operational."
+  }
+ ],
+ "interview_questions": [
+  "When was the energy audit completed, who carried it out, and which standard (ISO 50002:2014 or equivalent) did it follow?",
+  "Does the audit cover the entire assessed asset as currently operated, or have major plant, lighting, envelope, or occupancy changes occurred since the audit?",
+  "Which identified measures had a payback of 5 years or less, and which were between 5 and 10 years? Have all qualifying measures been physically implemented, or are any deferred or incomplete?",
+  "What dated records, commissioning sheets, invoices, or site photos demonstrate that each claimed measure has been implemented?"
+ ],
+ "dating_rules": {
+  "how_dated": "The energy audit report must state its issue or completion date, and the underlying energy consumption data and electricity load profiles must state the measured data period.",
+  "period_covered": "The audit must not be older than four years at the assessment date (Criterion 1), and its consumption data and load profiles must be up to date and traceable.",
+  "out_of_date": "An audit older than four years at the assessment date, or an undated audit report, fails Criterion 1 (give B). If plant or building changes since the audit mean implementation status cannot be verified against the audit scope, log the doubt in notes.md and give the lower supported option."
+ },
+ "inputs_required": [
+  {
+   "item": "Dated energy audit report for the assessed asset, including recommended improvement measures and consumption/load profile review.",
+   "if_missing": "If no audit report is provided, do not guess. Check whether any energy audit exists; if none exists, answer B and log missing confirmation in notes.md."
+  },
+  {
+   "item": "Documentation confirming compliance with ISO 50002:2014 or an equivalent standard, plus the assessment date for the 4-year check.",
+   "if_missing": "If standard compliance or audit date cannot be verified, answer B and log the gap in notes.md."
+  },
+  {
+   "item": "Validated payback calculations (SPP or LCCA) for all audit recommendations (C-E) and implementation proof (photos, invoices, commissioning or BMS records) for measures <=5 years (D) or <=10 years (E).",
+   "if_missing": "If Criteria 1-3 are met but payback validation or implementation proof is incomplete for a tier, drop to the highest fully evidenced option (C, or D if <=5 years is fully proved)."
+  }
+ ],
+ "method": [
+  "Check inputs_required and the assessment date. Confirm whether an energy audit report exists and whether its issue/completion date is within four years of the assessment (Criterion 1).",
+  "Verify that the audit and its recommended improvement measures specifically relate to the assessed asset (Criterion 2) and that documentation demonstrates compliance with ISO 50002:2014 or an equivalent standard (Criterion 3).",
+  "Check the manual's minimum methodology: verify the audit uses up-to-date, measured, traceable energy consumption data and electricity load profiles, reviews the asset's energy consumption profile, uses SPP or LCCA, and is proportionate and representative. If Criteria 1-3 or the minimum methodology fail, answer B.",
+  "If Criteria 1-3 pass, list every recommended improvement measure from the audit and check whether detailed, validated SPP or LCCA calculations exist for each.",
+  "To evaluate D (<=5 years) or E (<=10 years), check photographic proof or documentary records of physical implementation for EVERY measure within the payback threshold. Do not accept planned actions, policies, or budget approvals as implementation.",
+  "Select the highest answer (C, D, or E) for which every criterion and every qualifying measure is fully evidenced (lower option wins), and cite exact report sections, dates, page numbers, and photo numbers in the comment."
+ ],
+ "traps": [
+  {
+   "text": "An energy audit older than four years at the assessment date fails Criterion 1 regardless of quality; check the audit completion date against the assessment date and reporting period.",
+   "source": "manual criterion 1 (page 309); reporting-period cross-check is kit note (not BRE)"
+  },
+  {
+   "text": "A portfolio-wide or generic audit that does not specifically address the assessed asset and its improvement measures fails Criterion 2.",
+   "source": "manual criterion 2 (page 309)"
+  },
+  {
+   "text": "An EPC, walkthrough survey, or routine maintenance review does not meet Criterion 3 unless documentation confirms compliance with ISO 50002:2014 or an equivalent standard and covers measured consumption data, electricity load profiles, and SPP or LCCA.",
+   "source": "manual criterion 3 and Methodology (pages 309-310)"
+  },
+  {
+   "text": "Audit recommendations, management policies, or capital plans are not proof of implementation. Answers D and E require validated payback calculations and photographic or documentary proof that ALL measures within the threshold (<=5 years for D; <=10 years for E) have been implemented.",
+   "source": "manual Credits table and Evidence table (pages 309-310)"
+  },
+  {
+   "text": "If even one qualifying measure lacks validated payback calculations or proof of implementation, drop to the lower compliant option (C rather than D, or D rather than E). Describe what the audit report actually covers and omits rather than claiming no other measures exist.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "Unvalidated payback estimates without calculation methodology (SPP or LCCA) do not satisfy Criterion 3 / Methodology (p. 310) for C, D, or E.",
+   "source": "manual Methodology and Evidence table (page 310)"
+  }
+ ],
+ "site_questions": [
+  "Verify on site and photograph implemented energy efficiency measures claimed for D or E (for example lighting upgrades, HVAC controls, VSDs, insulation, or BMS setpoints).",
+  "Confirm with FM whether all audit measures with payback <=5 years (or <=10 years) are operational and whether any were skipped, partially installed, or removed.",
+  "Check that current major energy-using plant matches the equipment audited in the report."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Operational energy consumption reporting period and measured utility data",
+   "owner": "ENE 19",
+   "used_by": [
+    "ENE 19",
+    "ENE 22",
+    "ENE 23"
+   ],
+   "rule": "Energy audit baseline consumption data and electricity load profiles in ENE 22 should align with the asset boundary and metered energy sources recorded in ENE 19."
+  },
+  {
+   "fact": "Energy audit completion date, standard (ISO 50002:2014 or equivalent), and list of recommended measures with payback periods and implementation status",
+   "owner": "ENE 22",
+   "used_by": [
+    "ENE 22",
+    "ENE 24"
+   ],
+   "rule": "Record the audit date, standard, and measure implementation table in the Facts sheet so ENE 24 does not claim unimplemented recommendations as achieved reductions."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "ENE 15",
+   "title": "Monitoring energy end uses",
+   "kind": "shared_fact",
+   "why": "Sub-metering and end-use monitoring data support the audit's energy consumption and electricity load profile review; keep meter and end-use descriptions consistent."
+  },
+  {
+   "code": "ENE 19",
+   "title": "Energy consumption",
+   "kind": "shared_fact",
+   "why": "The energy audit must use measured, traceable operational energy consumption data; align asset boundary and metered fuel sources with ENE 19."
+  },
+  {
+   "code": "ENE 23",
+   "title": "Energy consumption reporting",
+   "kind": "shared_fact",
+   "why": "Audit consumption profiles and energy performance findings should be consistent with energy consumption data reported under ENE 23."
+  },
+  {
+   "code": "ENE 24",
+   "title": "Reduction of carbon emissions",
+   "kind": "feeds",
+   "why": "Implemented energy audit measures from ENE 22 can drive energy and carbon reductions tracked in ENE 24; ensure unimplemented recommendations are not treated as achieved savings."
+  },
+  {
+   "code": "MAN 03",
+   "title": "Maintenance policies and procedures",
+   "kind": "distinguish",
+   "why": "Routine maintenance schedules in MAN 03 are not an ISO 50002:2014 energy audit, though implemented audit measures may update maintenance procedures.",
+   "one_way": true,
+   "one_way_reason": "Distinguishes ISO 50002 energy audits from routine maintenance in MAN 03; MAN 03 does not depend on energy audits."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file (for example audit date, ISO 50002:2014 statement, payback table, or implementation proof) and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. Include rows for audit date and 4-year check, asset scope match, ISO 50002:2014 (or equivalent) compliance, then one row per qualifying measure or payback tier showing payback years, implementation status, and source; the last row is the result.",
+  "part2_pack_spec_note": "Part 2 pack spec note: build_credit_doc.py has no dedicated fields for document issue/review dates, period covered, interview records, or separate exemplary credits. Put each document's title, date, and period covered, plus interviewee name/role and interview date, in calc_rows as [item, value] pairs and in why; attach every policy, record, or interview note in files[] with kind='doc'; and record any exemplary credits in answer_label, answer_text, and calc_result while keeping credits_expected as standard credits only."
+ },
+ "outputs": {
+  "spec": "specs/drafts/ENE22/spec.json",
+  "comment": "specs/drafts/ENE22/comment.txt",
+  "notes": "specs/drafts/ENE22/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

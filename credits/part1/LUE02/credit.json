@@ -1,0 +1,206 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "LUE 02",
+ "title": "Ecological features of planted area",
+ "category": "LUE",
+ "max_credits": 2,
+ "minimum_standard": false,
+ "exemplary_credit": true,
+ "exemplary_credits": 1,
+ "manual": {
+  "section": "Lue 02 Ecological features of planted area",
+  "manual_pages": "233-235",
+  "find_in_text_file": "Lue 02 Ecological features of planted area",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Promote habitat-enhancing features within planted areas of the site.",
+ "question": "Which ecological habitat features are installed in planted areas?",
+ "answer_mode": "multi",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "2 or more ecological features are present",
+   "credits": 1
+  },
+  {
+   "letter": "D",
+   "label": "All the ecological features are present",
+   "credits": 2
+  },
+  {
+   "letter": "E",
+   "label": "Habitat that significantly supports local native species",
+   "credits": 0,
+   "exemplary": true
+  }
+ ],
+ "answer_rule": "Select one answer from A-D, and also select E (Exemplary, 1 exemplary credit) if applicable (E can be selected independently of A-D). C (1 credit) requires at least 2 of the 4 ecological feature categories in criterion 1; D (2 credits) requires all 4 categories. Where evidence does not reach a higher option, give the lower option.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "C - D",
+   "summary": "Recognised ecological features fall into four categories: outdoor planters containing living plants, traditional planted areas (such as car park or perimeter planting), other planted areas (such as green roofs and green walls), and features to assist local fauna (manual p. 233)."
+  },
+  {
+   "n": 2,
+   "applies": "C - E",
+   "summary": "Native plant species or species known to attract or benefit local wildlife may be counted to enhance ecological value (manual p. 233)."
+  },
+  {
+   "n": 3,
+   "applies": "C - D",
+   "summary": "Fauna features (such as bird, bat, or insect boxes, or wildlife bricks) must be installed in a reasonable quantity and maintained in line with manufacturer guidance, local or regional guidance, and advice from an SQE or relevant wildlife organisation (manual pp. 233-234)."
+  },
+  {
+   "n": 4,
+   "applies": "C - D",
+   "summary": "Planted areas must be large enough to be viable for supporting flora and fauna and must not be bare soil (manual p. 234)."
+  },
+  {
+   "n": 5,
+   "applies": "E",
+   "summary": "Option E may be selected independently of A-D where a habitat that significantly supports local species (such as a wildlife pond, wildflower meadow, or hedgerow) enhances site ecology in more ways than one and is installed and maintained per local guidance and relevant authority advice (manual p. 234)."
+  }
+ ],
+ "asset_type_note": "All on-site opportunities must be exhausted before off-site ecological enhancement can be recognised. Where all on-site opportunities are exhausted, off-site features or habitat creation within 2 km may count if specifically associated with the assessed asset (no double counting across owner assets) and verified by an SQE as significant and appropriate (manual Specific notes, pp. 234-235).",
+ "evidence_required": [
+  "Visual inspection of ecological features (manual, Evidence table, p. 235).",
+  "For fauna features (criterion 3): documentation confirming installation and maintenance in line with manufacturer guidance, local or regional biodiversity guidance, and advice from an SQE or relevant wildlife organisation/authority. For exemplary habitat (criterion 5): documentation confirming installation and maintenance in line with local guidance and advice from a relevant organisation/authority.",
+  "For off-site enhancement: confirmation that all on-site options are exhausted, location within 2 km, exclusive association with the assessed asset, and SQE qualifications and report."
+ ],
+ "inputs_required": [
+  {
+   "item": "Site plan or list of all outdoor planted areas and ecological features within the asset's footprint (and any off-site features within 2 km if applicable), with inspection date.",
+   "if_missing": "Do not draft an answer. Write notes.md stating what is missing."
+  },
+  {
+   "item": "Visual inspection records and dated photos of each planted area and ecological feature, showing living plants (no bare soil), viable size, and maintenance condition.",
+   "if_missing": "Count only features verified by photos or a dated assessor inspection statement; record unverified features in notes.md."
+  },
+  {
+   "item": "For fauna features (criterion 3): manufacturer guidance, local/regional biodiversity guidance, and advice from an SQE or relevant wildlife organisation/authority. For exemplary habitat (option E, criterion 5): local guidance and advice from a relevant organisation/authority.",
+   "if_missing": "Do not credit fauna features or option E; log the missing documentation as a doubt in notes.md."
+  },
+  {
+   "item": "If off-site enhancement is claimed: SQE report and qualifications plus confirmation that on-site options are exhausted and features are not claimed by another asset.",
+   "if_missing": "Do not credit off-site features; log in notes.md."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Without the site planted-area/feature list and inspection date, stop and write notes.md.",
+  "Check each of the four ecological feature categories in criterion 1: (1) outdoor planters with living plants, (2) traditional planted areas, (3) other planted areas (e.g. green roofs or green walls), (4) features to assist local fauna.",
+  "Verify criterion 4 (viable size, not bare soil) and criterion 2 (native or wildlife-beneficial species where claimed) for all planted areas.",
+  "For any fauna features, verify criterion 3 (reasonable quantity for the asset, maintained, manufacturer guidance, local/regional guidance, and SQE or wildlife authority advice).",
+  "If off-site enhancement is proposed, verify Specific note 1 (all on-site opportunities exhausted, within 2 km, SQE sign-off, and no double counting).",
+  "Select one option from A-D: D if all 4 categories are verified, C if 2 or 3 categories are verified, B if 0 or 1 category is verified.",
+  "Independently assess option E against criterion 5; select E as well only if a qualifying habitat enhancing ecology in multiple ways is verified with local guidance and relevant authority advice.",
+  "State each verified category and option E status in the comment with locations and exact evidence sources (photo number, document and page, or assessor inspection and date)."
+ ],
+ "traps": [
+  {
+   "text": "Having multiple items within one category (for example several outdoor planters) is still only 1 ecological feature category and scores B (No, 0 credits), not C.",
+   "source": "manual criterion 1"
+  },
+  {
+   "text": "Indoor planters or plants inside the building do not count; criterion 1 specifies planters containing living plants outside in the planted areas of the asset's footprint.",
+   "source": "manual criterion 1"
+  },
+  {
+   "text": "Bare soil or planted areas too small to support flora and fauna cannot be counted.",
+   "source": "manual criterion 4"
+  },
+  {
+   "text": "Spotting a bird, bat, or insect box on site is not enough on its own; criterion 3 requires a reasonable quantity, correct maintenance, manufacturer guidance, local/regional guidance, and SQE or wildlife authority advice.",
+   "source": "manual criterion 3"
+  },
+  {
+   "text": "Option E can be selected alongside B, C, or D; it does not require D to be achieved first.",
+   "source": "manual criterion 5"
+  },
+  {
+   "text": "Off-site features within 2 km cannot be claimed unless all on-site opportunities are exhausted, an SQE confirms significance and appropriateness, and the features are not claimed on another asset owned by the same owner.",
+   "source": "manual Specific note 1, pp. 234-235"
+  },
+  {
+   "text": "Keep planted-area descriptions and footprint boundaries consistent with LUE 01, and align any green roofs or vegetated run-off features with RSL 02.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "A prior answer in a photo index, tracker sheet, or earlier register row is not evidence. Work from visual inspection, photos, documents, and assessor statements only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "List and photograph all outdoor planted areas in the asset footprint: outdoor planters (confirm living plants), traditional planted areas (car parks, perimeter beds), and other planted areas (green roofs, green walls). Check for bare soil and viable size.",
+  "Record whether planted species are native or known to benefit local wildlife.",
+  "Are there any features to assist local fauna (bird boxes, bat boxes, insect boxes, wildlife bricks)? Photograph them, count them, check maintenance condition, and collect installation/guidance records and SQE or wildlife authority advice.",
+  "Is there a habitat significantly supporting local native species (e.g. wildlife pond, wildflower meadow, hedgerow)? Photograph it and collect local guidance and relevant authority advice.",
+  "If off-site enhancement within 2 km is claimed, record why on-site options are exhausted, exact distance, SQE report and qualifications, and confirmation of no double counting."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Planted areas in the asset footprint (planters, traditional planted areas, green roofs/walls) and footprint boundary",
+   "owner": "LUE 01",
+   "used_by": [
+    "LUE 02",
+    "RSL 02"
+   ],
+   "rule": "Use the same planted-area list and footprint boundary as LUE 01; align any vegetated roof or run-off features with RSL 02."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "LUE 01",
+   "title": "Planted area",
+   "kind": "shared_fact",
+   "why": "LUE 01 measures the percentage of planted area in the asset footprint; LUE 02 assesses ecological features within those planted areas."
+  },
+  {
+   "code": "RSL 02",
+   "title": "Surface water run-off impact mitigation",
+   "kind": "shared_fact",
+   "why": "Green roofs, vegetated swales, or planted areas may count both as ecological features here and as run-off mitigation in RSL 02.",
+   "one_way": true,
+   "one_way_reason": "Ecological planted features like bioswales/green roofs can support RSL 02 runoff mitigation; RSL 02 assesses runoff control not ecology."
+  },
+  {
+   "code": "LUE 03",
+   "title": "Ecology report",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 LUE 03: On-site ecological features in LUE 02 must match the LUE 03 baseline and govern whether Criterion 3 (no on-site ecological features) can apply."
+  },
+  {
+   "code": "LUE 04",
+   "title": "Biodiversity management plan",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 LUE 04: Identifies existing ecological features on site that the biodiversity management plan must maintain (C) or enhance (D)."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. Use one row per criterion 1 feature category (planters outside, traditional planted areas, other planted areas, fauna features) showing verified status and source, one row for option E habitat, and a final Result row stating the selected option(s) and credits."
+ },
+ "outputs": {
+  "spec": "specs/drafts/LUE02/spec.json",
+  "comment": "specs/drafts/LUE02/comment.txt",
+  "notes": "specs/drafts/LUE02/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

@@ -1,0 +1,275 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 2,
+  "part_name": "Management Performance"
+ },
+ "code": "HEA 17",
+ "title": "Acoustic conditions",
+ "category": "HEA",
+ "max_credits": 6,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "multi",
+ "manual": {
+  "section": "Hea 17 Acoustic conditions",
+  "manual_pages": "283-288",
+  "find_in_text_file": "Hea 17 Acoustic conditions",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Verify comfortable acoustics inside occupied building spaces.",
+ "question": "Have sound insulation, ambient noise, and room acoustics been assessed?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Sound insulation performance standards are achieved in 50% of occupied space",
+   "credits": 1
+  },
+  {
+   "letter": "D",
+   "label": "Indoor ambient noise level performance standards are achieved in 50% of occupied space",
+   "credits": 1
+  },
+  {
+   "letter": "E",
+   "label": "Room acoustics performance standards are achieved in 50% of occupied space",
+   "credits": 1
+  },
+  {
+   "letter": "F",
+   "label": "Sound insulation performance standards are achieved in 80% of occupied space",
+   "credits": 2
+  },
+  {
+   "letter": "G",
+   "label": "Indoor ambient noise level performance standards are achieved in 80% of occupied space",
+   "credits": 2
+  },
+  {
+   "letter": "H",
+   "label": "Room acoustics performance standards are achieved in 80% of occupied space",
+   "credits": 2
+  }
+ ],
+ "answer_rule": "Multi-select: choose at most one option per acoustic parameter (C or F for sound insulation; D or G for indoor ambient noise level; E or H for room acoustics), or B if none reaches 50%, or A if unanswered. Percentages are based on net internal area of occupied space; never round up across 50% or 80%. Room acoustics (E, H) may be filtered out if the asset has no areas used for speech or music.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "E, H",
+   "summary": "Room acoustics credits can be filtered out if the asset has no rooms or areas used for speech (such as meeting or public speaking rooms) or music performance and rehearsal."
+  },
+  {
+   "n": 2,
+   "applies": "C-H",
+   "summary": "Credits depend on the floor-area-weighted percentage of net internal occupied space that achieves the applicable acoustic performance standards."
+  },
+  {
+   "n": 3,
+   "applies": "C-H",
+   "summary": "A suitably qualified acoustician (SQA) must evaluate sound insulation, indoor ambient noise levels, and room acoustics against appropriate local standards, regulations, or best practice, or against criteria 4 to 6 where no appropriate local standards exist."
+  },
+  {
+   "n": 4,
+   "applies": "D, G",
+   "summary": "Indoor ambient noise levels in occupied spaces comply with the dB LAeqT limits in Table 29 while unoccupied, with upper range limits usable where privacy is not an issue."
+  },
+  {
+   "n": 5,
+   "applies": "C, F",
+   "summary": "Sound insulation between acoustically sensitive spaces and other occupied spaces achieves Dw + LAeqT > 75 (or > 85 where enhanced privacy is needed or adjacent to noisy spaces), and hotel bedroom partitions and floors achieve DnT,w > 50 dB."
+  },
+  {
+   "n": 6,
+   "applies": "E, H",
+   "summary": "Spaces used for speech or music achieve the reverberation time standards in Table 30 (at 500 Hz by room volume) and Table 31 (Tmf for teaching and study spaces), or justified SQA alternatives."
+  },
+  {
+   "n": 7,
+   "applies": "C-H",
+   "summary": "Performance testing must follow local standards or industry best practice selected by the SQA, or the measurement and sampling procedures in the manual Methodology (with any deviations justified by the SQA)."
+  }
+ ],
+ "asset_type_note": "Filtering (criterion 1): if the asset has no rooms or areas used for speech (such as meeting rooms or rooms for public speaking) or music performance and rehearsal, room acoustics options (E, H) can be filtered out. Hotel bedrooms must be treated as acoustically sensitive rooms with airborne sound insulation DnT,w > 50 dB between bedrooms and between bedrooms and corridors (criterion 5).",
+ "evidence_required": [
+  "Records or report from a Suitably Qualified Acoustician (SQA) demonstrating measured acoustic performance (manual, Evidence table).",
+  "Details of the SQA responsible for the acoustic testing and assessment, including a summary of their qualifications, professional body membership, and relevant experience (manual, Evidence table and Definitions).",
+  "Where testing or calculations were performed by a non-SQA, written third-party verification from an SQA confirming the report reflects sound industry practice, is appropriate for the building and scope, avoids invalid, biased, or exaggerated recommendations, and confirming the verifier meets the SQA definition (manual, Definitions)."
+ ],
+ "documents_required": [
+  {
+   "document": "Acoustic testing and evaluation report or records",
+   "must_show": "Measured performance for sound insulation (ISO 16283 or SQA-selected standard), indoor ambient noise (dB LAeqT), and/or room acoustics (ISO 3382-2 reverberation time or sound-absorptive material confirmation); test dates, sampling rates, unoccupied room conditions, window/ventilation assumptions, any justified methodology deviations, and occupied NIA percentage calculations."
+  },
+  {
+   "document": "SQA qualification summary (and third-party verification letter if applicable)",
+   "must_show": "Recognised acoustic qualification, membership of an appropriate professional body, at least 3 years' relevant built-environment acoustic advisory experience within the last 5 years, and written SQA review confirmation if measurements were carried out by a non-SQA."
+  },
+  {
+   "document": "Occupied space schedule and net internal floor area (NIA) breakdown",
+   "must_show": "Total NIA of all occupied spaces (occupied 30 minutes or more), identification of acoustically sensitive spaces and speech/music rooms, and compliant vs non-compliant NIA for each assessed parameter."
+  },
+  {
+   "document": "Building fabric and services alteration confirmation (when using historical or commissioning test data)",
+   "must_show": "Whether any alterations to partitions, façade, glazing, finishes, or HVAC/ventilation systems occurred since the test date, plus targeted supplementary testing if alterations occurred."
+  }
+ ],
+ "interview_questions": [
+  "Have any partitions, ceilings, acoustic finishes, glazing, or mechanical ventilation/plant systems been altered, refurbished, or replaced since the acoustic testing was carried out?",
+  "Which rooms are occupied for 30 minutes or more, which require acoustic privacy (e.g. cellular offices, meeting or consulting rooms), and are there any rooms used for speech or music?",
+  "Do openable windows form part of the background or permanent ventilation strategy, and were they open or closed during the ambient noise measurements?",
+  "Were ambient noise and reverberation measurements carried out with spaces unoccupied and with occupant and office-equipment noise excluded?"
+ ],
+ "dating_rules": {
+  "how_dated": "Acoustic test reports and SQA verification statements must record the testing date(s), report issue date, and the SQA's 3-year experience window within the last 5 years.",
+  "period_covered": "Testing undertaken at construction, commissioning, refurbishment, or later in-use assessment remains valid up to the assessment date provided no changes to asset fabric or building services have occurred since testing and the SQA confirms criteria 3-7 compliance.",
+  "out_of_date": "Earlier test data is out of date or incomplete for altered zones if asset fabric or building services (such as replaced partitions, façade work, or ventilation alterations) changed after testing without targeted supplementary testing, or if the SQA no longer meets the 3-years-in-last-5-years experience requirement."
+ },
+ "inputs_required": [
+  {
+   "item": "Schedule of all occupied spaces (occupied 30 minutes or more) with net internal floor area (NIA), room functions, acoustically sensitive rooms, and speech/music rooms.",
+   "if_missing": "Stop and request the occupied-space NIA breakdown before scoring C-H. Log the missing schedule in notes.md and do not guess percentages."
+  },
+  {
+   "item": "Acoustic testing report(s) or records covering sound insulation, indoor ambient noise levels, and/or room acoustics, with test dates and measurement conditions.",
+   "if_missing": "If no test evidence exists for a parameter, do not select C-H for that parameter; answer B if no parameter is met."
+  },
+  {
+   "item": "SQA credentials (qualification, professional body membership, 3 years' relevant experience in last 5 years) and written third-party SQA verification if testing was done by a non-SQA.",
+   "if_missing": "Do not credit acoustic results without SQA credentials or valid SQA verification. Log the gap in notes.md and give the lower option (B)."
+  },
+  {
+   "item": "Confirmation of whether any asset fabric or building services alterations occurred after the test date (for historical/commissioning reports).",
+   "if_missing": "Cannot accept historical commissioning/refurbishment tests without confirming no subsequent alterations or providing targeted supplementary testing. Log as a doubt in notes.md."
+  }
+ ],
+ "method": [
+  "Check inputs_required and documents_required: obtain the occupied-space NIA schedule, acoustic report(s), SQA credentials, and alteration history.",
+  "Verify SQA eligibility (recognised acoustic qualification, professional body membership, 3 years' relevant experience in the last 5 years) or written third-party SQA verification confirming report adequacy and SQA compliance.",
+  "Check test dates and alteration history: if relying on construction, commissioning, or earlier tests, confirm no subsequent changes to fabric or building services (or verify targeted supplementary tests for altered areas).",
+  "Check Criterion 1 filtering: determine whether the asset contains any spaces used for speech or music; if none exist, note that room acoustics options (E, H) can be filtered out.",
+  "Check criteria 3-7 and Methodology for each parameter: confirm appropriate local standards/best practice or manual Tables 29-31 and privacy index; check sampling rates (1 in 4 pairs/rooms for insulation and RT; 1 in 10 rooms and at least 4 worst-case rooms for ambient noise); confirm unoccupied room status and ventilation window assumptions; verify any SQA-justified deviations.",
+  "Calculate the compliant occupied NIA percentage independently for sound insulation, indoor ambient noise, and room acoustics: (compliant occupied NIA / total occupied NIA) x 100. Never round up across 50% or 80%.",
+  "Select all applicable answer options: C (50%) or F (80%) for sound insulation; D (50%) or G (80%) for ambient noise; E (50%) or H (80%) for room acoustics; or B if none reaches 50%.",
+  "State the exact NIA totals, test dates, SQA details, and file/page sources in the comment and pack."
+ ],
+ "traps": [
+  {
+   "text": "Multi-select scoring: each of the three acoustic parameters is assessed independently (C or F; D or G; E or H). Do not omit a passing parameter, and never select both 50% and 80% for the same parameter.",
+   "source": "manual Answer table, page 283"
+  },
+  {
+   "text": "An acoustic report without SQA qualification, professional body membership, and 3 years' relevant experience in the last 5 years (or valid written third-party SQA review) cannot be credited.",
+   "source": "manual Evidence table and Definitions, pages 287-288"
+  },
+  {
+   "text": "Check the test date against refurbishment, fit-out, or assessment reporting dates: if partitions, façade, or ventilation systems changed after testing, earlier tests are invalid without targeted supplementary testing.",
+   "source": "manual Methodology, pages 285-286"
+  },
+  {
+   "text": "Ambient noise and reverberation tests must be performed while spaces are unoccupied (excluding occupant and office equipment noise), with openable windows treated as open if they form part of the ventilation strategy.",
+   "source": "manual Methodology and Tables 29-31 footnotes, pages 285-287"
+  },
+  {
+   "text": "The denominator is total NIA of all occupied spaces (occupied 30 minutes or more), not just the tested rooms. Check that sampling rates (1 in 4 pairs/rooms; 1 in 10 rooms, min 4 worst-case for ambient noise) support extrapolation.",
+   "source": "manual Methodology and Definitions, pages 285-286, 288"
+  },
+  {
+   "text": "An occupant comfort survey, acoustic policy, or design specification alone does not prove measured acoustic performance.",
+   "source": "manual criteria 3-7 and Evidence table, pages 284, 287"
+  },
+  {
+   "text": "Extracted text from the PDF manual drops a digit in Table 29 for single occupancy offices and sound recording studios (showing '≤ 0'); always verify the exact threshold in the printed PDF manual Table 29.",
+   "source": "kit note (not BRE); manual page 286"
+  }
+ ],
+ "site_questions": [
+  "Verify the occupied-space schedule on site: identify rooms occupied for 30 minutes or more, acoustically sensitive rooms (cellular offices, meeting/consulting/treatment/teaching rooms, hotel bedrooms), and rooms used for speech or music.",
+  "Check whether partitions, ceilings, acoustic finishes, glazing, or ventilation/HVAC plant have been modified since the date of the acoustic report.",
+  "Observe whether windows in occupied spaces are openable and whether they form part of the background or permanent ventilation strategy.",
+  "Where testing is incomplete or missing, identify the noisiest façade rooms and each distinct ventilation strategy."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Occupied space schedule (rooms occupied 30 minutes or more) and total net internal area (NIA)",
+   "owner": "HEA 06",
+   "used_by": [
+    "HEA 17"
+   ],
+   "rule": "Use a consistent list and total NIA of occupied spaces across HEA 06 and HEA 17, explaining any scope difference in the Links sheet."
+  },
+  {
+   "fact": "Ventilation strategy per occupied space (mechanical vs natural / openable windows)",
+   "owner": "ENE 02",
+   "used_by": [
+    "HEA 17"
+   ],
+   "rule": "Ambient noise testing assumptions (testing across each ventilation strategy and treating openable ventilation windows as open) must match the ventilation strategies recorded in ENE 02."
+  },
+  {
+   "fact": "Building fabric and services condition / alteration dates",
+   "owner": "RSC 01",
+   "used_by": [
+    "HEA 17"
+   ],
+   "rule": "Cross-check RSC 01 condition survey and alteration records to confirm whether fabric or HVAC changes occurred after the acoustic test date."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "ENE 02",
+   "title": "Percentage of mechanical ventilation",
+   "kind": "shared_fact",
+   "why": "HEA 17 Methodology requires ambient noise measurements across each ventilation strategy and treats openable ventilation windows as open; must align with ENE 02."
+  },
+  {
+   "code": "HEA 06",
+   "title": "View out",
+   "kind": "shared_fact",
+   "why": "Both assess occupied spaces (occupied 30 minutes or more) by net internal floor area; the occupied-space list and total NIA should be consistent."
+  },
+  {
+   "code": "HEA 11",
+   "title": "Provision of rest areas",
+   "kind": "shared_fact",
+   "why": "Staffrooms and rest areas are occupied spaces listed in Table 29 for indoor ambient noise limits and share building occupancy assumptions."
+  },
+  {
+   "code": "RSC 01",
+   "title": "Condition survey",
+   "kind": "shared_fact",
+   "why": "Condition surveys and maintenance/refurbishment records help verify whether building fabric or services changed after commissioning or earlier acoustic testing."
+  },
+  {
+   "code": "MAN 02",
+   "title": "Management engagement and feedback",
+   "kind": "distinguish",
+   "why": "Occupant noise feedback under MAN 02 is operational engagement, not SQA acoustic testing; it cannot earn credits in HEA 17, though complaints may highlight non-compliant or altered zones.",
+   "one_way": true,
+   "one_way_reason": "Distinguishes formal acoustic evaluation from occupant feedback; MAN 02 does not depend on acoustic tests."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. Include rows for: total occupied NIA; SQA qualification and experience check; test date and post-test alteration check; Sound insulation compliant NIA and % (C/F/none); Indoor ambient noise compliant NIA and % (D/G/none); Room acoustics compliant NIA and % (E/H/filtered/none); and the final multi-select options and credits.",
+  "part2_pack_spec_note": "Part 2 pack spec note: build_credit_doc.py has no dedicated fields for document issue/review dates, period covered, interview records, or separate exemplary credits. Put each document's title, date, and period covered, plus interviewee name/role and interview date, in calc_rows as [item, value] pairs and in why; attach every policy, record, or interview note in files[] with kind='doc'; and record any exemplary credits in answer_label, answer_text, and calc_result while keeping credits_expected as standard credits only."
+ },
+ "outputs": {
+  "spec": "specs/drafts/HEA17/spec.json",
+  "comment": "specs/drafts/HEA17/comment.txt",
+  "notes": "specs/drafts/HEA17/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

@@ -1,0 +1,198 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "TRA 04",
+ "title": "Pedestrian and cyclist safety",
+ "category": "TRA",
+ "max_credits": 2,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "single",
+ "manual": {
+  "section": "Tra 04 Pedestrian and cyclist safety",
+  "manual_pages": "169-170",
+  "find_in_text_file": "Tra 04 Pedestrian and cyclist safety",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Promote safer site circulation separating deliveries from people.",
+ "question": "Are delivery routes separated from parking, pedestrians, and cyclists?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Service delivery routes and manoeuvring areas are independent from parking areas, pedestrian and cyclist routes, but access points are not independent",
+   "credits": 1
+  },
+  {
+   "letter": "D",
+   "label": "Yes",
+   "credits": 2
+  }
+ ],
+ "answer_rule": "D (2 credits) if all service delivery access points, routes, and manoeuvring areas are independent (or Criteria 1 or 2 are met); C (1 credit) if routes and manoeuvring areas are independent but access points are shared; otherwise B (0 credits).",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "D",
+   "summary": "If the building has no external areas and internal access is directly from the public highway or footpath, it is compliant."
+  },
+  {
+   "n": 2,
+   "applies": "D",
+   "summary": "If the asset only takes on-site deliveries from small vehicles (cars or small vans up to 6 metres) and never needs larger delivery vehicles, shared access points and routes still score D when: (a) a dedicated delivery parking space separate from regular parking is provided, (b) deliveries average fewer than three per day, and (c) access, parking, and turning allow simple manoeuvring without repeated shunting."
+  },
+  {
+   "n": 3,
+   "applies": "D",
+   "summary": "Car access points and routes do not need to be independent from cyclist and pedestrian access points and routes."
+  }
+ ],
+ "asset_type_note": "If internal manoeuvring areas exist and are also used for pedestrian and cycle access, those internal routes must also be independent (manual specific note 1).",
+ "evidence_required": [
+  "Copy of site map indicating the location of service delivery areas relative to parking, pedestrian, and cyclist areas to show they are separate (manual, Evidence table).",
+  "Photographic evidence of the service delivery areas and safe pedestrian routes, such as pavements and safe or dedicated crossing points (manual, Evidence table and Definitions)."
+ ],
+ "inputs_required": [
+  {
+   "item": "Annotated site map showing the site boundary, service delivery access points, delivery routes, delivery manoeuvring/parking areas, regular parking areas, and pedestrian/cyclist access points and routes (or confirmation of no external areas).",
+   "if_missing": "Do not answer C or D without a site map or confirmed no-external-areas layout. Stop, write notes.md listing what is missing, and ask the assessor."
+  },
+  {
+   "item": "Photos of service delivery access points, delivery routes and manoeuvring areas, any internal manoeuvring areas, and safe pedestrian routes/crossing points, with photo numbers and locations.",
+   "if_missing": "Cite only what is photographed or confirmed in a dated assessor inspection statement; if separation cannot be verified, give the lower option."
+  },
+  {
+   "item": "Dated assessor confirmation if claiming Criterion 2 (small-scale deliveries <= 6 m only, < 3 deliveries/day on average, dedicated separate delivery bay, simple manoeuvring) or assessor justification of safe crossing points where in doubt.",
+   "if_missing": "Do not apply Criterion 2 without dated confirmation of all four conditions; assess against full separation instead."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Without the site map (or confirmation of no external areas), stop and ask.",
+  "Check Criterion 1 first: if the building has no external areas and internal access is directly from the public highway or footpath, answer D (2 credits).",
+  "Otherwise, trace service delivery access points, routes, and manoeuvring areas (including any internal manoeuvring areas per specific note 1) against parking, pedestrian, and cyclist access points and routes on the site map and photos.",
+  "Verify safe pedestrian routes (pavements, safe or dedicated crossing points) in photos and check whether any questionable crossing point has assessor justification.",
+  "Remember Criterion 3: car access points and routes do not need to be separate from pedestrian and cyclist access points and routes.",
+  "If access points or routes are shared, check whether Criterion 2 (small-scale deliveries) is met in full (vehicles <= 6 m only, dedicated separate delivery space, < 3 deliveries/day, simple manoeuvring without repeated shunting). If all hold, answer D.",
+  "Otherwise, answer C (1 credit) only if delivery routes and manoeuvring areas (external and internal) are independent from parking, pedestrian, and cyclist routes while access points are shared. If routes or manoeuvring areas are not independent, answer B (0 credits).",
+  "State in the comment what access points, routes, and manoeuvring areas exist, how pedestrian/cyclist safety is arranged, and the source of each fact (site map file/page, photo numbers, assessor inspection date)."
+ ],
+ "traps": [
+  {
+   "text": "Buildings with no external areas and direct internal access from the public highway or footpath comply automatically (answer D).",
+   "source": "manual criterion 1"
+  },
+  {
+   "text": "Criterion 2 (small-scale deliveries) requires every condition: vehicles up to 6 m only (no larger deliveries needed), dedicated delivery space separate from regular parking, fewer than 3 deliveries per day on average, and simple manoeuvring without repeated shunting.",
+   "source": "manual criterion 2"
+  },
+  {
+   "text": "Car access points and routes do not need to be independent from cyclist and pedestrian access points and routes; only service delivery separation is tested.",
+   "source": "manual criterion 3"
+  },
+  {
+   "text": "Internal manoeuvring areas that are also used for pedestrian and cycle access must also have independent routes.",
+   "source": "manual specific note 1"
+  },
+  {
+   "text": "Do not award C (1 credit) if delivery routes or manoeuvring areas overlap with parking, pedestrian, or cyclist routes; C applies only when routes and manoeuvring areas are independent and only the access point is shared.",
+   "source": "manual answer table"
+  },
+  {
+   "text": "Where safe crossing points on pedestrian routes are in doubt, include the assessor's justification.",
+   "source": "manual definitions"
+  },
+  {
+   "text": "A prior answer in a photo index, tracker sheet, or earlier register row is not evidence. Work from the site map, photos, and dated assessor statements only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Does the building have any external site areas, or is internal access directly from the public highway/footpath?",
+  "Where do service delivery vehicles enter, drive, manoeuvre, and park/unload? Mark these on the site map and photograph them.",
+  "Where do pedestrians, cyclists, and regular cars enter and move? Are pavements and safe or dedicated crossing points provided?",
+  "Are there any internal manoeuvring or loading areas also used for pedestrian or cycle access?",
+  "If delivery vehicles share an access point or route: are all deliveries from vehicles <= 6 m (no larger vehicles required), fewer than 3/day on average, using a dedicated space separate from regular parking, with simple manoeuvring without repeated shunting?"
+ ],
+ "shared_facts": [
+  {
+   "fact": "Presence of external site areas vs direct internal access from the public highway/footpath",
+   "owner": "TRA 04",
+   "used_by": [
+    "TRA 04",
+    "HEA 12",
+    "ENE 17",
+    "TRA 01"
+   ],
+   "rule": "Use the same description of site boundaries and external access across all site-access credits."
+  },
+  {
+   "fact": "Layout of service delivery, parking, pedestrian, and cyclist access points, routes, and manoeuvring areas (from site map and site photos)",
+   "owner": "TRA 04",
+   "used_by": [
+    "TRA 04",
+    "HEA 12",
+    "ENE 17",
+    "TRA 01",
+    "RSL 04"
+   ],
+   "rule": "Record the exact site map and photo references in the Facts sheet so linked credits cite the same external layout."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "HEA 12",
+   "title": "Inclusive design",
+   "kind": "shared_fact",
+   "why": "Safe pedestrian routes, pavements, and crossing points on the site map and photos also inform inclusive external access."
+  },
+  {
+   "code": "ENE 17",
+   "title": "External lighting",
+   "kind": "shared_fact",
+   "why": "External pedestrian, cyclist, parking, and service delivery areas shown on the site map are the same external zones assessed for lighting."
+  },
+  {
+   "code": "TRA 01",
+   "title": "Alternative modes of transport",
+   "kind": "shared_fact",
+   "why": "Cyclist and pedestrian access points and routes on the site map overlap with site access for alternative transport modes."
+  },
+  {
+   "code": "RSL 04",
+   "title": "Durable and resilient features",
+   "kind": "shared_fact",
+   "why": "Service delivery manoeuvring areas, kerbs, and pedestrian route boundaries on site photos relate to protection against vehicle impact."
+  },
+  {
+   "code": "RSL 10",
+   "title": "Security risk assessment",
+   "kind": "distinguish",
+   "why": "Cross-part link with Part 2 RSL 10: Exterior lighting, barriers, or access controls noted in the security risk assessment may also relate to external pedestrian/cyclist safety paths without replacing TRA 04 requirements."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row per check: external areas/direct access (Criterion 1), delivery access points, delivery routes & manoeuvring areas (external and internal), safe pedestrian/cyclist routes, Criterion 2 small-scale delivery check (if applicable), and a final Result row."
+ },
+ "outputs": {
+  "spec": "specs/drafts/TRA04/spec.json",
+  "comment": "specs/drafts/TRA04/comment.txt",
+  "notes": "specs/drafts/TRA04/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

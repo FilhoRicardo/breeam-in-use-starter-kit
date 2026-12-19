@@ -1,0 +1,267 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 2,
+  "part_name": "Management Performance"
+ },
+ "code": "LUE 04",
+ "title": "Biodiversity management plan",
+ "category": "LUE",
+ "max_credits": 6,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "multi",
+ "manual": {
+  "section": "Lue 04 Biodiversity management plan",
+  "manual_pages": "360-362",
+  "find_in_text_file": "Lue 04 Biodiversity management plan",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Maintain and boost site ecology via an active biodiversity plan.",
+ "question": "Is a biodiversity management plan in place aligned with local targets?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Yes, plans have been put in place to manage and maintain existing ecological features, which align with local or regional biodiversity action plans",
+   "credits": 2
+  },
+  {
+   "letter": "D",
+   "label": "Yes, an action plan has been put in place to ensure continued improvement to the ecological value and biodiversity of the site in line with local guidance.",
+   "credits": 4
+  },
+  {
+   "letter": "E",
+   "label": "The Management plan has been informed by recommendations made by a Suitably Qualified Ecologist (SQE) and meets the guidance set out in the National / Regional Biodiversity action plans.",
+   "credits": 2,
+   "note": "Additive option: select in addition to C or D if applicable."
+  }
+ ],
+ "answer_rule": "Select one primary answer from A-D, and also select E if applicable (maximum 6 credits: D + E = 6; C + E = 4). E cannot apply when A or B is selected. Where evidence is incomplete or only supports maintaining existing features rather than continued improvement, award the lower option.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "C, D",
+   "summary": "The biodiversity management plan sets targets for the asset or site that are specific, measurable, achievable, realistic, and time-bound."
+  },
+  {
+   "n": 2,
+   "applies": "C, D",
+   "summary": "The plan is informed by local biodiversity strategies and action plans, incorporates any LUE 03 Ecology report findings and SQE recommendations, and covers the same off-site area if LUE 03 credits were achieved off-site."
+  },
+  {
+   "n": 3,
+   "applies": "C, D",
+   "summary": "The management plan is reviewed and updated at least every 3 years, or earlier if significant changes occur to the asset's footprint or on-site ecological features."
+  },
+  {
+   "n": 4,
+   "applies": "C, D",
+   "summary": "Landscape management organisations hold policies or contractual agreements with building management or the owner committing works to maintain or enhance ecological value per the plan, with progress reviews triggering plan updates when targets are not met."
+  },
+  {
+   "n": 5,
+   "applies": "C, D",
+   "summary": "The management plan covers at least landscaping, integrated pest management, cleaning of facade, landscaping and hardscaping, planting or feature installation to enhance flora and fauna, and clearly allocated roles and responsibilities."
+  },
+  {
+   "n": 6,
+   "applies": "C",
+   "summary": "The asset's management plan links to local and regional biodiversity requirements and the local biodiversity action plan in accordance with the Convention on Biological Diversity where applicable."
+  }
+ ],
+ "asset_type_note": "If the site has no ecological features and LUE 03 credits were achieved for enhancing a local off-site area, the biodiversity management plan must apply to that same off-site area (manual criterion 2).",
+ "evidence_required": [
+  "Copy of the biodiversity management plan or strategy (all criteria).",
+  "Evidence that the plan or strategy was developed by a competent individual, such as relevant documents, qualifications, CV, or industry membership (manual evidence table cites criteria 2 and 3)."
+ ],
+ "documents_required": [
+  {
+   "document": "Biodiversity management plan / action plan or strategy",
+   "must_show": "Issue and review dates (within 3 years or updated after footprint/feature changes), SMART site-specific targets, alignment with local/regional BAPs and any LUE 03 findings/SQE recommendations, coverage of landscaping, IPM, facade/landscaping/hardscaping cleaning, flora/fauna enhancements, and clearly allocated roles and responsibilities."
+  },
+  {
+   "document": "Landscape management organisation policies or contractual agreements",
+   "must_show": "Stipulation that landscape works maintain (for C) or enhance (for D) on-site ecological value in line with the biodiversity management plan."
+  },
+  {
+   "document": "Progress review records and plan update log",
+   "must_show": "Dated reviews confirming whether ecological value is being maintained or enhanced and documenting plan updates when targets are not being met."
+  },
+  {
+   "document": "Suitably Qualified Ecologist (SQE) credentials and recommendations (required for E, and where LUE 03 applies)",
+   "must_show": "Degree/equivalent qualification in ecology or related subject with significant ecology component, plus at least 3 years relevant built-environment ecology experience within the last 5 years in the assessment country, and evidence that SQE recommendations and national/regional BAP guidance informed the plan."
+  },
+  {
+   "document": "Referenced local, regional, or national Biodiversity Action Plans (BAPs) or local guidance",
+   "must_show": "Identifiable local/regional/national biodiversity guidance or BAP showing how the asset plan aligns with its requirements."
+  }
+ ],
+ "interview_questions": [
+  "Who is responsible for implementing and monitoring the biodiversity management plan, and how are its requirements communicated to landscape and external cleaning teams?",
+  "When was the biodiversity management plan last reviewed or updated, and have there been any changes to the building footprint or on-site ecological features since then?",
+  "How do you verify in practice that landscape contractors apply integrated pest management (IPM) and that facade/hardscaping cleaning avoids harm to flora and fauna?",
+  "What measurable progress has been recorded against the plan's biodiversity targets, and how has the plan been updated where targets were not met?",
+  "If claiming Answer E, how were the Suitably Qualified Ecologist's recommendations integrated into ongoing site operations?"
+ ],
+ "dating_rules": {
+  "how_dated": "Plans, review records, and landscape contractor agreements must show issue, approval, or signature dates; SQE CVs/credentials must date relevant experience.",
+  "period_covered": "Current at assessment and reviewed/updated at least every 3 years (or sooner following significant footprint or ecological feature changes); contractor agreements and progress reviews must cover ongoing operations.",
+  "out_of_date": "A plan older than 3 years without documented review/update, a plan predating major footprint or ecological feature changes without revision, expired contractor agreements, or SQE experience outside the last 5 years cannot be accepted as current compliance."
+ },
+ "inputs_required": [
+  {
+   "item": "Dated biodiversity management plan / action plan and any LUE 03 Ecology report or SQE recommendations.",
+   "if_missing": "If no dated biodiversity management plan exists, answer B (No) or log what is missing in notes.md before selecting an answer."
+  },
+  {
+   "item": "Landscape contractor agreements/policies, progress review records, and confirmation of all five mandatory plan topics (criterion 5).",
+   "if_missing": "Do not assume omitted topics or undocumented reviews exist; give the lower option (or B) and log gaps in notes.md."
+  },
+  {
+   "item": "For Answer E: SQE qualification and experience proof (degree plus >=3 years relevant experience in the last 5 years in the assessment country) and National/Regional BAP alignment.",
+   "if_missing": "Do not select E; assess only A-D and record the missing SQE or BAP evidence in notes.md."
+  },
+  {
+   "item": "Facts sheet and LUE 01 / LUE 02 / LUE 03 status (on-site planted areas, ecological features, and whether LUE 03 relied on an off-site area).",
+   "if_missing": "Check LUE 01-03 first; if off-site LUE 03 status is unclear, record the uncertainty in notes.md."
+  }
+ ],
+ "method": [
+  "Check inputs_required and the Facts sheet for on-site planted areas, ecological features, and any LUE 03 off-site enhancement area.",
+  "Verify that a dated biodiversity management plan exists, is within the 3-year review window (criterion 3), and reflects any significant footprint or feature changes.",
+  "Check criteria 1, 2, 4, 5, and 6: SMART site-specific targets, local/regional BAP and LUE 03 alignment, contractor policies/agreements and progress reviews, all five mandatory topics (landscaping, IPM, facade/landscaping/hardscaping cleaning, flora/fauna enhancements, roles), and Convention on Biological Diversity links where applicable.",
+  "Distinguish Answer C (manage and maintain existing ecological features, 2 credits) from Answer D (action plan for continued improvement to ecological value and biodiversity, 4 credits); award C if evidence does not demonstrate continued improvement.",
+  "Independently assess Answer E (+2 credits) only when C or D is achieved: verify full SQE qualification/experience rules and National/Regional BAP alignment.",
+  "Confirm actual practice via progress review records and FM interview notes, then write spec.json, comment.txt, and notes.md."
+ ],
+ "traps": [
+  {
+   "text": "A plan older than 3 years with no documented review/update, or predating significant footprint or ecological feature changes, is out of date and fails criterion 3.",
+   "source": "manual criterion 3"
+  },
+  {
+   "text": "A generic environmental policy or written statement is not a site-specific biodiversity management plan and does not prove actual landscape management or progress reviews.",
+   "source": "manual criteria 1, 4 and 5"
+  },
+  {
+   "text": "All five topics in criterion 5 (landscaping, integrated pest management, cleaning of facade/landscaping/hardscaping, planting/features for flora and fauna, and clearly defined roles) are required; omitting IPM or external cleaning fails C and D.",
+   "source": "manual criterion 5"
+  },
+  {
+   "text": "Answer D (4 credits) requires continued improvement to ecological value and biodiversity in line with local guidance, whereas Answer C (2 credits) is for managing and maintaining existing features. If targets only maintain baseline condition, award C.",
+   "source": "manual answers C and D"
+  },
+  {
+   "text": "Answer E (+2 credits) requires both SQE input meeting the manual definition (ecology degree/equivalent plus >=3 years relevant experience within the last 5 years in the assessment country) and National/Regional BAP guidance; E cannot apply with A or B.",
+   "source": "manual answer E and Definitions"
+  },
+  {
+   "text": "If the site has no ecological features and LUE 03 credits were gained by enhancing an off-site local area, the management plan must cover that same off-site area.",
+   "source": "manual criterion 2"
+  },
+  {
+   "text": "The manual criteria table lists criterion 6 under C only (not D) and the evidence table cites criteria 2 and 3 for competent-individual evidence; verify all criteria 1-6 carefully when assessing C or D.",
+   "source": "manual criteria table and evidence table"
+  },
+  {
+   "text": "A prior answer in a tracker sheet or earlier register row is not evidence. Work from dated plans, contracts, review records, SQE credentials, and interview findings only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Check on site whether planted areas, ecological features, and external cleaning or pest-control practices match the biodiversity management plan.",
+  "Confirm whether any changes to the asset footprint or on-site ecological features have occurred since the plan's last review date.",
+  "Ask site management who oversees landscape contractors day to day and how biodiversity targets are checked during routine maintenance."
+ ],
+ "shared_facts": [
+  {
+   "fact": "LUE 03 Ecology report findings, SQE recommendations, and any off-site local enhancement area",
+   "owner": "LUE 03",
+   "used_by": [
+    "LUE 04"
+   ],
+   "rule": "Where LUE 03 credits are awarded, LUE 04 must incorporate its findings and SQE recommendations (and cover the same off-site area if LUE 03 used off-site enhancement)."
+  },
+  {
+   "fact": "On-site ecological features and planted areas",
+   "owner": "LUE 02",
+   "used_by": [
+    "LUE 01",
+    "LUE 04"
+   ],
+   "rule": "Ecological features and planted areas recorded in LUE 01 and LUE 02 must match those managed or enhanced in the LUE 04 plan."
+  },
+  {
+   "fact": "Landscaping, pest management, and external cleaning maintenance procedures and contractor responsibilities",
+   "owner": "MAN 03",
+   "used_by": [
+    "LUE 04",
+    "MAN 04"
+   ],
+   "rule": "Operational responsibilities and contractor requirements for landscaping and facade/hardscape cleaning in LUE 04 must align with MAN 03 and MAN 04."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "LUE 01",
+   "title": "Planted area",
+   "kind": "shared_fact",
+   "why": "Defines the on-site planted area covered by landscaping and flora/fauna enhancement actions in the biodiversity management plan."
+  },
+  {
+   "code": "LUE 02",
+   "title": "Ecological features of planted area",
+   "kind": "shared_fact",
+   "why": "Identifies existing ecological features on site that the biodiversity management plan must maintain (C) or enhance (D)."
+  },
+  {
+   "code": "LUE 03",
+   "title": "Ecology report",
+   "kind": "feeds",
+   "why": "LUE 03 findings, SQE recommendations, and any off-site enhancement area must be incorporated into the LUE 04 biodiversity management plan (criterion 2)."
+  },
+  {
+   "code": "MAN 03",
+   "title": "Maintenance policies and procedures",
+   "kind": "shared_fact",
+   "why": "Landscaping, integrated pest management, and facade/hardscape cleaning responsibilities and contractor clauses must align with site maintenance procedures."
+  },
+  {
+   "code": "MAN 04",
+   "title": "Environmental policies and procedures",
+   "kind": "distinguish",
+   "why": "General environmental policies and procedures in MAN 04 do not replace a site-specific biodiversity management plan with SMART targets, IPM, and BAP alignment."
+  },
+  {
+   "code": "POL 06",
+   "title": "Reduction of nighttime light pollution",
+   "kind": "shared_fact",
+   "why": "Biodiversity management actions for nocturnal species align with nighttime light mitigation in POL 06."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row per check: plan existence/date & 3-year review (criterion 3), SMART targets (criterion 1), BAP & LUE 03 alignment (criteria 2 and 6), contractor policy/contract & progress reviews (criterion 4), the five mandatory plan topics (criterion 5), Answer C vs D level, and Answer E SQE + national/regional BAP check; final row is the combined answer and credit total.",
+  "part2_pack_spec_note": "Part 2 pack spec note: build_credit_doc.py has no dedicated fields for document issue/review dates, period covered, interview records, or separate exemplary credits. Put each document's title, date, and period covered, plus interviewee name/role and interview date, in calc_rows as [item, value] pairs and in why; attach every policy, record, or interview note in files[] with kind='doc'; and record any exemplary credits in answer_label, answer_text, and calc_result while keeping credits_expected as standard credits only."
+ },
+ "outputs": {
+  "spec": "specs/drafts/LUE04/spec.json",
+  "comment": "specs/drafts/LUE04/comment.txt",
+  "notes": "specs/drafts/LUE04/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

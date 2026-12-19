@@ -1,0 +1,186 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "RSL 04",
+ "title": "Durable and resilient features",
+ "category": "RSL",
+ "max_credits": 4,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "manual": {
+  "section": "Rsl 04 Durable and resilient features",
+  "manual_pages": "224-225",
+  "find_in_text_file": "Rsl 04 Durable and resilient features",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Reduce repair replacement by shielding vulnerable building elements.",
+ "question": "Are exposed fabric and landscaping protected from impact damage?",
+ "answer_mode": "multi",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Protection from the effects of high pedestrian traffic in all main entrances, public areas and thoroughfares (corridors, lifts, stairs, doors etc.).",
+   "credits": 1
+  },
+  {
+   "letter": "D",
+   "label": "Protection against any internal vehicular or trolley movement within 1m of the internal building fabric in all storage, delivery, corridor and kitchen areas.",
+   "credits": 1
+  },
+  {
+   "letter": "E",
+   "label": "Protection against, or prevention from, any potential vehicular collision where vehicular parking and manoeuvring occurs within 1m of the building façade for all car parking areas and within 2m for all delivery areas.",
+   "credits": 1
+  },
+  {
+   "letter": "F",
+   "label": "Pathways which are easily accessible and dissuade building users from walking across delicate landscaped areas.",
+   "credits": 1
+  }
+ ],
+ "answer_rule": "Multi-select credit: select all that apply from C, D, E and F (1 credit each, max 4 credits). Select B (No, 0 credits) only if none of C-F apply, and A only if unanswered; never combine A or B with C-F. Select an option only when evidence covers all applicable areas of the asset; where evidence is incomplete, leave that option unselected.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "C",
+   "summary": "Public and common area protection can include hard-wearing, easily washable floor finishes in heavily used circulation areas and materials specified to resist malicious or physical abuse, especially in public waiting and toilet areas (manual page 224)."
+  },
+  {
+   "n": 2,
+   "applies": "D",
+   "summary": "Protection against internal vehicle or trolley movement can include corridor wall protection rails, door kick plates or impact protection, hard-wearing washable floor finishes in heavy circulation areas, or designing out the risk (manual page 225)."
+  },
+  {
+   "n": 3,
+   "applies": "E",
+   "summary": "Protection from vehicular parking and manoeuvring areas can include bollards, barriers, or raised kerbs at delivery and drop-off areas, or robust external wall construction up to 2m high (manual page 225)."
+  }
+ ],
+ "evidence_required": [
+  "Photographic evidence or Assessor's site inspection report of asset protection infrastructure listed by the client (manual, Evidence table)."
+ ],
+ "inputs_required": [
+  {
+   "item": "Assessor's area list covering all main entrances, public areas and thoroughfares; storage, delivery, corridor and kitchen areas with trolley or internal vehicle movement; external car parking and delivery/manoeuvring areas with distances to the building facade; and delicate landscaped areas with pathways, with inspection date.",
+   "if_missing": "Do not draft a full multi-select answer. Write notes.md stating which area scope is missing and select only options fully confirmed, or stop if no area list is available."
+  },
+  {
+   "item": "Client's list of asset protection infrastructure and the assessor's site inspection report or dated statements confirming whether protection covers all relevant areas for each option (C, D, E, F).",
+   "if_missing": "Do not claim an option without photographic evidence or an assessor inspection report covering all areas in that option."
+  },
+  {
+   "item": "Photos of the protection features (floor finishes, wall rails, kick plates, bollards/barriers/kerbs/external walls, pathways by landscaping) with photo number and location.",
+   "if_missing": "Rely only on the assessor's dated site inspection report where photos are absent, and log missing visual evidence in notes.md."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Without the asset area list and inspection report or photos, stop and ask in notes.md.",
+  "Evaluate option C (criterion 1): check all main entrances, public areas and thoroughfares (corridors, lifts, stairs, doors, waiting areas, toilets) for hard-wearing washable finishes or abuse-resistant materials.",
+  "Evaluate option D (criterion 2): check all storage, delivery, corridor and kitchen areas where trolleys or internal vehicles operate within 1m of internal building fabric for wall rails, kick plates, heavy-duty finishes, or designed-out risk.",
+  "Evaluate option E (criterion 3): check all external car parking within 1m of the facade and delivery areas within 2m of the facade for bollards, barriers, raised kerbs, or robust external wall construction up to 2m high.",
+  "Evaluate option F: check whether easily accessible pathways are provided that dissuade users from walking across delicate landscaped areas.",
+  "Select every option C-F whose criteria are met across all applicable areas; if none are met, select B. State each option's findings and source (photo number or dated inspection report) in the comment."
+ ],
+ "traps": [
+  {
+   "text": "Options C, D and E require protection in 'all' specified areas (all main entrances/thoroughfares, all storage/delivery/corridor/kitchen areas, all car parking within 1m and delivery areas within 2m). Protection in only one lobby or one loading bay does not earn that option.",
+   "source": "manual answer table"
+  },
+  {
+   "text": "Option E checks two different facade clearances: 1m for car parking areas and 2m for delivery areas. Verify both zones before awarding E.",
+   "source": "manual answer table"
+  },
+  {
+   "text": "Designing out internal trolley/vehicle collision risk counts for option D only if the assessor documents how the layout removes the 1m collision risk.",
+   "source": "manual criterion 2; kit note (not BRE)"
+  },
+  {
+   "text": "Where no delicate landscaped areas exist or no parking/delivery occurs within the 1m/2m thresholds, record the exact site condition as a doubt in notes.md rather than assuming the option applies by default.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "A prior answer in a photo index, tracker sheet or earlier register row is not evidence. Work from photos, documents and the assessor's inspection report only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Check all main entrances, lobbies, corridors, stairs, lifts, waiting areas and public toilets: what floor and wall finishes or protective materials are fitted?",
+  "In storage, delivery, corridor and kitchen areas where trolleys or internal vehicles move within 1m of walls or doors, are wall protection rails, kick plates, heavy-duty floors or layout clearances present? Photograph each type.",
+  "Measure or confirm whether any car parking/manoeuvring is within 1m of the building facade and any delivery area is within 2m. Photograph bollards, barriers, raised kerbs or robust wall construction up to 2m high.",
+  "Inspect external landscaping: are there delicate planted areas, and do accessible paved pathways route users around them? Photograph paths alongside landscaping."
+ ],
+ "shared_facts": [
+  {
+   "fact": "External planted and landscaped areas on site (presence, type and location)",
+   "owner": "LUE 01",
+   "used_by": [
+    "RSL 04"
+   ],
+   "rule": "Use the same description of landscaped and planted areas as LUE 01 when assessing whether option F pathways are needed and effective."
+  },
+  {
+   "fact": "Site pedestrian pathways, parking bays and delivery zones layout",
+   "owner": "TRA 04",
+   "used_by": [
+    "RSL 04"
+   ],
+   "rule": "Keep pathway, parking and delivery zone descriptions consistent with TRA 04 while assessing RSL 04 strictly for fabric and landscape damage protection."
+  },
+  {
+   "fact": "Observed fabric wear, impact damage or missing protection from site condition survey",
+   "owner": "RSC 01",
+   "used_by": [
+    "RSL 04"
+   ],
+   "rule": "Cross-check any impact damage or heavy wear noted in RSC 01 against RSL 04 protection claims."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "TRA 04",
+   "title": "Pedestrian and cyclist safety",
+   "kind": "distinguish",
+   "why": "Both review site pathways, parking and delivery areas, but TRA 04 assesses user safety whereas RSL 04 assesses protection of building fabric and landscaping."
+  },
+  {
+   "code": "RSC 01",
+   "title": "Condition survey",
+   "kind": "shared_fact",
+   "why": "Condition survey observations on surface wear or vehicular/trolley impact damage help verify whether RSL 04 protection measures are present and effective."
+  },
+  {
+   "code": "LUE 01",
+   "title": "Planted area",
+   "kind": "shared_fact",
+   "why": "Planted and landscaped areas identified under LUE 01 define where option F pathways are needed to keep pedestrians off delicate landscaping.",
+   "one_way": true,
+   "one_way_reason": "Landscaped areas mapped in LUE 01 define where delicate-planting pathways apply; LUE 01 measures planted area % only."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. Use one row per option C-F ('Option C (pedestrian traffic): areas checked, protection found, source' -> '1' or '0', etc.) and a final row for the selected answer letters and total credits."
+ },
+ "outputs": {
+  "spec": "specs/drafts/RSL04/spec.json",
+  "comment": "specs/drafts/RSL04/comment.txt",
+  "notes": "specs/drafts/RSL04/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

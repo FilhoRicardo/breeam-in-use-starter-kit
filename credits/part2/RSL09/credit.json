@@ -1,0 +1,279 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 2,
+  "part_name": "Management Performance"
+ },
+ "code": "RSL 09",
+ "title": "Fire risk management",
+ "category": "RSL",
+ "max_credits": 4,
+ "minimum_standard": true,
+ "exemplary_credit": false,
+ "answer_mode": "multi",
+ "manual": {
+  "section": "Rsl 09 Fire risk management",
+  "manual_pages": "348-350",
+  "find_in_text_file": "Rsl 09 Fire risk management",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Maintain consistent baseline fire risk assessments across assets.",
+ "question": "Does the asset comply with all relevant fire regulations?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Yes, and the regulations do not include a requirement to conduct a fire risk assessment.",
+   "credits": 0,
+   "note": "Unlocks the follow-up question (answers E-H)."
+  },
+  {
+   "letter": "D",
+   "label": "Yes, and the regulations do include a requirement to conduct a fire risk assessment.",
+   "credits": 0,
+   "filtered": true,
+   "note": "Credits for the issue are filtered out of the assessment if the asset complies with all relevant fire regulations and the required fire risk assessment meets criteria 2-5 (criterion 1)."
+  },
+  {
+   "letter": "E",
+   "label": "Question not answered",
+   "credits": 0,
+   "sub_question": "Where the relevant fire regulations do not include a requirement to conduct a fire risk assessment, has a fire risk assessment been carried out?",
+   "options_note": "Follow-up question applies only if Answer C is selected."
+  },
+  {
+   "letter": "F",
+   "label": "No",
+   "credits": 0,
+   "sub_question": "Where the relevant fire regulations do not include a requirement to conduct a fire risk assessment, has a fire risk assessment been carried out?",
+   "options_note": "Follow-up question applies only if Answer C is selected."
+  },
+  {
+   "letter": "G",
+   "label": "Yes, a fire risk assessment has been carried out.",
+   "credits": 2,
+   "sub_question": "Where the relevant fire regulations do not include a requirement to conduct a fire risk assessment, has a fire risk assessment been carried out?",
+   "options_note": "Follow-up question applies only if Answer C is selected."
+  },
+  {
+   "letter": "H",
+   "label": "There is a fire safety manager or other member of staff in place who manages, monitors and initiates reviews of the relevant procedures as identified in the fire risk assessment.",
+   "credits": 2,
+   "sub_question": "Where the relevant fire regulations do not include a requirement to conduct a fire risk assessment, has a fire risk assessment been carried out?",
+   "options_note": "Answer H is available only if Answer G has been selected."
+  }
+ ],
+ "answer_rule": "First select a single answer from A-D for regulatory compliance. If D applies and the legally required fire risk assessment meets criteria 2-5, the issue is filtered out of the assessment (criterion 1). Only if C is selected does the follow-up question (E-H) apply: G awards 2 credits if criteria 2-6 are met, and H awards an additional 2 credits (4 credits total) only if G is also selected and active fire safety manager checks are evidenced. Where evidence falls short, award the lower verified option.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "D",
+   "summary": "Filtering: the issue's credits are filtered out of the assessment where the asset complies with all relevant fire regulations and its required fire risk assessment satisfies criteria 2 to 5."
+  },
+  {
+   "n": 2,
+   "applies": "C, D, G",
+   "summary": "The fire risk assessment must be carried out on premises in actual operational use rather than at the design stage or as a pre-occupation defect check on newly constructed premises."
+  },
+  {
+   "n": 3,
+   "applies": "C, D, G",
+   "summary": "The fire risk assessment must be carried out by a competent person (or, for complex assessments, a team with relevant training, experience, knowledge, and local knowledge)."
+  },
+  {
+   "n": 4,
+   "applies": "C, D, G",
+   "summary": "The fire risk assessment must cover the entire assessed area and associated access routes, and explicitly state significant findings, the person responsible for fire risk management, relevant building details, and required actions."
+  },
+  {
+   "n": 5,
+   "applies": "C, D, G",
+   "summary": "The fire risk assessment must show appropriate consideration of fire hazards and elimination/control measures, maintenance of fire protection measures, fire safety management, fire likelihood and consequences, overall fire risk, and a resulting action plan."
+  },
+  {
+   "n": 6,
+   "applies": "G, H",
+   "summary": "Procedures identified in the fire risk assessment must be reviewed at least every 3 years and whenever changes are made to the building."
+  }
+ ],
+ "asset_type_note": "Minimum Standard issue (check the manual's minimum standard rules for the target rating). Under criterion 1, the issue is filtered out when Answer D is selected and criteria 2-5 are met. Under criterion 2, newly constructed or unoccupied premises assessed only prior to occupation do not comply.",
+ "evidence_required": [
+  "Confirmation of applicable fire regulations, whether they mandate a fire risk assessment, and whether the asset complies with all relevant fire regulations (for Answers B, C, D).",
+  "Copy of the most recent fire risk assessment (demonstrating criteria 2-5).",
+  "Evidence of the competence of the person (or team) who undertook the fire risk assessment.",
+  "Evidence that the fire risk assessment has been reviewed within the last 3 years or whenever changes were made to the building, whichever is soonest.",
+  "Evidence of the fire safety manager (or designated staff member) checking procedures through documentation and recent examples (listed against '4' in the manual Evidence table; required for Answer H / 4 credits)."
+ ],
+ "documents_required": [
+  {
+   "document": "Regulatory compliance summary / statutory fire inspection or certificate records",
+   "must_show": "Which fire regulations apply to the asset, whether those regulations require a fire risk assessment, and that the asset complies with all relevant fire regulations."
+  },
+  {
+   "document": "Most recent Fire Risk Assessment (FRA) report",
+   "must_show": "Assessment date during operational occupation (not design stage or pre-occupation), coverage of all assessed areas and access routes, relevant building details, named person responsible for fire risk management, significant findings, consideration of items (a)-(e) in criterion 5, and a formal action plan."
+  },
+  {
+   "document": "Assessor competence records (CV, professional registration, certificates, or team competence statement)",
+   "must_show": "Relevant training, experience, knowledge, and (where complex) local knowledge of the person or team who carried out the FRA."
+  },
+  {
+   "document": "FRA review log and building/operational change records",
+   "must_show": "Dates of FRA and procedure reviews confirming review within the last 3 years AND following any changes made to the building, whichever is soonest."
+  },
+  {
+   "document": "Fire safety manager appointment and recent operational check records (for Answer H)",
+   "must_show": "Named fire safety manager or responsible staff member, plus recent documented examples of managing, monitoring, and initiating reviews of FRA procedures."
+  }
+ ],
+ "interview_questions": [
+  "Which national or local fire regulations apply to this asset, do they require a fire risk assessment, and are there any outstanding statutory fire-safety non-compliances?",
+  "Was the most recent fire risk assessment conducted while the building was occupied and in normal use, and did it inspect all tenant/common spaces and access routes?",
+  "Have any layout, occupancy, tenant, or building-system changes occurred since the last fire risk assessment, and did they trigger an updated review?",
+  "Who is the fire safety manager or designated staff member, and what recent checks, drills, or procedure updates have they initiated?",
+  "How is the fire risk assessment action plan tracked, and what is the current status of open actions?"
+ ],
+ "dating_rules": {
+  "how_dated": "The fire risk assessment report, competence record, review log, and fire safety manager check records must each carry an explicit issue, inspection, or review date.",
+  "period_covered": "The FRA must reflect current operational use and must have been carried out or formally reviewed within the last 3 years, or sooner if any changes were made to the building.",
+  "out_of_date": "Out of date if the latest FRA or review is older than 3 years before the assessment date, if building or operational changes occurred after the FRA without a subsequent review, or if the only report provided is a design-stage or pre-occupation assessment."
+ },
+ "inputs_required": [
+  {
+   "item": "Dated statement/evidence identifying applicable fire regulations, whether the asset complies with all of them, and whether those regulations require a fire risk assessment.",
+   "if_missing": "Do not guess regulatory requirements or compliance. Log the gap in notes.md and do not award C, D, G, or H."
+  },
+  {
+   "item": "Copy of the most recent in-use fire risk assessment and competence evidence for the person/team who carried it out.",
+   "if_missing": "If C is confirmed and no compliant in-use FRA is provided, answer F (0 credits) and log missing documents in notes.md."
+  },
+  {
+   "item": "FRA review history and confirmation of any building or use changes over the last 3 years.",
+   "if_missing": "Treat criterion 6 as unverified; do not award G or H and log the gap in notes.md."
+  },
+  {
+   "item": "Appointment record and recent documented check examples from the fire safety manager or designated staff member (needed for H).",
+   "if_missing": "Do not select H; award at most G if all criteria for G are met."
+  }
+ ],
+ "method": [
+  "Check inputs_required and confirm whether the premises are in operational use (criterion 2).",
+  "Determine from regulatory records and FM interview whether the asset complies with all relevant fire regulations and whether those regulations require an FRA (Question 1: A-D). If non-compliant, select B (0 credits).",
+  "If D applies, assess the statutory FRA against criteria 2-5: only if all of criteria 2-5 are met is the issue filtered out of the assessment (criterion 1). If C applies, proceed to Question 2 (E-H).",
+  "Check the FRA against criteria 2-5: in-use premises, competent person/team, full scope including access routes, significant findings, responsible person, relevant building details, all considerations (a)-(e), and a formal action plan.",
+  "Check dating_rules and criterion 6: verify that the FRA and its procedures were reviewed within the last 3 years AND whenever building changes occurred, whichever is sooner.",
+  "Only if G is achieved, verify whether a fire safety manager or staff member is in place with documented recent checks and initiated procedure reviews (Answer H). Never treat a policy or job title alone as proof.",
+  "Record exact document dates, findings, and open doubts in notes.md; keep spec.json and comment.txt strictly factual."
+ ],
+ "traps": [
+  {
+   "text": "Dating and 3-year / building-change rule: an FRA or review older than 3 years before the assessment date, or predating subsequent building changes without a follow-up review, is out of date and fails criterion 6.",
+   "source": "manual criterion 6 and Evidence table, pages 349-350"
+  },
+  {
+   "text": "Design-stage fire strategies or pre-occupation defect checks on newly constructed premises do not comply; the FRA must assess actual working conditions while premises are in use.",
+   "source": "manual criterion 2, page 349"
+  },
+  {
+   "text": "A written fire policy, procedure, or job description alone is not enough for Answer H; evidence must show the fire safety manager actively checking procedures through documentation and recent examples.",
+   "source": "manual Evidence table, page 350; kit note (not BRE)"
+  },
+  {
+   "text": "Answer D filters out the issue only if the asset complies with all relevant fire regulations AND the legally required FRA satisfies criteria 2 to 5.",
+   "source": "manual criterion 1, page 349"
+  },
+  {
+   "text": "Answer H is available only if Answer G is already selected and satisfied. If competence evidence, access routes, or an action plan are missing, neither G nor H can be awarded.",
+   "source": "manual Question 2 and criteria 3-5, pages 348-349"
+  },
+  {
+   "text": "If an FRA or management record does not mention building changes or specific hazards, state that the document does not mention them; never write that it confirms none exist.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "The manual Evidence table labels the fire safety manager evidence row '4' (matching the 4-credit level / Answer H, whereas criterion 4 covers identifying the responsible person in the FRA). Verify both.",
+   "source": "manual pages 349-350"
+  }
+ ],
+ "site_questions": [
+  "Confirm with site management that the building is in normal operational use and whether any layout, tenant, occupancy, or system changes occurred since the last FRA.",
+  "Inspect the current FRA and its action plan on site, and check examples of completed or in-progress fire safety actions.",
+  "Identify the fire safety manager or responsible staff member on site and inspect recent check logs, drill records, or procedure review records.",
+  "Check access routes and fire protection installations on site against the FRA scope to confirm all assessed areas and access routes are covered."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Fire Risk Assessment (FRA) date, scope, 3-year/post-change review status, and named responsible person / fire safety manager",
+   "owner": "RSL 09",
+   "used_by": [
+    "RSL 05",
+    "RSL 06",
+    "MAN 03"
+   ],
+   "rule": "RSL 09 owns the FRA date, review history, and responsible fire-safety role; linked credits must cite consistent dates and responsibilities."
+  },
+  {
+   "fact": "Building, layout, or operational changes affecting fire risk and emergency procedures",
+   "owner": "RSL 09",
+   "used_by": [
+    "RSL 06"
+   ],
+   "rule": "Any building or operational change recorded as triggering an FRA review in RSL 09 must be aligned with emergency plan updates in RSL 06."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "RSL 05",
+   "title": "Alarm systems",
+   "kind": "shared_fact",
+   "why": "Maintenance and testing of fire alarm and detection systems connect directly to criterion 5(b) (maintenance of fire protection measures)."
+  },
+  {
+   "code": "RSL 06",
+   "title": "Emergency plans and climate-related physical risks",
+   "kind": "shared_fact",
+   "why": "Fire emergency procedures, staff responsibilities, and review triggers after building changes must align with the FRA and fire safety manager reviews."
+  },
+  {
+   "code": "MAN 03",
+   "title": "Maintenance policies and procedures",
+   "kind": "shared_fact",
+   "why": "Criterion 5(b) requires consideration of maintenance of fire protection measures, which must align with documented maintenance policies and records."
+  },
+  {
+   "code": "POL 02",
+   "title": "Chemical storage",
+   "kind": "shared_fact",
+   "why": "Storage of flammable or hazardous chemicals is a fire hazard that should align with criterion 5(a) (fire hazards and their elimination or control)."
+  },
+  {
+   "code": "HEA 15",
+   "title": "Smoking policy",
+   "kind": "shared_fact",
+   "why": "Smoking restrictions and designated smoking areas form part of ignition-source control under criterion 5(a)."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the file shows (including its issue or review date) and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. Include rows for: 'Regulatory compliance & FRA requirement (A-D)', 'Answer D filtering check (criteria 2-5)', 'FRA date, in-use status & assessor competence', 'Scope & criteria 4-5 considerations (a-f, including action plan)', '3-year / building-change review (criterion 6)', 'Fire safety manager recent checks (Answer H)', and 'Result'.",
+  "part2_pack_spec_note": "Part 2 pack spec note: build_credit_doc.py has no dedicated fields for document issue/review dates, period covered, interview records, or separate exemplary credits. Put each document's title, date, and period covered, plus interviewee name/role and interview date, in calc_rows as [item, value] pairs and in why; attach every policy, record, or interview note in files[] with kind='doc'; and record any exemplary credits in answer_label, answer_text, and calc_result while keeping credits_expected as standard credits only."
+ },
+ "outputs": {
+  "spec": "specs/drafts/RSL09/spec.json",
+  "comment": "specs/drafts/RSL09/comment.txt",
+  "notes": "specs/drafts/RSL09/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

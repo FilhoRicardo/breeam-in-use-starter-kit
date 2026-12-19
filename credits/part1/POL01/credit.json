@@ -1,0 +1,209 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "POL 01",
+ "title": "Minimising watercourse pollution",
+ "category": "POL",
+ "max_credits": 4,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "multi",
+ "manual": {
+  "section": "Pol 01 Minimising watercourse pollution",
+  "manual_pages": "240-241",
+  "find_in_text_file": "Pol 01 Minimising watercourse pollution",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Lower watercourse pollution risk from runoff or kitchen grease entering drains.",
+ "question": "Are light-liquid or grease separators fitted for vehicle and kitchen drains?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Yes, light-liquid interceptors are installed within the drainage system where potential sources of pollution exist",
+   "credits": 2
+  },
+  {
+   "letter": "D",
+   "label": "Yes, grease separators/ filters are installed within commercial kitchen facilities",
+   "credits": 2
+  }
+ ],
+ "answer_rule": "Multi-select (select all that apply): C awards 2 credits if all Criterion 2 pollution-risk areas serving the asset have light-liquid/oil separators; D awards 2 credits if all commercial kitchens have grease separators/filters (max 4 credits when both C and D apply). If neither applies and the credit is not filtered out, select B (0 credits). Never select B together with C or D, and never select C or D solely because no risk areas or commercial kitchens exist (those are filtered out under Criteria 1 and 3).",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "All",
+   "summary": "If the asset does not require light-liquid separators or grease separators, the associated credits can be filtered out of the assessment (manual p. 240)."
+  },
+  {
+   "n": 2,
+   "applies": "C",
+   "summary": "All areas serving the asset that pose watercourse pollution risk must be assessed for light-liquid/oil separators: vehicle manoeuvring areas, car parks, waste disposal facilities, delivery and storage facilities, and plant areas (manual p. 240)."
+  },
+  {
+   "n": 3,
+   "applies": "C, D",
+   "summary": "Where no light-liquid separators or grease separators are fitted, the assessor must confirm there are no pollution-risk areas or commercial kitchens on site (manual p. 241)."
+  }
+ ],
+ "asset_type_note": "Filtering (criterion 1): filter out C if the site has no Criterion 2 pollution-risk areas, and filter out D if it has no commercial kitchens (note per Definitions that residential kitchens and office kitchenettes are not commercial kitchens). Specific note 1 (indoor parking, p. 241): indoor parking is exempt only if proven to have zero run-off and zero hydrocarbon spillage entering watercourses or sewers; if water ingress occurs or internal parking has drains and regular cleaning, criterion 2 still applies.",
+ "evidence_required": [
+  "Photographic evidence of separator equipment installed on site (criterion 2).",
+  "Site plans detailing the location of separators (criterion 2).",
+  "Site plans or assessor site inspection report confirming the site has no pollution-risk areas or no commercial kitchens (criteria 1 and 3)."
+ ],
+ "inputs_required": [
+  {
+   "item": "Site area inventory from the assessor and site plans: whether any vehicle manoeuvring areas, car parks (outdoor or indoor), waste disposal facilities, delivery and storage facilities, or external/drained plant areas serve the asset, with drainage details and inspection date.",
+   "if_missing": "Do not answer C. Log the missing site-area confirmation in notes.md."
+  },
+  {
+   "item": "Kitchen inventory from the assessor: whether any commercial kitchen exists on site (distinguishing heavy-duty commercial kitchens from office kitchenettes or tea points), with inspection date.",
+   "if_missing": "Do not answer D or filter out D without confirmation. Log the gap in notes.md."
+  },
+  {
+   "item": "Photos, drainage/site plans, or manufacturer specifications showing each installed light-liquid/oil separator and/or grease separator/filter and which areas or kitchens it serves.",
+   "if_missing": "Treat any unverified separator as not evidenced; answer B if risk areas or commercial kitchens exist without confirmed separators."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Confirm from site plans and assessor inspection which Criterion 2 risk areas and which commercial kitchens exist on site.",
+  "Check whether either part should be filtered out under Criterion 1 and Criterion 3 (no pollution-risk areas for C; no commercial kitchens for D). For indoor parking, verify Specific note 1 before treating it as zero run-off.",
+  "For C: verify that every Criterion 2 area serving the asset drains through an installed light-liquid/oil separator confirmed by site plans and photos. If any risk area lacks a separator, C cannot be selected.",
+  "For D: verify that every commercial kitchen facility has a grease separator or filter confirmed by site plans/specs and photos. Ignore domestic-style office kitchenettes.",
+  "Select all applicable answers: C (2 credits), D (2 credits), both C and D (4 credits), or B (0 credits) if applicable facilities exist without separators.",
+  "State in the comment each area/kitchen checked, whether separators exist or filtering applies, and the source for each (plan, photo number, or dated inspection)."
+ ],
+ "traps": [
+  {
+   "text": "Do not select C or D just because the site has no car park or no commercial kitchen. Under Criteria 1 and 3, absent facilities mean the associated credit is filtered out, not answered Yes.",
+   "source": "manual criteria 1 and 3"
+  },
+  {
+   "text": "Criterion 2 covers five area types, not just car parks: vehicle manoeuvring areas, car parks, waste disposal facilities, delivery and storage facilities, and plant areas. Missing a separator on a waste or delivery yard disqualifies C.",
+   "source": "manual criterion 2"
+  },
+  {
+   "text": "Indoor parking is not automatically exempt. If it has floor drains, external water ingress, or regular washing, light-liquid separator rules still apply unless zero run-off and zero spill pathway are demonstrated.",
+   "source": "manual specific note 1"
+  },
+  {
+   "text": "Office kitchenettes and residential-style tea points are not commercial kitchens. Confirm equipment scale before requiring grease traps or awarding D.",
+   "source": "manual definitions (Commercial kitchens)"
+  },
+  {
+   "text": "Answer B ('No') must never be selected together with C or D in this multi-select question.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "A prior answer in a photo index, tracker sheet or earlier register row is not evidence. Work from plans, photos, documents and dated assessor statements only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Does the asset have any vehicle manoeuvring areas, car parks (open or indoor), waste disposal facilities, delivery/storage yards, or plant areas? List each and where its surface water drains.",
+  "If there is indoor parking, does it have floor drains, regular wet cleaning, or external water ingress? Photograph the floor and drainage.",
+  "Are light-liquid/oil interceptors installed on the drainage serving every risk area? Photograph the interceptor cover/unit, manhole, and mark its location on the site plan.",
+  "Are there any commercial kitchens (heavy-duty catering vs small office tea points)? If yes, photograph any grease trap/separator/filter under sinks or in the drainage line and obtain its spec/plan location."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Pollution-risk areas serving the asset (vehicle manoeuvring, car parks, waste disposal, delivery/storage, plant areas) and their drainage paths",
+   "owner": "POL 01",
+   "used_by": [
+    "POL 01",
+    "RSC 02",
+    "POL 02",
+    "RSL 02",
+    "TRA 04"
+   ],
+   "rule": "Use the same area list, car park/delivery counts, and waste/storage drainage descriptions in the Facts sheet across all linked credits."
+  },
+  {
+   "fact": "Presence and scale of kitchen facilities on site (commercial kitchen vs office kitchenette)",
+   "owner": "POL 01",
+   "used_by": [
+    "POL 01"
+   ],
+   "rule": "Record in the Facts sheet whether any commercial kitchen exists and its inspection source."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "RSC 02",
+   "title": "Reuse and recycling facilities",
+   "kind": "shared_fact",
+   "why": "Waste disposal and storage areas are Criterion 2 pollution-risk areas; waste area locations and drainage risk must match RSC 02."
+  },
+  {
+   "code": "POL 02",
+   "title": "Chemical storage",
+   "kind": "distinguish",
+   "why": "POL 02 covers containment/bunding of stored oils and chemicals, while POL 01 covers light-liquid separators on drainage from storage and plant areas."
+  },
+  {
+   "code": "RSL 02",
+   "title": "Surface water run-off impact mitigation",
+   "kind": "shared_fact",
+   "why": "Surface drainage networks, car parks, and discharge routes to sewers or watercourses are shared site drainage facts."
+  },
+  {
+   "code": "RSL 01",
+   "title": "Flood risk assessment",
+   "kind": "distinguish",
+   "why": "RSL 01 assesses flood risk from watercourses and surface water; POL 01 assesses watercourse pollution from run-off and grease."
+  },
+  {
+   "code": "TRA 04",
+   "title": "Pedestrian and cyclist safety",
+   "kind": "shared_fact",
+   "why": "Car parks, vehicle manoeuvring areas, and delivery bays assessed for safety in TRA 04 are the same vehicular areas checked under Criterion 2.",
+   "one_way": true,
+   "one_way_reason": "Vehicle/delivery yards checked in POL 01 align with TRA 04 site areas; TRA 04 assesses pedestrian/cyclist safety not drainage interceptors."
+  },
+  {
+   "code": "POL 07",
+   "title": "Inspection of watercourse pollution prevention features",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 POL 07: Part 1 POL 01 identifies installed watercourse pollution prevention features (light-liquid separators and grease separators); POL 07 checks whether those features (plus POL 02 bunds) are covered by maintenance policies and inspection/maintenance logbooks."
+  },
+  {
+   "code": "POL 09",
+   "title": "Land contamination mitigation",
+   "kind": "distinguish",
+   "why": "Cross-part link with Part 2 POL 09: POL 01 covers surface-water runoff pollution controls, whereas POL 09 covers ground/land contamination assessment and remediation; surface runoff issues can still inform site contamination risks."
+  },
+  {
+   "code": "POL 10",
+   "title": "Response to pollution incidents",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 POL 10: Watercourse pollution prevention features identified in POL 01 indicate potential site runoff pathways and pollution risks that the POL 10 response plan should cover."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. Include one row per Criterion 2 risk area type (present/absent, separator status, source), one row for commercial kitchens (present/absent, grease separator status, source), one row for selected option(s) (C and/or D, or B / filtered), and a final result row."
+ },
+ "outputs": {
+  "spec": "specs/drafts/POL01/spec.json",
+  "comment": "specs/drafts/POL01/comment.txt",
+  "notes": "specs/drafts/POL01/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

@@ -1,0 +1,217 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "TRA 02",
+ "title": "Proximity to public transport",
+ "category": "TRA",
+ "max_credits": 8,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "single",
+ "manual": {
+  "section": "Tra 02 Proximity to public transport",
+  "manual_pages": "163-165",
+  "find_in_text_file": "Tra 02 Proximity to public transport",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Cut car trips by locating assets near frequent public transport.",
+ "question": "Is frequent public transport available within walking distance?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "Public transport node over 1km away from the building via a safe pedestrian route, with a 30 minute service frequency at peak times",
+   "credits": 1
+  },
+  {
+   "letter": "C",
+   "label": "Public transport node over 1km away from the building via a safe pedestrian route, with a 15 minute service frequency at peak times",
+   "credits": 2
+  },
+  {
+   "letter": "D",
+   "label": "Public transport node within 1km of the building via a safe pedestrian route, with a 30 minute service frequency at peak times",
+   "credits": 3
+  },
+  {
+   "letter": "E",
+   "label": "A dedicated bus service is provided.",
+   "credits": 4
+  },
+  {
+   "letter": "F",
+   "label": "Public transport node within 500m of the building via a safe pedestrian route, with a 30 minute service frequency at peak times",
+   "credits": 4
+  },
+  {
+   "letter": "G",
+   "label": "Public transport node within 1km of the building via a safe pedestrian route, with a 15 minute service frequency at peak times",
+   "credits": 6
+  },
+  {
+   "letter": "H",
+   "label": "Public transport node within 500m of the building via a safe pedestrian route, with a 15 minute service frequency at peak times",
+   "credits": 8
+  },
+  {
+   "letter": "I",
+   "label": "No public transport node in place that meets the above criteria",
+   "credits": 0
+  }
+ ],
+ "answer_rule": "Single-select credit. Choose the highest-scoring option among B-H fully supported by walking route distance, safe route, and peak-time timetable evidence (or E confirmation letter). Both E and F award 4 credits; choose the option best evidenced. If no node or dedicated service meets the criteria, select I (0 credits). Where evidence does not reach a higher band, select the lower qualifying option.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "B-H",
+   "summary": "Measure walking distance along safe pedestrian routes (such as pavements and safe or dedicated crossing points), never in a straight line (manual criterion 1, p. 164; Definitions, p. 165)."
+  },
+  {
+   "n": 2,
+   "applies": "B-H",
+   "summary": "Count the same bus or service serving multiple nearby stops only once at the stop closest to the building; different services at the same stop may be treated separately (manual criterion 2, p. 164)."
+  },
+  {
+   "n": 3,
+   "applies": "E",
+   "summary": "A dedicated bus service must operate at the start and end of the working day and connect to a local population centre, public transport interchange, or provide a door-to-door service (manual criterion 3, p. 164)."
+  }
+ ],
+ "asset_type_note": "The dedicated bus service option (E) is available for any asset type with a fixed shift pattern, such as schools, offices, retail, factories, or prisons (manual Definitions, p. 164).",
+ "evidence_required": [
+  "Annotated map demonstrating the route and distance to public transport nodes (criterion 1, p. 164).",
+  "Photographic evidence of public transport networks and safe pedestrian route(s) (criterion 1, p. 164).",
+  "Copies of public transport network timetables (criterion 2, p. 164).",
+  "Letter confirming the provision and details for dedicated bus services, if claiming E (criterion 3, p. 164)."
+ ],
+ "inputs_required": [
+  {
+   "item": "Operating hours and peak arrival/departure periods when over 80% of building users arrive or leave under shift patterns.",
+   "if_missing": "Stop and request peak periods before concluding on frequency, or record the gap in notes.md and do not award B-H."
+  },
+  {
+   "item": "Annotated map showing safe pedestrian walking routes and measured distances from the building to local public transport nodes, plus photos of the stops/stations, pavements, and crossings.",
+   "if_missing": "Do not use straight-line distance. Without measured safe-route distance and photos, do not award B-D or F-H; log missing items in notes.md."
+  },
+  {
+   "item": "Current timetables for each assessed local service (or national service acting as a local commuter service) showing peak-time frequency and destinations (urban centre, major transport node, or community focal point).",
+   "if_missing": "Do not assume timetable frequency. Exclude unverified services and drop to the lower evidenced option or I."
+  },
+  {
+   "item": "If claiming E: confirmation letter detailing fixed shift pattern applicability, start/end of working day timings, and route/destination.",
+   "if_missing": "Do not select E without the confirmation letter."
+  }
+ ],
+ "method": [
+  "Check inputs_required: verify peak periods, annotated safe-route map, route/stop photos, and timetables (or dedicated bus letter for E).",
+  "Filter to compliant local transport nodes (bus, tram, or rail connecting to an urban centre, major transport node, or community focal point); exclude national services unless operating as a local commuter service.",
+  "Confirm pedestrian route safety (pavements and safe or dedicated crossing points) and record actual walking distance along the route, never straight-line (criterion 1).",
+  "If the same service stops at multiple nearby stops, assess it once at the closest stop; treat different services at the same stop separately (criterion 2).",
+  "Check peak-time timetables against the 15-minute and 30-minute thresholds, or verify dedicated bus details for E (criterion 3).",
+  "Select the single highest-scoring option supported by complete evidence (or I if none qualify). State node/service details, route distance, peak hours, frequency, and file/photo sources in the comment."
+ ],
+ "traps": [
+  {
+   "text": "Measuring a straight-line radius instead of the actual safe pedestrian walking route breaks criterion 1.",
+   "source": "manual criterion 1"
+  },
+  {
+   "text": "Counting the same bus route twice across two nearby stops is not allowed; assess each service only once at its closest stop.",
+   "source": "manual criterion 2"
+  },
+  {
+   "text": "Exclude national public transport services unless they operate as a local commuter service serving an urban centre, major transport node, or community focal point.",
+   "source": "manual Definitions (Compliant transport node, p. 164)"
+  },
+  {
+   "text": "Dedicated bus service (E) applies only where a fixed shift pattern exists, runs at the start and end of the working day, and serves a local centre, interchange, or door-to-door route.",
+   "source": "manual criterion 3 and Definitions"
+  },
+  {
+   "text": "Answer A is 'Question not answered' and I is 'No public transport node in place that meets the above criteria' (both 0 credits); check option letters carefully, especially E and F which both award 4 credits.",
+   "source": "manual answer table"
+  },
+  {
+   "text": "Keep pedestrian route safety and crossing findings consistent with TRA 04 and site-access walking maps consistent with TRA 03.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "A prior answer in a tracker sheet or earlier register row is not evidence; verify directly against maps, timetables, letters, and photos.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Which local bus, tram, or railway nodes serve the asset, and do they connect to an urban centre, major transport node, or community focal point?",
+  "What are the building's shift patterns and peak arrival/departure periods when over 80% of occupants travel?",
+  "Walk and photograph the pedestrian route from the building entrance to each assessed stop/station, including pavements and pedestrian crossing points.",
+  "Measure and mark the safe pedestrian walking distance on an annotated map and collect current peak-time timetables.",
+  "If a dedicated bus service operates, obtain a signed confirmation letter stating timings at the start and end of the working day and destinations served."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Safe pedestrian routes, pavements, and crossing points from the building entrance",
+   "owner": "TRA 04",
+   "used_by": [
+    "TRA 02",
+    "TRA 03"
+   ],
+   "rule": "TRA 02 and TRA 03 must use the same route-safety observations as TRA 04 and must not treat an unsafe crossing or unwalkable road as a safe pedestrian route."
+  },
+  {
+   "fact": "Assessed local public transport nodes, safe-route distances, peak periods, and service frequencies",
+   "owner": "TRA 02",
+   "used_by": [
+    "TRA 02"
+   ],
+   "rule": "Record each assessed node, measured route distance, peak period, and timetable frequency in the Facts sheet with map and timetable references."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "TRA 04",
+   "title": "Pedestrian and cyclist safety",
+   "kind": "shared_fact",
+   "why": "TRA 02 requires safe pedestrian routes with pavements and safe crossing points; crossing and walkway safety must align with TRA 04.",
+   "one_way": true,
+   "one_way_reason": "Safe pedestrian routes to public transport connect with site access in TRA 04; TRA 04 assesses on-site separation only."
+  },
+  {
+   "code": "TRA 03",
+   "title": "Proximity to amenities",
+   "kind": "distinguish",
+   "why": "Both measure safe walking distances on annotated maps, but TRA 02 assesses public transport nodes and frequency while TRA 03 assesses local amenities."
+  },
+  {
+   "code": "TRA 01",
+   "title": "Alternative modes of transport",
+   "kind": "distinguish",
+   "why": "TRA 01 covers on-site cycling and low-emission vehicle facilities, whereas TRA 02 covers off-site public transport proximity and dedicated bus provision."
+  },
+  {
+   "code": "MAN 01",
+   "title": "Building user guide",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 MAN 01: Criterion 2g covers public transport information in the guide, consistent with transport options recorded in TRA 02."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row per assessed node or dedicated service: item = 'node/service (mode, peak window, source)', value = 'route distance; peak frequency', plus a final row for the selected answer."
+ },
+ "outputs": {
+  "spec": "specs/drafts/TRA02/spec.json",
+  "comment": "specs/drafts/TRA02/comment.txt",
+  "notes": "specs/drafts/TRA02/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

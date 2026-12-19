@@ -1,0 +1,272 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 2,
+  "part_name": "Management Performance"
+ },
+ "code": "MAN 05",
+ "title": "Green lease",
+ "category": "MAN",
+ "max_credits": 4,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "single",
+ "manual": {
+  "section": "Man 05 Green lease",
+  "manual_pages": "266-268",
+  "find_in_text_file": "Man 05 Green lease",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Engage tenants on energy, water, and waste through green leases.",
+ "question": "Are green lease agreements or contracts in place with tenants?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Yes for >25% of tenants, including sharing of environmental performance data",
+   "credits": 1
+  },
+  {
+   "letter": "D",
+   "label": "Yes for >25% of tenants, including sharing of environmental performance data and targets for Energy, and Water use or Waste reduction",
+   "credits": 2
+  },
+  {
+   "letter": "E",
+   "label": "Yes for >50% of tenants, including sharing of environmental performance data",
+   "credits": 2
+  },
+  {
+   "letter": "F",
+   "label": "Yes for >50% of tenants, including sharing of environmental performance data and targets for Energy, and Water use or Waste reduction",
+   "credits": 3
+  },
+  {
+   "letter": "G",
+   "label": "Yes for >75% of tenants, including sharing of environmental performance data",
+   "credits": 3
+  },
+  {
+   "letter": "H",
+   "label": "Yes for >75% of tenants, including sharing of environmental performance data and targets for Energy, and Water use or Waste reduction",
+   "credits": 4
+  }
+ ],
+ "answer_rule": "Select a single option (A-H) or filter out if the asset has no tenanted areas (criterion 1). Coverage (>25%, >50%, >75%) can be measured by number of tenants or percentage of assessed floor area (criterion 3); never round up across a threshold (exact 25.0%, 50.0%, or 75.0% does not meet '>25%', '>50%', or '>75%'). Higher tiers D, F, and H additionally require targets for Energy AND at least one of Water use or Waste reduction. Where evidence is incomplete or uncertain, choose the lower option.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "All",
+   "summary": "The issue can be filtered out of the assessment when the asset has no tenanted areas."
+  },
+  {
+   "n": 2,
+   "applies": "C-H",
+   "summary": "Shared environmental performance data must cover electricity, other energy, water, and waste, unless the assessor justifies why any item is not applicable or relevant."
+  },
+  {
+   "n": 3,
+   "applies": "C-H",
+   "summary": "The percentage coverage threshold may be calculated using either the number of tenants or the percentage of assessed floor area covered."
+  }
+ ],
+ "asset_type_note": "Filtering: if the asset has no tenanted areas (for example, a single-owner-occupied building with no leases), MAN 05 can be filtered out of the assessment (manual criterion 1). Align this determination with ENE 16.",
+ "evidence_required": [
+  "Copy of each relevant tenant contract with the green lease section and scope highlighted or identified (manual, Evidence table)."
+ ],
+ "documents_required": [
+  {
+   "document": "Tenant lease agreements, contracts, or binding lease addenda/memoranda of understanding",
+   "must_show": "Executed/signed status, party names/unit identifiers, lease commencement and expiry or active dates covering the assessment reporting period, green lease clauses highlighted, scope of environmental performance data sharing (electricity, other energy, water, waste), and any targets for Energy and Water use or Waste reduction."
+  },
+  {
+   "document": "Complete tenant schedule / rent roll / tenanted floor area schedule",
+   "must_show": "Total number of tenants and/or total tenanted assessed floor area (denominator) as of the assessment reporting period, matching the asset's tenanted area facts."
+  },
+  {
+   "document": "Assessor justification note (if any data stream in criterion 2 is excluded)",
+   "must_show": "Why electricity, other energy, water, or waste is not applicable or not relevant to the leased spaces or asset."
+  },
+  {
+   "document": "Records of environmental performance data shared with tenants (to verify implementation)",
+   "must_show": "Dated reports, portal exports, or tenant communications showing data sharing in practice where leases commit to sharing."
+  }
+ ],
+ "interview_questions": [
+  "How many tenants currently occupy the asset, and what is the total tenanted floor area?",
+  "Which tenants have executed green lease clauses or binding green lease addenda currently in force during the assessment reporting period?",
+  "Which environmental performance data streams (electricity, other energy, water, waste) are actually shared with tenants, how often, and are any streams excluded as not applicable?",
+  "Which leases include specific reduction targets for energy, water use, or waste, and how are those targets tracked with tenants?"
+ ],
+ "dating_rules": {
+  "how_dated": "Each lease agreement, addendum, or schedule must show execution/signature dates, lease term start/end dates (or confirmation of holding-over/renewal status), and the date of the tenant schedule.",
+  "period_covered": "Leases relied upon for coverage must be active and in force during the assessment reporting period; shared performance data records should align with the Part 2 consumption reporting period.",
+  "out_of_date": "Expired leases with no renewal/continuation proof, future leases not yet commenced, or unsigned draft templates/policies are out of scope and do not count toward coverage."
+ },
+ "inputs_required": [
+  {
+   "item": "Confirmation of whether the asset has tenanted areas, plus the complete tenant schedule (tenant count and/or tenanted assessed floor area) with its effective date.",
+   "if_missing": "Stop and write notes.md listing the missing tenant status/schedule; do not guess coverage or filter status."
+  },
+  {
+   "item": "Executed tenant contracts or binding green lease addenda with the green lease clauses and scope highlighted or identified, showing start/end dates.",
+   "if_missing": "Do not count unverified or unsigned agreements. Where some contracts are missing, count only confirmed contracts against the full denominator (or report as a lower option / stop if no schedule exists) and log the gap in notes.md."
+  },
+  {
+   "item": "Assessor justification if any criterion 2 data stream (electricity, other energy, water, waste) is omitted as not applicable or not relevant.",
+   "if_missing": "If a contract omits a data stream without justification, treat the contract as not meeting the data-sharing requirement (C-H) and log the gap in notes.md."
+  }
+ ],
+ "method": [
+  "Check inputs_required. First confirm whether the asset has any tenanted areas (criterion 1); if not, recommend filtering MAN 05 out and verify consistency with ENE 16.",
+  "Check the complete tenant schedule for the assessment reporting period to establish the denominator (total number of tenants or total tenanted assessed floor area, per criterion 3).",
+  "Review each provided tenant contract/addendum: verify it is executed/signed and active during the assessment reporting period, and note the exact green lease clauses highlighted.",
+  "Verify whether each qualifying lease includes sharing of environmental performance data covering electricity, other energy, water, and waste (criterion 2), or record any justified exclusions.",
+  "Verify whether each qualifying lease also includes targets for Energy AND at least one of Water use or Waste reduction (required for D, F, H).",
+  "Calculate the percentage covered using a single consistent basis (tenant count or assessed floor area). Never round up across strict '>' thresholds (>25%, >50%, >75%).",
+  "If a higher percentage meets data sharing only (e.g. >50% data sharing = E, 2 credits) while a smaller percentage also includes targets (e.g. >25% with targets = D, 2 credits), check all qualifying combinations and select the single highest-credit option fully supported by evidence (lower option wins where uncertain).",
+  "State in the comment only what each contract actually says (never write 'says there is no X' when X is simply not mentioned), and cite document titles, clause/page references, and dates."
+ ],
+ "traps": [
+  {
+   "text": "Unsigned lease templates, draft agreements, or a landlord environmental policy/handbook alone do not prove green leases are in place with tenants; executed tenant contracts with highlighted green lease clauses are required.",
+   "source": "manual Evidence table; kit rule on policies vs practice"
+  },
+  {
+   "text": "Document dates and the assessment reporting period determine eligibility: expired leases without proof of continuation, uncommenced future leases, or outdated tenant schedules cannot be counted toward current coverage.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "Thresholds are strictly greater than (>25%, >50%, >75%). Exactly 25%, 50%, or 75% does not qualify for the next tier, and you must not round up.",
+   "source": "manual answer table"
+  },
+  {
+   "text": "Data sharing (C-H) requires electricity, other energy, water, and waste (unless justified as not applicable/relevant), whereas targets (D, F, H) require Energy AND (Water use OR Waste reduction). Energy targets alone do not earn D, F, or H.",
+   "source": "manual answer table and criterion 2"
+  },
+  {
+   "text": "Having general green lease features from the manual Definitions (such as alteration rules, preferred contractors, or dilapidations schedules) without data-sharing clauses does not qualify for C-H.",
+   "source": "manual answer table and Definitions"
+  },
+  {
+   "text": "Do not mix denominators (some tenants counted by headcount and others by floor area), and do not drop tenants with missing contracts from the denominator.",
+   "source": "manual criterion 3; kit note (not BRE)"
+  },
+  {
+   "text": "Never write that a contract 'states there are no targets/data-sharing clauses' when it simply omits or does not mention them; state accurately what the contract does and does not mention.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Confirm whether the building has any tenanted areas or is entirely owner-occupied.",
+  "Verify the current list of occupied/tenanted units against the rent roll or tenant schedule.",
+  "Ask building management for examples of recent environmental performance reports or tenant portal data shared under green lease obligations."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Presence and assessed floor area of tenanted areas",
+   "owner": "ENE 16",
+   "used_by": [
+    "MAN 05"
+   ],
+   "rule": "Use the same determination of whether tenanted areas exist and the same tenanted floor area figures across ENE 16 and MAN 05."
+  },
+  {
+   "fact": "Operational reporting period for environmental performance data",
+   "owner": "ENE 23",
+   "used_by": [
+    "MAN 05",
+    "WAT 13",
+    "RSC 06"
+   ],
+   "rule": "Check lease active dates and tenant data-sharing records against the same assessment reporting period used in Part 2 consumption reporting."
+  },
+  {
+   "fact": "Tenant schedule and green lease coverage (basis: tenant count or floor area; percentage with data sharing and targets)",
+   "owner": "MAN 05",
+   "used_by": [
+    "MAN 05"
+   ],
+   "rule": "Record the denominator, numerator, calculation basis, and lease validity dates in the Facts sheet."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "ENE 16",
+   "title": "Monitoring tenanted areas",
+   "kind": "shared_fact",
+   "why": "Shares whether tenanted areas exist (filtering rule) and tenanted floor area; separate tenant metering supports green lease data sharing."
+  },
+  {
+   "code": "MAN 01",
+   "title": "Building user guide",
+   "kind": "distinguish",
+   "why": "A tenant handbook/building user guide may be referenced in green leases, but MAN 01 assesses the guide itself while MAN 05 requires executed tenant contracts."
+  },
+  {
+   "code": "MAN 02",
+   "title": "Management engagement and feedback",
+   "kind": "distinguish",
+   "why": "Tenant engagement and feedback mechanisms complement green lease obligations, but engagement without executed green lease clauses does not satisfy MAN 05."
+  },
+  {
+   "code": "MAN 04",
+   "title": "Environmental policies and procedures",
+   "kind": "distinguish",
+   "why": "Landlord environmental policies and management plan data can be referenced in green leases, but a landlord policy alone does not substitute for signed tenant contracts."
+  },
+  {
+   "code": "ENE 23",
+   "title": "Energy consumption reporting",
+   "kind": "shared_fact",
+   "why": "Aligns on the operational reporting period and provides the electricity and other energy performance data shared with tenants under criterion 2."
+  },
+  {
+   "code": "WAT 01",
+   "title": "Water monitoring",
+   "kind": "feeds",
+   "why": "Water metering/sub-metering enables accurate measurement of tenant water performance data for green lease sharing."
+  },
+  {
+   "code": "WAT 13",
+   "title": "Water consumption reporting",
+   "kind": "shared_fact",
+   "why": "Aligns on the operational reporting period and provides water performance data shared with tenants under criterion 2."
+  },
+  {
+   "code": "RSC 02",
+   "title": "Reuse and recycling facilities",
+   "kind": "feeds",
+   "why": "On-site reuse and recycling facilities support tenant waste management and waste reduction targets in green leases."
+  },
+  {
+   "code": "RSC 06",
+   "title": "Optimising resource use, reuse and recycling",
+   "kind": "shared_fact",
+   "why": "Aligns on the operational reporting period and waste performance reporting shared with tenants under criterion 2 and waste reduction targets."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line stating what the reader will see in that file (for example executed lease, clause/page, active dates, data-sharing and target terms) and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. First row states calculation basis (tenant count or assessed floor area) and denominator; then one row per tenant/lease group: item = 'tenant/unit, lease status & dates, data streams (E/Other/W/Waste), targets (E & W/Waste), source', value = 'covered (data only)' | 'covered (data + targets)' | 'not covered'; final row states total percentage covered and resulting answer option.",
+  "part2_pack_spec_note": "Part 2 pack spec note: build_credit_doc.py has no dedicated fields for document issue/review dates, period covered, interview records, or separate exemplary credits. Put each document's title, date, and period covered, plus interviewee name/role and interview date, in calc_rows as [item, value] pairs and in why; attach every policy, record, or interview note in files[] with kind='doc'; and record any exemplary credits in answer_label, answer_text, and calc_result while keeping credits_expected as standard credits only."
+ },
+ "outputs": {
+  "spec": "specs/drafts/MAN05/spec.json",
+  "comment": "specs/drafts/MAN05/comment.txt",
+  "notes": "specs/drafts/MAN05/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

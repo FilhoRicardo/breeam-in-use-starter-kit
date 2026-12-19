@@ -1,0 +1,64 @@
+Issue,Title
+HEA 01,Daylighting
+HEA 02,Control of glare from sunlight
+HEA 03,Internal and external lighting levels
+HEA 04,Lighting control
+HEA 05,Minimising flicker from lighting systems
+HEA 06,View out
+HEA 07,User comfort control
+HEA 08,Ventilation system air intakes and exhausts
+HEA 09,Carbon dioxide sensors
+HEA 10,Carbon monoxide detection
+HEA 11,Provision of rest areas
+HEA 12,Inclusive design
+HEA 13,Drinking water provision
+ENE 01,Building services
+ENE 02,Percentage of mechanical ventilation
+ENE 03,Fabric performance
+ENE 04,Air permeability of the fabric
+ENE 05,Cooling
+ENE 06,Heating
+ENE 07,Internal lighting
+ENE 08,Ventilation
+ENE 09,Hot water
+ENE 09a,District cooling
+ENE 09b,District heating
+ENE 10,Demand side management (DSM) capabilities for electricity
+ENE 11,Installed controls
+ENE 12,Local energy performance asset rating
+ENE 13,Solar photovoltaic (PV) panels
+ENE 14,Solar thermal panels
+ENE 15,Monitoring energy end uses
+ENE 16,Monitoring tenanted areas
+ENE 17,External lighting
+ENE 18,Energy efficient transport systems
+TRA 01,Alternative modes of transport
+TRA 02,Proximity to public transport
+TRA 03,Proximity to amenities
+TRA 04,Pedestrian and cyclist safety
+WAT 01,Water monitoring
+WAT 02,Water efficient equipment: toilets
+WAT 03,Water efficient equipment: urinals
+WAT 04,Water efficient equipment: hand washing basin taps
+WAT 05,Water efficient equipment: showers
+WAT 06,Water efficient equipment: white goods
+WAT 07,Leak detection system
+WAT 08,Leak prevention
+WAT 09,Isolation valves
+WAT 10,Reducing utility- supplied water consumption
+RSC 01,Condition survey
+RSC 02,Reuse and recycling facilities
+RSC 03,Resources inventory
+RSC 04,Future adaptation
+RSL 01,Flood risk assessment
+RSL 02,Surface water run-off impact mitigation
+RSL 03,Natural hazard risk assessment
+RSL 04,Durable and resilient features
+RSL 05,Alarm systems
+LUE 01,Planted area
+LUE 02,Ecological features of planted area
+POL 01,Minimising watercourse pollution
+POL 02,Chemical storage
+POL 03,Local air quality
+POL 04,Global warming potential of refrigerants
+POL 05,Refrigerant leak detection systems

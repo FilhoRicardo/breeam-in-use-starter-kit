@@ -1,0 +1,172 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "ENE 02",
+ "title": "Percentage of mechanical ventilation",
+ "category": "ENE",
+ "max_credits": 0,
+ "answer_mode": "calculator",
+ "energy_calculator_pool": 40,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "manual": {
+  "section": "Ene 02 Percentage of mechanical ventilation",
+  "manual_pages": "105-106",
+  "find_in_text_file": "Ene 02 Percentage of mechanical ventilation",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Lower energy use and carbon by improving fabric and ventilation efficiency.",
+ "question": "What share of asset floor area uses mechanical ventilation?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Percentage of floor area that is mechanically ventilated",
+   "credits": 0
+  }
+ ],
+ "answer_rule": "Enter the percentage (0% to 100%) of the total floor area served by centralised mechanical ventilation (typically supply and extract), excluding areas with local mechanical extraction only. ENE 02 feeds the 40-credit Asset Energy Calculator pool and has no standalone credits. If no value is entered, the calculator assumes a pessimistic default value.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "A",
+   "summary": "Include only floor area served by a centralised mechanical ventilation system, which typically provides both supply and extract (manual p. 105, Definition)."
+  },
+  {
+   "n": 2,
+   "applies": "A",
+   "summary": "Exclude areas fitted only with local mechanical extraction from the mechanically ventilated floor area (manual p. 105, Definition)."
+  },
+  {
+   "n": 3,
+   "applies": "A",
+   "summary": "Enter a substantiated percentage wherever possible because omitting a value causes the Asset Energy Calculator to apply a pessimistic default (manual p. 106, Additional information)."
+  }
+ ],
+ "evidence_required": [
+  "Visual inspection and verification through photographic evidence of the ventilation system, OR",
+  "Building plans showing the floor area that is mechanically ventilated and how the percentage of the floor area was calculated."
+ ],
+ "inputs_required": [
+  {
+   "item": "Total assessed building floor area and zone-by-zone or floor-by-floor area breakdown from the assessor or building plans.",
+   "if_missing": "Stop and ask in notes.md. Do not guess a floor area or percentage."
+  },
+  {
+   "item": "Building plans or mechanical services schematics showing which areas are served by centralised mechanical ventilation (supply and extract), which have local extract only, and which are naturally ventilated, plus the percentage calculation.",
+   "if_missing": "Use verified visual inspection records and photos of the ventilation system if available; if the served floor area cannot be substantiated, stop and log the gap in notes.md."
+  },
+  {
+   "item": "Inspection photos and dated assessor confirmation of the ventilation system type serving each zone (centralised supply and extract vs local extract only).",
+   "if_missing": "Do not include any unverified zone in the mechanically ventilated numerator; log it as a doubt in notes.md."
+  }
+ ],
+ "method": [
+  "Check inputs_required and the Facts sheet for total floor area and ventilation zoning. If missing, stop and record what is needed in notes.md.",
+  "Identify all ventilation systems from building plans, schedules, and site photos. Distinguish centralised mechanical ventilation (typically supply and extract, manual p. 105) from local mechanical extraction and natural ventilation.",
+  "Exclude any area fitted only with local mechanical extraction from the mechanically ventilated floor area (manual p. 105, Definition).",
+  "Calculate the percentage as (centralised mechanically ventilated floor area / total floor area) x 100, using exact verified areas.",
+  "Check consistency with HEA 07, HEA 08, HEA 09, ENE 08, ENE 11, and ENE 01 so the same mechanical ventilation scope and zones are used across all credits.",
+  "State the mechanically ventilated floor area, total floor area, calculated percentage, and evidence sources (plan references, calculation file, or photos and inspection date) in the comment and pack."
+ ],
+ "traps": [
+  {
+   "text": "Areas served only by local mechanical extraction (such as standalone WC or kitchenette extract fans) must not be counted as mechanically ventilated.",
+   "source": "manual Definition (p. 105)"
+  },
+  {
+   "text": "Leaving the percentage blank does not produce a neutral score; the Asset Energy Calculator assumes a pessimistic default value.",
+   "source": "manual Additional information (p. 106)"
+  },
+  {
+   "text": "Do not assume comfort cooling or split air-conditioning provides centralised mechanical ventilation unless plans or photos confirm centralised supply and extract ventilation.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "Keep the mechanically ventilated zone scope and area identical across ENE 02, HEA 07, HEA 08, HEA 09, ENE 08, and ENE 11.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "A prior number in a photo index, tracker sheet, or earlier register row is not evidence. Verify the percentage from plans, area calculations, photos, and dated inspection notes.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Which floors or zones are served by centralised mechanical ventilation (supply and extract), and which are naturally ventilated or served only by local extract fans?",
+  "Obtain building plans and area schedules showing total floor area and mechanically ventilated floor area, with the percentage calculation.",
+  "Photograph the centralised ventilation plant (for example air handling units), representative supply and extract grilles, and any local-only extract fans to confirm exclusions."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Mechanically ventilated floor area and scope (centralised supply and extract zones, excluded local-extract zones, total floor area, and percentage)",
+   "owner": "ENE 02",
+   "used_by": [
+    "HEA 07",
+    "HEA 08",
+    "HEA 09",
+    "ENE 08",
+    "ENE 11"
+   ],
+   "rule": "Use the exact same mechanically ventilated scope and floor area figures across ENE 02 and all linked credits. Record the numerator area, total floor area, percentage, and source in the Facts sheet."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "HEA 07",
+   "title": "User comfort control",
+   "kind": "shared_fact",
+   "why": "Uses the same mechanically ventilated zone scope as ENE 02 to determine where occupant ventilation and comfort controls apply."
+  },
+  {
+   "code": "HEA 08",
+   "title": "Ventilation system air intakes and exhausts",
+   "kind": "shared_fact",
+   "why": "Assesses intakes and exhausts of mechanical ventilation systems; the centralised systems counted must match ENE 02."
+  },
+  {
+   "code": "HEA 09",
+   "title": "Carbon dioxide sensors",
+   "kind": "shared_fact",
+   "why": "Assesses CO2 sensors in mechanically ventilated spaces; uses the same mechanically ventilated floor area scope as ENE 02."
+  },
+  {
+   "code": "ENE 08",
+   "title": "Ventilation",
+   "kind": "shared_fact",
+   "why": "Assesses ventilation details in the Asset Energy Calculator; must align with the mechanically ventilated scope and systems in ENE 02."
+  },
+  {
+   "code": "ENE 11",
+   "title": "Installed controls",
+   "kind": "shared_fact",
+   "why": "Covers installed controls including ventilation controls; system scope must match ENE 02."
+  },
+  {
+   "code": "ENE 01",
+   "title": "Building services",
+   "kind": "shared_fact",
+   "why": "Both feed the Asset Energy Calculator; HVAC services reported in ENE 01 must match the presence and scope of centralised mechanical ventilation in ENE 02."
+  },
+  {
+   "code": "HEA 17",
+   "title": "Acoustic conditions",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 HEA 17: HEA 17 Methodology requires ambient noise measurements across each ventilation strategy and treats openable ventilation windows as open; must align with ENE 02."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row per floor or zone ('Zone: ventilation type, source', 'area'), one row for total assessed floor area, and a final row for the percentage entered into the Asset Energy Calculator."
+ },
+ "outputs": {
+  "spec": "specs/drafts/ENE02/spec.json",
+  "comment": "specs/drafts/ENE02/comment.txt",
+  "notes": "specs/drafts/ENE02/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

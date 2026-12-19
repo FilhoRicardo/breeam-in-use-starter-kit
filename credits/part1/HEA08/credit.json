@@ -1,0 +1,206 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "HEA 08",
+ "title": "Ventilation system air intakes and exhausts",
+ "category": "HEA",
+ "max_credits": 2,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "single",
+ "manual": {
+  "section": "Hea 08 Ventilation system air intakes and exhausts",
+  "manual_pages": "63-65",
+  "find_in_text_file": "Hea 08 Ventilation system air intakes and exhausts",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Limit outdoor pollutants entering via ventilation intakes and exhausts.",
+ "question": "Are air intakes and exhausts located to minimise pollutant entry?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Yes",
+   "credits": 2
+  }
+ ],
+ "answer_rule": "Yes (C, 2 credits) only if all applicable criteria for the asset's ventilation type are met: criterion 1a or 1b for air-conditioned/mixed-mode systems (or jet exhausts/pollutant dispersion modelling per Methodology), or criterion 2 for naturally ventilated assets (or pollutant dispersion modelling per Methodology). Otherwise B. The answer letters are A, B, C: the Yes option is C, not A.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "C",
+   "summary": "For air-conditioned or mixed-mode assets, air intakes and exhausts must either meet PD CEN/TR 16798-4:2017 (sections 8.8.2-8.8.4), ANSI/ASHRAE Standard 62.1-2019 (section 5.5 and Normative Appendix B) or a similar local standard (1a), or have all air intakes at least 10m horizontally from external pollution sources (including asset and neighbouring exhausts) with no exhausts or pollutant sources discharging into enclosed external spaces containing intakes (1b) (manual pages 63-64)."
+  },
+  {
+   "n": 2,
+   "applies": "C",
+   "summary": "For naturally ventilated assets, background ventilators and openable windows, skylights and doors must be at least 10m horizontally from external pollution sources (including other buildings' exhausts), and exhausts or pollutant sources must not discharge into enclosed external spaces such as courtyards that also contain intakes (manual page 64)."
+  }
+ ],
+ "evidence_required": [
+  "Documentation (e.g. plans, photographs or scaled drawings of the asset) showing the location of air intakes and exhausts (or natural ventilation openings) and external sources of pollution and the distances between them (manual Evidence table, page 64).",
+  "Where complying via criterion 1a: design specifications or calculations showing compliance with PD CEN/TR 16798-4:2017, ANSI/ASHRAE Standard 62.1-2019, or an equivalent local standard.",
+  "Where complying via Methodology (pollutant dispersion modelling or jet exhaust systems): wind tunnel or numerical modelling report by a competent individual meeting manual qualification and experience definitions (manual pages 64-65)."
+ ],
+ "inputs_required": [
+  {
+   "item": "Confirmed ventilation strategy of the asset (air-conditioned, mixed-mode, or naturally ventilated) and inventory of all air intakes, exhausts, background ventilators and openable windows, skylights and doors, aligned with ENE 02, ENE 08 and HEA 07.",
+   "if_missing": "Stop and log the missing ventilation strategy and opening inventory in notes.md. Do not guess which criterion applies."
+  },
+  {
+   "item": "Scaled site, roof and elevation plans/drawings or dated assessor measurements showing horizontal distances from all intakes/openings to every external pollution source (highways, main access roads, car parks, delivery/pick-up/drop-off/waiting bays, asset and neighbouring exhausts, industrial/agricultural processes, external smoking areas) and confirming whether any enclosed spaces (e.g. courtyards) receive exhausts or pollutants.",
+   "if_missing": "Do not estimate distances by eye from unscaled photos. If distances cannot be verified and no standard or modelling route is evidenced, answer B (No) or log the missing measurement in notes.md."
+  },
+  {
+   "item": "Site photographs of intakes, exhausts, openable openings, courtyards and nearby pollution sources (with photo number, elevation/roof location and date), or criterion 1a standards documentation / competent-individual pollutant dispersion modelling report.",
+   "if_missing": "Cite only verified documents, drawings, photos or dated assessor inspections. If no compliant route is evidenced, give B (No)."
+  }
+ ],
+ "method": [
+  "Check inputs_required and confirm the asset's ventilation mode against the Facts sheet, ENE 02, ENE 08 and HEA 07.",
+  "Identify every air intake and exhaust (criterion 1) or background ventilator, openable window, skylight and door (criterion 2) on the asset.",
+  "Identify all external pollution sources on or near the site using the manual Definitions list (highways, main access roads, car parks, delivery/vehicle bays, other building exhausts, industrial/agricultural processes, external smoking areas). Exclude only restricted, infrequent service/access roads (e.g. waste-collection-only roads) and record the exclusion.",
+  "Check whether any exhausts or pollutant sources discharge into enclosed external spaces (such as courtyards) that also contain intakes or openable openings. If so, criteria 1b and 2 fail.",
+  "For criterion 1b (air-conditioned/mixed-mode mechanical intakes/exhausts) or criterion 2 (naturally ventilated openings), verify from scaled drawings or dated assessor measurements that horizontal distance to every external pollution source is at least 10m.",
+  "If the 10m horizontal rule is not met (or not applicable), check whether criterion 1a (listed standards or equivalent local standard) or Methodology (pollutant dispersion modelling or jet exhaust modelling by a competent individual) is fully evidenced.",
+  "Answer C (Yes, 2 credits) only if every applicable intake/opening satisfies the criterion across the whole asset; otherwise answer B (No, 0 credits). State what was checked, exact verified distances or compliance routes, and every source (drawing/page, report, photo number, or assessor inspection date)."
+ ],
+ "traps": [
+  {
+   "text": "The 10m horizontal distance applies from ALL external pollution sources: highways, main access roads, car parks, delivery/pick-up/drop-off/waiting bays, asset and neighbouring building exhausts, industrial/agricultural processes and external smoking areas.",
+   "source": "manual criteria 1b, 2 and Definitions"
+  },
+  {
+   "text": "For naturally ventilated spaces, the 10m rule covers background ventilators and openable windows, skylights and doors; for air-conditioned or mixed-mode assets, criterion 1 applies to mechanical air intakes and exhausts (verify both if natural openings are also claimed under criterion 2).",
+   "source": "manual criteria 1 and 2"
+  },
+  {
+   "text": "Exhausts or pollutant sources must not discharge into enclosed external spaces (such as courtyards) where intakes are also located, regardless of horizontal distance.",
+   "source": "manual criteria 1b and 2"
+  },
+  {
+   "text": "Criteria 1b and 2 specify horizontal distance; vertical separation alone does not satisfy the 10m rule (compliance via vertical stack separation requires criterion 1a standards or Methodology dispersion modelling).",
+   "source": "manual criteria 1a, 1b, 2 and Methodology"
+  },
+  {
+   "text": "Restricted and infrequent service/access roads (such as waste-collection-only roads) may be excluded, but main access roads, car parks and vehicle drop-off/waiting bays cannot be excluded.",
+   "source": "manual Definitions"
+  },
+  {
+   "text": "Pollutant dispersion modelling (wind tunnel or numerical/CFD) or jet exhaust systems only satisfy the Methodology if performed by a competent individual meeting one or more of the manual's listed qualification and experience routes (p. 65).",
+   "source": "manual Methodology and Definitions"
+  },
+  {
+   "text": "The Yes option is C (2 credits). Answer A is 'Question not answered'. Use the letters from credit.json, not from memory.",
+   "source": "manual answer table"
+  },
+  {
+   "text": "Do not estimate distances by eye from unscaled photographs or aerial imagery without scale verification.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "A prior answer in a photo index, tracker sheet or earlier register row is not evidence. Work from scaled drawings, photos, standards documents, modelling reports and dated assessor statements only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Is the asset air-conditioned, mixed-mode, or naturally ventilated? List every roof/facade air intake and exhaust, and every openable window, skylight, door or background ventilator.",
+  "What external pollution sources exist on or near the site (highways, main access roads, car parks, delivery/drop-off/waiting bays, smoking areas, asset and neighbouring exhausts, industrial/agricultural processes)? Photograph each and note any restricted service-only roads.",
+  "Measure or verify on scaled plans the horizontal distance from each intake or openable element to the nearest external pollution source.",
+  "Are there any courtyards or enclosed external spaces? Check whether both air intakes (or openable windows) and any exhausts or pollutant sources open into them.",
+  "If any intake is within 10m horizontally of an exhaust or pollution source, obtain design compliance evidence for PD CEN/TR 16798-4:2017, ANSI/ASHRAE 62.1-2019, an equivalent local standard, or a competent-individual pollutant dispersion / jet exhaust modelling report."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Ventilation mode of the asset (air-conditioned, mixed-mode, or naturally ventilated)",
+   "owner": "ENE 02",
+   "used_by": [
+    "HEA 08",
+    "ENE 08",
+    "HEA 07"
+   ],
+   "rule": "Use the same ventilation classification across ENE 02, ENE 08, HEA 07 and HEA 08."
+  },
+  {
+   "fact": "Locations of air intakes, exhausts, openable windows and background ventilators",
+   "owner": "HEA 08",
+   "used_by": [
+    "HEA 08",
+    "ENE 08",
+    "HEA 07"
+   ],
+   "rule": "Record confirmed locations and elevations in the Facts sheet using consistent asset terminology."
+  },
+  {
+   "fact": "External pollution sources on or bordering the site and any excluded restricted service roads",
+   "owner": "HEA 08",
+   "used_by": [
+    "HEA 08"
+   ],
+   "rule": "List each external pollution source checked and any restricted/infrequent service road excluded per manual Definitions."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "ENE 02",
+   "title": "Percentage of mechanical ventilation",
+   "kind": "shared_fact",
+   "why": "Defines whether the asset is mechanically ventilated, mixed-mode, or naturally ventilated, which determines whether Criterion 1 or Criterion 2 (or both) applies."
+  },
+  {
+   "code": "ENE 08",
+   "title": "Ventilation",
+   "kind": "shared_fact",
+   "why": "Shares the asset's ventilation system inventory, intakes, exhausts and natural ventilation openings."
+  },
+  {
+   "code": "HEA 07",
+   "title": "User comfort control",
+   "kind": "shared_fact",
+   "why": "Openable windows and local fresh-air controls counted in HEA 07 are subject to the 10m external pollution separation check in HEA 08 when naturally ventilated or mixed-mode."
+  },
+  {
+   "code": "POL 03",
+   "title": "Local air quality",
+   "kind": "distinguish",
+   "why": "POL 03 addresses local air quality / emissions from the asset, whereas HEA 08 addresses protecting the asset's air intakes and openable openings from external pollution entry."
+  },
+  {
+   "code": "HEA 15",
+   "title": "Smoking policy",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 HEA 15: Criterion 1(e) requires smoking to be banned within 10 m horizontally of ventilation system air intakes; intake locations must match HEA 08."
+  },
+  {
+   "code": "HEA 16",
+   "title": "Indoor air quality management",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 HEA 16: Air intakes, extracts, and exhausts assessed in HEA 08 must be included in HEA 16 Criterion 3 cleaning plans, Criterion 5 airflow evaluations, and Criterion 6 works isolation."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row per intake/exhaust/opening group checked: item = 'group, location and nearest pollution source (source)', value = 'verified horizontal distance or standard/modelling pass/fail'. Add a row for enclosed external spaces/courtyards if present. The last row is the result."
+ },
+ "outputs": {
+  "spec": "specs/drafts/HEA08/spec.json",
+  "comment": "specs/drafts/HEA08/comment.txt",
+  "notes": "specs/drafts/HEA08/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

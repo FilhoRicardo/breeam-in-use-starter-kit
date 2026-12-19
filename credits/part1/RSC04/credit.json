@@ -1,0 +1,173 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "RSC 04",
+ "title": "Future adaptation",
+ "category": "RSC",
+ "max_credits": 4,
+ "minimum_standard": false,
+ "exemplary_credit": true,
+ "exemplary_credits": 1,
+ "manual": {
+  "section": "Rsc 04 Future adaptation",
+  "manual_pages": "211-213",
+  "find_in_text_file": "Rsc 04 Future adaptation",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Reward buildings designed to adapt flexibly to changing future uses.",
+ "question": "Does the asset design allow future adaptation for changing demands?",
+ "answer_mode": "multi",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Yes",
+   "credits": 4
+  },
+  {
+   "letter": "D",
+   "label": "A building-specific functional adaptation strategy study has been undertaken",
+   "credits": 0,
+   "exemplary": true
+  }
+ ],
+ "answer_rule": "Multi-select ('Select all answers that apply'). Select C (4 credits) if the building design includes at least two flexibility features under criterion 1. Select D (+1 exemplary credit) only if C is selected AND a building-specific functional adaptation strategy study meeting criterion 2 exists. Otherwise B (0 credits). Never select D without C, and never combine B with C or D.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "C",
+   "summary": "The asset design provides flexibility for future changes in use through at least two of: (a) easily re-positioned partition walls; (b) flexible vertical loadbearing structure with regular column grid and few or no loadbearing walls; (c) easily removed or adapted building services (such as HVAC grilles or luminaires); (d) floor plans, primary circulation routes, and floor-to-floor heights suited to multiple future uses; or (e) other assessor-approved design features (page 211)."
+  },
+  {
+   "n": 2,
+   "applies": "D",
+   "summary": "A building-specific functional adaptation strategy study addresses: (a) feasibility of alternative uses and tenancies; (b) accessibility for replacing major plant and reaching local power/data services; (c) versatility of the internal environment; (d) adaptability of the ventilation strategy to future occupant and climate needs; (e) convertibility of internal space and external shell; (f) horizontal or vertical expandability; and (g) major refurbishment potential including facade replacement (pages 211-212)."
+  },
+  {
+   "n": 3,
+   "applies": "D",
+   "summary": "Exemplary option D may only be selected if option C has also been selected (page 212)."
+  }
+ ],
+ "evidence_required": [
+  "Photographic evidence of internal design features that allow for flexibility (criterion 1).",
+  "Plans, studies, reports or other documentation showing that functional adaptability was considered during the design process (all criteria).",
+  "A copy of the building-specific functional adaptation strategy study (criterion 2)."
+ ],
+ "inputs_required": [
+  {
+   "item": "Architectural floor plans, structural drawings, or design reports showing layout, column grid, partition types, floor-to-floor heights, and building services adaptability.",
+   "if_missing": "If design documentation is missing, rely only on verified site inspection findings and photos. If fewer than two criterion 1 features are evidenced by both design documentation and photos, answer B (or stop and request missing evidence if an assessment is incomplete)."
+  },
+  {
+   "item": "Photographic evidence from the site inspection showing internal flexibility features (partitions, column grid, modular ceilings/services, circulation routes) with photo numbers and locations.",
+   "if_missing": "Do not claim criterion 1 features without photographic and documentary support. Log missing photos as a doubt in notes.md and give the lower option."
+  },
+  {
+   "item": "Functional adaptation strategy study (if claiming exemplary option D), covering all seven criterion 2 sub-items (a-g).",
+   "if_missing": "Do not select option D. Note in notes.md that no compliant building-specific functional adaptation strategy study was provided."
+  }
+ ],
+ "method": [
+  "Check inputs_required: gather design drawings/reports, site inspection photos, and any functional adaptation strategy study.",
+  "Evaluate criterion 1 against the five sub-options (1a-1e), using manual Table 24 (pages 212-213) as context on accessibility, spatial adaptability, and expandability measures.",
+  "Verify that at least two distinct flexibility features from criterion 1a-1e are supported by both photographic evidence of internal features and design documentation (plans, studies, or reports).",
+  "If fewer than two features are evidenced, select B (0 credits) and stop.",
+  "If two or more features are evidenced, select C (4 credits). Check whether a building-specific functional adaptation strategy study exists.",
+  "Review any strategy study against all seven topics in criterion 2a-2g (feasibility, accessibility, versatility, adaptability, convertibility, expandability, refurbishment potential). Select D (+1 exemplary credit) alongside C only if the study is building-specific and addresses criterion 2; otherwise select C alone.",
+  "State in the comment which specific criterion 1 features were found, whether a strategy study was reviewed, and cite each source (document/drawing with page/section and photo numbers)."
+ ],
+ "traps": [
+  {
+   "text": "Option D (exemplary) cannot be selected on its own; criterion 3 strictly requires option C to be selected as well.",
+   "source": "manual criterion 3"
+  },
+  {
+   "text": "One flexibility feature (for example, demountable partitions alone) is not enough for option C. Criterion 1 requires at least two of 1a-1e.",
+   "source": "manual criterion 1"
+  },
+  {
+   "text": "The manual asks for both photographic evidence of internal flexibility features (criterion 1) and plans, studies, reports, or documentation showing adaptability was considered during design (all criteria). Photos alone without design documentation, or drawings alone without photos, are weak and risk rejection.",
+   "source": "manual Evidence table (page 213)"
+  },
+  {
+   "text": "A generic company policy or post-occupancy fit-out guide is not a building-specific functional adaptation strategy study covering feasibility, accessibility, versatility, adaptability, convertibility, expandability, and refurbishment potential.",
+   "source": "manual criterion 2"
+  },
+  {
+   "text": "Table 24 (pages 212-213) provides supporting information on future adaptation design measures, not a substitute for meeting criterion 1 or criterion 2.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "A prior answer in a tracker sheet or earlier register row is not evidence. Work from verified drawings, reports, studies, photos, and assessor statements only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Are internal partitions demountable/re-positionable rather than solid loadbearing masonry? Photograph representative partition walls and wall-to-ceiling/floor junctions.",
+  "Is the structural frame a regular column-and-slab grid with minimal internal loadbearing walls? Photograph open floor plates and columns, and obtain structural/floor plans.",
+  "Can HVAC grilles, diffusers, luminaires, and local power/data services be easily moved or adapted (e.g. modular suspended ceilings, raised access floors)? Photograph ceiling grids and floor boxes.",
+  "Are primary circulation routes, floor-to-floor heights, and floor plan shapes regular and generous enough for alternative future uses? Measure or verify from drawings and photograph circulation cores.",
+  "Is there a building-specific functional adaptation strategy study prepared for this asset?"
+ ],
+ "shared_facts": [
+  {
+   "fact": "Asset structural system, floor plan layout, partition types, and primary circulation routes",
+   "owner": "RSC 04",
+   "used_by": [
+    "RSC 04",
+    "HEA 12"
+   ],
+   "rule": "Use consistent descriptions of floor plans, circulation routes, and internal partitions across RSC 04 and HEA 12."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "RSC 01",
+   "title": "Condition survey",
+   "kind": "distinguish",
+   "why": "RSC 01 evaluates current physical condition and maintenance needs; RSC 04 evaluates built-in design flexibility for future changes in use."
+  },
+  {
+   "code": "RSC 03",
+   "title": "Resources inventory",
+   "kind": "distinguish",
+   "why": "RSC 03 inventories existing building materials and resources; RSC 04 assesses spatial, structural, and services adaptability for future usage.",
+   "one_way": true,
+   "one_way_reason": "Future adaptation complements resources inventory (RSC 03); RSC 03 does not depend on adaptation features."
+  },
+  {
+   "code": "HEA 12",
+   "title": "Inclusive design",
+   "kind": "shared_fact",
+   "why": "Floor plans, primary circulation routes, and internal layout features observed on site overlap with spatial design evidence here.",
+   "one_way": true,
+   "one_way_reason": "Inclusive design features overlap with structural adaptability; HEA 12 assesses accessibility directly."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. Include one row per criterion 1 sub-option evaluated (1a-1e) showing feature status and source ('Met' / 'Not evidenced'), one row for criterion 2 (functional adaptation strategy study, covering 2a-2g), and a final result row showing selected answer letter(s) and credits."
+ },
+ "outputs": {
+  "spec": "specs/drafts/RSC04/spec.json",
+  "comment": "specs/drafts/RSC04/comment.txt",
+  "notes": "specs/drafts/RSC04/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

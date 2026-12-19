@@ -1,0 +1,215 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "POL 04",
+ "title": "Global warming potential of refrigerants",
+ "category": "POL",
+ "max_credits": 4,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "single",
+ "manual": {
+  "section": "Pol 04 Global warming potential of refrigerants",
+  "manual_pages": "247-249",
+  "find_in_text_file": "Pol 04 Global warming potential of refrigerants",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Promote refrigeration plant using low-GWP refrigerants.",
+ "question": "What refrigerants are used in the asset's refrigeration equipment?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "Some refrigerants have a global warming potential of >10 (e.g. majority HFCs, HCFC, CFCs)",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "50%, by kW cooling or heating capacity, of refrigerants have a global warming potential of ≤10 (e.g. Propane, Butane)",
+   "credits": 1
+  },
+  {
+   "letter": "D",
+   "label": "All refrigerants have a global warming potential of ≤10 (e.g. Propane, Butane)",
+   "credits": 2
+  },
+  {
+   "letter": "E",
+   "label": "All refrigerants have a global warming potential of ≤1 (e.g. Ammonia, Water, Carbon dioxide)",
+   "credits": 4
+  }
+ ],
+ "answer_rule": "Check filtering first (criterion 1): filter out if no refrigerants are used or only small hermetic systems with ≤5 kg charge each are installed. Otherwise, answer E (4 credits) if all on-site refrigerants have 100-yr GWP ≤1; D (2 credits) if all have GWP ≤10; C (1 credit) if at least 50% by kW cooling or heating capacity have GWP ≤10; B (0 credits) otherwise. Lower option wins if any system lacks verified GWP or capacity data.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "All",
+   "summary": "The issue can be filtered out when no refrigerants are used or only small hermetic systems (charge ≤5 kg per system) are installed in the asset (manual page 247)."
+  },
+  {
+   "n": 2,
+   "applies": "All",
+   "summary": "Covers all on-site equipment and areas using refrigerants, including cold storage (including commercial food or drink display cabinets, excluding residential-scale white goods), comfort cooling and heating such as heat pumps, and process cooling such as servers or IT equipment (manual pages 247-248)."
+  },
+  {
+   "n": 3,
+   "applies": "All",
+   "summary": "Table 27 lists common low-GWP refrigerants and their 100-year GWP values; GWP follows the IPCC 100-year Integrated Time Horizon methodology (manual pages 248-249)."
+  },
+  {
+   "n": 4,
+   "applies": "All",
+   "summary": "Only refrigerants used in equipment installed on-site are assessed (manual page 248)."
+  }
+ ],
+ "asset_type_note": "Filter out this issue if no refrigerants are used in the asset or if only small hermetic systems with a refrigerant charge of ≤5 kg in each system are installed (manual criterion 1).",
+ "evidence_required": [
+  "Copy of manufacturer's information confirming the global warming potential of refrigerants used on-site.",
+  "Photographic evidence of refrigerant packaging/systems (if necessary).",
+  "Statement from the building manager confirming no refrigerant-containing systems exist or that total charge is ≤5 kg in each system present (for criterion 1 filtering)."
+ ],
+ "inputs_required": [
+  {
+   "item": "Full inventory of on-site cooling, heating (heat pump), cold storage and process-cooling equipment using refrigerants, with system type, refrigerant R-number, charge (kg), and rated cooling or heating capacity (kW).",
+   "if_missing": "Do not guess equipment or capacities. Stop, write notes.md listing what is missing, and give no answer (or confirm filtering only if a signed building manager statement covers criterion 1)."
+  },
+  {
+   "item": "Manufacturer datasheets or nameplate/packaging photos confirming each refrigerant type and its 100-year ITH GWP (or cross-check against manual Table 27).",
+   "if_missing": "If a refrigerant type or GWP is unconfirmed for an in-scope system, treat that system's refrigerant as >10 GWP and log the gap in notes.md."
+  },
+  {
+   "item": "Building manager statement if claiming criterion 1 filtering (no refrigerants on-site or only small hermetic systems each ≤5 kg).",
+   "if_missing": "Do not filter out the credit without the building manager's confirmation."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Verify whether criterion 1 filtering applies (no refrigerants on-site, or only small hermetic systems each with charge ≤5 kg confirmed by building manager statement).",
+  "List every in-scope on-site refrigerant system per criterion 2 (walk-in cold rooms, commercial display cabinets, comfort cooling and heat pumps, process/server cooling). Exclude off-site plant (criterion 4) and residential-scale white goods (criterion 2b).",
+  "Identify the refrigerant type in each system from photos, nameplates, O&M manuals or manufacturer information, and verify its 100-year ITH GWP against manufacturer data or manual Table 27 (criterion 3).",
+  "If all in-scope systems have verified GWP ≤1, select E. If all have GWP ≤10, select D.",
+  "If some systems have GWP >10 and others ≤10, sum the kW cooling or heating capacity of all in-scope systems and calculate the share with GWP ≤10. Select C only if verified capacity with GWP ≤10 is ≥50%; otherwise select B.",
+  "State every in-scope system, its refrigerant, GWP, kW capacity (where mixed), and evidence source in the comment and pack."
+ ],
+ "inventory_rules": [
+  {
+   "rule": "Exclude residential-scale white goods (e.g. domestic fridges and freezers) per criterion 2b, and note their exclusion in notes.md if seen on site.",
+   "source": "manual criterion 2b"
+  },
+  {
+   "rule": "Exclude equipment not installed on-site per criterion 4.",
+   "source": "manual criterion 4"
+  },
+  {
+   "rule": "Small hermetic systems with ≤5 kg charge each only filter out the credit if no other refrigerant systems >5 kg or non-hermetic systems exist on site.",
+   "source": "manual criterion 1; kit note (not BRE)"
+  },
+  {
+   "rule": "Where GWP is unknown for any in-scope system, treat it as >10 (lower option wins) until manufacturer evidence confirms otherwise.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "traps": [
+  {
+   "text": "Residential-scale white goods (such as domestic fridges and freezers) are excluded, while commercial food/drink display cabinets and walk-in cold storage are included.",
+   "source": "manual criterion 2b"
+  },
+  {
+   "text": "Small hermetic systems with ≤5 kg refrigerant charge allow filtering only when no other refrigerant-using systems are present in the asset.",
+   "source": "manual criterion 1"
+  },
+  {
+   "text": "The 50% threshold for answer C is by kW cooling or heating capacity, not by number of units or kg of refrigerant.",
+   "source": "manual answer table"
+  },
+  {
+   "text": "GWP must use the IPCC 100-year Integrated Time Horizon (ITH), not 20-year GWP or Ozone Depletion Potential (ODP).",
+   "source": "manual definitions (page 249)"
+  },
+  {
+   "text": "Only equipment installed on-site is in scope; off-site district cooling or external plant is excluded.",
+   "source": "manual criterion 4"
+  },
+  {
+   "text": "Do not assume a refrigerant has low GWP without checking manufacturer data or Table 27; most common HFCs have GWP >10.",
+   "source": "manual criterion 3 and answer table"
+  },
+  {
+   "text": "A prior answer in a photo index, tracker sheet or earlier register row is not evidence. Work from manufacturer data, nameplates, photos and building manager statements only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "List every on-site cooling, heat-pump, cold-storage, display-cabinet and server/process cooling unit that uses refrigerant (excluding residential-scale white goods).",
+  "Photograph each unit's nameplate or refrigerant label showing refrigerant type (R-number), refrigerant charge (kg) and cooling/heating capacity (kW).",
+  "If claiming no refrigerants or only small hermetic systems ≤5 kg each, obtain a signed statement from the building manager confirming this.",
+  "Collect manufacturer datasheets or F-gas/service records confirming the refrigerant type and 100-year GWP for every system."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Cooling and refrigeration plant inventory (units, cooling/heating kW capacity, refrigerant type and charge in kg)",
+   "owner": "ENE 05",
+   "used_by": [
+    "POL 04",
+    "POL 05",
+    "ENE 06"
+   ],
+   "rule": "Use the exact same plant list, refrigerant types, charges and kW capacities across ENE 05, ENE 06, POL 04 and POL 05."
+  },
+  {
+   "fact": "Presence and charge of on-site refrigerant systems (including ≤5 kg hermetic filtering status)",
+   "owner": "POL 04",
+   "used_by": [
+    "POL 05"
+   ],
+   "rule": "Record in the Facts sheet whether systems contain refrigerants and the charge per system so POL 04 and POL 05 align."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "ENE 05",
+   "title": "Cooling",
+   "kind": "shared_fact",
+   "why": "Shares the cooling and refrigeration plant inventory, refrigerant types and kW cooling capacities."
+  },
+  {
+   "code": "POL 05",
+   "title": "Refrigerant leak detection systems",
+   "kind": "shared_fact",
+   "why": "Shares the on-site refrigerant equipment inventory and refrigerant charge per system."
+  },
+  {
+   "code": "ENE 06",
+   "title": "Heating",
+   "kind": "shared_fact",
+   "why": "Heat pumps and comfort heating units using refrigerants appear in both ENE 06 and POL 04 (criterion 2c and kW heating capacity).",
+   "one_way": true,
+   "one_way_reason": "Reversible heat pumps recorded in ENE 06 may contain refrigerants assessed here; ENE 06 only records heating plant specs."
+  },
+  {
+   "code": "POL 08",
+   "title": "Refrigerant replacement",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 POL 08: Shares the on-site refrigerant inventory, GWP values, and Table 27 list of typical low-GWP refrigerants referenced in POL 08 criterion 4."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row per on-site refrigerant system: item = 'unit/area, refrigerant, charge kg, capacity kW, source', value = 'GWP 100-yr (≤1, ≤10, or >10)'. Add a % kW capacity ≤10 row if mixed, and end with the result row."
+ },
+ "outputs": {
+  "spec": "specs/drafts/POL04/spec.json",
+  "comment": "specs/drafts/POL04/comment.txt",
+  "notes": "specs/drafts/POL04/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

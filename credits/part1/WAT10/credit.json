@@ -1,0 +1,181 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "WAT 10",
+ "title": "Reducing utility-supplied water consumption",
+ "category": "WAT",
+ "max_credits": 2,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "single",
+ "manual": {
+  "section": "Wat 10 Reducing utility-supplied water consumption",
+  "manual_pages": "196-197",
+  "find_in_text_file": "Wat 10 Reducing utility-supplied water consumption",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Cut mains water demand by capturing and reusing alternative water.",
+ "question": "Does the building harvest and reuse rainwater, greywater, or blackwater?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Yes",
+   "credits": 2
+  }
+ ],
+ "answer_rule": "Yes (C, 2 credits) only if the asset harvests and reuses greywater, blackwater or rainwater and this produces a reasonable reduction in utility-supplied water consumption (criterion 2). Otherwise B (No, 0 credits). If local legislation prohibits non-utility supplied water use in the asset, the issue may be filtered out (criterion 1). The Yes option is C, not A.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "All",
+   "summary": "Filtering: if legislative requirements prevent using non-utility supplied water within the asset, this issue can be filtered out."
+  },
+  {
+   "n": 2,
+   "applies": "C",
+   "summary": "Harvested and reused greywater, blackwater or rainwater must produce a reasonable reduction in utility-supplied water consumption."
+  }
+ ],
+ "asset_type_note": "If legislative requirements prohibit using non-utility supplied water within the asset, this issue may be filtered out when supported by a copy of the relevant legislation (manual criterion 1 and Evidence table, pages 196-197).",
+ "evidence_required": [
+  "Photographic evidence of non-utility supplied water source.",
+  "Manufacturer information.",
+  "Where legislative requirements prevent the use of non-utility supplied water, a copy of the relevant legislation."
+ ],
+ "inputs_required": [
+  {
+   "item": "Assessor confirmation (with inspection date) of whether any rainwater, greywater or blackwater harvesting and reuse system exists, what source it collects, and which end uses it serves.",
+   "if_missing": "Do not draft an answer. Return notes.md saying assessor confirmation of system presence or absence is missing."
+  },
+  {
+   "item": "Photos of the non-utility supplied water source, storage and reuse plant (with photo number and location) plus manufacturer information for any installed system.",
+   "if_missing": "If no system exists, answer B (No). If a system is claimed without photos or manufacturer information showing harvesting and reuse, answer B (No) and log the missing evidence in notes.md."
+  },
+  {
+   "item": "A copy of the relevant legislation if claiming the issue should be filtered out under criterion 1.",
+   "if_missing": "Do not filter out the issue. Assess normally and answer B if no harvesting and reuse system is evidenced."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Without the assessor's confirmation of whether any harvesting and reuse system exists, stop and ask.",
+  "Check criterion 1 first: filter out the issue only if a copy of relevant legislation preventing non-utility supplied water use in the asset is provided.",
+  "For any installed system, verify from photos and manufacturer information that it collects rainwater, greywater (all asset discharges except kitchen and sewage) or blackwater (discharges from kitchen and utility sinks, urinals and toilets) as defined on manual page 197.",
+  "Verify the harvested water is actively reused within the asset (for example landscape irrigation, toilet flushing, car washing, washing clothes or business processes) and produces a reasonable reduction in utility-supplied water consumption (criterion 2).",
+  "Answer C (Yes, 2 credits) only if harvesting, active reuse and a reasonable reduction in utility-supplied water are evidenced. Otherwise answer B (No, 0 credits).",
+  "State in the comment what was checked, what was found, and the source of each finding (photo number, document and page, or assessor inspection and date)."
+ ],
+ "traps": [
+  {
+   "text": "Collecting rainwater without reusing it (such as surface water attenuation or detention tanks) does not meet the question or criterion 2.",
+   "source": "manual question and criterion 2"
+  },
+  {
+   "text": "Wastewater from kitchen or utility sinks is blackwater, not greywater. Classify the source using the manual definitions.",
+   "source": "manual Definitions (page 197)"
+  },
+  {
+   "text": "A token or non-operational system that does not produce a reasonable reduction in utility-supplied water consumption does not meet criterion 2.",
+   "source": "manual criterion 2"
+  },
+  {
+   "text": "Do not filter out WAT 10 without a copy of the relevant legislation prohibiting non-utility supplied water use.",
+   "source": "manual criterion 1 and Evidence table (page 197)"
+  },
+  {
+   "text": "The Yes option is C (2 credits). Answer A is 'Question not answered' and B is 'No'. Use the letters from credit.json, not from memory.",
+   "source": "manual answer table"
+  },
+  {
+   "text": "A prior answer in a photo index, tracker sheet or earlier register row is not evidence. Work from photos, manufacturer documents, legislation copies and the assessor's statements only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Does the asset have any rainwater harvesting, greywater recycling or blackwater recycling system? Check roofs, plant rooms, external tanks and plumbing schematics.",
+  "If a system is installed, what source does it collect (rainwater, non-kitchen/non-sewage greywater, or kitchen/WC blackwater), is it operational, and which end uses does it supply?",
+  "Photograph the collection source/tank, treatment plant, pump set, manufacturer nameplate and any reclaimed-water distribution pipework or meters.",
+  "Obtain manufacturer specifications or O&M documentation showing system design, capacity and connected end uses.",
+  "If no system is present and local law prohibits non-utility supplied water use inside the asset, obtain a copy of that legislation."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Non-utility water harvesting and reuse systems (presence, source type, reuse end uses)",
+   "owner": "WAT 10",
+   "used_by": [
+    "WAT 01",
+    "WAT 02",
+    "WAT 03",
+    "RSL 02"
+   ],
+   "rule": "WAT 10 owns the Facts wording on whether rainwater, greywater or blackwater is harvested and reused and which end uses it serves. Linked credits must use the same description."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "WAT 01",
+   "title": "Water monitoring",
+   "kind": "shared_fact",
+   "why": "Check whether any harvested or reused water supply is metered or distinguished from utility-supplied water consumption."
+  },
+  {
+   "code": "WAT 02",
+   "title": "Water efficient equipment: toilets",
+   "kind": "shared_fact",
+   "why": "Toilet flushing is a common reuse end use; WC supply descriptions must match the Facts sheet.",
+   "one_way": true,
+   "one_way_reason": "WAT 10 checks if harvested water supplies toilets/urinals, while WAT 02/03 only assess fitting flush volumes."
+  },
+  {
+   "code": "WAT 03",
+   "title": "Water efficient equipment: urinals",
+   "kind": "shared_fact",
+   "why": "Urinal flushing can use reclaimed water; supply descriptions must match the Facts sheet.",
+   "one_way": true,
+   "one_way_reason": "WAT 10 checks if harvested water supplies toilets/urinals, while WAT 02/03 only assess fitting flush volumes."
+  },
+  {
+   "code": "RSL 02",
+   "title": "Surface water run-off impact mitigation",
+   "kind": "distinguish",
+   "why": "Stormwater attenuation or run-off mitigation counts in RSL 02, whereas WAT 10 requires harvesting and reuse that reduces utility-supplied water."
+  },
+  {
+   "code": "HEA 18",
+   "title": "Legionella risk management",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 HEA 18: Water-system modifications, alternative water systems, or occupancy changes affecting water use must align between water consumption management and HEA 18 Criterion 4 reviews."
+  },
+  {
+   "code": "WAT 12",
+   "title": "Water recycling",
+   "kind": "distinguish",
+   "why": "Cross-part link with Part 2 WAT 12: WAT 10 tracks utility-supplied water consumption reduction, whereas WAT 12 tracks alternative non-utility supplies. Keep utility and alternative volumes distinct."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. Include rows for legislative filtering check, rainwater/greywater/blackwater harvesting check, reuse end uses and manufacturer/photo evidence, plus the final result row."
+ },
+ "outputs": {
+  "spec": "specs/drafts/WAT10/spec.json",
+  "comment": "specs/drafts/WAT10/comment.txt",
+  "notes": "specs/drafts/WAT10/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

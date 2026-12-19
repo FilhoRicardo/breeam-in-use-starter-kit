@@ -1,0 +1,228 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "WAT 04",
+ "title": "Water efficient equipment: hand washing basin taps",
+ "category": "WAT",
+ "max_credits": 4,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "single",
+ "manual": {
+  "section": "Wat 04 Water efficient equipment: hand washing basin taps",
+  "manual_pages": "183-185",
+  "find_in_text_file": "Wat 04 Water efficient equipment: hand washing",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Lower potable water demand via low-flow wash-basin taps.",
+ "question": "What share of hand-washing basin taps is designed for low water use?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "The asset contains wash basin taps which are ≥6 litres/min",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "100% have ≤6 litres/min",
+   "credits": 1
+  },
+  {
+   "letter": "D",
+   "label": "50% have ≤4 litres/min and the remaining have ≤6 litres/min",
+   "credits": 2
+  },
+  {
+   "letter": "E",
+   "label": "100% have ≤4 litres/min",
+   "credits": 3
+  },
+  {
+   "letter": "F",
+   "label": "100% have ≤4 litres/min and have automatic control",
+   "credits": 4
+  }
+ ],
+ "answer_rule": "Check all applicable hand washing basin taps (excluding criterion 2 exceptions). Never round across a threshold. Award F (4 credits) only if 100% are ≤4 litres/min and have proximity-sensor automatic control; E (3 credits) if 100% are ≤4 litres/min; D (2 credits) if at least 50% are ≤4 litres/min and the rest are ≤6 litres/min; C (1 credit) if 100% are ≤6 litres/min; otherwise B (0 credits). If evidence does not verify a tap's flow rate, give the lower option.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "F",
+   "summary": "Taps must have automatic control with a proximity sensor such as active infrared. Timed or push-button taps that run for pre-set periods do not comply."
+  },
+  {
+   "n": 2,
+   "applies": "B-F",
+   "summary": "Applies only to taps on hand washing basins. Excludes clinical scrub facilities in healthcare buildings, cleaners' taps, kitchen and external taps, and other justified medical or health-related exceptions."
+  }
+ ],
+ "asset_type_note": "If the asset has no water-using equipment (including an extension that relies on an existing building's facilities), assess the facilities most likely to be used by occupants and visitors (manual specific note 1).",
+ "evidence_required": [
+  "Photographic evidence of installed hand washing basins (representative sample).",
+  "Manufacturer or supplier literature of installed water-efficient specifications, including flow regulators.",
+  "Asset floor plans and/or an inventory of sanitary elements showing hand washing basin locations and quantities.",
+  "Where manufacturer information is unavailable, measured flow rates or written confirmation from the manufacturer that installed taps meet the criteria.",
+  "Justification from design specification or building management for any medical or health-related exception claimed under criterion 2d."
+ ],
+ "inputs_required": [
+  {
+   "item": "Hand washing basin inventory from the assessor (floors, rooms, quantities, tap types, and any criterion 2 exceptions), matching the WAT 09 fixture inventory, plus inspection date confirming at least 10% of hand washing basins were observed.",
+   "if_missing": "Do not draft an answer. Return notes.md listing what is missing and stop."
+  },
+  {
+   "item": "Tap flow-rate evidence per model or location group: manufacturer/supplier datasheets (including aerators or flow regulators), manufacturer confirmation, or measured flow rates in litres/min.",
+   "if_missing": "Treat unverified taps as not proven to meet ≤6 or ≤4 litres/min, drop to the lower applicable answer, and log the gap in notes.md."
+  },
+  {
+   "item": "Tap control type per model or group (manual, push-button/timed, or proximity-sensor automatic) and representative photos with photo number, floor, and room.",
+   "if_missing": "Do not award F without confirmed proximity-sensor automatic control across 100% of applicable taps. Cite only what is photographed or recorded by the assessor."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Confirm the hand washing basin inventory matches the WAT 09 fixture inventory and that the assessor observed at least 10% of hand washing basins (manual methodology).",
+  "Exclude non-applicable taps under criterion 2 (clinical scrub facilities, cleaners' taps, kitchen and external taps, and justified medical/health exceptions). Keep kitchen and drinking-water taps in WAT 09 and HEA 13 only.",
+  "Group applicable hand washing basin taps by model or location and verify flow rates (litres/min) from manufacturer literature (including flow regulators), manufacturer confirmation, or measured flow rates.",
+  "Calculate exact percentages of applicable taps at ≤4 litres/min and ≤6 litres/min without rounding across thresholds.",
+  "If 100% are ≤4 litres/min, verify whether 100% also have proximity-sensor automatic control (criterion 1; push-button timed taps fail).",
+  "Select the highest answer from B to F supported by verified evidence; if any applicable tap exceeds 6 litres/min or is unverified, select B (0 credits).",
+  "State exact tap counts, flow rates, control types, excluded taps, and sources (datasheet, measurement, photo number, or assessor inspection date) in the comment and pack."
+ ],
+ "inventory_rules": [
+  {
+   "rule": "Include only taps on hand washing basins. Exclude clinical scrub facilities, cleaners' taps, kitchen taps, external taps, and documented medical/health-related exceptions, and list them as excluded in notes.md.",
+   "source": "manual criterion 2"
+  },
+  {
+   "rule": "Use a consistent unit across numerator and denominator aligned with the WAT 09 fixture inventory; if basins have separate hot and cold taps rather than mixer taps, record how taps are counted in notes.md and never divide tap count by basin count.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "rule": "Flow regulators (such as aerators or spray/flow restrictors) fitted to taps count toward the installed flow rate when backed by manufacturer/supplier literature or measured flow rates.",
+   "source": "manual evidence table and additional information"
+  },
+  {
+   "rule": "Push-button or timed self-closing taps do not meet criterion 1 for automatic control; only proximity-sensor taps (such as active infrared) qualify for answer F.",
+   "source": "manual criterion 1"
+  },
+  {
+   "rule": "At least 10% of hand washing basins in the asset must be observed by the assessor; record the inspection date and wording 'seen by the assessor on <date>' where no photo exists, without implying a photo.",
+   "source": "manual methodology; project rule on evidence"
+  },
+  {
+   "rule": "Where manufacturer literature is unavailable, measured flow rates or written manufacturer confirmation of the installed taps may be used; unverified taps cannot claim ≤6 or ≤4 litres/min.",
+   "source": "manual evidence table; kit note (not BRE)"
+  }
+ ],
+ "traps": [
+  {
+   "text": "Push-button or timed auto-shutoff taps run for pre-set periods and do not qualify for answer F. Answer F requires a proximity sensor such as active infrared.",
+   "source": "manual criterion 1"
+  },
+  {
+   "text": "Kitchen taps, cleaners' taps, external taps, clinical scrub facilities, and justified medical/health exceptions are excluded here. Do not count kitchen or drinking-water taps (HEA 13) as hand washing basin taps.",
+   "source": "manual criterion 2"
+  },
+  {
+   "text": "Answer A is 'Question not answered' and answer B is 0 credits for taps ≥6 litres/min. Credits start at C (1 credit) for 100% ≤6 litres/min.",
+   "source": "manual answer table"
+  },
+  {
+   "text": "At least 10% of hand washing basins must be observed by the assessor, and representative photos plus manufacturer specs, manufacturer confirmation, or measured flow rates are required.",
+   "source": "manual methodology and evidence table"
+  },
+  {
+   "text": "Do not mix tap counts with basin counts when a basin has separate hot and cold taps; keep the unit consistent across numerator and denominator and aligned with WAT 09.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "A prior answer in a photo index, tracker sheet, or earlier register row is not evidence, and flow rates cannot be guessed from a photo alone.",
+   "source": "manual evidence table; kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Confirm the count and locations of all hand washing basins (matching WAT 09) and note whether each has a mixer tap or separate hot/cold taps.",
+  "Identify any taps excluded under criterion 2 (cleaners' taps, kitchen taps, external taps, clinical scrub facilities, or medical/health-related exceptions with justification).",
+  "Confirm at least 10% of hand washing basins were observed on site and photograph a representative sample of installed taps and any aerators/flow regulators.",
+  "Record tap make/model or measure flow rate (litres/min) for each tap type, and note whether control is manual, push-button/timed, or proximity-sensor automatic (such as active infrared)."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Inventory of water-using fixtures (list and total)",
+   "owner": "WAT 09",
+   "used_by": [
+    "WAT 02",
+    "WAT 03",
+    "WAT 04",
+    "WAT 05",
+    "WAT 06",
+    "HEA 13"
+   ],
+   "rule": "Hand washing basin count in WAT 04 must match the WAT 09 fixture inventory in the Facts sheet."
+  },
+  {
+   "fact": "Hand washing basin taps (applicable count, flow rates, and control types)",
+   "owner": "WAT 04",
+   "used_by": [
+    "WAT 04"
+   ],
+   "rule": "Record total basins/taps, any criterion 2 exclusions, flow-rate breakdown (≤4 and ≤6 litres/min), and sensor status in the Facts sheet."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "WAT 09",
+   "title": "Isolation valves",
+   "kind": "shared_fact",
+   "why": "Hand washing basin count in WAT 04 must match the basin count in the WAT 09 fixture inventory."
+  },
+  {
+   "code": "HEA 13",
+   "title": "Drinking water provision",
+   "kind": "distinguish",
+   "why": "Kitchen taps and drinking-water outlets belong in HEA 13 and WAT 09, not WAT 04 (criterion 2 excludes kitchen and external taps)."
+  },
+  {
+   "code": "WAT 02",
+   "title": "Water efficient equipment: toilets",
+   "kind": "shared_fact",
+   "why": "Co-located in WC areas from the same fixture inventory; keep room/floor locations and fixture counts consistent.",
+   "one_way": true,
+   "one_way_reason": "Guardrail separating WC fixtures; toilets and urinals do not rely on basin tap flow rates."
+  },
+  {
+   "code": "WAT 03",
+   "title": "Water efficient equipment: urinals",
+   "kind": "shared_fact",
+   "why": "Co-located in WC areas from the same fixture inventory; keep room/floor locations and fixture counts consistent.",
+   "one_way": true,
+   "one_way_reason": "Guardrail separating WC fixtures; toilets and urinals do not rely on basin tap flow rates."
+  },
+  {
+   "code": "WAT 05",
+   "title": "Water efficient equipment: showers",
+   "kind": "distinguish",
+   "why": "Covers showers in the same sanitary fixture inventory, whereas WAT 04 covers only hand washing basin taps."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row per tap group (plus excluded taps if present): item = 'location/model: count, flow rate L/min, control type, source', value = 'n of m (tier)'. Include summary rows for % ≤4 L/min, % ≤6 L/min, and the final result."
+ },
+ "outputs": {
+  "spec": "specs/drafts/WAT04/spec.json",
+  "comment": "specs/drafts/WAT04/comment.txt",
+  "notes": "specs/drafts/WAT04/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

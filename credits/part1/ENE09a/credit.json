@@ -1,0 +1,32 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "ENE 09a",
+ "title": "District cooling",
+ "category": "ENE",
+ "max_credits": 0,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "stub": true,
+ "stub_reason": "No separate manual section exists for ENE 09a in SD6063. District cooling inputs are asked inside Ene 05 Cooling (Question 7a-7c, manual pages 113-115; entered under Ene 9a in the BREEAM In-Use Online Platform).",
+ "linked_credits": [
+  {
+   "code": "ENE 05",
+   "title": "Cooling",
+   "kind": "feeds",
+   "why": "District cooling inputs (Q7a-7c, manual pp. 113-115) are assessed and collected by the ENE 05 specialist."
+  },
+  {
+   "code": "ENE 20",
+   "title": "Carbon intensity district heating and cooling",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 ENE 20: Part 1 issue-list entry for district cooling (redirected to ENE 05); confirms whether district cooling applies."
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "ENE 09b",
+ "title": "District heating",
+ "category": "ENE",
+ "max_credits": 0,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "stub": true,
+ "stub_reason": "No separate manual section exists for ENE 09b in SD6063. District heating inputs are asked inside Ene 06 Heating (Question 8a-8c, manual pages 116-119) and Ene 09 Water heating / Hot water (Question 7a-7c, manual pages 125-127; entered under Ene 9b in the BREEAM In-Use Online Platform).",
+ "linked_credits": [
+  {
+   "code": "ENE 06",
+   "title": "Heating",
+   "kind": "feeds",
+   "why": "Space-heating district network inputs (Q8a-8c, manual pp. 116-119) are assessed and collected by the ENE 06 specialist."
+  },
+  {
+   "code": "ENE 09",
+   "title": "Hot water",
+   "kind": "feeds",
+   "why": "Hot-water district network inputs (Q7a-7c, manual pp. 125-127) are assessed and collected by the ENE 09 specialist."
+  },
+  {
+   "code": "ENE 20",
+   "title": "Carbon intensity district heating and cooling",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 ENE 20: Part 1 issue-list entry for district heating (redirected to ENE 06 and ENE 09); confirms whether district heating applies."
+  }
+ ]
+}

@@ -1,0 +1,193 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "HEA 02",
+ "title": "Control of glare from sunlight",
+ "category": "HEA",
+ "max_credits": 4,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "single",
+ "manual": {
+  "section": "Hea 02 Control of glare from sunlight",
+  "manual_pages": "44-46",
+  "find_in_text_file": "Hea 02 Control of glare from sunlight",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Support occupant comfort through measures limiting solar glare indoors.",
+ "question": "Are solar glare controls fitted in relevant occupied space?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Yes, in ≥ 50% of all relevant occupied space",
+   "credits": 2
+  },
+  {
+   "letter": "D",
+   "label": "Yes, in ≥ 80% of all relevant occupied space",
+   "credits": 4
+  }
+ ],
+ "answer_rule": "percentage = (net internal area of relevant occupied space with compliant glare control features / total net internal area of all relevant occupied space requiring compliant glare control features) x 100. Answer C (2 credits) for >= 50% and < 80%; D (4 credits) for >= 80%; B (0 credits) for < 50% or none. Never round across a threshold (79.9% is C, not D).",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "C, D",
+   "summary": "Credits depend on the percentage of relevant occupied space, weighted by net internal floor area, that contains compliant glare control features (manual page 44, criterion 1; methodology page 45)."
+  },
+  {
+   "n": 2,
+   "applies": "C, D",
+   "summary": "Glare control is required in occupied spaces where glare could trouble regular users (such as regular computer workstations or fixed-position spaces), must shade both high-level summer and low-level winter sun where relevant year-round, and must cover roof lights as well as side windows (manual page 44, criterion 2)."
+  },
+  {
+   "n": 3,
+   "applies": "C, D",
+   "summary": "A relevant occupied space with no windows or roof lights and no glare risk from connected unshaded spaces (such as an atrium) counts as compliant in the percentage calculation (manual pages 44-45, criterion 3)."
+  },
+  {
+   "n": 4,
+   "applies": "C, D",
+   "summary": "Compliant features include building-integrated overhangs or fins, opaque Venetian or close-weave fabric blinds (openness factor <= 1% and fabric light transmittance < 0.1 / 10%), external shading or brise soleil, shading from asset form/layout/adjacent buildings/north-facing side windows in the northern hemisphere, or combinations; curtains, tinted glazing and window films are not compliant (manual page 45, criterion 4)."
+  }
+ ],
+ "evidence_required": [
+  "Photographic evidence of glare control features (manual page 45, Evidence table; criteria 1-4).",
+  "Supporting evidence per BREEAM evidential requirements (such as floor plans or net internal area schedules and blind specifications confirming openness factor <= 1% and light transmittance < 0.1) to verify area weighting and feature compliance (manual page 45)."
+ ],
+ "inputs_required": [
+  {
+   "item": "Assessor schedule of all relevant occupied spaces (room or zone name, floor, space use, net internal area in m2, and presence of side windows, roof lights, or glazed links to connected spaces) with inspection date.",
+   "if_missing": "Do not draft an answer. Return notes.md listing what is missing. Area estimates from photos alone are not sufficient."
+  },
+  {
+   "item": "For each relevant occupied space: photos and description of glare control features present (photo number, room or zone, floor, device type, and coverage of windows and roof lights).",
+   "if_missing": "Treat spaces without photographic or dated assessor evidence of compliant glare control as non-compliant in the numerator."
+  },
+  {
+   "item": "Manufacturer technical specification for any close-weave fabric blinds (confirming openness factor <= 1% and fabric light transmittance < 0.1) or confirmation of opaque Venetian blinds, and orientation/shading details where asset form or adjacent buildings are claimed.",
+   "if_missing": "Do not count fabric blinds as compliant without verified openness factor and light transmittance; log the gap in notes.md and choose the lower answer."
+  },
+  {
+   "item": "Dated assessor statement for any windowless relevant occupied space confirming whether it is exposed to glare from connected unshaded spaces such as atria.",
+   "if_missing": "Do not assume an uninspected space is free from connected-space glare; log as a doubt in notes.md."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Without the assessor's list of relevant occupied spaces and net internal areas, stop and ask via notes.md.",
+  "List every relevant occupied space where glare could affect regular users (regular workstation areas and fixed-location spaces per criterion 2), matching room names and net internal areas with the Facts sheet and linked credits.",
+  "For each relevant space, check side windows, roof lights, and connected spaces (criterion 3). A space without windows or roof lights and free from connected-space glare counts as compliant.",
+  "For each space with glazing, check glare control features against criterion 4 and verify shading against both high-level summer and low-level winter sun where relevant year-round (criterion 2).",
+  "Exclude non-compliant measures (curtains, tinted glazing, window films, or fabric blinds lacking openness factor <= 1% and light transmittance < 0.1) from compliant area.",
+  "Compute the exact percentage from net internal areas: (compliant relevant occupied NIA / total relevant occupied NIA) x 100. Choose B (< 50%), C (>= 50% and < 80%), or D (>= 80%) without rounding across thresholds.",
+  "State every space, its NIA, the glare control feature, compliance status, and evidence source (photo number, spec page, or dated assessor inspection) in comment.txt and spec.json."
+ ],
+ "traps": [
+  {
+   "text": "Curtains, tinted glazing and window films are not compliant glare control features, even if fitted throughout the building.",
+   "source": "manual criterion 4"
+  },
+  {
+   "text": "Close-weave fabric blinds only comply when openness factor is <= 1% and fabric light transmittance is < 0.1 (10%). Do not count unverified fabric blinds.",
+   "source": "manual criterion 4"
+  },
+  {
+   "text": "Glare control must cover roof lights as well as side windows in relevant occupied spaces.",
+   "source": "manual criterion 2"
+  },
+  {
+   "text": "Glare control must address both high-level summer sun and low-level winter sun where relevant year-round; an external overhang alone may not control low-angle sun.",
+   "source": "manual criterion 2"
+  },
+  {
+   "text": "A windowless occupied space only counts as compliant if it is also free from glare through connected unshaded spaces such as an atrium.",
+   "source": "manual criterion 3"
+  },
+  {
+   "text": "The percentage is weighted by net internal floor area of relevant occupied spaces, not by room count or gross internal area.",
+   "source": "manual criterion 1"
+  },
+  {
+   "text": "A prior answer in a photo index, tracker sheet or earlier register row is not evidence. Work from photos, specifications, floor plans and the assessor's dated statements only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "List every occupied space with regular computer workstations or fixed-position occupants, and record its net internal area (m2).",
+  "In each space, note all side windows, roof lights, and glazed connections to atria or adjacent glazed spaces, plus window orientation and shading from nearby buildings.",
+  "Identify the glare control feature on every window and roof light (overhangs, fins, brise soleil, opaque Venetian blinds, fabric blinds, curtains, tinted glazing, or window film).",
+  "Where fabric blinds are fitted, record the product name or collect the manufacturer datasheet showing openness factor (<= 1%) and light transmittance (< 0.1).",
+  "Photograph each glare control type in situ, external shading, roof-light shading, and any relevant space with no compliant glare control."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Occupied spaces schedule, room uses, and net internal areas (m2)",
+   "owner": "HEA 01",
+   "used_by": [
+    "HEA 01",
+    "HEA 02",
+    "HEA 03",
+    "HEA 06"
+   ],
+   "rule": "Use consistent room names, floors, and net internal areas across HEA credits, and note any scope difference between credits."
+  },
+  {
+   "fact": "Window/roof-light shading, blinds, and glazing characteristics on occupied spaces",
+   "owner": "HEA 02",
+   "used_by": [
+    "HEA 01",
+    "HEA 02",
+    "HEA 06"
+   ],
+   "rule": "Describe external shading, blinds, tinted glazing, and window films consistently across HEA 01, HEA 02, and HEA 06."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "HEA 01",
+   "title": "Daylighting",
+   "kind": "shared_fact",
+   "why": "Shares occupied space schedule, net internal floor areas, and window/roof-light/shading conditions."
+  },
+  {
+   "code": "HEA 06",
+   "title": "View out",
+   "kind": "shared_fact",
+   "why": "Assesses occupied spaces with workstations and windows; shading, blinds, and glazing film notes must match."
+  },
+  {
+   "code": "HEA 03",
+   "title": "Internal and external lighting levels",
+   "kind": "distinguish",
+   "why": "HEA 02 excludes curtains, tinted glass and films because they increase reliance on artificial lighting, while actual lighting levels are assessed in HEA 03.",
+   "one_way": true,
+   "one_way_reason": "Distinguishes glare control from lux levels; HEA 03 does not depend on blinds/glare control."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row per relevant occupied space: item = 'space (floor): NIA m2, glare control type/status, source', value = 'compliant m2 of total m2'. The last row shows total compliant NIA of total relevant occupied NIA and the resulting percentage."
+ },
+ "outputs": {
+  "spec": "specs/drafts/HEA02/spec.json",
+  "comment": "specs/drafts/HEA02/comment.txt",
+  "notes": "specs/drafts/HEA02/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

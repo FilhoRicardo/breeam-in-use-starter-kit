@@ -1,0 +1,364 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 2,
+  "part_name": "Management Performance"
+ },
+ "code": "ENE 19",
+ "title": "Energy consumption",
+ "category": "ENE",
+ "max_credits": 0,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "calculator",
+ "manual": {
+  "section": "Ene 19 Energy consumption",
+  "manual_pages": "300-304",
+  "find_in_text_file": "Ene 19 Energy consumption",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Lower operational energy and carbon via measurement and sound management.",
+ "question": "What annual metered energy (kWh) and reporting dates apply?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Grid supply electricity",
+   "credits": 0,
+   "note": "Units: kWh/year; enter consumption, start date, and end date (under Ene 19a in the BREEAM In-Use Online Platform)."
+  },
+  {
+   "letter": "B",
+   "label": "Natural gas",
+   "credits": 0,
+   "note": "Units: kWh/year; enter consumption, start date, and end date (under Ene 19a in the BREEAM In-Use Online Platform)."
+  },
+  {
+   "letter": "C",
+   "label": "Burning oil /Kerosene",
+   "credits": 0,
+   "note": "Units: kWh/year; enter consumption, start date, and end date (under Ene 19a in the BREEAM In-Use Online Platform)."
+  },
+  {
+   "letter": "D",
+   "label": "Gas oil",
+   "credits": 0,
+   "note": "Units: kWh/year; enter consumption, start date, and end date (under Ene 19a in the BREEAM In-Use Online Platform)."
+  },
+  {
+   "letter": "E",
+   "label": "Fuel oil",
+   "credits": 0,
+   "note": "Units: kWh/year; enter consumption, start date, and end date (under Ene 19a in the BREEAM In-Use Online Platform)."
+  },
+  {
+   "letter": "F",
+   "label": "Diesel",
+   "credits": 0,
+   "note": "Units: kWh/year; enter consumption, start date, and end date (under Ene 19a in the BREEAM In-Use Online Platform)."
+  },
+  {
+   "letter": "G",
+   "label": "Petrol",
+   "credits": 0,
+   "note": "Units: kWh/year; enter consumption, start date, and end date (under Ene 19a in the BREEAM In-Use Online Platform)."
+  },
+  {
+   "letter": "H",
+   "label": "LPG",
+   "credits": 0,
+   "note": "Units: kWh/year; enter consumption, start date, and end date (under Ene 19a in the BREEAM In-Use Online Platform)."
+  },
+  {
+   "letter": "I",
+   "label": "Other petroleum gas",
+   "credits": 0,
+   "note": "Units: kWh/year; enter consumption, start date, and end date (under Ene 19a in the BREEAM In-Use Online Platform)."
+  },
+  {
+   "letter": "J",
+   "label": "Coal",
+   "credits": 0,
+   "note": "Units: kWh/year; enter consumption, start date, and end date (under Ene 19a in the BREEAM In-Use Online Platform)."
+  },
+  {
+   "letter": "K",
+   "label": "Biodiesel",
+   "credits": 0,
+   "note": "Units: kWh/year; enter consumption, start date, and end date (under Ene 19a in the BREEAM In-Use Online Platform)."
+  },
+  {
+   "letter": "L",
+   "label": "Landfill gas",
+   "credits": 0,
+   "note": "Units: kWh/year; enter consumption, start date, and end date (under Ene 19a in the BREEAM In-Use Online Platform)."
+  },
+  {
+   "letter": "M",
+   "label": "Other biogas",
+   "credits": 0,
+   "note": "Units: kWh/year; enter consumption, start date, and end date (under Ene 19a in the BREEAM In-Use Online Platform)."
+  },
+  {
+   "letter": "N",
+   "label": "Wood",
+   "credits": 0,
+   "note": "Units: kWh/year; enter consumption, start date, and end date (under Ene 19a in the BREEAM In-Use Online Platform)."
+  },
+  {
+   "letter": "O",
+   "label": "Renewable heat source or renewable cooling source",
+   "credits": 0,
+   "note": "Units: kWh/year; enter consumption, start date, and end date (under Ene 19a in the BREEAM In-Use Online Platform)."
+  },
+  {
+   "letter": "P",
+   "label": "District heating",
+   "credits": 0,
+   "note": "Units: kWh/year; enter consumption, start date, and end date (under Ene 19a in the BREEAM In-Use Online Platform)."
+  },
+  {
+   "letter": "Q",
+   "label": "District cooling",
+   "credits": 0,
+   "note": "Units: kWh/year; enter consumption, start date, and end date (under Ene 19a in the BREEAM In-Use Online Platform)."
+  }
+ ],
+ "answer_rule": "Calculator input (max_credits: 0; contributes to the 50 credits available for the operational energy rating, entered under Ene 19a in the BREEAM In-Use Online Platform). For every applicable fuel type A-Q, enter verified consumption in kWh/year plus reporting period start and end dates; each fuel's period must be 11-13 months (334-397 days), the span from earliest start to latest end across all fuels must not exceed 14 months (428 days), and no reporting period may start more than one year before the assessment start date. Any reporting period outside 11-13 months is invalid and scores zero credits.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "A-Q",
+   "summary": "All energy consumption data across every energy source must relate strictly to the assessed asset's Gross Internal Area (GIA) entered under Asset Dimensions."
+  },
+  {
+   "n": 2,
+   "applies": "A-Q",
+   "summary": "The reporting period for each energy source must be 11 to 13 months (334 to 397 days), and the time gap between the earliest start date and latest end date across all fuels must not exceed 14 months (428 days)."
+  },
+  {
+   "n": 3,
+   "applies": "A-Q",
+   "summary": "All energy consumed by the asset must be entered, and BRE must be contacted for guidance if an energy source is used that is not listed."
+  }
+ ],
+ "asset_type_note": "Consumption excludes fuel used by vehicles or other on-site appliances unless specified within scope (manual Table 33, p. 301). Separately sub-metered external lighting and large non-standard energy-intensive loads (regional server rooms, trading floors, commercial bakery ovens, sports floodlighting, furnaces/forming processes, blast chilling/freezing) may be subtracted from overall consumption (pp. 303-304). Where consumption data does not isolate the assessed area, the BREEAM In-Use International Energy Allocation Calculator may be used (p. 302).",
+ "evidence_required": [
+  "Calculations based on inventory data (manual, Evidence table item 1).",
+  "Copies of energy bills or verified meter readings/photographic evidence of meters at the beginning and end of the reporting period for each energy source (manual, Evidence table item 2).",
+  "Where bills or verified meter readings for the exact assessed area are unavailable: a signed confirmation statement (by an internal representative or the assessor) detailing how data was obtained, any subtraction calculations, reporting start and end dates, and confirmation that figures reflect the assessed area using metered data rather than estimates or apportionment unless using the Energy Allocation Calculator (manual p. 303).",
+  "Where applicable, BREEAM In-Use International Energy Allocation Calculator inputs and supporting area correlation evidence (manual p. 302)."
+ ],
+ "documents_required": [
+  {
+   "document": "Energy and utility bills for each active fuel type",
+   "must_show": "Supplier, account/meter identifier, building or assessed area served, actual (non-estimated) metered kWh or fuel quantities, and billing dates covering the 11-13 month reporting period."
+  },
+  {
+   "document": "Verified meter reading logs, BMS exports, or start/end meter photographs",
+   "must_show": "Meter ID, reading dates matching the start and end of the reporting period, cumulative or period kWh values, and mapping to the assessed GIA."
+  },
+  {
+   "document": "Fuel purchase invoices and calorific/inventory or efficiency calculations (for oils, LPG, coal, wood, biogas, biodiesel)",
+   "must_show": "Delivery or purchase dates within the reporting period, quantities, calorific value basis (or system efficiency and running-time estimates for oils only), and exclusion of vehicle or non-scope fuels."
+  },
+  {
+   "document": "Signed consumption verification statement (where bills or direct meter readings do not align to the assessed GIA)",
+   "must_show": "How data was obtained, any sub-meter subtraction calculations, start and end dates per fuel, confirmation that figures cover the assessed GIA from metered data (or Energy Allocation Calculator where permitted), and signature by the assessor or a competent internal person."
+  },
+  {
+   "document": "Sub-meter records for deducted non-standard loads or external lighting (if any)",
+   "must_show": "Dedicated sub-metering over the matching reporting period confirming the exact kWh deducted for external lighting or eligible non-standard loads."
+  },
+  {
+   "document": "Asset Dimensions GIA record and metering schematic",
+   "must_show": "The assessed Gross Internal Area (GIA) and which meters and sub-meters serve that area."
+  }
+ ],
+ "interview_questions": [
+  "Which energy sources and fuels serve the assessed asset, including backup generators, boilers, on-site renewables, and district heating or cooling?",
+  "Do utility meters and sub-meters match the assessed GIA exactly, or do any serve non-assessed tenants, neighbouring buildings, external lighting, or EV/vehicle fleets?",
+  "Are all reported energy figures derived from actual meter reads or invoices rather than supplier estimates or simple floor-area apportionment?",
+  "Did any energy source (such as on-site renewable generation) start or stop operating partway through the reporting period?",
+  "Are there any large non-standard energy loads (regional server room, trading floor, commercial bakery oven, sports floodlighting, furnace/forming process, blast chilling/freezing) or external lighting circuits, and are they separately sub-metered?"
+ ],
+ "dating_rules": {
+  "how_dated": "Every fuel entry must carry explicit reporting period start and end dates supported by utility bills, meter reading dates, or a signed verification statement (entered under Ene 19a).",
+  "period_covered": "Intended as 365 days; each fuel's reporting period must be between 11 and 13 months (334 to 397 days), and the span from the earliest start date to the latest end date across all fuels must not exceed 14 months (428 days). Sources starting or stopping mid-year must still use the overall reporting period start and end dates matching all other energy uses.",
+  "out_of_date": "Any fuel period outside 11-13 months (334-397 days) or any cross-fuel span exceeding 14 months (428 days) is invalid and yields zero credits. Any reporting period start date more than one year prior to the start of the assessment (creation of a measurement) is also invalid."
+ },
+ "inputs_required": [
+  {
+   "item": "Assessment creation (measurement start) date and agreed reporting period start and end dates.",
+   "if_missing": "Stop and request the assessment start date and reporting period in notes.md; validity cannot be confirmed without them."
+  },
+  {
+   "item": "Assessed Gross Internal Area (GIA) from Asset Dimensions and the metering boundary schematic.",
+   "if_missing": "Stop and request the GIA and metering boundary; criterion 1 requires all consumption data to match the assessed GIA."
+  },
+  {
+   "item": "Complete list of fuels/energy sources serving the asset with bills, verified meter readings/photos, or signed verification statement / Energy Allocation Calculator outputs.",
+   "if_missing": "Record missing fuel evidence in notes.md and do not enter unverified spreadsheet estimates."
+  },
+  {
+   "item": "Sub-meter data for any non-standard energy loads or external lighting proposed for subtraction, plus confirmation that vehicle/non-scope fuels are excluded.",
+   "if_missing": "Do not subtract un-sub-metered loads; record the omission in notes.md."
+  }
+ ],
+ "method": [
+  "Check inputs_required: confirm the assessment start date, Asset Dimensions GIA, metering boundary, and evidence for every energy source serving the asset.",
+  "Verify reporting period dates (criterion 2 and pp. 303-304): check each fuel covers 11-13 months (334-397 days), the earliest start to latest end across all fuels is <= 14 months (428 days), and no fuel start date is more than one year before measurement creation. Keep overall reporting dates for sources added or removed mid-year.",
+  "Verify GIA match (criterion 1 and pp. 302-303): confirm bills or meters cover only the assessed GIA, or verify sub-meter subtraction with a signed verification statement, or check BREEAM In-Use International Energy Allocation Calculator evidence.",
+  "Validate kWh/year calculations per Table 33 (pp. 301-302): accept bills, verified start/end meter readings, BMS logs, or permitted invoice/calorific or oil efficiency calculations; exclude on-site vehicle fuels unless in scope.",
+  "Check any deducted non-standard loads or external lighting are separately sub-metered over the same reporting period (pp. 303-304).",
+  "Document each fuel's kWh/year, dates, source, and (where internally signed) assessor confirmation of the signatory's metering knowledge in spec.json and comment.txt; log any gaps in notes.md."
+ ],
+ "traps": [
+  {
+   "text": "Submitting a spreadsheet of consumption figures alone is non-compliant; figures must be backed by energy bills, verified meter readings/photos, or a signed verification statement covering all four items on manual p. 303.",
+   "source": "manual pp. 302-304"
+  },
+  {
+   "text": "Any fuel reporting period outside 11-13 months (334-397 days), or a span > 14 months (428 days) from earliest start to latest end across all fuels, is invalid and results in zero credits.",
+   "source": "manual criterion 2; p. 304"
+  },
+  {
+   "text": "A reporting period start date more than one year prior to the start of the assessment (creation of a measurement) is invalid; always check document and billing dates against measurement creation.",
+   "source": "manual p. 304"
+  },
+  {
+   "text": "If an energy source starts or stops contributing part way through the reporting period, enter the overall reporting period start and end dates matching all other energy uses rather than a partial date range.",
+   "source": "manual p. 303"
+  },
+  {
+   "text": "Consumption data must relate strictly to the Asset Dimensions GIA; unapproved apportionment or estimation is not permitted unless using the BREEAM In-Use International Energy Allocation Calculator or verified sub-meter subtraction.",
+   "source": "manual criterion 1; pp. 302-303"
+  },
+  {
+   "text": "Estimated utility bills or unverified meter extrapolations do not meet verification requirements; check bills for actual vs estimated reads.",
+   "source": "manual pp. 302-303"
+  },
+  {
+   "text": "Do not include fuel used by vehicles or on-site appliances unless specified in scope, and do not subtract external lighting or non-standard loads unless separately sub-metered.",
+   "source": "manual Table 33, p. 301; pp. 303-304"
+  },
+  {
+   "text": "If the verification statement is signed by someone internal rather than the assessor, the assessor comments must state that the data is verified as correct and the signatory understands the asset's metering strategy.",
+   "source": "manual p. 303"
+  },
+  {
+   "text": "A prior entry in a tracker sheet, summary spreadsheet, or earlier register row is not evidence without primary bills or verified meter records.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Identify and photograph all incoming utility meters, sub-meters, BMS energy displays, fuel tanks, and district heating/cooling meters serving the asset.",
+  "Confirm which floors, tenanted spaces, or common areas each meter serves and reconcile against the assessed GIA.",
+  "Check whether external lighting, EV charging, or any large non-standard loads (server rooms, trading floors, bakery ovens, sports floodlighting, furnaces, blast chillers) are separately sub-metered.",
+  "Verify whether any bulk fuel deliveries (oils, LPG, coal, wood) also supply vehicles or out-of-scope equipment."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Assessment reporting period (per-fuel start/end dates: 11-13 months / 334-397 days; max 14-month / 428-day cross-fuel span; start <= 1 year before assessment creation)",
+   "owner": "ENE 19",
+   "used_by": [
+    "ENE 20",
+    "ENE 21",
+    "ENE 23",
+    "ENE 24",
+    "WAT 11"
+   ],
+   "rule": "Record the assessment creation date and agreed reporting period start and end dates per fuel in the Facts sheet. Operational energy, carbon, reporting, and water consumption credits must align to this period."
+  },
+  {
+   "fact": "Assessed GIA and energy metering boundary (Asset Dimensions GIA and sub-metered exclusions)",
+   "owner": "ENE 19",
+   "used_by": [
+    "ENE 20",
+    "ENE 21",
+    "ENE 23",
+    "ENE 24"
+   ],
+   "rule": "All operational energy data must relate strictly to the Asset Dimensions GIA using consistent meter boundaries and sub-meter deductions."
+  },
+  {
+   "fact": "Annual metered energy consumption by fuel type (kWh/year)",
+   "owner": "ENE 19",
+   "used_by": [
+    "ENE 20",
+    "ENE 21",
+    "ENE 24"
+   ],
+   "rule": "Verified kWh/year per fuel feeds the Operational Energy Calculator alongside ENE 20 and ENE 21 and underpins ENE 24 carbon calculations."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "ENE 20",
+   "title": "Carbon intensity district heating and cooling",
+   "kind": "feeds",
+   "why": "Provides carbon intensity inputs for any district heating or cooling consumption entered in ENE 19 within the Operational Energy Calculator."
+  },
+  {
+   "code": "ENE 21",
+   "title": "Renewable electricity generated",
+   "kind": "feeds",
+   "why": "Feeds on-site renewable electricity generation into the Operational Energy Calculator over the same reporting period; sources added or stopped mid-year retain ENE 19 reporting dates."
+  },
+  {
+   "code": "ENE 23",
+   "title": "Energy consumption reporting",
+   "kind": "shared_fact",
+   "why": "Shares the assessment reporting period and metered/sub-metered consumption evidence."
+  },
+  {
+   "code": "ENE 24",
+   "title": "Reduction of carbon emissions",
+   "kind": "feeds",
+   "why": "Uses ENE 19 kWh/year consumption data, GIA boundary, and reporting period to determine operational carbon emissions."
+  },
+  {
+   "code": "WAT 11",
+   "title": "Water consumption",
+   "kind": "shared_fact",
+   "why": "Shares the operational reporting period rules and Asset Dimensions GIA alignment."
+  },
+  {
+   "code": "ENE 15",
+   "title": "Monitoring energy end uses",
+   "kind": "shared_fact",
+   "why": "Sub-metering documented for ENE 15 can support verification of ENE 19 boundaries or separation of non-standard loads."
+  },
+  {
+   "code": "ENE 16",
+   "title": "Monitoring tenanted areas",
+   "kind": "shared_fact",
+   "why": "Tenant sub-metering clarifies whether utility bills cover the whole building or exclude tenanted consumption relative to the assessed GIA."
+  },
+  {
+   "code": "ENE 01",
+   "title": "Building services",
+   "kind": "distinguish",
+   "why": "Part 1 ENE 01 feeds the Asset Energy Calculator from installed services specifications, whereas ENE 19 records actual metered operational energy use in Part 2."
+  },
+  {
+   "code": "ENE 22",
+   "title": "Energy audit",
+   "kind": "shared_fact",
+   "why": "ENE 22 energy audit baseline must match operational energy consumption and fuel totals in ENE 19."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file (for example, utility bills covering the reporting period, start/end meter photos, or signed verification statement) and why it matters to the kWh/year value or dates. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row per active fuel type: item = 'Fuel type (start date to end date): source/calculation, GIA check', value = 'kWh/year'. Add rows for any separately sub-metered deductions and a final row checking reporting period span (days) and assessment start date validity.",
+  "part2_pack_spec_note": "Part 2 pack spec note: build_credit_doc.py has no dedicated fields for document issue/review dates, period covered, interview records, or separate exemplary credits. Put each document's title, date, and period covered, plus interviewee name/role and interview date, in calc_rows as [item, value] pairs and in why; attach every policy, record, or interview note in files[] with kind='doc'; and record any exemplary credits in answer_label, answer_text, and calc_result while keeping credits_expected as standard credits only."
+ },
+ "outputs": {
+  "spec": "specs/drafts/ENE19/spec.json",
+  "comment": "specs/drafts/ENE19/comment.txt",
+  "notes": "specs/drafts/ENE19/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

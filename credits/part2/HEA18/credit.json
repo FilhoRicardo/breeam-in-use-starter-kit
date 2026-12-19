@@ -1,0 +1,255 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 2,
+  "part_name": "Management Performance"
+ },
+ "code": "HEA 18",
+ "title": "Legionella risk management",
+ "category": "HEA",
+ "max_credits": 4,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "single",
+ "manual": {
+  "section": "Hea 18 Legionella risk management",
+  "manual_pages": "289-292",
+  "find_in_text_file": "Hea 18 Legionella risk management",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Manage building water systems to limit legionella exposure risk.",
+ "question": "Has a legionella risk assessment been done, with prevention or control processes?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Yes",
+   "credits": 4
+  }
+ ],
+ "answer_rule": "Yes (C, 4 credits) only if Criteria 2, 3 (unless the risk assessment demonstrates low risk requiring no prevention or control measures), and 4 are all met for all relevant water systems in the asset (or in an adjacent asset under Specific note 1). Otherwise B (No, 0 credits). Answer A is 'Question not answered'. Can be filtered out under Criterion 1 only when no water systems exist in the asset and users do not use adjacent water facilities.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "All",
+   "summary": "Filtering: the issue can be filtered out if the asset has no water systems and asset users do not use water facilities in any nearby or adjacent building (see Specific note 1)."
+  },
+  {
+   "n": 2,
+   "applies": "C",
+   "summary": "A competent person has performed a legionella risk assessment covering all water systems and associated components that present a potential risk (including hot and cold water storage and distribution, evaporative cooling, spas and hot tubs, fountains and water features, humidifiers, emergency showers and eyebaths, and industrial water systems) and identifying required prevention or control measures."
+  },
+  {
+   "n": 3,
+   "applies": "C",
+   "summary": "Where prevention or control measures are required, the asset has an appointed competent person (employee or contractor), documented control measures (per Methodology), procedures for regular monitoring, inspection, and remedial actions on failure, and written records of assessment findings, implemented controls, system operational state (in use or not in use), dated monitoring/inspection/testing results, and personnel training; if the risk assessment shows low risk requiring no measures, Criterion 3 is not required (subject to Criterion 4)."
+  },
+  {
+   "n": 4,
+   "applies": "C",
+   "summary": "The risk assessment is reviewed periodically and specifically after any changes to water systems or asset operations that could significantly alter water use, such as changes in occupant numbers or space use."
+  }
+ ],
+ "asset_type_note": "Filtering (Criterion 1) applies only where the asset contains no water systems and users do not use nearby facilities. Under Specific note 1 (No facilities), if the asset contains no water systems but users have access to water facilities (such as taps, toilets, or showers) in an adjacent asset, that adjacent asset's water systems must demonstrate compliance with all assessment criteria.",
+ "evidence_required": [
+  "Legionella risk assessment documentation prepared by a competent person covering all relevant water systems and components (manual Evidence table, Criterion 2).",
+  "Evidence of formal appointment and competence/training of the competent person(s) and water-system operation and maintenance personnel (Criteria 2 and 3).",
+  "Documentation specifying implemented prevention and control measures, regular monitoring and inspection procedures, and failure remedial-action procedures (Criterion 3).",
+  "Written operational records showing system operational state (in use or not in use), implemented controls, dated monitoring/inspection/testing results, and periodic or change-triggered risk assessment reviews (Criteria 3 and 4)."
+ ],
+ "documents_required": [
+  {
+   "document": "Legionella risk assessment report",
+   "must_show": "Assessment date, identity and competence of the assessor, every water system and associated component in the asset (or adjacent asset if Specific note 1 applies), risk findings, and required prevention/control measures (or explicit low-risk determination requiring no measures)."
+  },
+  {
+   "document": "Competent person appointment and training records",
+   "must_show": "Formal appointment of an employee or contractor to manage legionella risks and control measures, plus training and competence records for the competent person and all personnel concerned with operating and maintaining the water systems."
+  },
+  {
+   "document": "Written scheme / control measures and monitoring procedures",
+   "must_show": "Documented prevention and control measures (such as avoiding 20-45 C water temperatures, stagnation control, spray control, cleaning, water treatment, and safe O&M), regular monitoring/inspection schedules, and remedial actions to take if control measures fail."
+  },
+  {
+   "document": "Monitoring, inspection, testing, and operational logs",
+   "must_show": "Written records of whether each water system is in use or not in use, implementation of prevention and control measures, and dated results of all monitoring, inspections, testing, or checks covering the current operational period."
+  },
+  {
+   "document": "Risk assessment review records",
+   "must_show": "Dates and outcomes of periodic risk assessment reviews and any reviews triggered by modifications to water systems or significant changes to occupancy or space use."
+  }
+ ],
+ "interview_questions": [
+  "Who is the appointed competent person responsible for managing legionella risk (in-house or contractor), and what training or qualifications do they and the maintenance staff hold?",
+  "Which water systems and associated equipment exist in the asset (including any mothballed or out-of-use systems, cooling equipment, showers, fountains, humidifiers, or emergency eyewashes), and what is the operational status of each?",
+  "How are routine monitoring and control checks (such as sentinel tap temperatures, tank inspections, flushing of low-use outlets, cleaning, and water treatment) performed in practice, and where are the dated results recorded?",
+  "When a temperature check, inspection, or water sample fails control limits, what remedial actions are taken and how are they documented?",
+  "Have there been any water-system alterations, vacant floors, or significant changes in occupant numbers or space use since the last risk assessment, and did they trigger a review?"
+ ],
+ "dating_rules": {
+  "how_dated": "The legionella risk assessment, periodic review records, training records, and every monitoring, inspection, or testing entry must carry explicit completion/check dates and identify the responsible person or contractor.",
+  "period_covered": "The risk assessment must be current for the assessment date and subject to periodic review; kit practice (not stated as a reporting-period rule in HEA 18) is to check that monitoring, inspection, testing, and training records cover ongoing operation up to the assessment reporting period.",
+  "out_of_date": "A risk assessment that lacks periodic review or predates water-system modifications or significant occupancy/space-use changes without a documented review fails Criterion 4. Undated logs or records lacking current operational evidence fail Criterion 3(d) (checking against the reporting period is kit practice)."
+ },
+ "inputs_required": [
+  {
+   "item": "Complete inventory of all water systems and associated equipment in the asset (cross-checked with WAT 09, WAT 05, HEA 13, and ENE 09), stating which are in use or not in use, or confirmation of no water systems and whether adjacent facilities are used.",
+   "if_missing": "Stop and ask the assessor/orchestrator for the water-system scope; record the gap in notes.md and do not award C."
+  },
+  {
+   "item": "Legionella risk assessment document(s) with assessment date, assessor competence details, systems covered, and review history.",
+   "if_missing": "Do not award C. Answer B if confirmed absent, or record what is missing in notes.md and wait if evidence is pending."
+  },
+  {
+   "item": "Written control measures/procedures, competent person appointment, O&M training records, and dated monitoring/inspection/testing logs covering the current operational period (unless the risk assessment explicitly demonstrates low risk with no measures required).",
+   "if_missing": "A policy or risk assessment alone cannot satisfy Criterion 3. Answer B (lower option wins) if implementation and monitoring records are missing, and log the gap in notes.md."
+  },
+  {
+   "item": "Assessment reporting period and dates of any recent water-system changes or occupancy/space-use changes.",
+   "if_missing": "Log in notes.md and verify whether the existing risk assessment date remains valid under Criterion 4 before awarding C."
+  }
+ ],
+ "method": [
+  "Check inputs_required and the Facts sheet. Confirm whether the asset contains water systems (or uses adjacent water facilities under Specific note 1); filter out under Criterion 1 only if neither applies.",
+  "Verify the legionella risk assessment against Criterion 2: confirm it was performed by a competent person (per manual Definitions) and covers all water systems and associated components present in the asset.",
+  "Check whether the risk assessment identifies required prevention and control measures or explicitly concludes risks are low with no measures required. If low risk requiring no measures is claimed, verify that statement is explicitly in the risk assessment and check Criterion 4.",
+  "Where prevention or control measures are required, verify all sub-parts of Criterion 3 using actual operational evidence—never accept a policy or written procedure alone as proof of practice: (a) formal appointment of a competent person; (b) documented control measures; (c) monitoring, inspection, and failure remedial procedures; and (d) written records of findings, implemented controls, system operational state (in use or not in use), dated monitoring/inspection/testing results, and training records for the competent person and O&M personnel.",
+  "Verify Criterion 4: confirm the risk assessment has been reviewed periodically and after any water-system or operational changes affecting water use within the reporting period.",
+  "Apply the lower-option-wins rule: award C (4 credits) only if Criteria 2, 3 (where applicable), and 4 are all fully evidenced and current; otherwise award B (0 credits). Cite exact document titles, pages/sections, and dates in comment.txt, and log open doubts in notes.md."
+ ],
+ "traps": [
+  {
+   "text": "Do not accept a written legionella policy, management plan, or risk assessment recommendations alone as proof of actual practice. Criterion 3(d) requires dated written records of implemented controls, system operational state, monitoring/inspection/testing results, and staff training.",
+   "source": "manual criterion 3(d); kit note (not BRE)"
+  },
+  {
+   "text": "Check document dates and the assessment reporting period carefully. An unreviewed risk assessment, an assessment predating plant or occupancy/space-use changes without review, or monitoring logs only from an earlier reporting period fail Criteria 3 and 4.",
+   "source": "manual criteria 3(d) and 4; kit note (not BRE)"
+  },
+  {
+   "text": "All water systems in the asset must be assessed—not only domestic hot and cold water. Check for cooling towers/evaporative condensers, fountains, humidifiers, spas, emergency showers/eyebaths, industrial water systems, and associated pipework, tanks, valves, and chillers.",
+   "source": "manual criterion 2"
+  },
+  {
+   "text": "Do not overlook disused or mothballed systems. Criterion 3(d) explicitly requires written records showing the state of operation (in use or not in use) of each system.",
+   "source": "manual criterion 3(d)"
+  },
+  {
+   "text": "State what a document actually says: never write 'the document says there are no cooling towers' when the document simply does not mention cooling towers.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "The Yes option is C (4 credits); A is 'Question not answered' and B is 'No'. There are no partial credits—HEA 18 awards either 0 or 4 credits.",
+   "source": "manual answer table"
+  },
+  {
+   "text": "Do not treat general maintenance policies (MAN 03) or drinking-water quality checks (HEA 19) as sufficient for HEA 18 unless they explicitly contain the legionella risk assessment, control scheme, and dated legionella monitoring records required by Criteria 2-4.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Confirm all water-using systems and plant present on site (domestic hot/cold tanks, calorifiers, dead legs, cooling equipment, water features, humidifiers, emergency showers/eyebaths, and any out-of-use systems) and photograph key plant and labels.",
+  "Inspect site logbooks or BMS/FM records for dated temperature checks, flushing logs for little-used outlets, tank cleaning/inspection records, and water-treatment logs.",
+  "Confirm whether any water-system works, vacant areas, or occupancy/use changes have occurred recently and whether the risk assessment was reviewed afterwards."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Inventory of water-using fixtures (list and total)",
+   "owner": "WAT 09",
+   "used_by": [
+    "WAT 09",
+    "WAT 05",
+    "HEA 13",
+    "HEA 18"
+   ],
+   "rule": "Every water-using fixture, shower, and drinking-water outlet recorded in WAT 09, WAT 05, and HEA 13 must fall within the water systems covered by HEA 18."
+  },
+  {
+   "fact": "Domestic hot water generation and storage systems (plant type and storage presence)",
+   "owner": "ENE 09",
+   "used_by": [
+    "ENE 09",
+    "HEA 18"
+   ],
+   "rule": "Hot water generators, calorifiers, and storage tanks identified in ENE 09 must be covered in the HEA 18 legionella risk assessment."
+  },
+  {
+   "fact": "Legionella water-system scope, operational state (in use or not in use), and latest risk assessment/review date",
+   "owner": "HEA 18",
+   "used_by": [
+    "HEA 18",
+    "HEA 19",
+    "MAN 03",
+    "WAT 10"
+   ],
+   "rule": "Record the complete list of water systems, their operational state, and the risk assessment and review dates in the Facts sheet so linked Part 2 water and maintenance credits stay consistent."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "MAN 03",
+   "title": "Maintenance policies and procedures",
+   "kind": "shared_fact",
+   "why": "Maintenance policies, O&M staff training, and contractor regimes must align with the competent person appointment, O&M training records, and water-system maintenance records in HEA 18."
+  },
+  {
+   "code": "HEA 19",
+   "title": "Drinking water management",
+   "kind": "distinguish",
+   "why": "Both assess water-management governance in Part 2; HEA 18 covers legionella risk across all water systems while HEA 19 covers drinking water management. Keep water-system inventories and test records consistent without conflating the two."
+  },
+  {
+   "code": "WAT 10",
+   "title": "Reducing utility-supplied water consumption",
+   "kind": "shared_fact",
+   "why": "Water-system modifications, alternative water systems, or occupancy changes affecting water use must align between water consumption management and HEA 18 Criterion 4 reviews."
+  },
+  {
+   "code": "WAT 05",
+   "title": "Water efficient equipment: showers",
+   "kind": "shared_fact",
+   "why": "Showers present aerosol-related legionella risk; any showers recorded in WAT 05 must be covered by the HEA 18 risk assessment and controls."
+  },
+  {
+   "code": "WAT 09",
+   "title": "Isolation valves",
+   "kind": "shared_fact",
+   "why": "The WAT 09 water-using fixture inventory defines the domestic outlets and isolated or disused branches that HEA 18 must account for."
+  },
+  {
+   "code": "HEA 13",
+   "title": "Drinking water provision",
+   "kind": "shared_fact",
+   "why": "Drinking-water outlets and plumbed coolers in HEA 13 form part of the cold-water distribution system covered by HEA 18."
+  },
+  {
+   "code": "ENE 09",
+   "title": "Hot water",
+   "kind": "shared_fact",
+   "why": "Hot water generation and storage systems documented in ENE 09 are core water systems in HEA 18 requiring temperature control outside 20-45 C."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line stating what the document is, its date or reporting period, and which criterion (2, 3a-3d, or 4) it addresses. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. Include rows for: water-system scope/filtering, risk assessment (date, competent person, systems covered), control setup (competent person appointed, written scheme, monitoring/remedial procedures), written records (findings, controls, operational state, dated monitoring/testing logs, training records), and risk assessment review status. Value = 'met' or 'not met' (or 'low risk - not required' for Criterion 3 only when explicitly proven). The last row is the result.",
+  "part2_pack_spec_note": "Part 2 pack spec note: build_credit_doc.py has no dedicated fields for document issue/review dates, period covered, interview records, or separate exemplary credits. Put each document's title, date, and period covered, plus interviewee name/role and interview date, in calc_rows as [item, value] pairs and in why; attach every policy, record, or interview note in files[] with kind='doc'; and record any exemplary credits in answer_label, answer_text, and calc_result while keeping credits_expected as standard credits only."
+ },
+ "outputs": {
+  "spec": "specs/drafts/HEA18/spec.json",
+  "comment": "specs/drafts/HEA18/comment.txt",
+  "notes": "specs/drafts/HEA18/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

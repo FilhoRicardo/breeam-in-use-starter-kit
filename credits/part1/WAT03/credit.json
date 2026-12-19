@@ -1,0 +1,208 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "WAT 03",
+ "title": "Water efficient equipment: urinals",
+ "category": "WAT",
+ "max_credits": 4,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "single",
+ "manual": {
+  "section": "Wat 03 Water efficient equipment: urinals",
+  "manual_pages": "180-182",
+  "find_in_text_file": "Wat 03 Water efficient equipment: urinals",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Lower potable water demand by fitting water-efficient urinals.",
+ "question": "Are low-water or waterless urinals installed in the asset?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "All urinals ≤3 litres per flush",
+   "credits": 1
+  },
+  {
+   "letter": "D",
+   "label": "All urinals ≤1.2 litres per flush",
+   "credits": 2
+  },
+  {
+   "letter": "E",
+   "label": "Waterless urinals",
+   "credits": 4
+  }
+ ],
+ "answer_rule": "Select a single answer option. Filter out the issue if no urinals are present in the asset or nearby used facilities (criterion 1). Otherwise choose the highest proven level: E (4 credits) if waterless, D (2 credits) if ≤1.2 litres per flush, C (1 credit) if ≤3 litres per flush, and B (0 credits) otherwise. Where evidence is incomplete or uncertain, choose the lower option.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "All",
+   "summary": "This issue may be filtered out if the asset has no urinals and occupants and visitors will not use urinals in any nearby facility (see asset type specific note)."
+  },
+  {
+   "n": 2,
+   "applies": "C-E",
+   "summary": "Where multiple urinal fittings have different flow rates, calculate the flow rate for each fitting type and determine the average flow rate."
+  },
+  {
+   "n": 3,
+   "applies": "C, D",
+   "summary": "Derive water consumption from manufacturer product information: flush volume in litres per use for single-use flush urinals, or flushing frequency per hour and cistern capacity in litres for cistern-fed systems."
+  },
+  {
+   "n": 4,
+   "applies": "E",
+   "summary": "If manufacturer product information is unavailable for waterless urinals, they can still achieve E if identifiable as waterless and the assessor records the manufacturer name, model number, and photographic evidence in the comments."
+  },
+  {
+   "n": 5,
+   "applies": "C-E",
+   "summary": "Where urinal troughs are installed, assess compliance using the flush volume per 600 mm length calculation in the Methodology section."
+  }
+ ],
+ "asset_type_note": "If the asset contains no water-using equipment (including an extension to an existing building with no new water-using equipment), assess the urinals in the nearby or existing facility most likely to be used by occupants and visitors (manual specific note 1).",
+ "evidence_required": [
+  "Asset floor plans and/or an inventory of sanitary elements showing urinal locations and quantities, and highlighting which urinals are waterless (all criteria).",
+  "Photographic evidence of installed urinals; a representative sample is sufficient (criteria 2-5).",
+  "Manufacturer or supplier literature of installed urinals, if available, or on-site measurements (criteria 2-5).",
+  "Calculations showing flush volume per 600 mm length where urinal troughs are present (criterion 5)."
+ ],
+ "inputs_required": [
+  {
+   "item": "Urinal inventory from the assessor (matching WAT 09 and the Facts sheet): count by floor and WC area, type (bowl or trough with length), and inspection date; or confirmation that zero urinals exist in both the asset and nearby used facilities.",
+   "if_missing": "Do not draft an answer. Write notes.md stating what is missing. Never guess urinal counts or filter out the issue without confirming nearby facilities."
+  },
+  {
+   "item": "Site observation confirmation covering at least 10% of urinals in the asset and representative photographs with photo numbers, floor, and WC area.",
+   "if_missing": "Without site observation and representative photos, do not award C-E; fall back to B or stop and log the gap in notes.md."
+  },
+  {
+   "item": "Manufacturer or supplier literature (litres per flush, or cistern capacity and flushing frequency per hour) or on-site flush measurements; for waterless urinals without literature, manufacturer name, model number, and photos.",
+   "if_missing": "For C or D, if flush volume cannot be established from literature or measurement, choose B (No) and log the gap in notes.md."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Confirm the urinal count and locations against the WAT 09 fixture inventory and Facts sheet.",
+  "If zero urinals exist in the asset and none in nearby facilities are used by occupants or visitors, filter the issue out (criterion 1, specific note 1) and record the basis in notes.md.",
+  "Verify that at least 10% of urinals were observed on site (manual Assessor checks) and match the representative photos to the WC areas.",
+  "Determine whether each urinal type is waterless or establish its flush volume per use (criterion 3). Convert urinal troughs using one urinal per 600 mm length (criterion 5).",
+  "If multiple fitting types have different flow rates, calculate the flow rate per type and the average flow rate (criterion 2).",
+  "Select the answer from the table using the lowest proven standard where any uncertainty remains, and cite all counts, sources, photo numbers, and inspection dates in comment.txt and spec.json."
+ ],
+ "inventory_rules": [
+  {
+   "rule": "Use the exact urinal count and WC area wording from the WAT 09 fixture inventory and Facts sheet.",
+   "source": "kit note (not BRE); WAT 09 shared_fact"
+  },
+  {
+   "rule": "For urinal troughs, treat each 600 mm length as 1 urinal and divide the total trough flush volume by the number of 600 mm lengths.",
+   "source": "manual criterion 5; Methodology"
+  },
+  {
+   "rule": "At least 10% of urinals in the building must be observed on site by the assessor.",
+   "source": "manual Methodology (Assessor checks)"
+  },
+  {
+   "rule": "If a urinal has a flush or occupancy sensor, note that it controls the urinal flush only and is not a WC area supply flow control device for WAT 08.",
+   "source": "WAT 08 criteria 1 and 2; kit note (not BRE)"
+  }
+ ],
+ "traps": [
+  {
+   "text": "A flush sensor on a urinal controls the urinal flush only. It does not prove low flush volume here and does not count as an area supply flow control device in WAT 08.",
+   "source": "manual criterion 3; WAT 08 criteria 1 and 2"
+  },
+  {
+   "text": "Do not guess flush volumes from photos or visual appearance. Flush volumes require manufacturer literature or on-site measurements; waterless urinals without literature still need manufacturer name, model number, and photos.",
+   "source": "manual criteria 3 and 4"
+  },
+  {
+   "text": "For urinal troughs, do not compare the total trough flush volume directly against the 3 L or 1.2 L thresholds; calculate the volume per 600 mm length first.",
+   "source": "manual criterion 5; Methodology"
+  },
+  {
+   "text": "Do not rely on drawings or specifications alone; at least 10% of installed urinals must be observed on site with representative photographic evidence.",
+   "source": "manual Methodology; Evidence table"
+  },
+  {
+   "text": "Do not filter out this issue if the asset has no urinals (such as an extension) when occupants and visitors use urinals in an adjacent or existing building.",
+   "source": "manual criterion 1; specific note 1"
+  },
+  {
+   "text": "A prior answer in a photo index, tracker sheet, or earlier register row is not evidence. Work from photos, documents, and the assessor's statements only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Count every urinal by floor and WC area to match the WAT 09 inventory. If urinal troughs are installed, measure each trough length in mm.",
+  "Confirm whether urinals are waterless, single-use flush, or cistern-fed. Record the manufacturer name and model number from any visible markings.",
+  "Observe at least 10% of urinals in the building and photograph a representative sample, including model markings or waterless cartridges/valves where visible.",
+  "For flushed urinals, obtain manufacturer literature giving litres per flush (or cistern capacity and flushing frequency per hour), or perform an on-site flush measurement.",
+  "If the asset has no urinals, confirm whether occupants and visitors use urinals in a nearby or existing building."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Inventory of water-using fixtures (urinal count and WC area list)",
+   "owner": "WAT 09",
+   "used_by": [
+    "WAT 03"
+   ],
+   "rule": "WAT 03 uses the exact urinal count and WC area wording owned by WAT 09 in the Facts sheet."
+  },
+  {
+   "fact": "Sensor on the urinal flush",
+   "owner": "WAT 03",
+   "used_by": [
+    "WAT 08"
+   ],
+   "rule": "Same description in both: it serves the urinal flush only and is not a WC area supply flow control device."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "WAT 09",
+   "title": "Isolation valves",
+   "kind": "shared_fact",
+   "why": "WAT 09 owns the water-using fixture inventory; WAT 03 must use the same urinal count and WC area locations."
+  },
+  {
+   "code": "WAT 08",
+   "title": "Leak prevention",
+   "kind": "shared_fact",
+   "why": "A urinal flush sensor controls the flush only and is not supply flow control for WAT 08."
+  },
+  {
+   "code": "WAT 02",
+   "title": "Water efficient equipment: toilets",
+   "kind": "distinguish",
+   "why": "Toilets and urinals share WC areas in the WAT 09 inventory, but have separate flush criteria and must not be mixed in counts or flow-rate averages."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row per urinal type or trough (item = 'type: count, flush volume or waterless, source', value = 'litres/flush or waterless'), an average flow rate row if multiple types exist, and a final row for the result."
+ },
+ "outputs": {
+  "spec": "specs/drafts/WAT03/spec.json",
+  "comment": "specs/drafts/WAT03/comment.txt",
+  "notes": "specs/drafts/WAT03/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

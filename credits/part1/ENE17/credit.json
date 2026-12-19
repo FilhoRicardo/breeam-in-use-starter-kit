@@ -1,0 +1,206 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "ENE 17",
+ "title": "External lighting",
+ "category": "ENE",
+ "max_credits": 4,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "multi",
+ "manual": {
+  "section": "Ene 17 External lighting",
+  "manual_pages": "146-149",
+  "find_in_text_file": "Ene 17 External lighting",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Cut exterior energy use with efficient lighting and automated controls.",
+ "question": "How efficient and controlled are external and car park lighting fixtures?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "All car park lighting and external lighting is not energy efficient and is not fitted with automatic energy savings controls",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "External lighting is present and energy efficient OR is fitted with automatic energy saving controls",
+   "credits": 1
+  },
+  {
+   "letter": "D",
+   "label": "External lighting is present and energy efficient AND is fitted with automatic energy saving controls",
+   "credits": 2
+  },
+  {
+   "letter": "E",
+   "label": "Car park lighting is present and energy efficient OR is fitted with automatic energy saving controls",
+   "credits": 1
+  },
+  {
+   "letter": "F",
+   "label": "Car park lighting is present and energy efficient AND is fitted with automatic energy saving controls",
+   "credits": 2
+  }
+ ],
+ "answer_rule": "Multi-select: choose A if unanswered, or B if all external and car park lighting is neither energy efficient nor fitted with automatic controls. If B is not selected, select either C or D (for external lighting) AND either E or F (for car park lighting), summing credits up to 4. Where evidence does not confirm full compliance for all fittings in a group, give the lower option.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "All",
+   "summary": "Filtering: credits for external lighting or car park lighting may be filtered out where that lighting is not necessary from a safety perspective."
+  },
+  {
+   "n": 2,
+   "applies": "B, E, F",
+   "summary": "Car park scope: car park criteria apply only to car parking areas associated with the assessed asset (under the same management and intended for asset occupants, including open terrain, open air, and covered car parks)."
+  },
+  {
+   "n": 3,
+   "applies": "C-F",
+   "summary": "Energy-efficient lighting: average initial luminous efficacy across luminaires is at least 70 luminaire lumens per circuit Watt, or all lamps are LED, metal halide, or other lamp types with luminous efficacy of at least 70 luminaire lumens per circuit Watt."
+  },
+  {
+   "n": 4,
+   "applies": "C-F",
+   "summary": "Automatic energy-saving controls: daylight sensors or time switches prevent daytime operation, or presence detection (compatible with the lamp type) or other presence-related control switches lighting off when spaces are unoccupied in areas of intermittent pedestrian traffic; external lighting without presence detectors uses time switches for curfew switch-off unless all-night lighting is specifically required."
+  },
+  {
+   "n": 5,
+   "applies": "E, F",
+   "summary": "Car park lighting control: car park lighting control qualifies as energy-efficient when fitted with a timer, motion sensor, or dimming control (if applicable)."
+  }
+ ],
+ "asset_type_note": "External lighting or car park lighting credits may be filtered out if not needed for safety (manual criterion 1). Car park options apply only to parking areas associated with the asset (same management and for occupant use), including open terrain, open air, and covered car parks (manual criterion 2, methodology, and definitions).",
+ "evidence_required": [
+  "List of luminaire types and the control scheme confirmed by the building manager, such as from the long-term maintenance manual, O&M manual, or asset operating instructions (manual, Evidence table).",
+  "Visual inspection and verification through photographic evidence of external and car park luminaires and controls (manual, Evidence table).",
+  "Luminaire and lamp datasheets confirming lamp types (LED or metal halide) or luminaire luminous flux, total circuit Watts, and light output ratio for non-LED lamps where average luminous efficacy must be calculated (manual criterion 3 and methodology)."
+ ],
+ "inputs_required": [
+  {
+   "item": "Inventory of all external lighting zones on the asset plot (building, advertising, entrances, canopies, paths, roads, garages) and associated car park areas (open terrain, open air, covered), including decorative, flood, and dual-use security/emergency lighting.",
+   "if_missing": "Do not assume scope or claim lighting is absent. Stop and ask the assessor for the lighting schedule or confirmed site inventory; log missing areas in notes.md."
+  },
+  {
+   "item": "Luminaire specifications and datasheets for every external and car park fitting type: lamp type (LED, metal halide, or other), luminaire luminous flux (or lamp flux and light output ratio), and total circuit Watts.",
+   "if_missing": "Do not assume LED or >=70 luminaire lumens per circuit Watt without datasheets or inspection confirmation; treat unproven fittings as non-compliant and select the lower answer option."
+  },
+  {
+   "item": "Control scheme confirmation from the building manager or O&M manual and site check: daylight sensors, time switches (including curfew settings or justification for all-night lighting), presence/motion detectors, and car park dimming controls, mapped to the circuits they serve.",
+   "if_missing": "Treat unproven automatic controls as absent and drop from D/F to C/E (if energy efficient) or B (if neither efficient nor controlled)."
+  },
+  {
+   "item": "Dated inspection photos of each luminaire type and each control device (daylight sensors, time switches, motion sensors, control panels) with area labels.",
+   "if_missing": "Cite only what is photographed or confirmed by a dated assessor inspection note; log missing photos in notes.md."
+  }
+ ],
+ "method": [
+  "Check inputs_required and determine whether external lighting and associated car park lighting are present or eligible for filtering under criterion 1 or criterion 2.",
+  "Build separate inventories for external lighting and associated car park lighting. Include decorative lighting, floodlighting, and emergency or security lights used for normal operation; exclude temporary lighting and emergency-only fittings.",
+  "Assess criterion 3 for each group: confirm whether all fittings use LED or metal halide lamps, or compute average initial luminous efficacy (sum of luminaire luminous fluxes divided by total circuit Watts, applying luminaire light output ratio for non-LED lamps) and check that it is at least 70 luminaire lumens per circuit Watt.",
+  "Assess criterion 4 controls for external lighting: check for daylight sensors or time switches preventing daytime operation, presence detection in areas of intermittent pedestrian traffic (compatible with lamp type), and curfew time switches where presence detection is not used (unless all-night operation is specifically required).",
+  "Assess criteria 4 and 5 controls for car park lighting: check for timers, motion sensors, or dimming controls (if applicable) alongside prevention of daytime operation.",
+  "Select B if neither group qualifies on efficiency or controls; otherwise select C or D for external lighting and E or F for car park lighting, choosing the lower option whenever evidence is incomplete.",
+  "State in comment.txt the lighting types, efficacy result, control scheme per area, and exact sources (document name and page, photo numbers, or dated assessor inspection)."
+ ],
+ "traps": [
+  {
+   "text": "Decorative lighting, floodlighting, and emergency or security lighting used for normal operation must be included; only temporary installations and emergency-only fittings are excluded.",
+   "source": "manual methodology"
+  },
+  {
+   "text": "Covered car parks associated with the asset belong under car park lighting (E/F), not excluded as internal spaces. Note the manual External lighting definition (p. 148) lists paths, roads, parking lots, garages, and other outdoor areas.",
+   "source": "manual criterion 2, methodology, and definitions"
+  },
+  {
+   "text": "For non-LED luminaires, luminous efficacy must use luminaire luminous flux (lamp flux times light output ratio) divided by total circuit Watts (lamps plus control gear), not bare lamp lumens per Watt.",
+   "source": "manual methodology and definitions"
+  },
+  {
+   "text": "When relying on the >=70 luminaire lumens per circuit Watt threshold rather than all-LED or metal halide lamps, calculate the weighted average across all luminaires in the zone.",
+   "source": "manual criterion 3 and methodology"
+  },
+  {
+   "text": "Presence detectors must be compatible with the lamp type, and external lighting without presence detectors requires a curfew time switch unless continuous night lighting is specifically required.",
+   "source": "manual criterion 4"
+  },
+  {
+   "text": "A manual switch alone is not an automatic control; it counts only if overridden by a daylight sensor or time switch.",
+   "source": "manual definitions (Automatic control)"
+  },
+  {
+   "text": "The manual requires selecting either C or D and either E or F whenever B is not selected, with no explicit not-applicable option if only one group exists; log any filtering under criterion 1 or missing car park under criterion 2 in notes.md.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "A prior answer in a photo index, tracker sheet, or earlier register row is not evidence; work only from datasheets, O&M manuals, photos, and dated assessor statements.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "List every external lighting area on the asset plot (facades, signage, entrances, canopies, paths, roads, yards) and confirm whether any car park (open terrain, open air, or covered) is managed with the asset for occupant use.",
+  "Identify decorative lighting, floodlighting, and any emergency or security lights that run during normal operation versus emergency-only fittings.",
+  "Record the lamp type (LED, metal halide, or other), luminaire luminous flux, LOR (if non-LED), and circuit Watts for each fitting type, and photograph luminaires and labels.",
+  "Confirm and photograph the control system for each circuit (daylight sensor, time switch with curfew schedule, presence/motion detector, car park dimming) and note any requirement for all-night lighting."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Inventory of external lighting zones and associated car parks (presence, locations, and luminaire types)",
+   "owner": "ENE 17",
+   "used_by": [
+    "ENE 17",
+    "HEA 03",
+    "TRA 04"
+   ],
+   "rule": "Use the same external lighting and car park area list across ENE 17, HEA 03, and TRA 04, and keep covered car parks distinct from internal lighting (ENE 07)."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "HEA 03",
+   "title": "Internal and external lighting levels",
+   "kind": "distinguish",
+   "why": "HEA 03 assesses external illuminance (lux) and lighting levels; ENE 17 assesses luminaire efficacy (>=70 lm/W or LED/metal halide) and automatic energy-saving controls across the same external areas."
+  },
+  {
+   "code": "ENE 07",
+   "title": "Internal lighting",
+   "kind": "distinguish",
+   "why": "ENE 07 covers internal building lighting; ENE 17 covers external lighting on the plot and associated open or covered car parks."
+  },
+  {
+   "code": "TRA 04",
+   "title": "Pedestrian and cyclist safety",
+   "kind": "shared_fact",
+   "why": "Both cover external pedestrian/cyclist routes and car park lighting; TRA 04 addresses safety illumination while ENE 17 criterion 1 permits filtering only where lighting is unnecessary for safety."
+  },
+  {
+   "code": "POL 06",
+   "title": "Reduction of nighttime light pollution",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 POL 06: Shares the external lighting inventory and controls; note that a dusk-to-dawn photocell alone may satisfy daytime switch-off in ENE 17 (when presence detectors are installed or all-night lighting is specifically required), whereas POL 06 requires automatic 23:00-07:00 curfew switching or dimming."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. Include rows for external lighting (lamp types/efficacy, control scheme, C or D), car park lighting (lamp types/efficacy, control scheme, E or F), or B if none qualify, and a final result row showing selected letters and total credits."
+ },
+ "outputs": {
+  "spec": "specs/drafts/ENE17/spec.json",
+  "comment": "specs/drafts/ENE17/comment.txt",
+  "notes": "specs/drafts/ENE17/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

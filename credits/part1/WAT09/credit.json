@@ -1,0 +1,279 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "WAT 09",
+ "title": "Isolation valves",
+ "category": "WAT",
+ "max_credits": 4,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "single",
+ "manual": {
+  "section": "Wat 09 Isolation valves",
+  "manual_pages": "194-195",
+  "find_in_text_file": "Wat 09 Isolation valves",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Minimise water waste from defects and maintenance disruption.",
+ "question": "What share of water fixtures and equipment has isolation valves fitted?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "0%",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "≥1 to <50%",
+   "credits": 1
+  },
+  {
+   "letter": "D",
+   "label": "≥50 to <75%",
+   "credits": 2
+  },
+  {
+   "letter": "E",
+   "label": "≥75 to <100%",
+   "credits": 3
+  },
+  {
+   "letter": "F",
+   "label": "100%",
+   "credits": 4
+  }
+ ],
+ "answer_rule": "percentage = fixtures with a valve / all water-using fixtures x 100. Never round across a threshold (74.9% is D, not E).",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "B-F",
+   "summary": "Evidence shows isolation valves on the relevant water-using equipment. The manual's list (wash basin, shower, toilet, urinal, washing machine, dishwasher) is not exhaustive."
+  },
+  {
+   "n": 2,
+   "applies": "B-F",
+   "summary": "A valve on an area that holds water-using equipment (for example a toilet area or shower block) meets the aim, and the equipment in that area counts in the percentage."
+  },
+  {
+   "n": 3,
+   "applies": "B-F",
+   "summary": "An isolation valve is any valve in the pipe that stops water to a specific piece of equipment or area."
+  },
+  {
+   "n": 4,
+   "applies": "B-F",
+   "summary": "Valves must be easily accessible."
+  },
+  {
+   "n": 5,
+   "applies": "B-F",
+   "summary": "Valves can be manual or automatic."
+  }
+ ],
+ "asset_type_note": "If the asset has no water-using equipment and therefore no water supply to the building (or where the assessment consists solely of an extension with no new water-using equipment because facilities exist in the main building), assess the facilities most likely to be used by occupants and visitors (manual specific note 1, p. 195).",
+ "evidence_required": [
+  "Non-exhaustive manual list (refer also to the 'BREEAM evidential requirements' section in the Guidance scope for appropriate evidence types).",
+  "Photographic evidence of water isolation controls (manual, Evidence table)."
+ ],
+ "inputs_required": [
+  {
+   "item": "Fixture inventory from the assessor: count of every water-using fixture and appliance, by type and by floor, with the inspection date.",
+   "if_missing": "Do not draft an answer. Return notes.md listing what is missing. A count taken only from photos is a lower bound, not an inventory."
+  },
+  {
+   "item": "Which photo shows which fixture (photo number, fixture type, floor).",
+   "if_missing": "Count the fixture once only if one photo clearly shows it. List the others as doubts."
+  },
+  {
+   "item": "Any assessor statements about valves not visible in photos, each with a date and the fixtures it covers.",
+   "if_missing": "Count those valves as none."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Without the assessor's fixture inventory, stop and ask for it.",
+  "Build the inventory of every water-using fixture and appliance from that list. One line each, counted once. Use the same list and total as the Facts sheet.",
+  "Mark each fixture: own valve, covered by an area valve (criteria 2 and 3), or none. Count a valve only if it is easily accessible (criterion 4).",
+  "A fixture shown only on a drawing or specification counts as none until a photo or the assessor's inspection shows the valve.",
+  "Calculate the percentage with exact counts and read the answer from the table.",
+  "State the counts in the comment and the pack, with the source of each (photo number, or assessor inspection and date)."
+ ],
+ "traps": [
+  {
+   "text": "The manual's equipment list is 'includes but is not limited to'. Sinks, drinking-water outlets and coolers, cleaner's sinks and other fixtures found on site belong in the inventory.",
+   "source": "manual criterion 1"
+  },
+  {
+   "text": "An area valve counts for every fixture it isolates. Check for one on each toilet area, kitchen and plant branch before marking a fixture as none.",
+   "source": "manual criteria 2 and 3"
+  },
+  {
+   "text": "A valve behind a fixed panel or needing tools or removal of fittings to reach is not 'easily accessible'.",
+   "source": "manual criterion 4; kit note (not BRE)"
+  },
+  {
+   "text": "A manual valve counts here. WAT 08 asks for automatic flow control, so a valve that counts for WAT 09 does not by itself count for WAT 08.",
+   "source": "manual criterion 5; WAT 08 criterion 1"
+  },
+  {
+   "text": "Use the same fixture total in WAT 02, 03, 04, 05, 06 and HEA 13. Differences must be explained in the Links sheet.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "A prior answer in a photo index, tracker sheet or earlier register row is not evidence. Work from photos, documents and the assessor's statements only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "List every water-using fixture and appliance: basins, toilets, urinals, showers, sinks, drinking-water outlets or coolers, washing machines, dishwashers, anything else.",
+  "For each, is there a valve on its own supply? Can it be reached without tools or removing a panel?",
+  "Is there a valve on the supply to the whole toilet area, kitchen or other room that isolates every fixture in it? Photograph it and say which fixtures it covers.",
+  "Photograph one valve per fixture type, every area valve, and each fixture where none was found.",
+  "Note the date of the inspection for every fixture. A later visit may change the count."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Inventory of water-using fixtures (list and total)",
+   "owner": "WAT 09",
+   "used_by": [
+    "WAT 02",
+    "WAT 03",
+    "WAT 04",
+    "WAT 05",
+    "WAT 06",
+    "HEA 13"
+   ],
+   "rule": "Same list and same total everywhere. Record the total, the list and the inspection date in the register Facts sheet before the specialist starts."
+  },
+  {
+   "fact": "Fixtures with isolation valves (count, for example 8 of 10)",
+   "owner": "WAT 09",
+   "used_by": [
+    "WAT 09"
+   ],
+   "rule": "Record count, total and inspection dates in the Facts sheet."
+  },
+  {
+   "fact": "Equipment not present (showers, dishwashers, washing machines): count 0",
+   "owner": "WAT 09",
+   "used_by": [
+    "WAT 05",
+    "WAT 06"
+   ],
+   "rule": "Record each as a Facts row with value 0 and the source."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "WAT 02",
+   "title": "Water efficient equipment: toilets",
+   "kind": "shared_fact",
+   "why": "Toilets are in the criterion 1 list. Same toilet count as the inventory."
+  },
+  {
+   "code": "WAT 03",
+   "title": "Water efficient equipment: urinals",
+   "kind": "shared_fact",
+   "why": "Urinals are in the criterion 1 list. Same urinal count as the inventory."
+  },
+  {
+   "code": "WAT 04",
+   "title": "Water efficient equipment: hand washing basin taps",
+   "kind": "shared_fact",
+   "why": "Basins are in the criterion 1 list. Same basin count as the inventory."
+  },
+  {
+   "code": "WAT 05",
+   "title": "Water efficient equipment: showers",
+   "kind": "shared_fact",
+   "why": "Showers are in the criterion 1 list. If WAT 05 is filtered out because there are no showers, there are none in the inventory."
+  },
+  {
+   "code": "WAT 06",
+   "title": "Water efficient equipment: white goods",
+   "kind": "shared_fact",
+   "why": "Washing machines and dishwashers are in the criterion 1 list. Same appliances as the inventory."
+  },
+  {
+   "code": "HEA 13",
+   "title": "Drinking water provision",
+   "kind": "shared_fact",
+   "why": "HEA 13 counts kitchen taps and water coolers as drinking-water outlets. They are also water-using fixtures in the inventory."
+  },
+  {
+   "code": "WAT 08",
+   "title": "Leak prevention",
+   "kind": "distinguish",
+   "why": "WAT 09 accepts manual valves. WAT 08 needs automatic flow control to each WC area, so manual isolation valves do not answer WAT 08."
+  },
+  {
+   "code": "HEA 18",
+   "title": "Legionella risk management",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 HEA 18: The WAT 09 water-using fixture inventory defines the domestic outlets and isolated or disused branches that HEA 18 must account for."
+  },
+  {
+   "code": "HEA 19",
+   "title": "Drinking water management",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 HEA 19: Mains-fed kitchen taps, water coolers, and water fountains counted here are also water-using fixtures in the WAT 09 inventory (unlike non-mains bottled coolers)."
+  },
+  {
+   "code": "MAN 03",
+   "title": "Maintenance policies and procedures",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 MAN 03: Confirms water distribution systems and fixtures present so O&M manual completeness under MAN 03 criterion 2(b) can be checked."
+  }
+ ],
+ "outputs": {
+  "spec": "specs/drafts/WAT09/spec.json",
+  "comment": "specs/drafts/WAT09/comment.txt",
+  "notes": "specs/drafts/WAT09/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ },
+ "inventory_rules": [
+  {
+   "rule": "A fixture with separate hot and cold valves counts once, and has a valve if either supply is isolated.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "rule": "A fixture that is not mains-fed (fed from refillable bottles, a tank or a cartridge) is not water-using equipment for this credit. Leave it out and name it in notes.md.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "rule": "An appliance with a built-in water dispenser (for example a fridge) counts only if the assessor confirms it is plumbed in. If it is plumbed in, it is a fixture and needs a valve.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "rule": "A valve on the main supply, in a plant room or at the meter that isolates the whole building is not an area valve for criteria 2 and 3. Count a plant-room valve only if it serves a defined branch (a toilet area, a kitchen) and the assessor or a photo shows which fixtures that branch feeds.",
+   "source": "manual criteria 2 and 3; kit note on interpretation"
+  },
+  {
+   "rule": "An assessor statement with no photo is allowed as evidence. Word it as: 'seen by the assessor on <date>' and cite the date. Never imply a photo exists.",
+   "source": "project rule: facts trace to a file, a photo or what the assessor says they saw"
+  },
+  {
+   "rule": "Equipment the building does not have (showers, dishwashers, washing machines) is recorded in the Facts sheet as a count of 0 with its source, so linked credits can cite it.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "rule": "Criterion 4 (easily accessible): a valve seen by the assessor counts as accessible unless the assessor or a photo shows it behind a fixed panel or needing tools. If a photo shows a valve inside a cupboard or vanity unit, say so in notes.md and count it only if the assessor confirms it opens without tools.",
+   "source": "manual criterion 4; kit note on interpretation"
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row per fixture type: item = 'type: count, with valve, source', value = 'n of m'. The last row is the result."
+ }
+}

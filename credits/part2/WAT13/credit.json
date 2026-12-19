@@ -1,0 +1,253 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 2,
+  "part_name": "Management Performance"
+ },
+ "code": "WAT 13",
+ "title": "Water consumption reporting",
+ "category": "WAT",
+ "max_credits": 4,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "single",
+ "manual": {
+  "section": "Wat 13 Water consumption reporting",
+  "manual_pages": "322-323",
+  "find_in_text_file": "Wat 13 Water consumption reporting",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Drive efficiency via structured water-data analysis and reporting.",
+ "question": "How is the collected water consumption data used?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "Filed away",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Compared against asset targets",
+   "credits": 2
+  },
+  {
+   "letter": "D",
+   "label": "Compared against targets and reported on internally",
+   "credits": 3
+  },
+  {
+   "letter": "E",
+   "label": "All of the above and in addition published in an annual public report",
+   "credits": 4
+  }
+ ],
+ "answer_rule": "Select a single answer option (A-E). Manual criteria 1 and 2 list B-E in the table (note B is 'Filed away', 0 credits); award C, D or E only if MAN 04 is answered D with all criteria met (criterion 1), monitoring/targeting/reporting reaches the appropriate organisational level (criterion 2), and senior-endorsed water targets include both operational reduction and occupier/supplier collaboration commitments where relevant (criterion 3). Where evidence is incomplete or unverified, award the lower option.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "B-E",
+   "summary": "MAN 04 Environmental policies and procedures must have answer option D selected with all of its relevant assessment criteria satisfied."
+  },
+  {
+   "n": 2,
+   "applies": "B-E",
+   "summary": "Building water consumption must be monitored, targeted and reported to the appropriate level within the building occupant's organisational structure."
+  },
+  {
+   "n": 3,
+   "applies": "C-E",
+   "summary": "Dedicated water management or reduction targets must be endorsed at senior level and declare commitment to reducing operational water use and, where relevant, working with occupiers and suppliers on consumed water impacts and reduction strategies."
+  }
+ ],
+ "evidence_required": [
+  "Records of water consumption analysis, such as spreadsheets or summary reports (manual, Evidence table).",
+  "Copies of how water consumption and analysis have been reported internally (manual, Evidence table).",
+  "Copies of how water consumption and analysis have been reported publicly (manual, Evidence table).",
+  "Evidence that MAN 04 is answered D with all relevant criteria met, plus senior-endorsed water targets covering criteria 3a and 3b (manual, Criteria 1 and 3)."
+ ],
+ "documents_required": [
+  {
+   "document": "Senior-endorsed water management/reduction targets or policy extract",
+   "must_show": "Dedicated water reduction targets for the asset/organisation, evidence of senior-level endorsement, commitment to reducing operational water consumption (criterion 3a) and commitment to working with occupiers/suppliers on water impacts and reduction strategies where relevant (criterion 3b)."
+  },
+  {
+   "document": "Water consumption analysis records (spreadsheets, monitoring logs, summary reports)",
+   "must_show": "Actual metered/collected water consumption data for the reporting period compared quantitatively against the asset's water reduction targets."
+  },
+  {
+   "document": "Internal reporting records (management dashboards, meeting minutes, internal newsletters, intranet posts or emails)",
+   "must_show": "That the water consumption data and target comparison analysis were actively communicated to the appropriate level within the building occupant's organisational structure."
+  },
+  {
+   "document": "Annual public report (ESG, CSR, sustainability or annual corporate report, or published webpage/PDF)",
+   "must_show": "Water consumption data and performance/analysis against targets published publicly on an annual basis (required for option E)."
+  }
+ ],
+ "interview_questions": [
+  "Who at senior level endorsed the building's water reduction targets, and when were they approved or reviewed?",
+  "How often is collected water consumption data compared against targets, and who performs that analysis?",
+  "Which internal roles, committees or tenant/occupier groups receive the water consumption reports, and through what channel?",
+  "Where and how is the annual public water performance report published, and does it include asset-level consumption and analysis against targets?",
+  "How does building management work with occupiers and suppliers on water reduction strategies?"
+ ],
+ "dating_rules": {
+  "how_dated": "Analysis spreadsheets, target documents, internal reports and annual public reports must carry a clear date, reporting period or senior sign-off date.",
+  "period_covered": "Kit practice (not stated directly in WAT 13 pp. 322-323): align water consumption analysis and reporting dates with the WAT 11 reporting period (typically 12 months); Option E requires an annual public report.",
+  "out_of_date": "Reports predating the current assessment reporting period, unapproved draft targets, or undated spreadsheets cannot support options C-E; refer to current BREEAM In-Use scope guidance if reporting lags the assessment date."
+ },
+ "inputs_required": [
+  {
+   "item": "Confirmed MAN 04 answer option and compliance status from the register/MAN 04 specialist.",
+   "if_missing": "Stop or log as an open blocker in notes.md; do not award credits (C-E) until MAN 04 option D and its criteria are confirmed."
+  },
+  {
+   "item": "Water consumption analysis records (spreadsheets or summary reports) covering the WAT 11 reporting period, plus the senior-endorsed target document.",
+   "if_missing": "Do not award C, D or E. If consumption is only collected and stored without comparison against targets, consider B (0 credits) or log missing inputs in notes.md."
+  },
+  {
+   "item": "Copies of internal reporting and, if claiming E, the annual public report.",
+   "if_missing": "Do not assume internal or public distribution; drop to the highest level directly supported by documentary evidence (for example C if only target comparison is evidenced)."
+  }
+ ],
+ "method": [
+  "Check inputs_required and confirm MAN 04 is answered D with all criteria met (criterion 1). Without MAN 04 D, credits C-E cannot be awarded.",
+  "Inspect the water management/reduction target document for senior-level endorsement and verify it declares both operational water reduction (3a) and collaboration with occupiers/suppliers where relevant (3b).",
+  "Verify that actual water consumption records match the WAT 11 reporting period and show active comparison against the asset targets (option C).",
+  "Check internal reporting copies to verify that consumption and target comparison are actually reported to the appropriate organisational level, not merely written in a policy (option D).",
+  "Check public reporting copies to verify publication in an annual public report covering the water consumption and analysis (option E).",
+  "Verify document dates against dating_rules and ensure every claim states what the document actually shows; record any doubts in notes.md and select the highest fully evidenced option."
+ ],
+ "traps": [
+  {
+   "text": "MAN 04 option D and all its criteria must be met under criterion 1. Never award credits in WAT 13 without checking MAN 04 first.",
+   "source": "manual criterion 1"
+  },
+  {
+   "text": "A policy or target document alone is not proof of practice. You must see actual analysis records comparing water consumption against targets (C), actual internal reporting copies (D), and an actual annual public report (E).",
+   "source": "manual criteria 2-3 and Evidence table; kit note (not BRE)"
+  },
+  {
+   "text": "Targets must be endorsed at senior level and address both operational water reduction (3a) and working with occupiers/suppliers where relevant (3b). Missing occupier/supplier commitment where multi-occupied or relevant blocks C-E.",
+   "source": "manual criterion 3"
+  },
+  {
+   "text": "Check the date and reporting period on every spreadsheet, internal report and public report. Out-of-date reports or figures from a different reporting period than WAT 11 do not demonstrate current reporting compliance.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "Option B ('Filed away') awards 0 credits yet criteria 1 and 2 list B-E in the manual table. If evidence shows consumption is only filed away without targeting or reporting, award B (0 credits) and note the manual table overlap in notes.md.",
+   "source": "manual answer and criteria tables"
+  },
+  {
+   "text": "Describe what each document actually states: if a report does not mention occupier/supplier engagement or asset-level targets, write that it does not mention them, never that it says there are none.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "A prior answer in a tracker sheet or earlier register row is not evidence. Work strictly from dated documents, records and verified interview notes.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Confirm who accesses the water consumption spreadsheets or BMS/AMR summaries and ask to see recent target-comparison reports.",
+  "Ask management to show the latest internal report or meeting minutes where water performance was presented.",
+  "Confirm whether the annual public report covers this specific asset or only portfolio-wide aggregated water figures."
+ ],
+ "shared_facts": [
+  {
+   "fact": "MAN 04 answer option D selected and all relevant assessment criteria met",
+   "owner": "MAN 04",
+   "used_by": [
+    "WAT 13"
+   ],
+   "rule": "WAT 13 must verify MAN 04 option D compliance before awarding B-E (and any credits C-E)."
+  },
+  {
+   "fact": "12-month water consumption reporting period and metered totals",
+   "owner": "WAT 11",
+   "used_by": [
+    "WAT 12",
+    "WAT 13",
+    "WAT 14"
+   ],
+   "rule": "Use the exact same reporting period and consumption figures across WAT 11, WAT 12, WAT 13 and WAT 14."
+  },
+  {
+   "fact": "Senior-endorsed water reduction targets, internal reporting channels and annual public report details",
+   "owner": "WAT 13",
+   "used_by": [
+    "WAT 13",
+    "WAT 14"
+   ],
+   "rule": "Record target approval date, reporting period, internal distribution and public report publication details in the Facts sheet."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "MAN 04",
+   "title": "Environmental policies and procedures",
+   "kind": "shared_fact",
+   "why": "Criterion 1 explicitly requires MAN 04 answer option D and all its relevant criteria to be met."
+  },
+  {
+   "code": "WAT 11",
+   "title": "Water consumption",
+   "kind": "feeds",
+   "why": "WAT 11 establishes the metered water consumption data and reporting period that WAT 13 compares against targets and reports."
+  },
+  {
+   "code": "WAT 01",
+   "title": "Water monitoring",
+   "kind": "shared_fact",
+   "why": "Part 1 water meters and sub-meters provide the underlying consumption data reported in WAT 13."
+  },
+  {
+   "code": "WAT 14",
+   "title": "Water strategy",
+   "kind": "shared_fact",
+   "why": "Water reduction targets and occupier/supplier strategies in WAT 13 must align with the building's water strategy."
+  },
+  {
+   "code": "WAT 12",
+   "title": "Water recycling",
+   "kind": "shared_fact",
+   "why": "Recycled water volumes and mains water reduction over the same reporting period inform target tracking and reporting."
+  },
+  {
+   "code": "ENE 23",
+   "title": "Energy consumption reporting",
+   "kind": "distinguish",
+   "why": "Parallel reporting credit for energy; an organisation's annual sustainability report may cover both, but water data, targets and analysis must be evidenced separately."
+  },
+  {
+   "code": "MAN 02",
+   "title": "Management engagement and feedback",
+   "kind": "shared_fact",
+   "why": "Internal reporting and stakeholder feedback channels may overlap with MAN 02, though WAT 13 specifically checks water target comparison and reporting."
+  },
+  {
+   "code": "MAN 05",
+   "title": "Green lease",
+   "kind": "shared_fact",
+   "why": "Green lease water data sharing aligns with water consumption reporting in WAT 13."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file (for example target sign-off, consumption-vs-target comparison, internal distribution or public report) and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. Include rows for: MAN 04 option D check, senior-endorsed targets (3a and 3b) with date, consumption analysis vs targets (reporting period), internal reporting evidence, public annual report evidence (if E), and the final answer row.",
+  "part2_pack_spec_note": "Part 2 pack spec note: build_credit_doc.py has no dedicated fields for document issue/review dates, period covered, interview records, or separate exemplary credits. Put each document's title, date, and period covered, plus interviewee name/role and interview date, in calc_rows as [item, value] pairs and in why; attach every policy, record, or interview note in files[] with kind='doc'; and record any exemplary credits in answer_label, answer_text, and calc_result while keeping credits_expected as standard credits only."
+ },
+ "outputs": {
+  "spec": "specs/drafts/WAT13/spec.json",
+  "comment": "specs/drafts/WAT13/comment.txt",
+  "notes": "specs/drafts/WAT13/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

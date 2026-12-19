@@ -1,0 +1,208 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 2,
+  "part_name": "Management Performance"
+ },
+ "code": "ENE 20",
+ "title": "Carbon intensity district heating and cooling",
+ "category": "ENE",
+ "max_credits": 0,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "calculator",
+ "energy_calculator_pool": 50,
+ "manual": {
+  "section": "Ene 20 Carbon intensity district heating and cooling",
+  "manual_pages": "305-306",
+  "find_in_text_file": "Ene 20 Carbon intensity district heating and cooling",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Track district energy carbon intensity to improve energy management.",
+ "question": "What carbon intensity factors apply to district heating and cooling?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "kgCO₂eq/kWh",
+   "sub_question": "1. If known, what is the carbon intensity of the district heating system in kgCO₂eq/kWh delivered heat?",
+   "credits": 0,
+   "note": "Question 1 (Enter value): carbon intensity of delivered district heat"
+  },
+  {
+   "letter": "B",
+   "label": "kgCO₂eq/kWh",
+   "sub_question": "2. If known, what is the carbon intensity of the district cooling system in kgCO₂eq/kWh delivered cooling?",
+   "credits": 0,
+   "note": "Question 2 (Enter value): carbon intensity of delivered district cooling"
+  }
+ ],
+ "answer_rule": "Operational Energy Calculator input credit contributing to the 50 credits available for the operational energy rating (no standalone credits). Enter numeric carbon intensity values in kgCO₂eq/kWh delivered heat (A) and/or kgCO₂eq/kWh delivered cooling (B) only where known and verified against supplier evidence meeting all three criteria; do not enter unverified defaults.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "A-B",
+   "summary": "The carbon intensity of the district heating and/or cooling system must be sourced from the system supplier."
+  },
+  {
+   "n": 2,
+   "applies": "A-B",
+   "summary": "The carbon intensity figure must be an annual average value for the most recent year available."
+  },
+  {
+   "n": 3,
+   "applies": "A-B",
+   "summary": "The figure must cover at a minimum all direct (Scope 1) emissions from fuels used to generate heat or cooling, all indirect (Scope 2) emissions from electricity used to generate heat or cooling, and distribution losses."
+  }
+ ],
+ "evidence_required": [
+  "Relevant literature, records, data, or other information from the district heating and/or district cooling supplier stating the carbon intensity of the system (manual Evidence table, Page 306 of 379; see also 'BREEAM evidential requirements' in the Guidance scope)."
+ ],
+ "documents_required": [
+  {
+   "document": "District heating supplier carbon intensity disclosure, annual sustainability/emissions report, or official supplier data record (where district heating serves the asset)",
+   "must_show": "Supplier name, annual average carbon intensity in kgCO₂eq/kWh delivered heat, the year covered (most recent year available), and confirmation that Scope 1 generation fuel emissions, Scope 2 electricity emissions for heat generation, and distribution losses are included."
+  },
+  {
+   "document": "District cooling supplier carbon intensity disclosure, annual sustainability/emissions report, or official supplier data record (where district cooling serves the asset)",
+   "must_show": "Supplier name, annual average carbon intensity in kgCO₂eq/kWh delivered cooling, the year covered (most recent year available), and confirmation that Scope 1 generation fuel emissions, Scope 2 electricity emissions for cooling generation, and distribution losses are included."
+  },
+  {
+   "document": "District energy supply contract or utility bills (linked with ENE 19)",
+   "must_show": "Whether district heating and/or district cooling is supplied to the asset and the exact supplier name(s) matching the carbon intensity records."
+  }
+ ],
+ "interview_questions": [
+  "Does the asset receive district heating and/or district cooling, and who is the supplier for each service?",
+  "Have you obtained the supplier's most recent annual average carbon intensity figure in kgCO₂eq/kWh delivered heat or cooling?",
+  "Has the supplier confirmed whether the figure includes Scope 1 generation fuels, Scope 2 electricity used in generation, and network distribution losses?"
+ ],
+ "dating_rules": {
+  "how_dated": "Supplier literature, data records, or disclosures must state the reporting/calendar year represented by the annual average carbon intensity and the publication or issue date.",
+  "period_covered": "Annual average value for the most recent year available (Criterion 2), checked against the asset's operational energy reporting period in ENE 19.",
+  "out_of_date": "A figure from an earlier year when a more recent annual supplier value is available, or an undated figure whose reporting year cannot be verified."
+ },
+ "inputs_required": [
+  {
+   "item": "Confirmation from ENE 19 and Part 1 (ENE 05, ENE 06, ENE 09, ENE 09a, ENE 09b) of whether the asset uses district heating and/or district cooling, plus the supplier name(s).",
+   "if_missing": "Stop and ask the orchestrator or assessor for ENE 19 and Part 1 district energy confirmation before entering any values."
+  },
+  {
+   "item": "Supplier-issued document(s) stating the annual average carbon intensity in kgCO₂eq/kWh delivered heat and/or cooling, the year covered, and emissions scope (Scope 1, Scope 2 generation electricity, and distribution losses).",
+   "if_missing": "Do not enter a generic benchmark or unverified figure. Note in notes.md what supplier evidence is missing and leave the input blank / not known."
+  }
+ ],
+ "method": [
+  "Check inputs_required and cross-check ENE 19 and Part 1 (ENE 05, ENE 06, ENE 09, ENE 09a, ENE 09b) to confirm whether district heating and/or district cooling supplies the asset.",
+  "If neither district heating nor district cooling supplies the asset, record that ENE 20 does not apply and enter no carbon intensity values.",
+  "Verify that each carbon intensity figure comes directly from the asset's district heating or cooling supplier (Criterion 1), matching the supplier named on bills or supply agreements.",
+  "Verify that the figure is an annual average for the most recent year available (Criterion 2) and record the year covered and publication date.",
+  "Check that the document explicitly states the emissions boundary includes Scope 1 fuels used to generate heat/cooling, Scope 2 electricity used to generate heat/cooling, and distribution losses (Criterion 3). If the document omits any of these, record what it does and does not mention in notes.md and do not enter an unverified value.",
+  "Confirm the unit is kgCO₂eq/kWh delivered heat (Question 1) and/or kgCO₂eq/kWh delivered cooling (Question 2).",
+  "Record the verified values, supplier names, reporting year, and document citations in spec.json and comment.txt, and log any gaps or doubts in notes.md."
+ ],
+ "traps": [
+  {
+   "text": "Do not use a generic national factor, grid electricity factor, or another network's factor; the carbon intensity must come from the asset's own district heating/cooling supplier.",
+   "source": "manual criterion 1 (Page 305 of 379)"
+  },
+  {
+   "text": "Document dates and reporting periods matter: do not accept an outdated supplier report when a more recent annual value is available, or an undated figure whose reporting year cannot be checked against the assessment reporting period.",
+   "source": "manual criterion 2 (Page 305 of 379); kit note (not BRE)"
+  },
+  {
+   "text": "A plant-gate generation factor that omits Scope 2 electricity used for heat/cooling generation or omits network distribution losses does not meet Criterion 3.",
+   "source": "manual criterion 3 (Page 305 of 379)"
+  },
+  {
+   "text": "Check units carefully: values must be kgCO₂eq per kWh of delivered heat or cooling, not gCO₂eq/kWh or per kWh of primary input fuel.",
+   "source": "manual questions 1 and 2 (Page 305 of 379)"
+  },
+  {
+   "text": "If a supplier document does not mention distribution losses or Scope 2 electricity, write that it does not state them—never write that it confirms there are none.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "Ensure consistency with ENE 19 and Part 1 (ENE 05, ENE 06, ENE 09, ENE 09a, ENE 09b): do not report a district carbon intensity if no district heating/cooling is present, and do not overlook ENE 20 if district energy is reported in ENE 19.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Confirm whether the building is connected to a district heating and/or district cooling network and verify the supplier name(s) on utility bills or supply contracts.",
+  "Obtain the supplier's most recent annual carbon intensity disclosure showing kgCO₂eq/kWh delivered heat/cooling, the year covered, and confirmation of Scope 1, Scope 2, and distribution losses."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Operational energy assessment reporting period (12-month period covered by consumption data)",
+   "owner": "ENE 19",
+   "used_by": [
+    "ENE 20"
+   ],
+   "rule": "ENE 20 aligns its supplier verification with the ENE 19 operational energy reporting period while using the supplier's most recent available annual average carbon intensity figure (Criterion 2)."
+  },
+  {
+   "fact": "Presence and supplier identity of district heating and/or district cooling serving the asset",
+   "owner": "ENE 19",
+   "used_by": [
+    "ENE 20",
+    "ENE 05",
+    "ENE 06",
+    "ENE 09",
+    "ENE 09a",
+    "ENE 09b"
+   ],
+   "rule": "District heating and district cooling presence and supplier names must be consistent across Part 1 (ENE 05, ENE 06, ENE 09, ENE 09a, ENE 09b) and Part 2 (ENE 19, ENE 20)."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "ENE 19",
+   "title": "Energy consumption",
+   "kind": "feeds",
+   "why": "ENE 19 captures the district heating and district cooling consumption (kWh) paired with ENE 20's carbon intensity inputs in the 50-credit Operational Energy Rating calculator."
+  },
+  {
+   "code": "ENE 05",
+   "title": "Cooling",
+   "kind": "shared_fact",
+   "why": "Part 1 ENE 05 identifies whether cooling is supplied by a district cooling network; align with Question 2."
+  },
+  {
+   "code": "ENE 06",
+   "title": "Heating",
+   "kind": "shared_fact",
+   "why": "Part 1 ENE 06 identifies whether space heating is supplied by a district heating network; align with Question 1."
+  },
+  {
+   "code": "ENE 09",
+   "title": "Hot water",
+   "kind": "shared_fact",
+   "why": "Part 1 ENE 09 identifies whether domestic hot water is supplied by a district heating network; align with Question 1."
+  },
+  {
+   "code": "ENE 09a",
+   "title": "District cooling",
+   "kind": "shared_fact",
+   "why": "Part 1 issue-list entry for district cooling (redirected to ENE 05); confirms whether district cooling applies."
+  },
+  {
+   "code": "ENE 09b",
+   "title": "District heating",
+   "kind": "shared_fact",
+   "why": "Part 1 issue-list entry for district heating (redirected to ENE 06 and ENE 09); confirms whether district heating applies."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the entered value(s). Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row per district service: item = 'District heating: supplier, year covered, Scope 1/Scope 2/distribution losses confirmation, source', value = '<value> kgCO₂eq/kWh' or 'Not known' or 'N/A (no district heating)'; and one row for 'District cooling: ...'.",
+  "part2_pack_spec_note": "Part 2 pack spec note: build_credit_doc.py has no dedicated fields for document issue/review dates, period covered, interview records, or separate exemplary credits. Put each document's title, date, and period covered, plus interviewee name/role and interview date, in calc_rows as [item, value] pairs and in why; attach every policy, record, or interview note in files[] with kind='doc'; and record any exemplary credits in answer_label, answer_text, and calc_result while keeping credits_expected as standard credits only."
+ },
+ "outputs": {
+  "spec": "specs/drafts/ENE20/spec.json",
+  "comment": "specs/drafts/ENE20/comment.txt",
+  "notes": "specs/drafts/ENE20/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

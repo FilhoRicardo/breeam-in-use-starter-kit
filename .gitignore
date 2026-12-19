@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / Office temp files
+.DS_Store
+Thumbs.db
+~$*.xlsx
+~$*.docx
+
+# Per-building runtime outputs (keep project data out of the starter-kit repo)
+register.xlsx
+evidence/
+pictures/
+specs/
+_exports/
+_submitted/
+_superseded/
+credit_map.html

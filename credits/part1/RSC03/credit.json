@@ -1,0 +1,203 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "RSC 03",
+ "title": "Resources inventory",
+ "category": "RSC",
+ "max_credits": 4,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "single",
+ "manual": {
+  "section": "Rsc 03 Resources inventory",
+  "manual_pages": "208-210",
+  "find_in_text_file": "Rsc 03 Resources inventory",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Track installed materials to promote reuse and cut virgin demand.",
+ "question": "Was a building resources inventory completed within five years?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Yes, simple resources inventory",
+   "credits": 2
+  },
+  {
+   "letter": "D",
+   "label": "Yes, extended resources inventory",
+   "credits": 4
+  }
+ ],
+ "answer_rule": "Single select. Award C (2 credits) if completed within the last 5 years, criteria 1-4 are met, and all simple resources inventory items (a-d) are provided for each significant resource. Award D (4 credits) only if all extended items (e-h) are also provided. Otherwise B (0 credits). Where evidence is incomplete, choose the lower option.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "C, D",
+   "summary": "RSC 01 Condition survey must be answered D or E with all relevant criteria met, or the asset must be under 5 years old with RSC 01 filtered out."
+  },
+  {
+   "n": 2,
+   "applies": "C, D",
+   "summary": "The inventory must be produced by a competent person who meets the RSC 01 competent person criteria and has appropriate circular economy knowledge for maintaining and realising resource value."
+  },
+  {
+   "n": 3,
+   "applies": "C, D",
+   "summary": "Where RSC 01 Condition survey is answered D or E, the resources inventory must be fully coordinated with the condition survey."
+  },
+  {
+   "n": 4,
+   "applies": "C, D",
+   "summary": "The inventory must be an electronic schedule (such as a spreadsheet) or held in a building information model (BIM) useable by the asset-managing organisation."
+  },
+  {
+   "n": "Simple resources inventory",
+   "applies": "C, D",
+   "summary": "For each significant resource (construction product, fitting, or furniture; minor fixings, adhesives, and seals may be excluded), record: (a) functional classification and (b) constituent materials using a nationally recognised system (e.g. Uniclass), (c) location, and (d) estimated quantity in a suitable unit."
+  },
+  {
+   "n": "Extended resources inventory",
+   "applies": "D",
+   "summary": "In addition to simple items (a-d), provide guidance for each significant resource on: (e) current financial value, (f) maintaining value through planned maintenance, repair, component replacement, and refurbishment, (g) maintaining value during disassembly and demolition based on remaining service and asset life, and (h) maximising income or avoiding costs via reuse or recycling after disassembly or demolition, including future developments."
+  }
+ ],
+ "evidence_required": [
+  "Copy of the resources inventory (electronic schedule or useable BIM extract), with sections identified against each answer and criterion (manual criteria 3 and 4).",
+  "Confirmation of completion date within the last 5 years (manual question).",
+  "RSC 01 Condition survey outcome (answer D or E, or asset under 5 years old) and condition survey cross-reference showing coordination (manual criteria 1 and 3).",
+  "Author competence records meeting RSC 01 criteria and circular economy principles knowledge (manual criterion 2; BREEAM evidential requirements)."
+ ],
+ "inputs_required": [
+  {
+   "item": "The resources inventory file (electronic schedule or BIM extract) showing completion date, author, and all resource fields.",
+   "if_missing": "Answer B (No). Do not assume compliance from narrative statements without inspecting the inventory file."
+  },
+  {
+   "item": "RSC 01 Condition survey answer and evidence (or confirmation that the asset is under 5 years old and RSC 01 is filtered out) from the Facts sheet and RSC 01 row.",
+   "if_missing": "Stop and check RSC 01 first. Without RSC 01 at D or E (or asset age under 5 years), RSC 03 cannot achieve C or D."
+  },
+  {
+   "item": "Author competence evidence covering RSC 01 competent person criteria and circular economy principles knowledge.",
+   "if_missing": "Without evidence for both parts of criterion 2, answer B (No) and log the gap in notes.md."
+  }
+ ],
+ "method": [
+  "Check inputs_required and confirm RSC 01 status in the Facts sheet and RSC 01 row (answer D or E with all criteria met, or asset under 5 years old with RSC 01 filtered out). If not met, answer B.",
+  "Verify the inventory completion date is within the last 5 years.",
+  "Verify criterion 4: the inventory is an electronic schedule (e.g. spreadsheet) or held in a BIM useable by the organisation managing the asset.",
+  "Verify criterion 2: confirm the author meets RSC 01 competent person criteria and has circular economy principles knowledge.",
+  "Verify criterion 3: if RSC 01 is answered D or E, confirm the resources inventory is fully coordinated with the condition survey.",
+  "Review significant resources (construction products, fittings, furniture) against simple inventory items (a)-(d): nationally recognised classification for functional type and constituent materials, location, and estimated quantity. If any item is missing, answer B.",
+  "If all simple items and criteria 1-4 are met, check whether all extended items (e)-(h) are covered for each significant resource. Select C (2 credits) for simple, or D (4 credits) only if all extended items are complete.",
+  "State every check result and source (file name, sheet or section, and date) in comment.txt and spec.json."
+ ],
+ "traps": [
+  {
+   "text": "Even a complete resources inventory cannot achieve C or D unless RSC 01 Condition survey is answered D or E (with all criteria met), or the asset is under 5 years old and RSC 01 is filtered out.",
+   "source": "manual criterion 1"
+  },
+  {
+   "text": "Where RSC 01 is answered D or E, an inventory prepared independently without full coordination with the condition survey fails criterion 3.",
+   "source": "manual criterion 3"
+  },
+  {
+   "text": "The resources inventory must have been completed within the last 5 years.",
+   "source": "manual question"
+  },
+  {
+   "text": "A static PDF or paper report alone does not meet criterion 4; it must be an electronic schedule or held in a useable BIM.",
+   "source": "manual criterion 4"
+  },
+  {
+   "text": "Meeting RSC 01 competent person criteria alone is insufficient; criterion 2b also requires knowledge of circular economy principles for maintaining and realising resource value.",
+   "source": "manual criterion 2"
+  },
+  {
+   "text": "Functional classification and constituent materials must follow a nationally recognised classification system (such as Uniclass); ad-hoc labels do not comply.",
+   "source": "manual Simple resources inventory a, b"
+  },
+  {
+   "text": "Missing any single extended requirement (e)-(h), such as end-of-life disassembly guidance or future reuse and recycling developments, drops the answer from D to C.",
+   "source": "manual Extended resources inventory e-h"
+  },
+  {
+   "text": "Answer A is 'Question not answered' (0 credits) and B is 'No' (0 credits). Simple is C (2 credits) and Extended is D (4 credits).",
+   "source": "manual answer table"
+  },
+  {
+   "text": "A prior answer in a tracker sheet or earlier register row is not evidence. Work from the inventory file, RSC 01 records, and dated competence evidence only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Has a resources inventory been completed in the last 5 years, and is it stored as an electronic spreadsheet or useable BIM?",
+  "Was RSC 01 Condition survey answered D or E (or is the asset under 5 years old), and how is the inventory coordinated with it?",
+  "Who produced the inventory, and what evidence confirms RSC 01 competence plus circular economy knowledge?",
+  "Does the inventory record functional classification and constituent materials using a nationally recognised system, plus location and estimated quantity for each significant resource?",
+  "If an extended inventory is claimed, does it cover current financial value, maintenance/refurbishment value retention, disassembly/demolition guidance, and reuse/recycling income or cost avoidance?"
+ ],
+ "shared_facts": [
+  {
+   "fact": "RSC 01 Condition survey answer (D or E) or asset age under 5 years (RSC 01 filtered out)",
+   "owner": "RSC 01",
+   "used_by": [
+    "RSC 03"
+   ],
+   "rule": "Use the exact RSC 01 answer and asset age recorded in the Facts sheet and RSC 01 row."
+  },
+  {
+   "fact": "Condition survey reference and competent person criteria",
+   "owner": "RSC 01",
+   "used_by": [
+    "RSC 03"
+   ],
+   "rule": "Use the same condition survey reference and competent person assessment across RSC 01 and RSC 03."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "RSC 01",
+   "title": "Condition survey",
+   "kind": "shared_fact",
+   "why": "Criteria 1, 2a, and 3 require RSC 01 to be answered D or E (or filtered out for assets under 5 years old), matching competent person criteria, and full coordination with the condition survey."
+  },
+  {
+   "code": "RSC 02",
+   "title": "Reuse and recycling facilities",
+   "kind": "distinguish",
+   "why": "RSC 02 assesses operational reuse and recycling storage facilities, whereas RSC 03 assesses an electronic or BIM inventory of building resources."
+  },
+  {
+   "code": "RSC 05",
+   "title": "Sustainable procurement",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 RSC 05: Consumables, equipment, and material flows procured under RSC 05 options D and E should be consistent with the resources tracked in RSC 03."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row each for completion date, RSC 01 link and coordination, author competence, electronic/BIM format, simple items (a-d), extended items (e-h), and final answer."
+ },
+ "outputs": {
+  "spec": "specs/drafts/RSC03/spec.json",
+  "comment": "specs/drafts/RSC03/comment.txt",
+  "notes": "specs/drafts/RSC03/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

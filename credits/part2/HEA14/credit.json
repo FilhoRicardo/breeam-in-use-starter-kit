@@ -1,0 +1,272 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 2,
+  "part_name": "Management Performance"
+ },
+ "code": "HEA 14",
+ "title": "Thermal comfort",
+ "category": "HEA",
+ "max_credits": 8,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "multi",
+ "manual": {
+  "section": "Hea 14 Thermal comfort",
+  "manual_pages": "272-275",
+  "find_in_text_file": "Hea 14 Thermal comfort",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Keep occupants comfortable by monitoring indoor thermal conditions.",
+ "question": "Is occupant thermal comfort regularly tracked in occupied zones?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Yes, through temperature measurement",
+   "credits": 2
+  },
+  {
+   "letter": "D",
+   "label": "Yes, through detailed thermal comfort measurement and analysis",
+   "credits": 4
+  },
+  {
+   "letter": "E",
+   "label": "Yes, through occupant thermal satisfaction surveys",
+   "credits": 4
+  }
+ ],
+ "answer_rule": "Multi-select (select all that apply, maximum 8 credits). Only one of C (2 credits) or D (4 credits) may be selected; either C or D may be combined with E (4 credits) for 6 or 8 credits respectively. Criterion 5 applies to all credit-earning options (C, D, E): without both feedback procedures/records and senior management review evidence, select B (No).",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "C",
+   "summary": "Temperature is measured and monitored during operational hours throughout the year in a representative number of occupied spaces via real-time sensor networks (such as a BMS), data loggers, or spot measurements."
+  },
+  {
+   "n": 2,
+   "applies": "E",
+   "summary": "Occupant thermal satisfaction surveys follow the Methodology format (or a compliant wider survey such as MAN 02 or BUS), are completed at least annually, and are offered to all asset users or a representative sample."
+  },
+  {
+   "n": 3,
+   "applies": "E",
+   "summary": "A reasonable survey response rate is achieved, defined as at least 35% or an assessor-judged reasonable rate where there are fewer than 45 occupants."
+  },
+  {
+   "n": 4,
+   "applies": "D",
+   "summary": "Thermal comfort in occupied spaces is evaluated using a detailed measurement and analysis method meeting ANSI/ASHRAE Standard 55-2017 (Informative Appendix L PMV or Adaptive Model), ISO 7730:2005 (Annex A Category C), EN 16798-1:2019 (Annex B Category III), or an equivalent local standard."
+  },
+  {
+   "n": 5,
+   "applies": "All",
+   "summary": "Procedures are in place to address issues and feedback from temperature/thermal comfort measurements and/or occupant surveys, and results plus potential improvement measures are presented to and considered by senior management."
+  }
+ ],
+ "asset_type_note": "An occupied space is a room or space likely to be occupied for 30 minutes or more by an asset user, excluding atria or concourses, entrance halls or reception areas, ancillary spaces (circulation areas, storerooms, plant rooms), and operational or storage areas in industrial assets (manual Definitions, p. 275).",
+ "evidence_required": [
+  "Procedure and actual records for addressing thermal comfort feedback and issues from measurements and/or surveys (Criterion 5, required for all credit-earning options).",
+  "Documentation such as meeting minutes showing senior management reviewed measurement/survey results and any potential improvement measures (Criterion 5).",
+  "Temperature measurement logs, BMS/sensor data, or spot-measurement records covering operational hours throughout the year across representative occupied spaces (Criterion 1 / Option C).",
+  "Detailed physical measurement data, calculations, and compliance analysis against ANSI/ASHRAE 55-2017, ISO 7730:2005, EN 16798-1:2019, or an equivalent local standard (Criterion 4 / Option D).",
+  "Occupant thermal satisfaction survey questionnaire, distribution proof, response rate calculation, and survey analysis records (Criteria 2-3 / Option E)."
+ ],
+ "documents_required": [
+  {
+   "document": "Temperature monitoring records or BMS/data-logger exports (for Option C)",
+   "must_show": "Dated temperature readings taken during operational hours throughout the reporting year across a representative set of occupied spaces (excluding reception, atria, circulation, plant, and industrial operational/storage areas)."
+  },
+  {
+   "document": "Detailed thermal comfort measurement and analysis report (for Option D)",
+   "must_show": "Physical measurement data, calculation assumptions, occupied spaces evaluated, dates, and explicit pass against ANSI/ASHRAE 55-2017 (PMV or Adaptive Model), ISO 7730:2005 (Category C), EN 16798-1:2019 (Category III), or equivalent local standard."
+  },
+  {
+   "document": "Occupant thermal satisfaction survey package (for Option E)",
+   "must_show": "Survey questions matching the Methodology 5-question scope (or a qualifying wider survey such as MAN 02 or BUS), issue date within the annual cycle, proof that all or a representative sample of asset users were invited, total occupant headcount, response rate (>=35%, or assessor justification if <45 occupants), and analysed results."
+  },
+  {
+   "document": "Thermal comfort feedback procedure and action records (for C, D, or E)",
+   "must_show": "Written procedure for addressing measurement anomalies or occupant thermal complaints, supported by dated operational records (tickets, work orders, BMS adjustments, or action logs) proving actual practice."
+  },
+  {
+   "document": "Senior management review documentation (for C, D, or E)",
+   "must_show": "Dated meeting minutes, review pack, or formal sign-off showing thermal comfort measurement and/or survey results and potential improvement measures were presented to and considered by senior management."
+  }
+ ],
+ "interview_questions": [
+  "Which occupied spaces are monitored for temperature or thermal comfort, and how are operational hours and year-round coverage maintained?",
+  "When temperature readings fall outside target ranges or occupants raise thermal complaints, what steps does FM take in practice and where are those actions recorded?",
+  "How often are occupant thermal satisfaction surveys issued, who is invited, and what total occupant headcount is used to calculate the response rate?",
+  "When were the latest thermal comfort results and potential improvement measures presented to senior management, and what record captures their review?"
+ ],
+ "dating_rules": {
+  "how_dated": "All measurement exports, thermal comfort reports, survey distributions and analyses, corrective-action logs, and senior management meeting minutes must carry explicit calendar dates (plus timestamps for operational-hour temperature logs).",
+  "period_covered": "Option C requires temperature data covering operational hours throughout a full 12-month reporting year. Option E requires at least an annual survey cycle within the assessment reporting period. Option D evaluations and Criterion 5 action records and senior management review minutes must fall within the current assessment reporting period.",
+  "out_of_date": "Single-season or short-term spot checks do not satisfy Option C's year-round requirement; surveys older than 12 months without a current annual cycle do not satisfy Option E; undated procedures or prior-period minutes without current-period implementation do not satisfy Criterion 5."
+ },
+ "inputs_required": [
+  {
+   "item": "Assessment reporting period, building operational hours, and list of occupied spaces (applying the manual's Definitions exclusions).",
+   "if_missing": "Do not assume representative coverage. Note the missing space list or reporting window in notes.md and withhold C or D until confirmed."
+  },
+  {
+   "item": "Dated temperature monitoring data (BMS/sensors/loggers/spot measurements) or detailed thermal comfort study report (ASHRAE 55 / ISO 7730 / EN 16798-1 / equivalent local standard).",
+   "if_missing": "Do not award C or D. Record what evidence was checked and what was missing."
+  },
+  {
+   "item": "Dated occupant thermal satisfaction survey questionnaire, distribution proof, occupant headcount, response rate, and results analysis.",
+   "if_missing": "Do not award E."
+  },
+  {
+   "item": "Written feedback/issue-handling procedure, dated corrective-action records, and dated senior management review minutes covering results and potential improvements.",
+   "if_missing": "Criterion 5 applies to all positive answers; if missing, select B (No) even if measurements or surveys exist."
+  }
+ ],
+ "method": [
+  "Check inputs_required, confirm the assessment reporting period, and verify which spaces qualify as occupied spaces under the Definitions exclusions (manual p. 275).",
+  "Check Criterion 5 first as a mandatory gate for all credit-earning answers: verify both a written procedure with actual action records AND dated senior management review documentation (such as meeting minutes) showing results and potential improvements were presented and considered. If Criterion 5 is not met, select B (No).",
+  "Evaluate measurement options (mutually exclusive C vs D): check whether a compliant detailed thermal comfort measurement and analysis report (Criterion 4) qualifies for D (4 credits). If not, check whether year-round operational-hour temperature monitoring across representative occupied spaces (Criterion 1) qualifies for C (2 credits).",
+  "Independently evaluate survey option E (4 credits): verify survey content aligns with the Methodology (or a qualifying wider survey such as MAN 02 or BUS), annual frequency, offer to all or a representative sample of asset users, and response rate (>=35%, or assessor-justified if <45 occupants).",
+  "Select only valid combinations: C+E (6 credits), D+E (8 credits), C only (2 credits), D only (4 credits), E only (4 credits), or B (0 credits). Never select both C and D. Cite exact document names, dates, spaces/response rates in comment.txt, and log doubts in notes.md."
+ ],
+ "traps": [
+  {
+   "text": "Selecting both C and D together is invalid: the manual states only one of C or D can be selected (the 8-credit maximum is D + E, not C + D + E).",
+   "source": "manual Credits table, p. 272"
+  },
+  {
+   "text": "A written feedback procedure alone is not enough for Criterion 5: you must also have records showing issues were addressed AND documentation (e.g. meeting minutes) showing results and potential improvement measures were presented to and considered by senior management. Without Criterion 5, neither C, D, nor E can be awarded.",
+   "source": "manual Criterion 5 and Evidence table, pp. 273, 275"
+  },
+  {
+   "text": "Document dates and the assessment reporting period are decisive: temperature measurement (C) must cover operational hours throughout the year (one seasonal check is not enough), and surveys (E) must be completed at least annually within the current reporting period.",
+   "source": "manual Criteria 1 and 2, p. 272; kit dating note"
+  },
+  {
+   "text": "Do not confuse routine BMS temperature logging (Option C, 2 credits) with detailed thermal comfort measurement and analysis (Option D, 4 credits). Option D requires formal PMV/PPD, Adaptive Model, or local thermal comfort evaluation meeting ASHRAE 55-2017, ISO 7730:2005 Category C, EN 16798-1:2019 Category III, or an equivalent local standard.",
+   "source": "manual Criteria 1 and 4, pp. 272-273"
+  },
+  {
+   "text": "Check the survey response rate denominator carefully for Option E: at least 35% of invited occupants/users is required (or assessor judgement if <45 occupants). A general occupant survey without thermal comfort questions or without representative distribution does not comply.",
+   "source": "manual Criteria 2 and 3, Methodology, pp. 272-275"
+  },
+  {
+   "text": "Apply occupied space exclusions: spaces occupied <30 minutes, atria or concourses, entrance halls or reception areas, ancillary circulation/storerooms/plant rooms, and industrial operational or storage areas are excluded.",
+   "source": "manual Definitions, p. 275"
+  },
+  {
+   "text": "Watch a minor manual cross-reference quirk in the Evidence table (p. 275): the survey evidence row lists criteria '1, 2, 5' instead of '2, 3, 5', and the senior management row refers to 'survey' while Criterion 5 covers measurement and/or surveys. Always require measurement records for C and senior management review for whichever of C, D, or E is claimed.",
+   "source": "manual Criteria 1-5 and Evidence table, pp. 272-275"
+  },
+  {
+   "text": "State what a document actually says rather than treating omissions as negative facts (for example, write that meeting minutes do not mention thermal comfort, never that they state no review happened).",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Check which occupied spaces have wall or zone temperature sensors or data loggers, and photograph representative BMS trend screens or sensors.",
+  "Confirm building operational hours and check whether reception, atria, plant rooms, or industrial operational/storage areas are distinct from occupied spaces.",
+  "Ask site/FM staff how occupant hot or cold complaints are logged and resolved in practice, and inspect local complaint logs or work orders."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Annual occupant survey dates, total occupant headcount, and response rate (when using a wider occupant survey)",
+   "owner": "MAN 02",
+   "used_by": [
+    "MAN 02",
+    "HEA 14"
+   ],
+   "rule": "When a wider MAN 02 occupant satisfaction survey is used for HEA 14 Criterion 2, both credits must cite the same survey issue date, occupant headcount, and response rate."
+  },
+  {
+   "fact": "Installed BMS and zone temperature sensors",
+   "owner": "ENE 11",
+   "used_by": [
+    "ENE 11",
+    "HEA 14"
+   ],
+   "rule": "Any real-time temperature sensor network or BMS claimed under HEA 14 Criterion 1 must match the controls and sensors recorded in Part 1 ENE 11."
+  },
+  {
+   "fact": "Presence of mechanical cooling and heating systems",
+   "owner": "ENE 05",
+   "used_by": [
+    "ENE 05",
+    "ENE 06",
+    "HEA 14"
+   ],
+   "rule": "The building's mechanical cooling and heating status used to select the Criterion 4 standard model (PMV vs. Adaptive / EN 16798-1 category) must match Part 1 ENE 05 and ENE 06."
+  },
+  {
+   "fact": "12-month reporting period for thermal comfort monitoring and annual survey cycle",
+   "owner": "HEA 14",
+   "used_by": [
+    "HEA 14"
+   ],
+   "rule": "Record the exact 12-month reporting period in the Facts sheet so Criterion 1 logs, Criterion 2-3 surveys, and Criterion 5 management reviews are checked against the same window."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "MAN 02",
+   "title": "Management engagement and feedback",
+   "kind": "shared_fact",
+   "why": "HEA 14 Methodology explicitly allows wider occupant satisfaction surveys performed under MAN 02 to demonstrate compliance if they include thermal comfort content; survey dates, occupant counts, and response rates must align."
+  },
+  {
+   "code": "ENE 11",
+   "title": "Installed controls",
+   "kind": "shared_fact",
+   "why": "Real-time BMS or zone temperature sensors claimed for HEA 14 Criterion 1 must be consistent with the controls recorded in Part 1 ENE 11."
+  },
+  {
+   "code": "HEA 07",
+   "title": "User comfort control",
+   "kind": "distinguish",
+   "why": "HEA 07 (Part 1) assesses physical user comfort controls, whereas HEA 14 (Part 2) assesses ongoing thermal comfort monitoring, surveys, and management response."
+  },
+  {
+   "code": "HEA 16",
+   "title": "Indoor air quality management",
+   "kind": "distinguish",
+   "why": "HEA 16 covers indoor air quality management rather than thermal comfort; IAQ measurements alone do not satisfy HEA 14 unless temperature or thermal comfort parameters are also monitored."
+  },
+  {
+   "code": "ENE 05",
+   "title": "Cooling",
+   "kind": "shared_fact",
+   "why": "Presence of mechanical cooling determines which Criterion 4 thermal comfort standard category (mechanically cooled vs. without mechanical cooling / adaptive) applies."
+  },
+  {
+   "code": "ENE 06",
+   "title": "Heating",
+   "kind": "shared_fact",
+   "why": "Heating system coverage defines thermally conditioned occupied spaces and aligns with Criterion 4 evaluation parameters."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file (including document date/period) and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. Include rows for: (1) Criterion 5 gate — feedback procedure, action records, and dated senior management review; (2) Option C or D — monitoring method, spaces/period covered, or detailed standard compliance; (3) Option E — survey scope/date, occupant count, response rate %; and the final row = selected option combination and total credits.",
+  "part2_pack_spec_note": "Part 2 pack spec note: build_credit_doc.py has no dedicated fields for document issue/review dates, period covered, interview records, or separate exemplary credits. Put each document's title, date, and period covered, plus interviewee name/role and interview date, in calc_rows as [item, value] pairs and in why; attach every policy, record, or interview note in files[] with kind='doc'; and record any exemplary credits in answer_label, answer_text, and calc_result while keeping credits_expected as standard credits only."
+ },
+ "outputs": {
+  "spec": "specs/drafts/HEA14/spec.json",
+  "comment": "specs/drafts/HEA14/comment.txt",
+  "notes": "specs/drafts/HEA14/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

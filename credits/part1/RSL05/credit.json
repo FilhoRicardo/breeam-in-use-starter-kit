@@ -1,0 +1,192 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "RSL 05",
+ "title": "Alarm systems",
+ "category": "RSL",
+ "max_credits": 4,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "multi",
+ "manual": {
+  "section": "Rsl 05 Alarm systems",
+  "manual_pages": "226-227",
+  "find_in_text_file": "Rsl 05 Alarm systems",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Protect property via certified fire and intruder alarm installations.",
+ "question": "Are certified fire and intruder alarm systems fitted on the asset?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Fire alarm systems",
+   "credits": 1
+  },
+  {
+   "letter": "D",
+   "label": "The fire alarm system is connected to a monitoring facility that is operational 24 hours a day",
+   "credits": 1
+  },
+  {
+   "letter": "E",
+   "label": "Intruder alarm systems",
+   "credits": 1
+  },
+  {
+   "letter": "F",
+   "label": "The intruder alarm system connected to a monitoring facility that is operational 24 hours a day",
+   "credits": 1
+  }
+ ],
+ "answer_rule": "Multi-select (select all answers that apply, max 4 credits). Select C (1 credit) if a fire alarm system certified to a National or International standard with an audible alarm is fitted; add D (1 credit) only if it is connected to a 24-hour staffed Alarm Receiving Centre (ARC) with emergency response procedures. Select E (1 credit) if an intruder alarm system certified to a National or International standard with an audible alarm is fitted; add F (1 credit) only if it is connected to a 24-hour staffed ARC with emergency response procedures. Select B (0 credits) if neither qualifying system is fitted, or A (0 credits) if unanswered.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "D, F",
+   "summary": "The Alarm Receiving Centre (ARC) monitoring facility must be staffed at all times (24 hours a day) (manual criterion 1, p. 226)."
+  },
+  {
+   "n": 2,
+   "applies": "D, F",
+   "summary": "Emergency response procedures must be in place with contractors and emergency services so ARC monitoring continues while an incident is investigated (manual criterion 2, p. 226)."
+  }
+ ],
+ "evidence_required": [
+  "Documentation showing the fire alarm system is certified or approved to an appropriate National or International standard and provides an audible alarm (manual question and definitions, pp. 226-227), plus photographic or inspection confirmation of the installed system (kit note matching Evidence p. 227).",
+  "Documentation demonstrating the intruder alarm system is approved to an appropriate National or International standard, such as a security grading from UL or LPCB (manual Evidence and Additional information, p. 227).",
+  "Photographic evidence, or confirmation in the assessor's site inspection report, of the installed alarm systems (manual Evidence, p. 227).",
+  "For D or F: monitoring contract or ARC documentation confirming 24-hour staffing at all times, and emergency response procedures with contractors and emergency services (manual criteria 1 and 2, p. 226)."
+ ],
+ "inputs_required": [
+  {
+   "item": "Confirmed inventory of fire and intruder alarm systems at the asset (panel locations, photos and inspection date).",
+   "if_missing": "Do not assume an alarm is installed. Stop and ask the assessor, or log the gap in notes.md and do not award C or E."
+  },
+  {
+   "item": "Certificates or approval records showing compliance with a National or International standard (including security grading where applicable) for each alarm system.",
+   "if_missing": "Do not select C or E without standard approval evidence. Select B if neither system is evidenced, and log the gap in notes.md."
+  },
+  {
+   "item": "Confirmation that each alarm system produces an audible alarm when activated (assessor inspection statement with date, or test/commissioning record).",
+   "if_missing": "Log as a doubt in notes.md; do not claim audibility without evidence."
+  },
+  {
+   "item": "24-hour ARC monitoring contract/certificate and emergency response procedures with contractors and emergency services (if claiming D or F).",
+   "if_missing": "Do not select D or F. Award only C and/or E if those are evidenced, and log the missing monitoring proof in notes.md."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Confirm which fire and intruder alarm systems exist on site from photos and the assessor's dated inspection statement.",
+  "Distinguish fire and intruder alarm panels from carbon monoxide alarms (HEA 10), refrigerant leak alarms (POL 05) and water leak detection panels (WAT 07).",
+  "For fire alarms: check documentation of National or International standard certification and confirmation of an audible alarm (question and definitions, pp. 226-227). Select C only if both are evidenced.",
+  "For fire alarm monitoring: check continuous 24-hour ARC staffing (criterion 1) and emergency response procedures with contractors and emergency services (criterion 2). Add D only if C and both criteria are evidenced.",
+  "For intruder alarms: check approval documentation to a National or International standard, photographic or inspection confirmation of the installed system (Evidence, p. 227) and audible alarm confirmation. Select E only if all are evidenced.",
+  "For intruder alarm monitoring: check continuous 24-hour ARC staffing (criterion 1) and emergency response procedures with contractors and emergency services (criterion 2). Add F only if E and both criteria are evidenced.",
+  "Select B if neither fire nor intruder alarm qualifies. Never combine B with C-F.",
+  "State in the comment which systems were found, their standard approval, audibility, ARC monitoring status and the exact evidence source (document, page, photo number or inspection date)."
+ ],
+ "traps": [
+  {
+   "text": "An installed panel alone is not enough: the question requires certification to a National or International standard, and definitions require an audible alarm when activated.",
+   "source": "manual question and definitions (pp. 226-227)"
+  },
+  {
+   "text": "A dialler or remote alert is not enough for D or F: criterion 1 requires the ARC to be staffed at all times and criterion 2 requires emergency response procedures with contractors and emergency services.",
+   "source": "manual criteria 1 and 2"
+  },
+  {
+   "text": "Do not select D without C, or F without E. Monitoring credits only apply to a qualifying certified alarm system.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "Do not confuse fire or intruder alarm panels with carbon monoxide detectors (HEA 10), refrigerant leak detection systems (POL 05) or water leak detection panels (WAT 07).",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "In the manual Evidence table on page 227, the intruder alarm evidence row is labelled '1' even though Criterion 1 on page 226 covers ARC staffing. Check both intruder approval documentation and ARC criteria separately.",
+   "source": "manual Evidence table (p. 227)"
+  },
+  {
+   "text": "A prior answer in a photo index, tracker sheet or earlier register row is not evidence. Work from photos, certificates, monitoring contracts and the assessor's dated statements only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Is a fire alarm system installed? Photograph the main fire alarm panel, call points/detectors and sounders, and obtain its National or International standard certificate.",
+  "Is an intruder alarm system installed? Photograph the intruder alarm panel, sensors and sounder, and obtain its standard approval or security grading certificate.",
+  "Do both systems sound an audible alarm when activated?",
+  "Is either system monitored 24 hours a day by a staffed Alarm Receiving Centre (ARC)? Obtain the ARC monitoring contract and the emergency response procedures with contractors and emergency services."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Alarm panels and detection systems present on site (distinguishing fire and intruder alarm panels from CO detectors, refrigerant leak detectors and water leak detectors)",
+   "owner": "RSL 05",
+   "used_by": [
+    "HEA 10",
+    "POL 05",
+    "WAT 07"
+   ],
+   "rule": "Use the same panel names, locations and photo numbers in the Facts sheet so CO, refrigerant or water leak panels are never double-counted as fire or intruder alarms."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "HEA 10",
+   "title": "Carbon monoxide detection",
+   "kind": "shared_fact",
+   "why": "Distinguish fire and intruder alarm panels from CO alarms or detectors; panel descriptions and photos in the Facts sheet must stay consistent."
+  },
+  {
+   "code": "POL 05",
+   "title": "Refrigerant leak detection systems",
+   "kind": "distinguish",
+   "why": "Refrigerant leak detection alarms in plant areas are separate from fire and intruder alarm systems."
+  },
+  {
+   "code": "WAT 07",
+   "title": "Leak detection system",
+   "kind": "distinguish",
+   "why": "Water leak detection panels are separate from fire and intruder alarm systems.",
+   "one_way": true,
+   "one_way_reason": "Distinguishes fire/intruder alarms from water leak detection in WAT 07; WAT 07 assesses water leak alarms only."
+  },
+  {
+   "code": "RSL 09",
+   "title": "Fire risk management",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 RSL 09: Maintenance and testing of fire alarm and detection systems connect directly to criterion 5(b) (maintenance of fire protection measures)."
+  },
+  {
+   "code": "RSL 10",
+   "title": "Security risk assessment",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 RSL 10: Intruder or security alarm systems cited as deployed controls in the SRA must be consistent with site alarm hardware assessed under RSL 05."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row per option check: ['Fire alarm (C): standard, audible, source', 'Yes/No (1 or 0)'], ['Fire 24h ARC (D): ARC staffing + emergency procedures, source', 'Yes/No (1 or 0)'], ['Intruder alarm (E): standard, audible, source', 'Yes/No (1 or 0)'], ['Intruder 24h ARC (F): ARC staffing + emergency procedures, source', 'Yes/No (1 or 0)'], and a final result row ['Selected answers & credits', 'e.g. C, D (2 of 4)']."
+ },
+ "outputs": {
+  "spec": "specs/drafts/RSL05/spec.json",
+  "comment": "specs/drafts/RSL05/comment.txt",
+  "notes": "specs/drafts/RSL05/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

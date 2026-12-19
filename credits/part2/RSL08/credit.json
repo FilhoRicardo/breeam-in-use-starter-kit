@@ -1,0 +1,215 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 2,
+  "part_name": "Management Performance"
+ },
+ "code": "RSL 08",
+ "title": "Social risks and opportunities",
+ "category": "RSL",
+ "max_credits": 4,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "single",
+ "manual": {
+  "section": "Rsl 08 Social risks and opportunities",
+  "manual_pages": "346-347",
+  "find_in_text_file": "Rsl 08 Social risks and opportunities",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Evaluate asset exposure to social risks and opportunities.",
+ "question": "Has a social risk and opportunity assessment been completed?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Yes, the asset has been assessed for social risks and opportunities",
+   "credits": 2
+  },
+  {
+   "letter": "D",
+   "label": "Yes, the asset has been assessed for social risks and opportunities and has externally disclosed the metrics used by the asset to assess these risks and opportunities",
+   "credits": 4
+  }
+ ],
+ "answer_rule": "Select a single answer. Award C (2 credits) only when Criteria 1 and 2 are fully evidenced. Award D (4 credits) only when Criteria 1, 2, and 3 are met and the metrics used for the asset are externally disclosed. Otherwise award B (0 credits), or A if unanswered. Where evidence is incomplete, undated, or fails any required criterion, the lower option wins.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "C, D",
+   "summary": "The assessment evaluates material impacts to and from the community and interdependent infrastructure, detailing how impacts on the asset may cascade onto underrepresented groups and encouraging outcomes that strengthen overall community resilience."
+  },
+  {
+   "n": 2,
+   "applies": "C, D",
+   "summary": "A suitably qualified person or organisation—preferably third-party to the asset owner or manager—carried out the assessment within the last five years."
+  },
+  {
+   "n": 3,
+   "applies": "D",
+   "summary": "The externally disclosed metrics cover both the social risks and the social opportunities that are relevant and applicable to the asset."
+  }
+ ],
+ "evidence_required": [
+  "Report detailing the identified social risks and opportunities, the assessment methodology, and key metrics where applicable (manual Evidence table, criteria 1 and 3).",
+  "Evidence of the competency (knowledge, training, and experience) of the individual(s) or organisation that undertook the assessment (manual Evidence table, criterion 2).",
+  "Evidence of external disclosure of the metrics used to assess the asset's social risks and opportunities (required for Option D)."
+ ],
+ "documents_required": [
+  {
+   "document": "Asset-specific social risks and opportunities assessment report",
+   "must_show": "Completion/issue date (within the last five years), methodology, author/organisation, material social risks and opportunities to and from the community and interdependent infrastructure, cascading impacts on underrepresented groups, outcomes enhancing community resilience, and key metrics if Option D is claimed."
+  },
+  {
+   "document": "Assessor competency evidence (CV, qualifications, professional credentials, or organisational capability profile)",
+   "must_show": "Sufficient knowledge, training, and experience of the person or organisation to assess social risks and opportunities, plus whether they are third-party to the asset owner or manager."
+  },
+  {
+   "document": "External disclosure record (published ESG/sustainability report, annual report, or public webpage)",
+   "must_show": "External disclosure of the metrics used to assess this asset's social risks and opportunities, explicitly addressing both relevant risks and relevant opportunities (Option D only)."
+  }
+ ],
+ "interview_questions": [
+  "How was the social risk and opportunity assessment conducted for this asset, and which local community groups and interdependent infrastructure services (such as energy networks or transport systems) were evaluated?",
+  "How were potential cascading impacts on underrepresented groups analysed, and what community resilience outcomes or spaces (such as emergency shelter, cooling centre, meeting space, or tool share) have been implemented or planned?",
+  "Who carried out the assessment, what qualifications and experience do they hold, and are they independent of the asset owner and manager?",
+  "Where are the assessment metrics externally disclosed to the public, and how are they kept aligned with the current assessment?"
+ ],
+ "dating_rules": {
+  "how_dated": "The social risks and opportunities assessment report must carry a clear completion or issue date; any external disclosure must show its publication date or reporting period.",
+  "period_covered": "The assessment must have been completed within the five years preceding the assessment reference date; for Option D, kit practice is to check that the external disclosure corresponds to that valid assessment.",
+  "out_of_date": "An assessment completed more than five years before the assessment reference date, or an undated report whose currency cannot be confirmed, fails Criterion 2 (award B). An outdated external disclosure that no longer reflects the current assessment or omits risk/opportunity metrics fails Option D (fall back to C if Criteria 1 and 2 are met)."
+ },
+ "inputs_required": [
+  {
+   "item": "Assessment reference date / reporting period from the register Facts sheet.",
+   "if_missing": "Stop and log the missing reference date in notes.md before deciding Criterion 2's five-year currency check."
+  },
+  {
+   "item": "Dated asset-specific social risks and opportunities assessment report.",
+   "if_missing": "Do not treat a corporate policy or procedure as an assessment. Award B if confirmed absent, or log missing evidence in notes.md."
+  },
+  {
+   "item": "Competency evidence for the person or organisation that undertook the assessment.",
+   "if_missing": "Without competency evidence, Criterion 2 is not met; award B and log the gap in notes.md."
+  },
+  {
+   "item": "External disclosure record showing the metrics used (for Option D).",
+   "if_missing": "If Criteria 1 and 2 are fully met but external disclosure or dual risk/opportunity metrics are missing, award C (2 credits) and log the gap in notes.md."
+  }
+ ],
+ "method": [
+  "Check inputs_required and confirm the assessment reference date from the Facts sheet.",
+  "Verify that an asset-specific social risks and opportunities assessment report exists; never accept a general corporate ESG/CSR policy, modern slavery statement, or risk procedure alone as an assessment.",
+  "Check Criterion 2: confirm the assessment date is within five years of the assessment reference date and verify competency evidence for the assessor or organisation (noting whether they are third-party, which is preferred).",
+  "Check Criterion 1: confirm the report evaluates material impacts to and from the community and interdependent infrastructure, specifically analyses how impacts on the asset may cascade onto underrepresented groups, and encourages outcomes enhancing overall community resilience.",
+  "Distinguish community-perspective social risks and opportunities from occupant/asset-user physical risks (RSL 06) and climate transition risks (RSL 07).",
+  "If Criteria 1 and 2 are met, check Option D and Criterion 3: verify that metrics address both relevant social risks and relevant social opportunities and are externally disclosed.",
+  "Assign the highest fully evidenced answer (lower option wins where evidence is thin or undated) and cite exact document titles, dates, and page/section numbers in comment.txt and notes.md."
+ ],
+ "traps": [
+  {
+   "text": "Accepting a corporate CSR/ESG policy, modern slavery policy, or risk-assessment procedure as proof of an actual asset-specific social risks and opportunities assessment.",
+   "source": "manual criterion 1 and Evidence table; kit note (not BRE)"
+  },
+  {
+   "text": "Missing or expired assessment date: Criterion 2 requires the assessment to have been carried out within the last five years. Undated reports or assessments older than five years fail Criterion 2.",
+   "source": "manual criterion 2, p. 346"
+  },
+  {
+   "text": "Conflating RSL 08 with occupant/asset-user physical risk assessments (RSL 06). RSL 08 evaluates risks and opportunities from the wider community perspective, including interdependent infrastructure and cascading impacts on underrepresented groups.",
+   "source": "manual criterion 1, p. 346; Definitions, p. 347"
+  },
+  {
+   "text": "Accepting internal KPI trackers as external disclosure, or overlooking Criterion 3's requirement that disclosed metrics cover both relevant social risks and social opportunities.",
+   "source": "manual Answer table and criterion 3, p. 346"
+  },
+  {
+   "text": "Assuming the author is suitably qualified without competency evidence. Criterion 2 requires documented evidence of knowledge, training, and experience (third-party is preferred).",
+   "source": "manual criterion 2 and Evidence table, pp. 346-347"
+  },
+  {
+   "text": "Writing that a document 'states there are no impacts on underrepresented groups' when it simply omits them; always state what the document actually says.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "Treating a prior answer in a tracker sheet or earlier register row as evidence. Work only from the dated assessment report, competency records, external disclosure, and verified interviews.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Confirm with building management whether any community resilience provisions or spaces identified in the social risk assessment (such as an emergency shelter, cooling centre, meeting space, or community initiative) operate on site.",
+  "Observe the asset's interfaces with surrounding community facilities and interdependent infrastructure (such as transport links and utility connections) referenced in the assessment.",
+  "Check whether any publicly disclosed social risk and opportunity metrics or community notices are referenced or displayed on site."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Assessment reporting period and reference date (five-year risk assessment currency anchor)",
+   "owner": "RSL 08",
+   "used_by": [
+    "RSL 08",
+    "RSL 07"
+   ],
+   "rule": "Use the same assessment reference date across Part 1 and Part 2 when checking the five-year validity window for risk assessments."
+  },
+  {
+   "fact": "Social risks and opportunities assessment (completion date, assessor competency, community/underrepresented-group scope, and external metric disclosure)",
+   "owner": "RSL 08",
+   "used_by": [
+    "RSL 08",
+    "MAN 02",
+    "HEA 12"
+   ],
+   "rule": "Record the exact report date, assessor details, community scope, and external disclosure source in the Facts sheet; never record policy documents as completed assessments."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "RSL 07",
+   "title": "Climate-related transition risks and opportunities",
+   "kind": "distinguish",
+   "why": "Both use a five-year risk assessment horizon, but RSL 07 addresses climate transition risks and opportunities whereas RSL 08 addresses wider community social risks and opportunities."
+  },
+  {
+   "code": "MAN 02",
+   "title": "Management engagement and feedback",
+   "kind": "shared_fact",
+   "why": "Stakeholder and community engagement feedback records can inform or corroborate the community impacts and social opportunities evaluated in RSL 08."
+  },
+  {
+   "code": "HEA 12",
+   "title": "Inclusive design",
+   "kind": "shared_fact",
+   "why": "Inclusive physical features for diverse and underrepresented users support mitigation of cascading social impacts on underrepresented groups."
+  },
+  {
+   "code": "RSC 05",
+   "title": "Sustainable procurement",
+   "kind": "shared_fact",
+   "why": "Supply-chain labour relations and modern slavery or forced labour controls intersect with the social risk categories assessed under RSL 08."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. Include rows for: (1) Asset-specific assessment report and Criterion 1 scope (community, interdependent infrastructure, underrepresented groups, resilience outcomes), (2) Assessor competency and five-year date check against reference date (Criterion 2), (3) External disclosure of metrics covering both relevant social risks and opportunities (Option D / Criterion 3), and (4) Final answer and credits.",
+  "part2_pack_spec_note": "Part 2 pack spec note: build_credit_doc.py has no dedicated fields for document issue/review dates, period covered, interview records, or separate exemplary credits. Put each document's title, date, and period covered, plus interviewee name/role and interview date, in calc_rows as [item, value] pairs and in why; attach every policy, record, or interview note in files[] with kind='doc'; and record any exemplary credits in answer_label, answer_text, and calc_result while keeping credits_expected as standard credits only."
+ },
+ "outputs": {
+  "spec": "specs/drafts/RSL08/spec.json",
+  "comment": "specs/drafts/RSL08/comment.txt",
+  "notes": "specs/drafts/RSL08/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

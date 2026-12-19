@@ -1,0 +1,168 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "WAT 08",
+ "title": "Leak prevention",
+ "category": "WAT",
+ "max_credits": 2,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "single",
+ "manual": {
+  "section": "Wat 08 Leak prevention",
+  "manual_pages": "192-193",
+  "find_in_text_file": "Wat 08 Leak prevention",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Minimise undetected wastage and leaks from sanitary fittings and pipework.",
+ "question": "Are demand-regulating flow controls fitted to each WC area or facility?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Yes",
+   "credits": 2
+  }
+ ],
+ "answer_rule": "Yes (C, 2 credits) only if every WC area or sanitary facility has a flow control device. Otherwise B. The answer letters are A, B, C: the Yes option is C, not A.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "C",
+   "summary": "Flow control devices can be: time controller, programmed time controller, volume controller, presence detector and controller, or central control unit. The list is of types that could be considered."
+  },
+  {
+   "n": 2,
+   "applies": "C",
+   "summary": "Control may serve a combined WC area (for example the toilets of one gender in a core). It is not needed per fitting. The aim is to isolate the supply to each WC block when not in use."
+  },
+  {
+   "n": 3,
+   "applies": "C",
+   "summary": "Programmable timed controllers linked to the shut-off device are acceptable where constant use is expected in operating hours."
+  }
+ ],
+ "asset_type_note": "If the asset has no water-using equipment and no water supply (or where the assessment consists solely of an extension with no new water-using equipment because facilities exist in the main building), assess the facilities most likely to be used by occupants and visitors (manual specific note 1).",
+ "evidence_required": [
+  "Photographic evidence of water shut-off controls.",
+  "Manufacturer specifications of shut-off controls.",
+  "Systematic diagram showing the areas of isolation."
+ ],
+ "inputs_required": [
+  {
+   "item": "List of every WC area or sanitary facility the credit covers (floor, name), from the assessor. Use the WAT 09 fixture inventory for what is in each.",
+   "if_missing": "If the room and floor list is missing but the counts are known, you may answer B (No) when no device is found, and log the missing list as a doubt in notes.md. Never answer C without the list."
+  },
+  {
+   "item": "For each WC area: does the assessor know of any automatic device that shuts off or regulates its water supply (timer, volume controller, presence controller, central unit)? Dated statement.",
+   "if_missing": "Treat as none found and say what was and was not looked at."
+  },
+  {
+   "item": "Photos of the shut-off arrangement for each WC area, with photo number, area and floor.",
+   "if_missing": "Cite only what is photographed."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Without the WC area list, stop and ask.",
+  "For each WC area, look for an automatic device that controls the supply to the area (criterion 1). A device that only operates a flush, tap or fitting does not count.",
+  "Manual valves, stop taps and ball valves are not flow control devices. Record them in notes.md as what was found, not as compliance.",
+  "Answer C only if every WC area has such a device (criterion 2 allows one device per block). Otherwise B.",
+  "State in the comment what was looked for, what was found and the source of each (photo number, document and page, or assessor inspection and date)."
+ ],
+ "traps": [
+  {
+   "text": "A sensor that triggers a urinal flush or a tap is not a flow control device on the WC area supply.",
+   "source": "manual criteria 1 and 2"
+  },
+  {
+   "text": "Manual isolation valves count in WAT 09 but not here. Do not describe them as meeting this credit.",
+   "source": "manual criterion 1; WAT 09 criterion 5"
+  },
+  {
+   "text": "The Yes option is C. Answer A is 'question not answered'. Use the letters from credit.json, not from memory.",
+   "source": "manual answer table"
+  },
+  {
+   "text": "Do not say a valve is on 'each' cistern or fixture unless the WAT 09 inventory and Facts sheet say so. Use the Facts sheet wording for valves.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "A prior answer in a photo index, tracker sheet or earlier register row is not evidence. Work from photos, documents and the assessor's statements only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "List every WC area. For each, is there a timer, volume controller, presence controller or central control unit on the water supply to the area?",
+  "Where does the supply to each WC area enter, and what isolates it? Photograph it.",
+  "Photograph any controller, its label or its panel. Ask the site team whether it exists if you cannot see one."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Manual isolation valves on the water supply (what exists and where)",
+   "owner": "WAT 09",
+   "used_by": [
+    "WAT 08"
+   ],
+   "rule": "WAT 08 uses the WAT 09 Facts wording and does not claim more valves than WAT 09 does."
+  },
+  {
+   "fact": "Sensor on the urinal flush",
+   "owner": "WAT 03",
+   "used_by": [
+    "WAT 08"
+   ],
+   "rule": "Same description in both: it serves the urinal flush only."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "WAT 09",
+   "title": "Isolation valves",
+   "kind": "distinguish",
+   "why": "Manual valves count there, not here. Valve wording must match the Facts sheet and WAT 09."
+  },
+  {
+   "code": "WAT 03",
+   "title": "Water efficient equipment: urinals",
+   "kind": "shared_fact",
+   "why": "A urinal sensor exists. It controls the flush only and is not supply control."
+  },
+  {
+   "code": "WAT 02",
+   "title": "Water efficient equipment: toilets",
+   "kind": "shared_fact",
+   "why": "Toilets define the WC areas covered by this credit."
+  },
+  {
+   "code": "WAT 07",
+   "title": "Leak detection system",
+   "kind": "distinguish",
+   "why": "Detecting a leak and shutting off supply on demand are different devices. Do not credit one for the other."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row per WC area: item = 'WC area: toilets/urinals served, flow control device found or none, source', value = 'found' or 'none'. The last row is the result."
+ },
+ "outputs": {
+  "spec": "specs/drafts/WAT08/spec.json",
+  "comment": "specs/drafts/WAT08/comment.txt",
+  "notes": "specs/drafts/WAT08/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

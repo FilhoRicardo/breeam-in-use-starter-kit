@@ -1,0 +1,251 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 2,
+  "part_name": "Management Performance"
+ },
+ "code": "WAT 14",
+ "title": "Water strategy",
+ "category": "WAT",
+ "max_credits": 6,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "multi",
+ "manual": {
+  "section": "Wat 14 Water strategy",
+  "manual_pages": "324-325",
+  "find_in_text_file": "Wat 14 Water strategy",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Cut mains water demand via a targeted operational water strategy.",
+ "question": "Is a water strategy in place for the asset?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Yes",
+   "credits": 2
+  },
+  {
+   "letter": "D",
+   "label": "The water strategy includes replacing water appliances and fittings with low water use equivalents during refurbishment",
+   "credits": 2
+  },
+  {
+   "letter": "E",
+   "label": "The water strategy includes a proactive maintenance policy for installed water systems",
+   "credits": 2
+  }
+ ],
+ "answer_rule": "Select a single answer from A-C. Only where C (Yes, 2 credits) is selected, tick all responses from D (2 credits) and E (2 credits) that apply, for up to 6 credits total (C + D + E). Without senior management approval (criterion 3), C-E cannot be awarded, so answer B (or A if unanswered).",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "D",
+   "summary": "The replacement section of the strategy must include both a programme to replace high water-consuming equipment with low water-use equivalents and a schedule of approved replacement appliances identifiable as low water use through relevant labelling."
+  },
+  {
+   "n": 2,
+   "applies": "D, E",
+   "summary": "Where all water appliances and fittings have already been replaced with low water-use equivalents, a strategy must still remain in place to ensure ongoing good practice."
+  },
+  {
+   "n": 3,
+   "applies": "C - E",
+   "summary": "Senior management must have approved the water strategy."
+  }
+ ],
+ "evidence_required": [
+  "Water strategy document with relevant sections highlighted (manual Evidence table, row All).",
+  "Evidence of senior management approval of the water strategy (criterion 3).",
+  "Replacement programme and schedule of approved low-water-use replacement appliances with relevant labelling, where D is claimed (criterion 1).",
+  "Maintenance logs (manual Evidence table, row 2).",
+  "Evidence of monitoring data (manual Evidence table, row 3)."
+ ],
+ "documents_required": [
+  {
+   "document": "Water strategy document",
+   "must_show": "Written strategy targeting reduced utility-supplied water consumption, water efficiency, and reduced wastage, with relevant sections highlighted and applicability to the assessed asset."
+  },
+  {
+   "document": "Senior management approval record (signed policy page, board/management minutes, or formal sign-off record)",
+   "must_show": "Name/role of senior manager approving the water strategy and the approval date, confirming the version in force."
+  },
+  {
+   "document": "Refurbishment replacement programme and approved replacement appliance schedule (within or annexed to the strategy)",
+   "must_show": "For option D: commitment to replace high water-consuming equipment with low water-use equivalents during refurbishment, plus a schedule identifying approved low-water-use appliances via relevant water-efficiency labelling (or confirmation of ongoing good practice where all fittings are already low water use)."
+  },
+  {
+   "document": "Proactive maintenance policy for installed water systems",
+   "must_show": "For option E: preventive maintenance (scheduled measurements, tests, parts replacement to prevent faults) and predictive maintenance (condition-monitoring techniques to predict when maintenance is needed) covering installed water systems."
+  },
+  {
+   "document": "Water system maintenance logs",
+   "must_show": "Dated records of preventive and/or predictive maintenance activities carried out on installed water systems during the assessment reporting period (Evidence table row 2)."
+  },
+  {
+   "document": "Water monitoring data records",
+   "must_show": "Dated water consumption monitoring data covering the assessment reporting period, demonstrating active tracking under the strategy (Evidence table row 3)."
+  }
+ ],
+ "interview_questions": [
+  "Who in senior management approved the current water strategy, when was it signed off, and when is it next scheduled for review?",
+  "How are refurbishment and fit-out teams required to select replacement taps, toilets, urinals, showers, or appliances, and which water-efficiency labels are accepted in the approved schedule?",
+  "If all fittings are already low water use, how does the strategy prevent backsliding during ad-hoc replacements?",
+  "What preventive and predictive maintenance routines are actually carried out on installed water systems (e.g. cisterns, valves, leak sensors, plant), and where are the completed logs kept?",
+  "How is water monitoring data reviewed against the strategy, and what actions are taken when abnormal consumption or wastage is detected?"
+ ],
+ "dating_rules": {
+  "how_dated": "Strategy document, senior management approval record, maintenance logs, and monitoring data must each carry clear issue/approval or record dates and version identification.",
+  "period_covered": "The manual Wat 14 section does not specify a fixed number of months; confirm the strategy was approved and active prior to or during the assessment reporting period, and that maintenance logs and monitoring data cover the current operational assessment reporting period.",
+  "out_of_date": "A draft, unsigned, or undated strategy, an expired strategy without current re-approval, or maintenance logs/monitoring data predating the assessment reporting period with no current records do not demonstrate compliance."
+ },
+ "inputs_required": [
+  {
+   "item": "Water strategy document (highlighted) and evidence of senior management approval with approval date.",
+   "if_missing": "Without an approved strategy, answer B (No) — or A if not assessed — and do not award C, D, or E. Log missing approval or document in notes.md."
+  },
+  {
+   "item": "Refurbishment replacement programme and labelled low-water-use appliance schedule (for D), or confirmation that all fittings are already low water use with an ongoing good-practice strategy.",
+   "if_missing": "Do not select D; evaluate C and E only."
+  },
+  {
+   "item": "Proactive maintenance policy (preventive and predictive elements) plus dated maintenance logs and water monitoring data (for E and Evidence table rows 2-3).",
+   "if_missing": "Do not select E without both the proactive maintenance policy and supporting maintenance logs. Log missing monitoring data or logs in notes.md."
+  },
+  {
+   "item": "Assessment reporting period from the Facts sheet / WAT 13.",
+   "if_missing": "Stop and confirm the reporting period with the orchestrator before verifying currency of logs and monitoring data."
+  }
+ ],
+ "method": [
+  "Check inputs_required and confirm the assessment reporting period.",
+  "Verify whether a written water strategy exists for the asset and has senior management approval (criterion 3). If missing or unapproved, select B (No) and stop.",
+  "Verify water monitoring data (Evidence table row 3) and record what it covers.",
+  "If an approved water strategy is confirmed, select C (Yes, 2 credits).",
+  "Check D: verify that the strategy includes a refurbishment replacement programme for high water-consuming equipment and a schedule of approved replacement appliances identifiable as low water use by relevant labelling (criterion 1), or a strategy maintaining good practice where all fittings are already low water use (criterion 2). Select D only if all parts are evidenced.",
+  "Check E: verify that the strategy includes a proactive maintenance policy (preventive and predictive maintenance per Definitions) for installed water systems, supported by dated maintenance logs (Evidence table row 2). Select E only if both policy and logs are evidenced.",
+  "Check every document strictly against what it actually states, record dates and page/section references, and put any doubts or missing items in notes.md."
+ ],
+ "traps": [
+  {
+   "text": "D and E cannot be selected unless C (Yes) is selected. Option A-C is single-select; D-E are tick-all-that-apply only when C is selected.",
+   "source": "manual Answer table (Page 324)"
+  },
+  {
+   "text": "A policy or strategy document without senior management approval fails criterion 3 and earns 0 credits (B, not C).",
+   "source": "manual criterion 3 (Page 325)"
+  },
+  {
+   "text": "A general refurbishment statement is not enough for D: criterion 1 requires both a replacement programme AND a schedule of approved appliances identifiable as low water use via relevant labelling.",
+   "source": "manual criterion 1 (Page 324)"
+  },
+  {
+   "text": "Having already installed low-water-use fittings does not exempt the asset from needing a documented strategy: criterion 2 still requires a strategy to maintain ongoing good practice.",
+   "source": "manual criterion 2 (Page 324)"
+  },
+  {
+   "text": "A written proactive maintenance policy alone does not prove implementation: the manual Evidence table requires maintenance logs (row 2) and monitoring data (row 3). Do not accept an unimplemented policy as proof of actual practice.",
+   "source": "manual Evidence table (Page 325); kit rule"
+  },
+  {
+   "text": "Document currency and dates matter: an undated strategy, unapproved draft, or maintenance logs/monitoring data outside the assessment reporting period cannot support C, D, or E.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "Manual Evidence table lists Criteria '2' (Maintenance logs) and '3' (Evidence of monitoring data), which does not match Criteria 2 and 3 text numbering verbatim; request and verify both logs and monitoring data anyway and log any scope ambiguity in notes.md.",
+   "source": "manual Evidence table vs Criteria table (Pages 324-325)"
+  },
+  {
+   "text": "Never write 'the strategy says there is no X' when a document simply does not mention X; state accurately what the document contains and what is omitted.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Confirm with facility management whether the approved water strategy on file is the current active version used on site.",
+  "Inspect sample water-using fittings or refurbishment spare-parts specifications to check alignment with the approved low-water-use appliance schedule and labelling (if D is claimed).",
+  "Verify on-site maintenance logbooks or CAFM/CMMS records showing preventive and predictive water-system maintenance is actually performed (if E is claimed).",
+  "Confirm how water meter / monitoring data is collected and reviewed on site."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Water strategy existence, scope (refurbishment replacement schedule and proactive maintenance policy), and senior management approval status/date",
+   "owner": "WAT 14",
+   "used_by": [
+    "WAT 14",
+    "MAN 04"
+   ],
+   "rule": "Record the exact strategy document title, senior management approval date/role, and confirmed sections in the register Facts sheet."
+  },
+  {
+   "fact": "Assessment reporting period and water monitoring data records",
+   "owner": "WAT 13",
+   "used_by": [
+    "WAT 13",
+    "WAT 14"
+   ],
+   "rule": "Use the same assessment reporting period and water monitoring data records across WAT 13 and WAT 14 (required by WAT 14 Evidence row 3)."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "MAN 04",
+   "title": "Environmental policies and procedures",
+   "kind": "distinguish",
+   "why": "MAN 04 covers overarching environmental policies and procedures, whereas WAT 14 specifically requires a senior-management-approved water strategy with refurbishment replacement and proactive maintenance provisions."
+  },
+  {
+   "code": "WAT 13",
+   "title": "Water consumption reporting",
+   "kind": "shared_fact",
+   "why": "WAT 14 Evidence row 3 requires monitoring data; align monitoring records and the assessment reporting period with WAT 13."
+  },
+  {
+   "code": "WAT 11",
+   "title": "Water consumption",
+   "kind": "shared_fact",
+   "why": "WAT 11 tracks operational utility-supplied water consumption, which aligns with WAT 14's aim of reducing utility-supplied water use."
+  },
+  {
+   "code": "WAT 12",
+   "title": "Water recycling",
+   "kind": "distinguish",
+   "why": "WAT 12 assesses operational water recycling performance, whereas WAT 14 assesses having a documented, approved water strategy."
+  },
+  {
+   "code": "WAT 01",
+   "title": "Water monitoring",
+   "kind": "feeds",
+   "why": "Part 1 water meters/monitoring in WAT 01 provide the operational monitoring data referenced by WAT 14 Evidence row 3."
+  },
+  {
+   "code": "WAT 07",
+   "title": "Leak detection system",
+   "kind": "distinguish",
+   "why": "WAT 07 assesses physical leak detection hardware in Part 1, distinct from the proactive maintenance policy in WAT 14 option E (though maintenance logs may include installed leak-detection systems)."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file (including page/section and date) and why it supports C, D, or E. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row each for: (1) Water strategy and senior management approval (C), (2) Refurbishment replacement programme and labelled low-water-use appliance schedule (D), (3) Proactive maintenance policy and maintenance logs (E), and (4) Water monitoring data (Evidence row 3). Value = 'met' or 'not met' (with credits awarded). Final row is total credits (0, 2, 4, or 6).",
+  "part2_pack_spec_note": "Part 2 pack spec note: build_credit_doc.py has no dedicated fields for document issue/review dates, period covered, interview records, or separate exemplary credits. Put each document's title, date, and period covered, plus interviewee name/role and interview date, in calc_rows as [item, value] pairs and in why; attach every policy, record, or interview note in files[] with kind='doc'; and record any exemplary credits in answer_label, answer_text, and calc_result while keeping credits_expected as standard credits only."
+ },
+ "outputs": {
+  "spec": "specs/drafts/WAT14/spec.json",
+  "comment": "specs/drafts/WAT14/comment.txt",
+  "notes": "specs/drafts/WAT14/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

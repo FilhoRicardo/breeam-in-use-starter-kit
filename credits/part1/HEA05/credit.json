@@ -1,0 +1,192 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "HEA 05",
+ "title": "Minimising flicker from lighting systems",
+ "category": "HEA",
+ "max_credits": 4,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "single",
+ "manual": {
+  "section": "Hea 05 Minimising flicker from lighting systems",
+  "manual_pages": "55-56",
+  "find_in_text_file": "Hea 05 Minimising flicker from lighting systems",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Encourage lighting systems that minimise flicker impact on users.",
+ "question": "Do lighting systems include features that prevent or minimise flicker?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Yes, ≥ 25% of lighting installations have features that minimise or prevent flicker",
+   "credits": 1
+  },
+  {
+   "letter": "D",
+   "label": "Yes, ≥ 50% of lighting installations have features that minimise or prevent flicker",
+   "credits": 2
+  },
+  {
+   "letter": "E",
+   "label": "Yes, ≥ 75% of lighting installations have features that minimise or prevent flicker",
+   "credits": 3
+  },
+  {
+   "letter": "F",
+   "label": "Yes, all lighting installations have features that minimise or prevent flicker",
+   "credits": 4
+  }
+ ],
+ "answer_rule": "Select a single answer (A-F). Calculate the proportion of compliant lighting installations out of all lighting installations in the asset. Never round up across a threshold (for example, 74.9% is D, not E; anything below 100% is E, not F). Where evidence is thin or does not reach a higher threshold, give the lower answer.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "C-F",
+   "summary": "Credits are awarded based on the proportion of lighting installations with flicker-minimising or flicker-preventing features out of the total number of lighting installations."
+  },
+  {
+   "n": 2,
+   "applies": "C-F",
+   "summary": "Compliant lighting examples are: (a) fluorescent and gas discharge lamps with electronic high frequency control gear, (b) non-dimmed LEDs, (c) LEDs dimmed by controlling the current, and (d) incandescent lamps such as halogen. Where DALI or similar systems dim LEDs, technical evidence must show the LED products do not flicker."
+  }
+ ],
+ "evidence_required": [
+  "Visual inspection and photographic evidence by the Assessor confirming the installed lighting meets the criteria (manual, Evidence table).",
+  "Technical specifications for the installed lighting (manual, Evidence table), including evidence of no flicker where DALI or similar systems dim LEDs (criterion 2)."
+ ],
+ "inputs_required": [
+  {
+   "item": "Lighting installation inventory from the assessor: every lighting type and count (or floor/zone installation list) across the asset, including lamp type, control gear/driver, dimming method, and inspection date.",
+   "if_missing": "Do not draft an answer. Return notes.md listing what is missing and stop."
+  },
+  {
+   "item": "Technical specifications or datasheets for the installed luminaires, electronic high frequency control gear, and LED drivers or dimming systems (especially DALI or similar).",
+   "if_missing": "Treat unverified fluorescent/discharge control gear or unverified dimmed LEDs as non-compliant, and log the gap in notes.md."
+  },
+  {
+   "item": "Dated photos of the installed lighting types and any visible control gear or dimming panels, mapped to areas or zones.",
+   "if_missing": "Cite only what is photographed or recorded in dated assessor inspection statements."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Without the assessor's lighting installation inventory, stop and ask for it in notes.md.",
+  "Build the lighting installation table by lamp/luminaire type and count, matching the ENE 07 internal lighting inventory and including any other asset lighting installations.",
+  "For each group, check criterion 2 against visual inspection, photos, and technical specifications: electronic high frequency control gear for fluorescent/discharge (2a), non-dimmed LED (2b), current-controlled dimmed LED (2c), or incandescent/halogen (2d).",
+  "If LEDs are dimmed by DALI or a similar system, require product evidence proving no flicker; without it, mark that group non-compliant.",
+  "Calculate the exact compliant percentage and read the answer band (B-F) without rounding up.",
+  "State the counts, percentage, and sources (photo numbers, datasheet pages, assessor inspection dates) in comment.txt and spec.json."
+ ],
+ "inventory_rules": [
+  {
+   "rule": "Count lighting installations consistently (preferably by luminaire count matching ENE 07) and state the unit used in notes.md and calc_rows.",
+   "source": "manual criterion 1; kit note (not BRE)"
+  },
+  {
+   "rule": "Fluorescent or gas discharge lighting with magnetic or electromagnetic ballasts (not electronic high frequency control gear) does not comply under criterion 2a.",
+   "source": "manual criterion 2a"
+  },
+  {
+   "rule": "Where DALI or similar digital dimming controls LEDs, do not count those LEDs as compliant unless technical specifications confirm current-controlled dimming (2c) or flicker-free performance.",
+   "source": "manual criterion 2"
+  },
+  {
+   "rule": "An assessor statement with no photo is allowed if dated: write 'seen by the assessor on <date>' and never imply a photo exists.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "traps": [
+  {
+   "text": "Fluorescent or gas discharge fittings only comply if controlled by electronic high frequency control gear; older magnetic ballasts do not count.",
+   "source": "manual criterion 2a"
+  },
+  {
+   "text": "LEDs are not automatically compliant when dimmed. DALI or similar dimming systems require explicit evidence that the LED products do not flicker or use current-controlled dimming.",
+   "source": "manual criterion 2"
+  },
+  {
+   "text": "Answer F requires 100% (all) of lighting installations to comply. Any unverified or non-compliant installation drops the answer to E or lower.",
+   "source": "manual answer table and criterion 1"
+  },
+  {
+   "text": "The manual does not define whether 'lighting installations' means luminaire counts, lamp counts, or lit areas; use one consistent unit matching ENE 07 and flag mixed units in notes.md.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "A prior answer in a photo index, tracker sheet, or earlier register row is not evidence. Work only from photos, technical specifications, and dated assessor statements.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "List every lighting type across the asset (internal and external): lamp technology (LED, fluorescent, discharge, halogen/incandescent), count, and locations.",
+  "For fluorescent or gas discharge lighting, check and photograph luminaire labels or maintenance specs to confirm electronic high frequency control gear.",
+  "For LED lighting, confirm whether any fittings are dimmed. If dimmed, record the dimming method (current control vs DALI or similar) and obtain datasheets proving flicker-free performance.",
+  "Photograph representative luminaires, lamps, control gear labels, and dimming panels per area, recording photo numbers and inspection dates."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Internal lighting installation inventory (luminaire types, counts, and ballasts/drivers)",
+   "owner": "ENE 07",
+   "used_by": [
+    "HEA 05",
+    "HEA 03",
+    "HEA 04"
+   ],
+   "rule": "Use the same internal luminaire types and counts across lighting credits, and add any other asset lighting installations covered by HEA 05."
+  },
+  {
+   "fact": "Lighting dimming systems (such as DALI or current-controlled dimming)",
+   "owner": "HEA 04",
+   "used_by": [
+    "HEA 05"
+   ],
+   "rule": "Where dimming controls exist in HEA 04, HEA 05 must verify whether LEDs use current-controlled dimming or have flicker-free product evidence."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "ENE 07",
+   "title": "Internal lighting",
+   "kind": "shared_fact",
+   "why": "Shares the inventory of internal luminaire types, counts, and control gear."
+  },
+  {
+   "code": "HEA 04",
+   "title": "Lighting control",
+   "kind": "shared_fact",
+   "why": "Dimming controls identified in HEA 04 (such as DALI) trigger criterion 2 flicker-evidence checks for LEDs in HEA 05."
+  },
+  {
+   "code": "HEA 03",
+   "title": "Internal and external lighting levels",
+   "kind": "distinguish",
+   "why": "HEA 03 checks illuminance levels and glare on the asset's lighting; HEA 05 checks flicker-minimising features on those installations."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row per lighting installation group: item = 'type, control gear/dimming status, source', value = 'n of m'. End with a total row and the resulting percentage/answer row."
+ },
+ "outputs": {
+  "spec": "specs/drafts/HEA05/spec.json",
+  "comment": "specs/drafts/HEA05/comment.txt",
+  "notes": "specs/drafts/HEA05/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

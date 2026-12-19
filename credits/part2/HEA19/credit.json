@@ -1,0 +1,211 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 2,
+  "part_name": "Management Performance"
+ },
+ "code": "HEA 19",
+ "title": "Drinking water management",
+ "category": "HEA",
+ "max_credits": 2,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "single",
+ "manual": {
+  "section": "Hea 19 Drinking water management",
+  "manual_pages": "293-294",
+  "find_in_text_file": "Hea 19 Drinking water management",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Ensure drinking water outlet numbers and spots keep meeting user needs.",
+ "question": "Are drinking water outlet counts and locations periodically reviewed?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Yes",
+   "credits": 2
+  }
+ ],
+ "answer_rule": "Yes (C, 2 credits) only if dated evidence confirms the number and location of drinking water outlets are reviewed at least annually and after any significant alterations or user-number changes, AND all outlets meet every provision, placement, free-of-charge, accessibility, hygiene, and bottle-refill requirement. Otherwise B.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "C",
+   "summary": "The number and location of drinking water outlets are reviewed at least annually and following any significant alterations to the asset (such as refurbishment) or significant changes in asset user numbers."
+  },
+  {
+   "n": 2,
+   "applies": "C",
+   "summary": "Drinking water outlets must be free of charge, accessible to all regular users including people with disabilities, in a hygienic location and condition, capable of refilling water bottles, and appropriate in number and placement (at least one per floor of occupied space, using assessor judgement)."
+  },
+  {
+   "n": 3,
+   "applies": "C",
+   "summary": "Kitchen-area taps, water coolers, and water fountains qualify as compliant outlets, whereas taps in toilet areas do not due to potential hygiene issues."
+  }
+ ],
+ "asset_type_note": "Hotel: apply criteria only to common areas and staff work areas (e.g. lobby, reception, staff offices, dining areas); guest bedrooms are excluded (Specific note 1). Assets with large visitor numbers (e.g. shopping centres, malls): compliant outlets must also be available to visitors, though separate visitor-only outlets are not needed if regular-user outlets are accessible to visitors (Specific note 2). Occupied space means any room or space likely to be continuously occupied for 30 minutes or more per day by an asset user (Definitions).",
+ "evidence_required": [
+  "Documentation outlining review schedules, significant alterations to the asset, or changes in user numbers (manual Evidence table, criterion 1).",
+  "Documentation such as building plans showing drinking water outlet locations, number of asset users, and occupied space (manual Evidence table, criterion 2).",
+  "Site inspection findings or photographs confirming outlets are free, accessible (including for disabled users), hygienic, capable of refilling bottles, and outside toilet areas."
+ ],
+ "documents_required": [
+  {
+   "document": "Annual drinking water outlet review record or FM review minutes",
+   "must_show": "Completion date within the last 12 months, scope covering outlet numbers and locations across all occupied-space floors, reviewer role, and any post-refurbishment or occupancy-change review."
+  },
+  {
+   "document": "Building floor plans or outlet schedule with occupancy summary",
+   "must_show": "Every floor containing occupied space (30+ minutes continuous daily occupation), regular asset user numbers (and visitor access where applicable), and the exact location and type of each drinking water outlet."
+  },
+  {
+   "document": "Refurbishment or headcount-change record (or dated FM statement)",
+   "must_show": "Whether any significant building alterations or significant user-number changes occurred during the reporting period, and if so, that a follow-up outlet review was carried out."
+  }
+ ],
+ "interview_questions": [
+  "Who conducts the drinking water outlet review, how often is it performed, and where are the dated review records kept?",
+  "Have there been any refurbishments, space reconfigurations, or notable changes in staff or visitor numbers over the past 12 months, and was an outlet review done afterwards?",
+  "Are all listed outlets free of charge, accessible to wheelchair and disabled users, kept in a hygienic location and condition, and able to fill reusable water bottles?",
+  "If the building receives large numbers of visitors, which compliant outlets can visitors freely reach without entering restricted staff-only areas?"
+ ],
+ "dating_rules": {
+  "how_dated": "Review records must carry a clear completion date (day/month/year or month/year) and named reviewer/role; plans and occupancy schedules must show their current issue or verification date.",
+  "period_covered": "Must cover at least one annual review within the 12 months leading up to the assessment reporting date, plus any review triggered by significant alterations or user-number changes in that period.",
+  "out_of_date": "A review dated more than 12 months prior to assessment, an undated review schedule, or a review predating a recent refurbishment or major occupancy change without a subsequent review does not satisfy criterion 1."
+ },
+ "inputs_required": [
+  {
+   "item": "Dated drinking water outlet review documentation covering the last 12 months and any significant asset alterations or occupancy changes.",
+   "if_missing": "If dated review evidence is missing or out of date, answer B (No) and log what is missing in notes.md."
+  },
+  {
+   "item": "Floor-by-floor list of occupied spaces (30+ minutes/day), regular user counts, visitor access requirements (if applicable), and all drinking water outlet locations and types (aligned with HEA 13 and WAT 09).",
+   "if_missing": "Do not answer C without confirming every occupied-space floor; log gaps in notes.md and check HEA 13 / WAT 09 Facts."
+  },
+  {
+   "item": "Site verification or photos confirming each compliant outlet is free of charge, accessible (including to disabled users), hygienic, capable of refilling bottles, and not in a toilet area.",
+   "if_missing": "Do not infer compliance from floor plans alone; treat unverified outlets as not confirmed and answer B if minimum floor coverage cannot be proven."
+  }
+ ],
+ "method": [
+  "Check inputs_required and the register Facts sheet for HEA 13 and WAT 09 outlet/floor data.",
+  "Verify criterion 1: confirm dated evidence of an actual outlet review (not merely an aspirational policy) within the last 12 months, plus a follow-up review if any significant refurbishment or user-number change occurred.",
+  "Verify criterion 2 and Definitions: identify every floor with occupied space (30+ minutes continuous daily use), applying the Hotel or large-visitor-numbers specific notes if relevant, and confirm at least one compliant outlet per occupied-space floor and sufficient capacity for regular users (and visitors).",
+  "Verify criterion 2b-2e and criterion 3 from site records/photos: exclude toilet-area taps, and confirm remaining outlets (kitchen taps, water coolers, water fountains) are free, accessible including for disabled users, hygienic, and able to refill water bottles.",
+  "Remember that a document not mentioning alterations or occupancy changes does not prove none occurred; record what each document actually states.",
+  "Award C only if every criterion (1, 2a-2e, and 3) is fully evidenced; otherwise give B. Record open doubts in notes.md."
+ ],
+ "traps": [
+  {
+   "text": "A general maintenance policy or written procedure mentioning water fountains does not prove a review actually occurred; dated review records or minutes are required.",
+   "source": "manual criterion 1; kit rule on policy vs practice"
+  },
+  {
+   "text": "Check document dates against the assessment reporting period: a review older than 12 months, or completed before a refurbishment or major user-number change, is out of date for criterion 1.",
+   "source": "manual criterion 1"
+  },
+  {
+   "text": "Taps in toilet areas are explicitly non-compliant due to hygiene concerns and must not be counted as meeting floor coverage.",
+   "source": "manual criterion 3"
+  },
+  {
+   "text": "Every floor containing occupied space (continuously occupied for 30 minutes or more per day) needs at least one compliant outlet, not just the ground floor or canteen.",
+   "source": "manual criterion 2a and Definitions"
+  },
+  {
+   "text": "An outlet that cannot fit a reusable water bottle (e.g. a shallow spout), requires payment, is unhygienic, or is inaccessible to disabled users fails criterion 2.",
+   "source": "manual criterion 2b-2e"
+  },
+  {
+   "text": "In buildings with large numbers of visitors, staff-only kitchen taps do not serve visitors; compliant outlets must also be accessible to visitors.",
+   "source": "manual Specific note 2"
+  },
+  {
+   "text": "For hotels, exclude guest bedrooms and assess only common areas and staff work areas.",
+   "source": "manual Specific note 1"
+  },
+  {
+   "text": "Do not write 'the document states there were no alterations' if the document simply omits alterations; state strictly what the document says.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Check every floor with occupied space (30+ minutes/day): is there at least one compliant drinking water outlet (kitchen tap, water cooler, or water fountain) on each floor?",
+  "Confirm none of the counted outlets are toilet-area taps, and photograph each outlet type showing bottle-refill clearance, condition/hygiene, and step-free/accessible approach.",
+  "Confirm whether outlets are free of charge and whether visitors (where large visitor numbers occur) can access compliant outlets.",
+  "Ask FM/management for the most recent dated annual review of outlet numbers and locations, and whether any refurbishments or headcount changes happened in the past year."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Inventory and locations of drinking water outlets by floor (and which floors have occupied space)",
+   "owner": "HEA 13",
+   "used_by": [
+    "HEA 13",
+    "HEA 19",
+    "WAT 09"
+   ],
+   "rule": "Use the exact same outlet list, occupied-space floor list, and compliant vs toilet-tap classification in HEA 13 and HEA 19; plumbed-in outlets also match WAT 09."
+  },
+  {
+   "fact": "Annual drinking water outlet review date and dates of any significant asset alterations or occupancy changes",
+   "owner": "HEA 19",
+   "used_by": [
+    "HEA 19",
+    "MAN 03"
+   ],
+   "rule": "Record the latest review date and any refurbishment or user-number change dates in the Facts sheet so review-cycle alignment with MAN 03 is consistent."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "HEA 13",
+   "title": "Drinking water provision",
+   "kind": "shared_fact",
+   "why": "HEA 13 assesses the physical asset provision of compliant drinking water outlets across occupied-space floors using the same compliance criteria; HEA 19 adds the annual and post-change management review."
+  },
+  {
+   "code": "WAT 09",
+   "title": "Isolation valves",
+   "kind": "shared_fact",
+   "why": "Mains-fed kitchen taps, water coolers, and water fountains counted here are also water-using fixtures in the WAT 09 inventory (unlike non-mains bottled coolers)."
+  },
+  {
+   "code": "HEA 18",
+   "title": "Legionella risk management",
+   "kind": "shared_fact",
+   "why": "Drinking water outlets form part of the domestic water system; hygiene condition and water-safety maintenance findings should align between HEA 18 and HEA 19."
+  },
+  {
+   "code": "MAN 03",
+   "title": "Maintenance policies and procedures",
+   "kind": "shared_fact",
+   "why": "Planned maintenance and review schedules under MAN 03 should align with the annual drinking water outlet review, though a general maintenance policy alone does not satisfy HEA 19 criterion 1."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file (including its date and period covered) and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. Include rows for: annual review date and post-alteration/occupancy-change check; each occupied-space floor showing outlet type/location, hygiene, accessibility, free use, and bottle-refill status; and a final result row.",
+  "part2_pack_spec_note": "Part 2 pack spec note: build_credit_doc.py has no dedicated fields for document issue/review dates, period covered, interview records, or separate exemplary credits. Put each document's title, date, and period covered, plus interviewee name/role and interview date, in calc_rows as [item, value] pairs and in why; attach every policy, record, or interview note in files[] with kind='doc'; and record any exemplary credits in answer_label, answer_text, and calc_result while keeping credits_expected as standard credits only."
+ },
+ "outputs": {
+  "spec": "specs/drafts/HEA19/spec.json",
+  "comment": "specs/drafts/HEA19/comment.txt",
+  "notes": "specs/drafts/HEA19/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

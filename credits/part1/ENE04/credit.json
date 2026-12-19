@@ -1,0 +1,155 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "ENE 04",
+ "title": "Air permeability of the fabric",
+ "category": "ENE",
+ "max_credits": 0,
+ "answer_mode": "calculator",
+ "energy_calculator_pool": 40,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "manual": {
+  "section": "Ene 04 Air permeability of the fabric",
+  "manual_pages": "110-112",
+  "find_in_text_file": "Ene 04 Air permeability of the fabric",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Reduce energy use and carbon via more efficient building fabric and services.",
+ "question": "What is the airtightness test result, or was thermography performed?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Yes",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  }
+ ],
+ "answer_rule": "Asset Energy Calculator input contributing to the 40-credit Asset energy rating pool. Enter the numeric pressure/air leakage test result (m3/h.m2@50Pa) when a valid test exists. Only if no pressure/air leakage test was conducted, answer A (Yes) for a compliant thermographic survey or B (No) if neither was done; omitting a value triggers a pessimistic calculator default.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "All",
+   "summary": "Any air leakage test or thermographic survey must be carried out by a relevant competent person meeting the manual's qualification and experience rules (manual criterion 1, pages 110-111)."
+  }
+ ],
+ "evidence_required": [
+  "Copy of building pressure and/or air leakage test results (manual, Evidence table, page 111).",
+  "Copy of thermographic survey results, if relying on a survey instead of a pressure test (manual, Evidence table, page 111).",
+  "Confirmation of competence levels for the person who performed the testing or survey (manual, Evidence table, page 111)."
+ ],
+ "inputs_required": [
+  {
+   "item": "Building pressure/air leakage test report showing the result in m3/h.m2@50Pa, test standard (ISO 9972:2015), test date, and building completion or structural-change history.",
+   "if_missing": "Check whether a compliant thermographic survey was undertaken instead; if neither report is available, do not enter a test value and answer B (No)."
+  },
+  {
+   "item": "Thermographic survey report (if no air leakage test exists) showing ISO 6781:1983 compliance, treated-space coverage, and any large-complex-building justification.",
+   "if_missing": "Answer B (No) for the thermographic survey fallback and log the missing report in notes.md."
+  },
+  {
+   "item": "Competence credentials for the tester or surveyor (airtightness qualification plus at least ten large non-residential tests in the last five years for air leakage testing; valid Category II ISO 18436-7:2014 or Class II ISO 6781-3:2015 certificate for thermography).",
+   "if_missing": "Do not accept the test result or answer A (Yes) without competence proof; record the gap in notes.md and fall back to the lower option."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Confirm whether a building pressure/air leakage test report or thermographic survey report is held.",
+  "If an air leakage test exists, verify it followed ISO 9972:2015 and was carried out after building construction or after the latest structural changes (manual page 110).",
+  "Verify tester competence: recognised airtightness qualification plus experience on at least ten large non-residential buildings in the last five years (manual page 111). If valid, record the exact m3/h.m2@50Pa result.",
+  "If no valid air leakage test exists, check for a thermographic survey following ISO 6781:1983 covering 100% of treated spaces and internal walls separating treated and untreated zones (manual page 111).",
+  "For large complex buildings where 100% thermographic coverage is impractical, confirm a Category/Class II surveyor deemed it impractical and followed ISO 9972:2015 extent guidance (manual page 111).",
+  "Verify surveyor competence: valid Category II certificate under ISO 18436-7:2014 or Class II certificate under ISO 6781-3:2015 (manual page 111). Answer A (Yes) only if all rules are met; otherwise answer B (No).",
+  "State the test result or survey status, standard, date, and competence evidence source in the comment."
+ ],
+ "traps": [
+  {
+   "text": "Do not award or enter an air leakage test result from before structural alterations or construction completion; testing must be carried out after construction or structural changes.",
+   "source": "manual methodology (page 110)"
+  },
+  {
+   "text": "Do not accept a test or survey without proof of the tester's competence; air leakage testers need both a qualification and ten large non-residential tests in five years, and thermographers need Category II (ISO 18436-7:2014) or Class II (ISO 6781-3:2015).",
+   "source": "manual criterion 1 (p. 110); definitions (p. 111)"
+  },
+  {
+   "text": "Do not answer the thermographic survey question as Yes unless the survey covered 100% of treated spaces (including walls between treated and untreated zones), or a Category/Class II surveyor documented impracticality for a large complex building (note the manual p. 111 partial-coverage rule applies to both thermographic surveys and air tightness testing).",
+   "source": "manual methodology (page 111)"
+  },
+  {
+   "text": "ENE 04 has no standalone credits; it feeds the 40-credit Asset energy rating calculator pool. Leaving it blank or answering B causes the calculator to apply a pessimistic default.",
+   "source": "manual additional information (p. 112); kit note (not BRE)"
+  },
+  {
+   "text": "A prior answer in a tracker sheet or earlier register row is not evidence. Work only from test/survey reports, competence certificates, and assessor statements.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Has a building pressure/air leakage test (ISO 9972:2015) been carried out since construction completion or the latest structural changes? Obtain the full report and tester competence evidence.",
+  "If no air leakage test was done, has a thermographic survey (ISO 6781:1983) been carried out across 100% of treated spaces and boundaries to untreated zones? Obtain the report and Category/Class II certificate.",
+  "Confirm whether any structural alterations have taken place since the test or survey date."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Extent of treated (heated or conditioned) zones versus untreated zones in the building",
+   "owner": "ENE 03",
+   "used_by": [
+    "ENE 04",
+    "ENE 02",
+    "ENE 08"
+   ],
+   "rule": "Use the same heated/conditioned zone boundary across fabric, ventilation, and air permeability assessments."
+  },
+  {
+   "fact": "Date of building completion and any subsequent structural changes",
+   "owner": "ENE 03",
+   "used_by": [
+    "ENE 04"
+   ],
+   "rule": "An air leakage test is only valid if conducted after construction completion or the most recent structural change."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "ENE 03",
+   "title": "Fabric performance",
+   "kind": "shared_fact",
+   "why": "Shares the building envelope boundary, treated-zone extent, and structural-change history in the Asset Energy Calculator."
+  },
+  {
+   "code": "ENE 02",
+   "title": "Percentage of mechanical ventilation",
+   "kind": "shared_fact",
+   "why": "Relies on the same definition of conditioned/treated spaces when feeding the 40-credit Asset Energy Calculator.",
+   "one_way": true,
+   "one_way_reason": "Air permeability interacts with mechanical ventilation assumptions, while ENE 02 only inputs ventilated floor area %."
+  },
+  {
+   "code": "ENE 08",
+   "title": "Ventilation",
+   "kind": "distinguish",
+   "why": "ENE 04 assesses unintended envelope air leakage (m3/h.m2@50Pa), whereas ENE 08 assesses designed ventilation provision.",
+   "one_way": true,
+   "one_way_reason": "Airtightness relates to ventilation efficiency, while ENE 08 only inputs fan/duct/heat-recovery data."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file (test report, survey report, or competence certificate) and why it matters to the input. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. Show rows for: air leakage test result (m3/h.m2@50Pa or none), test standard and date vs structural changes, thermographic survey status (A Yes / B No, if no test), and competence verification. The last row is the calculator input summary."
+ },
+ "outputs": {
+  "spec": "specs/drafts/ENE04/spec.json",
+  "comment": "specs/drafts/ENE04/comment.txt",
+  "notes": "specs/drafts/ENE04/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

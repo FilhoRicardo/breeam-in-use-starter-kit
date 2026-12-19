@@ -1,0 +1,279 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "ENE 09",
+ "title": "Hot water",
+ "category": "ENE",
+ "answer_mode": "calculator",
+ "max_credits": 0,
+ "energy_calculator_pool": 40,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "manual": {
+  "section": "Ene 09 Hot water",
+  "manual_pages": "125-127",
+  "find_in_text_file": "Ene 09 Hot water",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Support lower asset energy demand through efficient hot water generation.",
+ "question": "What on-site or district domestic hot water plant and specs apply?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Is hot water generated on-site?",
+   "credits": 0,
+   "sub_question": "1.",
+   "options_note": "Yes / No"
+  },
+  {
+   "letter": "B",
+   "label": "Is the main on-site hot water system local or centralised?",
+   "credits": 0,
+   "sub_question": "2.",
+   "options_note": "Centralised / local"
+  },
+  {
+   "letter": "C",
+   "label": "What is the main generation type for on-site hot water?",
+   "credits": 0,
+   "sub_question": "3.",
+   "options_note": "Boiler | Heat pump/ reversible chiller | Direct electricity | Other on-site system e.g. CHP/solar thermal | Other (user entry)"
+  },
+  {
+   "letter": "D",
+   "label": "What energy source is used to generate on-site hot water?",
+   "credits": 0,
+   "sub_question": "4.",
+   "options_note": "Question not answered | Electricity | Natural gas | Burning oil/ Kerosene | Gas oil | Fuel oil | Diesel | Petrol | LPG | Other petroleum gas | Coal | Biodiesel | Landfill gas | Other biogas | Wood | Renewable heat source | Renewable cooling"
+  },
+  {
+   "letter": "E",
+   "label": "Please enter the hot water generation efficiency or COP, (if known)",
+   "credits": 0,
+   "sub_question": "5.",
+   "options_note": "Enter value"
+  },
+  {
+   "letter": "F",
+   "label": "In what year was the main hot water generator/hot water system last replaced (if known)?",
+   "credits": 0,
+   "sub_question": "6.",
+   "options_note": "Enter year"
+  },
+  {
+   "letter": "G",
+   "label": "Do you know what types of heat generation are used for the network heat supply?",
+   "credits": 0,
+   "sub_question": "7.a",
+   "options_note": "Yes/No"
+  },
+  {
+   "letter": "H",
+   "label": "What are the main heat generation sources?",
+   "credits": 0,
+   "sub_question": "7.b",
+   "options_note": "Heat source 1 | Heat source 2 | Heat source 3 | Heat source n"
+  },
+  {
+   "letter": "I",
+   "label": "What is the percentage distribution losses for the heat network (if known)?",
+   "credits": 0,
+   "sub_question": "7.c",
+   "options_note": "Enter %"
+  }
+ ],
+ "answer_rule": "Asset Energy Calculator input credit (contributes to the 40-credit asset energy rating pool; standalone max_credits is 0). Select a single option for Q1–Q4 and Q7a–Q7b; enter numeric values for Q5, Q6, and Q7c. Answer Q7a–Q7c only when hot water is provided by district heating (entered under Ene 9b in the BREEAM In-Use Online Platform). Enter every verified value; any omitted field triggers a pessimistic default in the calculator. Never guess a value.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "A-I",
+   "summary": "ENE 09 feeds the 40-credit asset energy rating calculator, so enter all verified data; missing entries receive a pessimistic default value (manual pages 125, 127)."
+  },
+  {
+   "n": 2,
+   "applies": "A-F",
+   "summary": "Questions 1 to 6 capture on-site hot water generation: presence, local or centralised layout, generation type, energy source, efficiency or COP, and replacement year (manual pages 125-126)."
+  },
+  {
+   "n": 3,
+   "applies": "G-I",
+   "summary": "Questions 7a to 7c apply only to hot water supplied by district heating and are entered under Ene 9b in the BREEAM In-Use Online Platform (manual pages 125-126)."
+  },
+  {
+   "n": 4,
+   "applies": "A-I",
+   "summary": "Questions 1 to 4 and 7a to 7b require a single answer selection, whereas questions 5, 6, and 7c require entering a numeric value (manual pages 125-126)."
+  }
+ ],
+ "evidence_required": [
+  "Visual inspection and photographic evidence of water heating systems (All).",
+  "Extract of relevant O&M manuals or copy of manufacturer information confirming generation efficiency or COP (All).",
+  "Installation diagrams (All).",
+  "Documentation showing when the hot water system was installed or replaced: O&M manual extract, manufacturer information, service records, installation records, or maintenance records (All).",
+  "Copy of documentation provided by the district heating operator (Question 7)."
+ ],
+ "inputs_required": [
+  {
+   "item": "Confirmation of how domestic hot water is generated (on-site, district heating, or none), system layout (local or centralised), and installation diagrams.",
+   "if_missing": "Stop and ask the assessor. Do not guess Q1 or Q2; log what is missing in notes.md."
+  },
+  {
+   "item": "Photos of each hot water generator or water heater and its nameplate showing make, model, energy source, efficiency or COP, and year.",
+   "if_missing": "Use only what O&M manuals or dated assessor inspection confirm. Leave unknown numeric values blank rather than guessing."
+  },
+  {
+   "item": "O&M manuals, manufacturer datasheets, or service, installation, or maintenance records confirming efficiency or COP (Q5) and installation or replacement year (Q6).",
+   "if_missing": "Leave Q5 or Q6 blank so the calculator applies its default, and record the missing document in notes.md."
+  },
+  {
+   "item": "For district heating hot water (Q7): operator documentation giving network heat generation sources and percentage distribution losses.",
+   "if_missing": "Select No for Q7a if heat sources are unconfirmed, leave Q7c blank, and log missing operator data in notes.md."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Confirm from site inspection, installation diagrams, and O&M records whether hot water is generated on-site, supplied by district heating, or both.",
+  "Answer Q1 (Yes / No). If on-site hot water is generated, record whether the main system is Centralised or local (Q2), its main generation type (Q3), and its energy source (Q4) using the exact manual labels.",
+  "Verify efficiency or COP (Q5) and year installed or last replaced (Q6) from manufacturer datasheets, nameplates, O&M manuals, or service/installation records. Leave blank if unverified.",
+  "If hot water is supplied by district heating, complete Q7a–Q7c from district heating operator documentation. Note that Q7 lives inside ENE 09 in SD6063 (there is no separate ENE 09b manual section) and is entered under Ene 9b in the BREEAM In-Use Online Platform.",
+  "Cross-check shared hot water and space heating plant, combustion fuels, solar thermal systems, and water fixtures against ENE 01, ENE 06, ENE 14, HEA 10, POL 03, and WAT 09.",
+  "Record every sub-question answer and its evidence source (photo number, document and page, or dated assessor inspection) in the comment and spec."
+ ],
+ "traps": [
+  {
+   "text": "District heating hot water (Q7a–Q7c) is documented inside ENE 09 in SD6063; there is no separate ENE 09b manual section, even though the online platform labels the entry Ene 9b.",
+   "source": "manual page 126"
+  },
+  {
+   "text": "Leaving Q5, Q6, or Q7c blank triggers a pessimistic default value in the asset energy rating calculator. Always check O&M manuals, nameplates, and service records before leaving a field blank.",
+   "source": "manual page 127"
+  },
+  {
+   "text": "Never guess or estimate efficiency, COP, replacement year, or network distribution loss percentage. Only enter values confirmed by evidence.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "Do not confuse space heating (ENE 06) with hot water (ENE 09). Where a single boiler or heat pump serves both, keep type, fuel, efficiency, and year identical across both credits.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "Any combustion water heater (such as a gas or oil boiler) is a shared fact with HEA 10 (carbon monoxide detection) and POL 03 (local air quality).",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "A prior answer in a photo index, tracker sheet, or earlier register row is not evidence. Work from photos, documents, and dated assessor statements only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Is domestic hot water generated on-site, supplied by district heating, or both? Check central plant rooms and all local point-of-use heaters.",
+  "Is the main on-site hot water system centralised or local?",
+  "Photograph every water heater, boiler, calorifier, or heat pump and its nameplate showing make, model, fuel, efficiency or COP, and year.",
+  "Obtain O&M manuals, manufacturer sheets, or installation/service/maintenance records showing efficiency or COP and year installed or last replaced.",
+  "If district heating provides hot water, obtain operator documentation stating network heat generation sources and percentage distribution losses."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Hot water generation system (on-site vs district, centralised/local, type, energy source, efficiency/COP, replacement year)",
+   "owner": "ENE 09",
+   "used_by": [
+    "ENE 01",
+    "ENE 06",
+    "ENE 14",
+    "HEA 10",
+    "POL 03"
+   ],
+   "rule": "Record verified hot water plant facts in the Facts sheet. Keep shared space/water heating equipment details identical across ENE 06 and ENE 09."
+  },
+  {
+   "fact": "Combustion appliances for hot water (fuel-burning boilers or heaters present on site)",
+   "owner": "ENE 09",
+   "used_by": [
+    "HEA 10",
+    "POL 03"
+   ],
+   "rule": "Confirm every fuel-burning water heater so HEA 10 and POL 03 assess the exact same combustion appliances."
+  },
+  {
+   "fact": "Water-using fixtures supplied with hot water",
+   "owner": "WAT 09",
+   "used_by": [
+    "ENE 09"
+   ],
+   "rule": "Use the WAT 09 fixture inventory to verify that all hot water points of use and local heaters are accounted for."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "ENE 01",
+   "title": "Building services",
+   "kind": "shared_fact",
+   "why": "Building services records and energy calculator inputs share the asset's hot water system configuration."
+  },
+  {
+   "code": "ENE 06",
+   "title": "Heating",
+   "kind": "shared_fact",
+   "why": "Combined boilers or heat pumps serving both space heating and hot water must share identical type, fuel, efficiency/COP, and year."
+  },
+  {
+   "code": "ENE 14",
+   "title": "Solar thermal panels",
+   "kind": "shared_fact",
+   "why": "Solar thermal panels used for hot water align with Q3 (CHP/solar thermal) and Q4 (renewable heat source)."
+  },
+  {
+   "code": "HEA 10",
+   "title": "Carbon monoxide detection",
+   "kind": "shared_fact",
+   "why": "Fuel-burning hot water heaters are combustion appliances that require CO detection checks in HEA 10."
+  },
+  {
+   "code": "POL 03",
+   "title": "Local air quality",
+   "kind": "shared_fact",
+   "why": "Combustion hot water boilers determine applicable NOx emission requirements under POL 03."
+  },
+  {
+   "code": "WAT 09",
+   "title": "Isolation valves",
+   "kind": "shared_fact",
+   "why": "The WAT 09 fixture inventory helps confirm all points of hot water demand (central vs local).",
+   "one_way": true,
+   "one_way_reason": "ENE 09 uses fixture/plant context from WAT 09, while WAT 09 only checks isolation valves."
+  },
+  {
+   "code": "ENE 09b",
+   "title": "District heating",
+   "kind": "feeds",
+   "why": "Question 7a-7c in ENE 09 feeds the Ene 9b District heating platform entry for hot water."
+  },
+  {
+   "code": "ENE 20",
+   "title": "Carbon intensity district heating and cooling",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 ENE 20: Part 1 ENE 09 identifies whether domestic hot water is supplied by a district heating network; align with Question 1."
+  },
+  {
+   "code": "HEA 18",
+   "title": "Legionella risk management",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 HEA 18: Hot water generation and storage systems documented in ENE 09 are core water systems in HEA 18 requiring temperature control outside 20-45 C."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. Use one row per ENE 09 sub-question (Q1–Q6, plus Q7a–Q7c if district heating applies): item = 'Q#: <sub-question> (<source>)', value = '<exact manual option, verified value, or Not known / N/A>'."
+ },
+ "outputs": {
+  "spec": "specs/drafts/ENE09/spec.json",
+  "comment": "specs/drafts/ENE09/comment.txt",
+  "notes": "specs/drafts/ENE09/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

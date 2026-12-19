@@ -1,0 +1,308 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 2,
+  "part_name": "Management Performance"
+ },
+ "code": "RSC 05",
+ "title": "Sustainable procurement",
+ "category": "RSC",
+ "max_credits": 8,
+ "minimum_standard": true,
+ "exemplary_credit": true,
+ "exemplary_credits": 2,
+ "answer_mode": "multi",
+ "manual": {
+  "section": "Rsc 05 Sustainable procurement",
+  "manual_pages": "328-332",
+  "find_in_text_file": "Rsc 05 Sustainable procurement",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Encourage buying more sustainable building products and services.",
+ "question": "Is a sustainable procurement plan used for the asset?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No sustainable procurement plan is used",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "The organisation managing the asset has a procurement policy that requires all timber (and timber based) products used during the management of the asset to be legally harvested and traded",
+   "credits": 0
+  },
+  {
+   "letter": "D",
+   "label": "A sustainable procurement plan is used for maintenance, repair, replacement and refurbishment works to the asset",
+   "credits": 2
+  },
+  {
+   "letter": "E",
+   "label": "A sustainable procurement plan is used for procurement of consumables and equipment",
+   "credits": 2
+  },
+  {
+   "letter": "F",
+   "label": "The sustainable procurement plan is used for direct procurement by the organisation managing the asset",
+   "credits": 2,
+   "sub_question": "Which organisations use the sustainable procurement plan(s)?"
+  },
+  {
+   "letter": "G",
+   "label": "The organisation managing the asset requires the use of the sustainable procurement plan for procurement by its contractors who undertake work on the asset. Or, the sustainable procurement plan requirements are covered by the contractor's own procurement policies/plan",
+   "credits": 2,
+   "sub_question": "Which organisations use the sustainable procurement plan(s)?"
+  },
+  {
+   "letter": "H",
+   "label": "The organisation managing the asset requires the use of the sustainable procurement plan for procurement by the occupant(s). Or, the sustainable procurement plan requirements are covered by the occupant's own procurement policies/plan",
+   "credits": 0,
+   "exemplary": true,
+   "sub_question": "Which organisations use the sustainable procurement plan(s)?"
+  },
+  {
+   "letter": "I",
+   "label": "The organisation managing the asset has a third party certified environmental management system (EMS) to ISO 14001:2015 (or another type of certification/assurance that is accepted nationally as an acceptable alternative). The sustainable procurement plan is coordinated with the EMS",
+   "credits": 0,
+   "exemplary": true,
+   "sub_question": "Which organisations use the sustainable procurement plan(s)?"
+  }
+ ],
+ "answer_rule": "Multi-select. Option C (legally harvested and traded timber policy) is a prerequisite for D-I (criterion 1). Options D and E (2 credits each) require F or G (2 credits each) to be selected for any standard credits to be achieved (up to 8 standard credits: D+E+F+G). For exemplary credits (up to 2), H requires D, E, F, and G to be selected, and I requires F and G to be selected (criterion 10). Otherwise A or B (0 credits).",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "D-I",
+   "summary": "Option C must be selected and all relevant criteria satisfied before any of options D through I can be claimed."
+  },
+  {
+   "n": 2,
+   "applies": "C",
+   "summary": "Senior management of the asset-managing organisation must endorse a timber procurement policy (which may form part of a sustainable procurement plan) requiring legally harvested and traded timber for direct procurement and contractors working on the asset."
+  },
+  {
+   "n": 3,
+   "applies": "D-I",
+   "summary": "The sustainable procurement plan must prioritise general products with the optimum combination of ISO 14024 (Type I) or ISO 14025 (Type III) ecolabels, ethical/responsible sourcing certification, lower waste, reusability, local recyclability, local sourcing, reused/recycled content, or circular economy features, and prioritise timber certified to FSC, PEFC, SFI, or an accepted national equivalent."
+  },
+  {
+   "n": 4,
+   "applies": "D-I",
+   "summary": "The sustainable procurement plan must give sourcing guidance for the attributes in criterion 3 and explain how to compare competing products that demonstrate different combinations of those attributes."
+  },
+  {
+   "n": 5,
+   "applies": "D-I",
+   "summary": "For services, the sustainable procurement plan must prioritise and give sourcing guidance on suppliers holding a third-party certified ISO 14001:2015 EMS or an accepted national equivalent."
+  },
+  {
+   "n": 6,
+   "applies": "D-I",
+   "summary": "The sustainable procurement plan must contain sustainability aims, objectives, and strategic targets to guide procurement activities."
+  },
+  {
+   "n": 7,
+   "applies": "D-I",
+   "summary": "The sustainable procurement plan must detail procedures to check and verify effective implementation, and senior management must annually review and endorse targets for increasing sustainable procurement."
+  },
+  {
+   "n": 8,
+   "applies": "D-I",
+   "summary": "Where applied across multiple sites or adopted at an organisational level, the sustainable procurement plan must identify procurement risks and opportunities across social, environmental, and economic issues following ISO 20400:2017."
+  },
+  {
+   "n": 9,
+   "applies": "D-I",
+   "summary": "Senior management of the asset-managing organisation must endorse the sustainable procurement plan and mandate its use during management of the asset."
+  },
+  {
+   "n": 10,
+   "applies": "H, I",
+   "summary": "Exemplary option H can only be selected if D, E, F, and G are selected; exemplary option I can only be selected if F and G are selected."
+  }
+ ],
+ "evidence_required": [
+  "Copy of the timber procurement policy used by the organisation managing the asset and by contractors working on the asset (criterion 2).",
+  "Copy of the sustainable procurement plan with relevant sections mapped to each answer option and criteria 3-9.",
+  "Written acknowledgement or meeting minutes showing senior management reviewed and endorsed annual sustainable procurement targets, plus documentation of senior management names and positions (criterion 7).",
+  "Written confirmation from the asset-managing organisation stating whether the sustainable procurement plan is applied across multiple sites or at an organisational level, and ISO 20400:2017 risk/opportunity coverage where applicable (criterion 8).",
+  "Written endorsement of the sustainable procurement plan by senior management of the asset-managing organisation, plus documentation of senior management names and positions (criterion 9).",
+  "Where contractor (G) or occupant (H) policies/plans are relied upon, equivalent evidence covering criteria 2-9 for each contractor or occupant policy/plan.",
+  "For option I: valid third-party ISO 14001:2015 EMS certificate (or accepted national equivalent) and evidence of coordination between the EMS and the sustainable procurement plan."
+ ],
+ "documents_required": [
+  {
+   "document": "Timber procurement policy",
+   "must_show": "Requirement that all timber and timber-based products used in managing the asset (by the asset-managing organisation directly and by contractors) are legally harvested and traded, plus senior management endorsement."
+  },
+  {
+   "document": "Sustainable procurement plan",
+   "must_show": "Coverage of works (D) and/or consumables and equipment (E); product preference and trade-off guidance (criteria 3-4); timber certification preference (FSC/PEFC/SFI or equivalent); service supplier ISO 14001 preference (criterion 5); aims, objectives, and strategic targets (criterion 6); verification procedures (criterion 7); and ISO 20400:2017 risk/opportunity assessment if multi-site or organisational (criterion 8)."
+  },
+  {
+   "document": "Senior management endorsement and org/role documentation",
+   "must_show": "Signed or minuted endorsement of the timber policy and sustainable procurement plan by named senior managers with their job titles/positions."
+  },
+  {
+   "document": "Annual target review minutes or acknowledgement",
+   "must_show": "Dated record confirming senior management reviewed and endorsed annual targets for increasing sustainable procurement within the current annual cycle."
+  },
+  {
+   "document": "Multi-site / organisational scope confirmation",
+   "must_show": "Confirmation by the asset-managing organisation stating whether the plan is site-specific or multi-site/organisational."
+  },
+  {
+   "document": "Implementation and procurement verification records",
+   "must_show": "Evidence that the plan is actively used (not merely written), such as tender/contract requirements, supplier/contractor checks, or verification records under criterion 7."
+  },
+  {
+   "document": "Contractor and/or occupant procurement policies/plans (for G or H)",
+   "must_show": "Either contractual requirements mandating the asset manager's plan or the contractor's/occupant's own plans meeting all criteria 2-9 with matching endorsements and records."
+  },
+  {
+   "document": "ISO 14001:2015 EMS certificate and coordination evidence (for I)",
+   "must_show": "Third-party certified ISO 14001:2015 certificate (or accepted national alternative) for the asset-managing organisation, valid for the assessment period, and documentation linking the EMS with the sustainable procurement plan."
+  }
+ ],
+ "interview_questions": [
+  "How are timber and timber-based purchases checked for legal harvesting and trading for both in-house teams and contractors?",
+  "Can you walk through a recent maintenance/refurbishment tender or consumables order showing how the criterion 3-5 preference and trade-off guidance was applied?",
+  "How do you check and verify that contractors (and occupants, if claiming H) actually follow the sustainable procurement requirements on site?",
+  "When did senior management last review the annual sustainable procurement targets, and what changes or actions followed?",
+  "Is this procurement plan used at other sites or across the wider organisation, and if so, where is the ISO 20400:2017 risk and opportunity assessment documented?"
+ ],
+ "dating_rules": {
+  "how_dated": "Policies, sustainable procurement plans, senior management endorsements, annual target review minutes/acknowledgements, multi-site confirmations, and EMS certificates must carry explicit issue, review, endorsement, or validity dates and name the signatories and their positions.",
+  "period_covered": "Documents must be active during the assessment reporting period; annual target review and endorsement (criterion 7) must fall within the current 12-month reporting cycle; any ISO 14001:2015 certificate (option I) must be valid at the assessment date.",
+  "out_of_date": "Superseded or unendorsed plans, annual target reviews older than the current annual cycle without a subsequent review, or expired ISO 14001:2015 certificates cannot be used to award credits."
+ },
+ "inputs_required": [
+  {
+   "item": "Timber procurement policy, senior management endorsement, and list of senior management names and positions.",
+   "if_missing": "Cannot select C or any of D-I. Answer B (or A if unanswered) and log what is missing in notes.md."
+  },
+  {
+   "item": "Sustainable procurement plan mapped to criteria 3-9, senior management endorsement, annual target review minutes/acknowledgement, multi-site confirmation, and evidence of actual use.",
+   "if_missing": "Select only C (if C is evidenced) or B, and list missing criteria/documents in notes.md."
+  },
+  {
+   "item": "Scope confirmation for direct procurement (F), contractors working on the asset (G), occupants (H), and ISO 14001:2015 EMS certificate plus coordination evidence (I).",
+   "if_missing": "Do not select F, G, H, or I without the required evidence; remember that neither D nor E scores credits unless F or G is also met."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Verify whether a timber procurement policy meeting criterion 2 is endorsed and applied by both the asset-managing organisation and its contractors (option C).",
+  "If C is not met, do not evaluate D-I for credits; select B (or A if not answered) and stop.",
+  "Map the sustainable procurement plan line by line against criteria 3-9 (product criteria and timber certification preferences, trade-off guidance, service supplier ISO 14001 preference, aims/objectives/targets, verification procedures and annual target review, ISO 20400:2017 if multi-site/organisational, and senior management endorsement with named positions).",
+  "Verify actual use—not just existence of a policy—for works (D) and consumables/equipment (E), and check which organisations use it: direct procurement (F), contractors (G), and occupants (H).",
+  "Where G or H relies on a contractor's or occupant's own policies/plans, verify the same criteria 2-9 evidence for those third-party plans.",
+  "Check criterion 10 gating rules: D or E scores only if F or G is also selected; H requires D, E, F, and G; I requires F and G plus a valid third-party ISO 14001:2015 EMS certificate coordinated with the plan.",
+  "Record exact document titles, dates, page/section references, and senior manager names/positions in notes.md (without citing missing items as negative facts)."
+ ],
+ "traps": [
+  {
+   "text": "Option C (0 credits) is mandatory before any of D-I can be selected (criterion 1). Do not award D-I if the timber procurement policy lacks senior management endorsement or does not cover contractors.",
+   "source": "manual criteria 1 and 2"
+  },
+  {
+   "text": "D and E score 0 credits on their own unless F or G is also selected. Likewise, F and G cannot be selected unless D or E is selected.",
+   "source": "manual answer table"
+  },
+  {
+   "text": "Exemplary option H requires all four of D, E, F, and G; option I requires F and G (plus C and at least one of D/E).",
+   "source": "manual criterion 10 and answer table"
+  },
+  {
+   "text": "If the plan is applied across multiple sites or at an organisational level, criterion 8 makes ISO 20400:2017 risk/opportunity identification mandatory—missing multi-site confirmation or missing ISO 20400:2017 alignment blocks D-I.",
+   "source": "manual criterion 8 and evidence table"
+  },
+  {
+   "text": "Check dates and reporting periods carefully: criterion 7 requires annual target review/endorsement minutes or acknowledgement, and option I requires an in-date ISO 14001:2015 certificate. An undated or out-of-date review or expired certificate fails the criterion.",
+   "source": "manual criterion 7 and option I; kit dating rule"
+  },
+  {
+   "text": "A written plan alone without senior management names/positions, verification procedures, and evidence that the plan is actually used by the organisation/contractors does not establish compliance for D-I.",
+   "source": "manual question, criteria 7 and 9; kit note (not BRE)"
+  },
+  {
+   "text": "State only what each policy or record actually contains; if a plan omits ISO 20400:2017 or trade-off guidance, write that the document does not mention it rather than claiming it states none exists.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Confirm which contractors regularly work on the asset (cleaning, maintenance, gardening, security, refurbishment) and whether their contracts mandate the asset manager's sustainable procurement plan or rely on their own plans.",
+  "Ask site/facilities staff for examples of recent consumables/equipment orders and maintenance/refurbishment works where the sustainable procurement plan was applied.",
+  "If occupant procurement (H) is claimed, confirm how occupant procurement is governed (lease/fit-out clauses or occupant plans) and obtain the occupant's supporting evidence."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Third-party certified ISO 14001:2015 EMS status (certificate, scope, and validity dates)",
+   "owner": "MAN 04",
+   "used_by": [
+    "MAN 04",
+    "RSC 05"
+   ],
+   "rule": "Use the exact same EMS certificate, certified scope, and validity dates across MAN 04 and RSC 05 option I."
+  },
+  {
+   "fact": "Senior management names/positions and sustainable procurement annual target review period",
+   "owner": "RSC 05",
+   "used_by": [
+    "RSC 05",
+    "RSC 06"
+   ],
+   "rule": "Record the reporting period, endorsement dates, and senior management positions once in the Facts sheet and align across linked RSC credits."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "MAN 04",
+   "title": "Environmental policies and procedures",
+   "kind": "shared_fact",
+   "why": "Shares ISO 14001:2015 EMS certification, senior management endorsement governance, and reporting-period alignment."
+  },
+  {
+   "code": "MAN 03",
+   "title": "Maintenance policies and procedures",
+   "kind": "shared_fact",
+   "why": "Contractor scope and maintenance, repair, and replacement works covered in RSC 05 options D and G should align with MAN 03."
+  },
+  {
+   "code": "RSC 06",
+   "title": "Optimising resource use, reuse and recycling",
+   "kind": "distinguish",
+   "why": "RSC 05 assesses sustainable procurement planning and sourcing criteria (including reuse/recyclability), whereas RSC 06 assesses operational resource optimisation, reuse, and recycling."
+  },
+  {
+   "code": "RSC 03",
+   "title": "Resources inventory",
+   "kind": "shared_fact",
+   "why": "Consumables, equipment, and material flows procured under RSC 05 options D and E should be consistent with the resources tracked in RSC 03."
+  },
+  {
+   "code": "RSL 08",
+   "title": "Social risks and opportunities",
+   "kind": "shared_fact",
+   "why": "Supply-chain labour and social risk checks in RSL 08 align with sustainable procurement practices in RSC 05."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line stating what the reader sees in that file (e.g. policy clause, signed endorsement, dated target review minutes, ISO 14001 certificate) and which criterion/option it supports. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. Include one row per criterion/option check (C timber policy; criteria 3-9 plan elements, endorsements, target review date, multi-site check; D works; E consumables/equipment; F direct; G contractors; H occupant exemplary; I EMS exemplary) with value showing met/not met and source, ending with standard credits (0-8) and exemplary credits (0-2).",
+  "part2_pack_spec_note": "Part 2 pack spec note: build_credit_doc.py has no dedicated fields for document issue/review dates, period covered, interview records, or separate exemplary credits. Put each document's title, date, and period covered, plus interviewee name/role and interview date, in calc_rows as [item, value] pairs and in why; attach every policy, record, or interview note in files[] with kind='doc'; and record any exemplary credits in answer_label, answer_text, and calc_result while keeping credits_expected as standard credits only."
+ },
+ "outputs": {
+  "spec": "specs/drafts/RSC05/spec.json",
+  "comment": "specs/drafts/RSC05/comment.txt",
+  "notes": "specs/drafts/RSC05/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

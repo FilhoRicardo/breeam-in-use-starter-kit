@@ -1,0 +1,231 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "ENE 01",
+ "title": "Building services",
+ "category": "ENE",
+ "max_credits": 0,
+ "answer_mode": "calculator",
+ "energy_calculator_pool": 40,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "manual": {
+  "section": "Ene 01 Building services",
+  "manual_pages": "103-104",
+  "find_in_text_file": "Ene 01 Building services",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Cut operational energy use and carbon via more efficient fabric and services.",
+ "question": "Which building services are present in the asset?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "Heating only",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Heating and cooling",
+   "credits": 0
+  },
+  {
+   "letter": "D",
+   "label": "Cooling only",
+   "credits": 0
+  },
+  {
+   "letter": "E",
+   "label": "None (lighting only)",
+   "credits": 0
+  },
+  {
+   "letter": "F",
+   "label": "Hot water only",
+   "credits": 0
+  },
+  {
+   "letter": "G",
+   "label": "Heating and hot water",
+   "credits": 0
+  },
+  {
+   "letter": "H",
+   "label": "Heating and cooling and hot water",
+   "credits": 0
+  },
+  {
+   "letter": "I",
+   "label": "Cooling and hot water",
+   "credits": 0
+  }
+ ],
+ "answer_rule": "Asset Energy Calculator input credit (contributes to the 40-credit energy rating pool; 0 direct credits). Although the manual table header says 'Select all that apply', the rows B-I are combined service options; choose the option matching all qualifying heating, cooling, and hot water services present (or E if lighting only). Heating or cooling systems covering less than 10% of overall floor area may be excluded. Must be answered (not A) to generate the asset energy rating.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "B-I",
+   "summary": "Heating or cooling systems may be excluded from the calculation where the heated or cooled area is less than 10% of the overall building floor area (manual Methodology, p. 103)."
+  },
+  {
+   "n": 2,
+   "applies": "B-I",
+   "summary": "This question must be answered in order to generate the asset energy rating (manual Additional information, p. 104)."
+  }
+ ],
+ "evidence_required": [
+  "Visual inspection and verification with photographic evidence of the listed building service systems (manual Evidence option 1, p. 104).",
+  "Extract from Operational and Maintenance (O&M) manuals listing all building services present in the building (manual Evidence option 2, p. 104).",
+  "Visual inspection and verification together with installation diagrams of the building services (manual Evidence option 3, p. 104)."
+ ],
+ "inputs_required": [
+  {
+   "item": "Assessor's schedule of building services present (space heating, space cooling, domestic hot water, lighting), with inspection date and source.",
+   "if_missing": "Stop and ask the assessor for the building services schedule. Log what is missing in notes.md and do not guess."
+  },
+  {
+   "item": "Where heating or cooling serves only part of the building, total floor area and heated or cooled floor area to verify the 10% exclusion threshold.",
+   "if_missing": "Do not exclude a heating or cooling system under the 10% rule without documented floor areas; include the system or log the gap in notes.md."
+  },
+  {
+   "item": "Supporting evidence for each system present: dated photos, O&M manual extract listing all services, or installation diagrams with visual verification.",
+   "if_missing": "Cite only systems verified by available evidence and list unverified systems as doubts in notes.md."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Confirm the assessor's building services list in the Facts sheet before selecting an option.",
+  "Verify each heating, cooling, hot water, and lighting service against photos, an O&M manual extract, or installation diagrams with visual inspection (manual Evidence, p. 104).",
+  "If a heating or cooling system serves only part of the asset, compare the heated or cooled area against overall floor area; exclude it only if verified below 10% (manual Methodology, p. 103).",
+  "Match the verified services to options B-I. Never leave as A when evidence is complete, as this question is required to generate the asset energy rating.",
+  "Record the present services, any excluded sub-10% systems with floor-area figures, and exact evidence sources in the comment and Facts sheet."
+ ],
+ "traps": [
+  {
+   "text": "The manual table header says 'Select all that apply', yet rows B-I are already combined options (including G-I for hot water combinations). Do not overlook options G-I or double-count services.",
+   "source": "manual Credits table, p. 103"
+  },
+  {
+   "text": "Do not exclude a heating or cooling system as below 10% of floor area without verified heated/cooled area and total floor area figures.",
+   "source": "manual Methodology, p. 103"
+  },
+  {
+   "text": "Leaving ENE 01 as 'Question not answered' (A) prevents the Asset Energy Rating from being generated.",
+   "source": "manual Additional information, p. 104"
+  },
+  {
+   "text": "Mechanical ventilation is assessed in ENE 02 and ENE 08 and is not a standalone option in ENE 01; do not treat ventilation alone as heating or cooling.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "A prior answer in a photo index, tracker sheet or earlier register row is not evidence. Work from photos, O&M manuals, installation diagrams and the assessor's inspection statements only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Which building services are installed: space heating, space cooling, domestic hot water, or lighting only?",
+  "Photograph each major plant item (boilers, chillers, heat pumps, VRF/VRV units, water heaters) or obtain the O&M manual building services summary.",
+  "If heating or cooling covers only a minor zone, what is the heated or cooled floor area compared with the total building floor area?"
+ ],
+ "shared_facts": [
+  {
+   "fact": "Building services present (heating, cooling, hot water, lighting)",
+   "owner": "ENE 01",
+   "used_by": [
+    "HEA 07",
+    "ENE 05",
+    "ENE 06",
+    "ENE 07",
+    "ENE 09",
+    "ENE 10",
+    "ENE 11"
+   ],
+   "rule": "Record the verified presence or absence of space heating, space cooling, domestic hot water, and lighting in the Facts sheet before downstream specialists start."
+  },
+  {
+   "fact": "Heated or cooled floor area percentage (10% exclusion threshold)",
+   "owner": "ENE 01",
+   "used_by": [
+    "ENE 05",
+    "ENE 06",
+    "HEA 07"
+   ],
+   "rule": "If a heating or cooling system is excluded as under 10% of overall floor area, record both areas and the source in the Facts sheet."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "HEA 07",
+   "title": "User comfort control",
+   "kind": "shared_fact",
+   "why": "Shares whether heating and cooling services are present in the asset."
+  },
+  {
+   "code": "ENE 05",
+   "title": "Cooling",
+   "kind": "feeds",
+   "why": "Declaring cooling in ENE 01 determines whether cooling systems are assessed in ENE 05."
+  },
+  {
+   "code": "ENE 06",
+   "title": "Heating",
+   "kind": "feeds",
+   "why": "Declaring heating in ENE 01 determines whether heating systems are assessed in ENE 06."
+  },
+  {
+   "code": "ENE 07",
+   "title": "Internal lighting",
+   "kind": "feeds",
+   "why": "Internal lighting is assessed in ENE 07 for all assets, including lighting-only assets (option E)."
+  },
+  {
+   "code": "ENE 09",
+   "title": "Hot water",
+   "kind": "feeds",
+   "why": "Declaring hot water in ENE 01 determines whether domestic hot water systems are assessed in ENE 09."
+  },
+  {
+   "code": "ENE 10",
+   "title": "Demand side management (DSM) capabilities for electricity",
+   "kind": "shared_fact",
+   "why": "Electrical HVAC and hot water loads considered for DSM must match the building services declared in ENE 01."
+  },
+  {
+   "code": "ENE 11",
+   "title": "Installed controls",
+   "kind": "shared_fact",
+   "why": "Controls assessed in ENE 11 must correspond to the heating, cooling, hot water, and lighting services present in ENE 01."
+  },
+  {
+   "code": "ENE 02",
+   "title": "Percentage of mechanical ventilation",
+   "kind": "shared_fact",
+   "why": "Mechanical ventilation presence and serviced floor area align with ENE 02."
+  },
+  {
+   "code": "ENE 19",
+   "title": "Energy consumption",
+   "kind": "distinguish",
+   "why": "Cross-part link with Part 2 ENE 19: Part 1 ENE 01 feeds the Asset Energy Calculator from installed services specifications, whereas ENE 19 records actual metered operational energy use in Part 2."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row per service (Space heating, Space cooling, Domestic hot water, Lighting) giving status and source, an optional row for any <10% floor-area exclusion, and a final row stating the selected ENE 01 answer."
+ },
+ "outputs": {
+  "spec": "specs/drafts/ENE01/spec.json",
+  "comment": "specs/drafts/ENE01/comment.txt",
+  "notes": "specs/drafts/ENE01/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

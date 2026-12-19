@@ -1,0 +1,260 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "ENE 15",
+ "title": "Monitoring energy end uses",
+ "category": "ENE",
+ "max_credits": 4,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "single",
+ "manual": {
+  "section": "Ene 15 Monitoring energy end uses",
+  "manual_pages": "140-142",
+  "find_in_text_file": "Ene 15 Monitoring energy uses",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Cut energy waste through targeted sub-metering of building service end uses.",
+ "question": "What share of end uses with significant energy use is sub-metered?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "There are no end uses with significant energy use",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "100% of end uses with significant energy consumption are sub-metered",
+   "credits": 4
+  },
+  {
+   "letter": "D",
+   "label": "≥75% of end uses with significant energy consumption are sub-metered",
+   "credits": 3
+  },
+  {
+   "letter": "E",
+   "label": "≥50% of end uses with significant energy consumption are sub-metered",
+   "credits": 2
+  },
+  {
+   "letter": "F",
+   "label": "≥25% of end uses with significant energy consumption are sub-metered",
+   "credits": 1
+  },
+  {
+   "letter": "G",
+   "label": "<25% of end uses with significant energy consumption are sub-metered",
+   "credits": 0
+  }
+ ],
+ "answer_rule": "If no end uses present in the asset have significant energy consumption (>8,500 kWh/year for electricity or >67,000 kWh/year for other energy sources), select B (filtered out, 0 credits). Otherwise, percentage = (significant end uses sub-metered / total significant end uses) x 100. Never round up across a threshold (for example, just below 75% is E, not D). If evidence does not confirm sub-metering for a significant end use, give the lower option.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "B",
+   "summary": "Filtering: where no end uses in the asset have significant energy consumption, the associated credits can be filtered out of the assessment."
+  },
+  {
+   "n": 2,
+   "applies": "C - G",
+   "summary": "Significant energy consumption is more than 8,500 kWh per year for electricity and more than 67,000 kWh per year for other energy sources."
+  },
+  {
+   "n": 3,
+   "applies": "C - G",
+   "summary": "Where more than one HVAC system type serves an end use, the sub-metering requirement applies to the main HVAC system."
+  },
+  {
+   "n": 4,
+   "applies": "C - G",
+   "summary": "Where a single HVAC component provides more than one end use, sub-metering their combined energy consumption is acceptable."
+  }
+ ],
+ "asset_type_note": "Option B ('There are no end uses with significant energy use') carries '-' in the manual credits table (0 credits) and filters out the associated credits where no end use exceeds the significance thresholds (manual criterion 1).",
+ "evidence_required": [
+  "Estimated energy consumption for building servicing systems indicating the end uses that they provide (manual Evidence table).",
+  "Copies of verified sub-meter data for the first and last date of the specified 12-month period (from energy monitoring and management systems, automatic readings, or manual meter readings) OR a line diagram indicating sub-meters and related energy uses or evidence showing that the end uses can be monitored separately (manual Evidence table)."
+ ],
+ "inputs_required": [
+  {
+   "item": "Inventory of building servicing systems and energy end uses present in the asset (checked against all 16 categories in manual Methodology step 1), with fuel type(s) and main HVAC system identified.",
+   "if_missing": "Do not draft an answer. Return notes.md listing what is missing."
+  },
+  {
+   "item": "Annual energy consumption estimate (kWh/year) per present end use and fuel type, with basis (measured data, installed capacity and full-load run hours, or BREEAM In-Use Online platform defaults).",
+   "if_missing": "Do not guess kWh values or select Option B. Log the missing consumption estimates in notes.md and ask the assessor."
+  },
+  {
+   "item": "Sub-metering evidence for each significant end use: electrical/mechanical line diagrams, verified 12-month start and end sub-meter readings, BEMS/AMR records, or subtraction calculations from the main utility meter.",
+   "if_missing": "Treat any significant end use without confirmed sub-metering or valid subtraction as not sub-metered."
+  },
+  {
+   "item": "Photos or monitoring screenshots of sub-meters showing meter labels, circuits or plant served, and inspection dates.",
+   "if_missing": "Cite only verified documents, line diagrams, or dated assessor inspection statements."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Without the asset's end-use inventory and energy consumption estimates, stop and ask in notes.md.",
+  "Check all 16 end-use categories in manual Methodology step 1 (space heating/cooling/hot water generation, mechanical ventilation, heating/cooling distribution fans, heating/cooling/hot water pumps, commercial scale refrigeration, internal lighting, controls and telecommunications, IT equipment and small plug-in loads, internal transport, external lighting, and other) and record which are present with their fuel type(s).",
+  "Determine which present end uses have significant energy consumption (>8,500 kWh/year for electricity or >67,000 kWh/year for other energy sources; criterion 2) using measured data, installed capacity and full-load run hours, or BREEAM In-Use Online platform defaults (Methodology step 2).",
+  "If no end use exceeds its fuel threshold, select B ('There are no end uses with significant energy use', filtered / 0 credits; criterion 1).",
+  "For each significant end use, verify whether it has a secondary sub-meter or can be calculated by subtracting all other sub-metered end uses from the relevant main utility meter reading (manual Methodology, Calculating energy use by subtraction). Apply criterion 3 (main HVAC system only where multiple HVAC types serve one end use) and criterion 4 (combined sub-metering acceptable where one HVAC component provides multiple end uses).",
+  "Calculate the exact percentage of significant end uses that are sub-metered, select the matching answer from C to G without rounding up across thresholds, and record each end use, its kWh/year basis, and its evidence source in the comment and pack."
+ ],
+ "inventory_rules": [
+  {
+   "rule": "Where multiple HVAC system types serve the same end use, only the main HVAC system must be sub-metered (manual criterion 3).",
+   "source": "manual criterion 3"
+  },
+  {
+   "rule": "Where a single HVAC component provides more than one end use, a combined sub-meter covers those end uses (manual criterion 4).",
+   "source": "manual criterion 4"
+  },
+  {
+   "rule": "An end use calculated by subtracting sub-metered consumption of other end uses from the relevant main utility meter reading counts as monitored (manual Methodology, Calculating energy use by subtraction).",
+   "source": "manual Methodology"
+  },
+  {
+   "rule": "A main utility meter alone is not a sub-meter; sub-meters must be secondary to main utility meters and measure specific plant, equipment, or discrete areas (manual Definitions).",
+   "source": "manual Definitions"
+  },
+  {
+   "rule": "An assessor inspection statement without a photo is allowed if dated and naming the meters and plant/circuits seen; never imply a photo exists if none is provided.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "traps": [
+  {
+   "text": "Significance thresholds differ by fuel: >8,500 kWh/year for electricity and >67,000 kWh/year for other energy sources. Do not apply the 8,500 kWh/year threshold to gas or other non-electric fuels.",
+   "source": "manual criterion 2"
+  },
+  {
+   "text": "Option B ('There are no end uses with significant energy use') is a filtered/0-credit option ('-' in the manual table), not 100% sub-metered (which is Option C, 4 credits).",
+   "source": "manual answer table and criterion 1"
+  },
+  {
+   "text": "Main utility meters are not sub-meters. Only count an un-metered end use via the main utility meter if all other end uses on that meter are sub-metered so its consumption can be calculated by subtraction.",
+   "source": "manual Methodology and Definitions"
+  },
+  {
+   "text": "Where more than one HVAC system type serves an end use, the requirement applies only to the main HVAC system.",
+   "source": "manual criterion 3"
+  },
+  {
+   "text": "Where one HVAC component serves more than one end use, combined sub-metering is acceptable; do not mark those end uses as un-metered solely because they share one component sub-meter.",
+   "source": "manual criterion 4"
+  },
+  {
+   "text": "BREEAM In-Use Online platform default end-use estimates are based on floor area and pessimistic values higher than typical consumption, which may flag more end uses as significant than asset-specific capacity and run-hour estimates.",
+   "source": "manual Methodology step 2d"
+  },
+  {
+   "text": "Do not confuse tenant-area sub-metering (ENE 16) with building-service end-use sub-metering (ENE 15). A tenant sub-meter counts here only if it isolates a specific significant end use.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "A prior answer in a tracker sheet, photo index, or earlier register row is not evidence. Work from consumption estimates, line diagrams, verified meter readings, and dated assessor statements only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Check all 16 end-use categories from manual Methodology step 1 and list every system present in the asset with its fuel type(s).",
+  "Collect installed capacities, operating/full-load run hours, or measured kWh/year data for each present end use to test significance (>8,500 kWh/year electric; >67,000 kWh/year other fuels).",
+  "Inspect electrical distribution boards, plant rooms, and BEMS/AMR displays to identify which significant end uses have dedicated sub-meters, combined HVAC component sub-meters, or can be derived by subtraction from the main utility meter.",
+  "Photograph sub-meters (including labels and circuits/plant served) and BEMS/AMR screens, and collect up-to-date single-line metering diagrams or 12-month start/end readings."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Inventory of building energy end uses present, fuel types, and main HVAC systems",
+   "owner": "ENE 15",
+   "used_by": [
+    "ENE 15",
+    "ENE 12"
+   ],
+   "rule": "Use the same building services and fuel inventory across ENE 15 and ENE 12."
+  },
+  {
+   "fact": "Main utility meters and sub-metering schematic (plant/end-use vs tenanted-area sub-meters)",
+   "owner": "ENE 15",
+   "used_by": [
+    "ENE 15",
+    "ENE 16"
+   ],
+   "rule": "Keep end-use sub-meters (ENE 15) and tenanted-area sub-meters (ENE 16) consistent and distinct against the same metering schematic."
+  },
+  {
+   "fact": "Operational assessment reporting period (11-13 months) and assessed GIA boundary",
+   "owner": "ENE 19",
+   "used_by": [
+    "ENE 19",
+    "ENE 15",
+    "ENE 16",
+    "WAT 01",
+    "WAT 11"
+   ],
+   "rule": "Part 1 sub-metering and Part 2 operational energy/water consumption must align to the same reporting period and assessed GIA."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "ENE 16",
+   "title": "Monitoring tenanted areas",
+   "kind": "distinguish",
+   "why": "ENE 15 assesses sub-metering of significant energy end uses, whereas ENE 16 assesses sub-metering of tenanted areas. Keep end-use and tenant sub-meters distinct on the metering schematic."
+  },
+  {
+   "code": "ENE 12",
+   "title": "Local energy performance asset rating",
+   "kind": "shared_fact",
+   "why": "Both require a consistent inventory of building servicing systems, fuel types, and energy consumption profile."
+  },
+  {
+   "code": "WAT 01",
+   "title": "Water monitoring",
+   "kind": "distinguish",
+   "why": "Parallel sub-metering credit for water rather than energy; BEMS/AMR systems often log both, so verify energy sub-meters separately.",
+   "one_way": true,
+   "one_way_reason": "Similar sub-metering hierarchy across energy (ENE 15) and water (WAT 01); WAT 01 does not depend on energy meters."
+  },
+  {
+   "code": "ENE 19",
+   "title": "Energy consumption",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 ENE 19: Sub-metering documented for ENE 15 can support verification of ENE 19 boundaries or separation of non-standard loads."
+  },
+  {
+   "code": "ENE 22",
+   "title": "Energy audit",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 ENE 22: Sub-metering and end-use monitoring data support the audit's energy consumption and electricity load profile review; keep meter and end-use descriptions consistent."
+  },
+  {
+   "code": "ENE 23",
+   "title": "Energy consumption reporting",
+   "kind": "feeds",
+   "why": "Cross-part link with Part 2 ENE 23: Sub-metered or monitored energy end-use data from ENE 15 supports the energy consumption analysis and target comparisons in ENE 23."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row per present end use: item = 'end use (fuel): est. kWh/yr, sub-meter/subtraction/none, source', value = 'significant: yes/no | metered: yes/no'. Add a summary row 'Significant end uses sub-metered' = 'n of m (X%)' and a final result row."
+ },
+ "outputs": {
+  "spec": "specs/drafts/ENE15/spec.json",
+  "comment": "specs/drafts/ENE15/comment.txt",
+  "notes": "specs/drafts/ENE15/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

@@ -1,0 +1,200 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "HEA 04",
+ "title": "Lighting control",
+ "category": "HEA",
+ "max_credits": 4,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "single",
+ "manual": {
+  "section": "Hea 04 Lighting control",
+  "manual_pages": "52-54",
+  "find_in_text_file": "Hea 04 Lighting control",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Give occupants practical local control over lighting in occupied spaces.",
+ "question": "Can occupants locally control lighting within relevant occupied spaces?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Yes, in ≥ 50% of relevant occupied space",
+   "credits": 2
+  },
+  {
+   "letter": "D",
+   "label": "Yes, in ≥ 80% of relevant occupied space",
+   "credits": 4
+  }
+ ],
+ "answer_rule": "percentage = (net internal area of relevant occupied space with compliant lighting controls / total net internal area of all relevant occupied space requiring compliant lighting controls) x 100. D if >= 80%, C if >= 50% and < 80%, otherwise B. Never round across a threshold (79.9% is C, not D).",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "C, D",
+   "summary": "Credits depend on the floor-area-weighted percentage of relevant occupied space (continuously occupied for 30 minutes or more per day) that has compliant lighting controls."
+  },
+  {
+   "n": 2,
+   "applies": "C, D",
+   "summary": "Switches or controls for each occupied space or lighting zone must be accessible to and operable by asset users in that space or zone and located in its immediate vicinity."
+  },
+  {
+   "n": 3,
+   "applies": "C, D",
+   "summary": "Zoning is required by space type: offices in zones of up to four workstations with window/atria workstations separately zoned; hotel bedrooms split by hallway, bathroom, desk and sleeping area; seminar, lecture, teaching, library, auditoria, dining/cafe, retail, bar day rooms and waiting spaces zoned by functional area (with staff-accessible controls from one point inside the space); media/arts production, exercise sports spaces, transport interchanges, and hazardous-process areas where switching off lighting could be a safety risk are excluded from zoning."
+  },
+  {
+   "n": 4,
+   "applies": "C, D",
+   "summary": "Small rooms or spaces under 25 m² that need no subdivision of lighting zones or control meet the zoning criteria by default."
+  },
+  {
+   "n": 5,
+   "applies": "C, D",
+   "summary": "The four-workstation limit in offices is indicative; larger zones comply if the assessor judges that the strategy (for example individual desk lamps or task lighting) gives occupants satisfactory lighting control."
+  },
+  {
+   "n": 6,
+   "applies": "C, D",
+   "summary": "For occupied spaces not listed in criterion 3, the assessor may judge whether the controls suit the space's end use and meet the aim."
+  }
+ ],
+ "asset_type_note": "Educational buildings (manual specific note 1): teaching, seminar and lecture areas need controls suited to room size and use, easily accessible to the teacher while teaching and on entering/leaving; lecture theatres or auditoria with stepped seating and a formal lectern/demonstration area typically need full, reduced (primary), low-audience/demonstration-off, all-off and separate localised lectern lighting (if present).",
+ "evidence_required": [
+  "Lighting plans, data sheets or schedules (manual, Evidence table).",
+  "Photographic evidence of lighting controls (manual, Evidence table)."
+ ],
+ "inputs_required": [
+  {
+   "item": "Schedule of all occupied spaces (room/space name, floor, space use, net internal floor area in m², and confirmation of continuous occupancy >= 30 minutes/day), identifying any criterion 3 excluded spaces.",
+   "if_missing": "Do not draft an answer above B. Write notes.md listing the missing spaces or areas; room counts without net internal floor areas cannot establish the area-weighted percentage."
+  },
+  {
+   "item": "Lighting plans, luminaire/control schedules, or data sheets showing switch/control locations, lighting zones, perimeter/atria zoning, and workstation layouts or task lighting.",
+   "if_missing": "Assess only from dated assessor inspection statements and site photos. Treat unverified spaces as non-compliant in the floor-area calculation."
+  },
+  {
+   "item": "Photos of lighting switches/controls (and task lighting if relied on under criterion 5) keyed to room/zone and floor, plus dated assessor statements for spaces not photographed or judgement calls under criteria 5 and 6.",
+   "if_missing": "Cite only photographed or assessor-confirmed spaces as compliant; treat unconfirmed spaces as non-compliant."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Build the schedule of relevant occupied spaces (>= 30 minutes/day continuous occupancy) with net internal floor areas; exclude spaces listed in criterion 3 only from the lighting-zone requirements (not from occupied spaces).",
+  "For each relevant occupied space, verify criterion 2: switches or controls are in the immediate vicinity and can be accessed and operated by the occupants of that space or zone.",
+  "Verify zoning per space type (criteria 3 to 6): rooms < 25 m² without subdivision needs pass zoning by default (criterion 4) if criterion 2 is met; offices need <= 4 workstations per zone and separate window/atria zoning unless task lighting or equivalent justifies criterion 5; listed commercial/educational spaces follow criterion 3 sub-zones; unlisted spaces use assessor judgement (criterion 6).",
+  "Sum the net internal area of spaces meeting both criterion 2 and zoning, divide by total net internal area of relevant occupied spaces requiring controls, and multiply by 100 without rounding across thresholds.",
+  "Select the answer option (B < 50%, C >= 50% to < 80%, D >= 80%) and state each space's area, compliance basis and evidence source (photo number, drawing/schedule page, or assessor inspection and date)."
+ ],
+ "traps": [
+  {
+   "text": "Occupied space means rooms or spaces likely to be continuously occupied for 30 minutes or more per day; brief-use spaces that do not meet this threshold are outside the denominator.",
+   "source": "manual Definitions (page 54)"
+  },
+  {
+   "text": "Compliance is weighted by net internal floor area, not by number of rooms or switches. Small rooms under 25 m² pass zoning by default, not the requirement for local user-accessible controls.",
+   "source": "manual criteria 1, 2 and 4; Methodology"
+  },
+  {
+   "text": "Automated controls (occupancy sensors, daylight dimming, BMS schedules) assessed in ENE 11 do not satisfy HEA 04 unless asset users also have accessible local switches or overrides in the immediate vicinity.",
+   "source": "manual criterion 2"
+  },
+  {
+   "text": "Office zones exceeding four workstations fail criterion 3a unless the assessor records a clear justification under criterion 5 (such as individual desk task lighting).",
+   "source": "manual criteria 3a and 5"
+  },
+  {
+   "text": "Workstations and teaching, dining or waiting areas adjacent to windows or atria must be separately zoned and controlled from internal areas.",
+   "source": "manual criterion 3"
+  },
+  {
+   "text": "Answer letters are A (Question not answered), B (No), C (>= 50%) and D (>= 80%). Never round across a threshold.",
+   "source": "manual answer table; Methodology"
+  },
+  {
+   "text": "A prior answer in a photo index, tracker sheet or earlier register row is not evidence. Work from lighting plans, schedules, photos and dated assessor statements only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "List every space continuously occupied for 30 minutes or more per day with its use, floor and net internal floor area (m²).",
+  "In each occupied space, where are the light switches or controls? Can occupants reach and operate them without keys or staff-only access?",
+  "In open-plan offices, how many workstations share each zone, are window/atria workstations switched separately from core areas, and is individual desk task lighting provided?",
+  "In teaching, dining, retail, bar, library, auditoria, hotel bedroom or waiting spaces, are the functional sub-zones listed in criterion 3 switched separately?",
+  "Photograph light switches/controls in situ (showing room context and any zone labels) and any task lighting relied on under criterion 5."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Relevant occupied space schedule (spaces occupied >= 30 minutes/day, space use, net internal area in m²)",
+   "owner": "HEA 04",
+   "used_by": [
+    "HEA 03",
+    "HEA 05",
+    "ENE 07"
+   ],
+   "rule": "Keep space names, uses and floor areas consistent across HEA 03, HEA 04, HEA 05 and ENE 07; record criterion 3 excluded spaces separately."
+  },
+  {
+   "fact": "Lighting zone and local switch layout (switches, workstations per zone, perimeter/core split, desk task lighting)",
+   "owner": "HEA 04",
+   "used_by": [
+    "ENE 11",
+    "ENE 07"
+   ],
+   "rule": "Use the same zone boundaries and control descriptions in HEA 04, ENE 07 and ENE 11; do not treat automated ENE 11 controls as user switches in HEA 04 unless locally operable."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "ENE 11",
+   "title": "Installed controls",
+   "kind": "distinguish",
+   "why": "ENE 11 credits automated energy-saving lighting controls (presence, daylight, time), whereas HEA 04 requires local user-accessible switches and zoning in occupied spaces."
+  },
+  {
+   "code": "HEA 03",
+   "title": "Internal and external lighting levels",
+   "kind": "shared_fact",
+   "why": "Uses the same occupied space schedule and workstation/task lighting arrangements."
+  },
+  {
+   "code": "ENE 07",
+   "title": "Internal lighting",
+   "kind": "shared_fact",
+   "why": "Shares the internal lighting plans, luminaire schedules and zone inventory."
+  },
+  {
+   "code": "HEA 05",
+   "title": "Minimising flicker from lighting systems",
+   "kind": "shared_fact",
+   "why": "Uses the same occupied space and lighting schedule, including any desk task lighting credited under criterion 5."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row per space or zone group: item = 'space (use, control & zoning check, source)', value = 'compliant m² / total m²'. End with the percentage row and the answer row."
+ },
+ "outputs": {
+  "spec": "specs/drafts/HEA04/spec.json",
+  "comment": "specs/drafts/HEA04/comment.txt",
+  "notes": "specs/drafts/HEA04/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

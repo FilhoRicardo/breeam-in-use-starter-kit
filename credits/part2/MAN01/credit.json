@@ -1,0 +1,219 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 2,
+  "part_name": "Management Performance"
+ },
+ "code": "MAN 01",
+ "title": "Building user guide",
+ "category": "MAN",
+ "max_credits": 2,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "single",
+ "manual": {
+  "section": "Man 01 Building user guide",
+  "manual_pages": "256-257",
+  "find_in_text_file": "Man 01 Building user guide",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Help non-technical users run the building efficiently using clear guides.",
+ "question": "Has relevant user-guide information been made accessible to all building users?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Yes",
+   "credits": 2
+  }
+ ],
+ "answer_rule": "Select a single answer option. Yes (C, 2 credits) only if a building-specific or site-specific user guide covers all applicable criterion 2 topics for building staff, non-technical FM/building manager, and visitors/other users, considers accessibility for people with disabilities, and dated evidence confirms the information has been made accessible to all building users. Otherwise B.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "C",
+   "summary": "The guide provides easily accessible and understandable information tailored to building staff (or residents where relevant), the non-technical facilities management team or building manager, and other building users such as visitors or community users."
+  },
+  {
+   "n": 2,
+   "applies": "C",
+   "summary": "The guide is building- or site-specific and covers applicable topics (a to k): environmental strategy and user engagement, shared facilities, disability provisions, safety and emergency instructions, building-specific operational procedures, incident reporting and feedback, transport facilities, local amenities, contacts and links, building services and occupant controls, and visitor pre-arrival information."
+  },
+  {
+   "n": 3,
+   "applies": "C",
+   "summary": "Any format is acceptable provided the guide is appropriately accessible to all building users, with specific consideration given to people with disabilities."
+  }
+ ],
+ "evidence_required": [
+  "Copies of relevant sections of the building user guide.",
+  "Details showing how relevant information has been made accessible to building users (for example, training schedules, emails to new building users, or copies of an information pack handed to new building users)."
+ ],
+ "documents_required": [
+  {
+   "document": "Building user guide (or equivalent occupant handbook, tenant welcome pack, intranet portal pages, and visitor pre-arrival guide)",
+   "must_show": "Building- or site-specific non-technical guidance covering all three stakeholder groups (staff, non-technical FM/building manager, visitors/other users), all applicable topics (a to k) in criterion 2, and accessibility consideration for people with disabilities."
+  },
+  {
+   "document": "Distribution and accessibility records",
+   "must_show": "Dated proof that relevant information has been made accessible to all building users, such as onboarding emails, induction/training schedules, handed-out welcome packs, portal availability, or visitor pre-arrival communications."
+  }
+ ],
+ "interview_questions": [
+  "How and when are new building staff, tenants, and non-technical FM personnel given access to the building user guide or welcome pack?",
+  "How do visitors and other external users receive pre-arrival access, security, and emergency information before or on arrival?",
+  "What formats or accessibility adaptations are provided so that people with disabilities can access and understand the guide?",
+  "How is the guide kept aligned with current building services, occupant controls, emergency procedures, and environmental policies?"
+ ],
+ "dating_rules": {
+  "how_dated": "Kit evidence practice (not explicitly mandated as dated in MAN 01 p. 257): include an issue, version, or review date on the building user guide and dated distribution records (emails, training schedules, welcome packs, portal logs).",
+  "period_covered": "Current at the time of assessment and reflective of the current building systems, facilities, and occupancy.",
+  "out_of_date": "An undated draft guide, a guide with no dated proof of distribution, or an outdated guide describing superseded facilities, contacts, or environmental strategies cannot support C."
+ },
+ "inputs_required": [
+  {
+   "item": "Copies of the building user guide (and any separate visitor or FM sections) with issue or revision dates.",
+   "if_missing": "Do not answer C. Record the missing document in notes.md and answer B if no guide is provided."
+  },
+  {
+   "item": "Dated evidence showing how the guide is made accessible to staff, non-technical FM, and visitors (emails, training/induction schedules, welcome packs, portal screenshots, or interview confirmation).",
+   "if_missing": "Do not answer C without proof of accessibility/distribution; record the gap in notes.md and give the lower option (B)."
+  },
+  {
+   "item": "Confirmation of building occupancy type and which criterion 2 topics (a to k) apply, cross-checked against the Facts sheet.",
+   "if_missing": "Assume standard commercial topics apply unless site evidence shows a feature is absent; log assumptions in notes.md."
+  }
+ ],
+ "method": [
+  "Check inputs_required and documents_required. Verify that both the guide itself and proof of distribution/accessibility are available.",
+  "Confirm the guide is building- or site-specific and written for non-technical users across all three stakeholder groups in criterion 1 (staff/residents, non-technical FM/building manager, visitors/community users).",
+  "Audit the guide topic by topic against criterion 2 (a to k), noting exact section/page references for what is present and what is omitted.",
+  "Verify criterion 3: check format accessibility and specific consideration for people with disabilities.",
+  "Check dating_rules and distribution records to confirm actual delivery to all user groups rather than an unissued draft.",
+  "Cross-check shared facts (environmental strategy, emergency plans, transport, amenities, shared/recycling facilities) against linked credits, then select C only if all applicable criteria and distribution proof are met; otherwise select B."
+ ],
+ "traps": [
+  {
+   "text": "Having a building user guide document on file is not enough by itself; the manual requires evidence of how relevant information has actually been made accessible to building users (for example, training schedules, onboarding emails, or welcome packs).",
+   "source": "manual Evidence table"
+  },
+  {
+   "text": "A generic corporate handbook or a technical O&M manual written for specialist engineers does not meet criteria 1 and 2; guidance must be building- or site-specific and understandable to non-technical staff, non-technical FM, and visitors.",
+   "source": "manual criteria 1 and 2"
+  },
+  {
+   "text": "Omitting visitor pre-arrival information (2k), disability accessibility provisions (2c and 3), or occupant control explanations (2j) prevents awarding C unless clearly not applicable.",
+   "source": "manual criteria 2 and 3"
+  },
+  {
+   "text": "Document dates and reporting currency matter: an undated draft or an outdated guide from a prior strategy or occupancy that no longer matches current controls, facilities, or contacts cannot be credited.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "State what each document actually contains; never write that a document says a topic or feature does not exist when the document simply does not mention it.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "A prior answer in a tracker sheet or earlier register row is not evidence. Work only from the guide, distribution records, interview confirmations, and site verification.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Is the building user guide visibly available or linked at reception, common areas, or occupant portals, and are accessible formats available for people with disabilities?",
+  "Do visitor arrival, access, and security arrangements on site match the pre-arrival information in the guide?",
+  "Do occupant controls, shared facilities, transport/cycle provisions, and waste/recycling areas match what the guide tells users?"
+ ],
+ "shared_facts": [
+  {
+   "fact": "Building user guide currency, stakeholder coverage, and dated distribution method",
+   "owner": "MAN 01",
+   "used_by": [
+    "MAN 01",
+    "MAN 02"
+   ],
+   "rule": "Record the guide title, issue/revision date, stakeholder groups covered, and how distribution to occupants and visitors was evidenced."
+  },
+  {
+   "fact": "Environmental strategy and policies communicated to building users",
+   "owner": "MAN 04",
+   "used_by": [
+    "MAN 04",
+    "MAN 01"
+   ],
+   "rule": "Energy, water, and waste efficiency goals described to users in the guide must match the policies documented in MAN 04."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "MAN 02",
+   "title": "Management engagement and feedback",
+   "kind": "shared_fact",
+   "why": "Criterion 2f requires incident reporting and feedback arrangements in the guide, which should match the active feedback channels in MAN 02."
+  },
+  {
+   "code": "MAN 04",
+   "title": "Environmental policies and procedures",
+   "kind": "shared_fact",
+   "why": "Criterion 2a requires the guide to explain the building's environmental strategy and how users engage with it; align with MAN 04."
+  },
+  {
+   "code": "MAN 05",
+   "title": "Green lease",
+   "kind": "distinguish",
+   "why": "A green lease records contractual commitments between landlord and tenants, whereas MAN 01 requires an accessible, non-technical user guide distributed to all building users."
+  },
+  {
+   "code": "RSL 06",
+   "title": "Emergency plans and climate-related physical risks",
+   "kind": "shared_fact",
+   "why": "Criterion 2d requires safety and emergency instructions in the guide; ensure consistency with emergency procedures in RSL 06."
+  },
+  {
+   "code": "TRA 01",
+   "title": "Alternative modes of transport",
+   "kind": "shared_fact",
+   "why": "Criterion 2g covers cyclist and pedestrian transport facilities in the guide, which must reflect site provisions in TRA 01."
+  },
+  {
+   "code": "TRA 02",
+   "title": "Proximity to public transport",
+   "kind": "shared_fact",
+   "why": "Criterion 2g covers public transport information in the guide, consistent with transport options recorded in TRA 02."
+  },
+  {
+   "code": "TRA 03",
+   "title": "Proximity to amenities",
+   "kind": "shared_fact",
+   "why": "Criterion 2h covers access to local amenities in the guide, consistent with amenities recorded in TRA 03."
+  },
+  {
+   "code": "RSC 02",
+   "title": "Reuse and recycling facilities",
+   "kind": "shared_fact",
+   "why": "Criteria 2a and 2b cover waste strategy and shared facilities; waste and recycling instructions in the guide must match the facilities in RSC 02."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. Include rows for: guide issue/revision date, stakeholder groups (staff, non-technical FM, visitors), each criterion 2 topic (a to k), disability accessibility (criterion 3), and dated proof of distribution, ending with the final result row.",
+  "part2_pack_spec_note": "Part 2 pack spec note: build_credit_doc.py has no dedicated fields for document issue/review dates, period covered, interview records, or separate exemplary credits. Put each document's title, date, and period covered, plus interviewee name/role and interview date, in calc_rows as [item, value] pairs and in why; attach every policy, record, or interview note in files[] with kind='doc'; and record any exemplary credits in answer_label, answer_text, and calc_result while keeping credits_expected as standard credits only."
+ },
+ "outputs": {
+  "spec": "specs/drafts/MAN01/spec.json",
+  "comment": "specs/drafts/MAN01/comment.txt",
+  "notes": "specs/drafts/MAN01/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

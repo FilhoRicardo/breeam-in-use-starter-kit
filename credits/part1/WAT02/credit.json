@@ -1,0 +1,195 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "WAT 02",
+ "title": "Water efficient equipment: toilets",
+ "category": "WAT",
+ "max_credits": 4,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "single",
+ "manual": {
+  "section": "Wat 02 Water efficient equipment: toilets",
+  "manual_pages": "178-179",
+  "find_in_text_file": "Wat 02 Water efficient equipment: toilets",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Reduce water consumption by encouraging water-efficient toilets.",
+ "question": "What share of toilets is fitted with low-flush technologies?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "Asset contains toilets which are >6 litres per flush",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "All toilets ≤6 litres per flush",
+   "credits": 1
+  },
+  {
+   "letter": "D",
+   "label": "≥75% of toilets ≤4.5 litres per flush (all remaining toilets ≤6 litres per flush)",
+   "credits": 2
+  },
+  {
+   "letter": "E",
+   "label": "All toilets ≤4.5 litres per flush",
+   "credits": 3
+  },
+  {
+   "letter": "F",
+   "label": "≥50% of toilets ≤3 litres per flush (all remaining toilets ≤4.5 litres per flush)",
+   "credits": 4
+  }
+ ],
+ "answer_rule": "Evaluate every toilet by its flush volume (or EFV for dual-flush). B (0 credits) if any toilet is >6 L or unproven. C (1 credit) if 100% are ≤6 L. D (2 credits) if ≥75% are ≤4.5 L and all remaining are ≤6 L. E (3 credits) if 100% are ≤4.5 L. F (4 credits) if ≥50% are ≤3 L and all remaining are ≤4.5 L. Never round across a threshold.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "C-F",
+   "summary": "Calculate the effective flush volume (EFV) for dual-flush toilets using a 1:3 ratio of full flush to reduced flush as set out in the Methodology section."
+  }
+ ],
+ "asset_type_note": "If the asset has no water-using equipment and no water supply (or where the assessment consists solely of an extension with no new water-using equipment because facilities exist in the main building), assess the facilities most likely to be used by occupants and visitors (manual specific note 1, pp. 178-179).",
+ "evidence_required": [
+  "Manufacturer or supplier literature for installed toilets (if available).",
+  "Representative photographic evidence of low flush toilets.",
+  "Asset floor plans and/or sanitary equipment inventory showing toilet locations and quantities.",
+  "Where manufacturer literature is unavailable: photographic evidence of information on the cistern to identify flow rate, manufacturer correspondence confirming low flush, assessor justification comment, and EFV calculation."
+ ],
+ "inputs_required": [
+  {
+   "item": "Toilet inventory from the assessor: count and location (floor, room) of every toilet by type or model, matching WAT 09 and WAT 08, with the inspection date.",
+   "if_missing": "Do not draft an answer. Return notes.md listing what is missing."
+  },
+  {
+   "item": "Flush volume evidence for each toilet type or model (manufacturer literature, cistern markings photo, manufacturer liaison, or justified assessor observation), with at least 10% of toilets observed on site.",
+   "if_missing": "Treat unproven toilets as >6 litres per flush (lower option wins) and record the gap in notes.md."
+  },
+  {
+   "item": "Representative photos of toilets and cistern markings or flush controls, indexed by floor and room.",
+   "if_missing": "Cite only what is photographed or confirmed by dated assessor inspection."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Verify the toilet count and locations match the WAT 09 fixture inventory and Facts sheet.",
+  "Confirm that at least 10% of toilets within the building were observed during the assessor's inspection (manual Assessor checks, p. 179).",
+  "Determine each toilet model's flush volume from manufacturer literature, cistern markings, manufacturer correspondence, or justified assessor comment.",
+  "For dual-flush toilets, calculate EFV = ((full flush x 1) + (reduced flush x 3)) / 4 (criterion 1; manual Methodology, p. 179).",
+  "Check all toilets against the answer tiers, verifying both percentage thresholds and the maximum flush limit on any remaining toilets.",
+  "Select the highest fully evidenced answer without rounding across thresholds; if any toilet is unproven or >6 L, select B.",
+  "State the toilet counts by model, flush volumes or EFV calculations, and evidence sources in the comment and pack."
+ ],
+ "inventory_rules": [
+  {
+   "rule": "Use the exact toilet count and floor/room locations from the WAT 09 fixture inventory.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "rule": "Each dual-flush toilet counts as one toilet evaluated at its calculated EFV = ((full flush x 1) + (reduced flush x 3)) / 4.",
+   "source": "manual criterion 1"
+  },
+  {
+   "rule": "Where manufacturer literature is unavailable, cistern flow markings, manufacturer correspondence, or an assessor justification comment with EFV calculation may be used; word unphotographed observations as 'seen by the assessor on <date>' with the inspection date.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "rule": "Where toilets cannot be linked to a proven low-flush model, treat them as >6 litres per flush (lower option wins).",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "traps": [
+  {
+   "text": "Do not use a dual-flush toilet's reduced flush volume or simple average; calculate EFV with the 1:3 full-to-reduced ratio.",
+   "source": "manual criterion 1"
+  },
+  {
+   "text": "Options D and F cap the remaining toilets: D requires all remaining toilets ≤6 L, and F requires all remaining toilets ≤4.5 L. A single toilet >4.5 L disqualifies F even if ≥50% are ≤3 L.",
+   "source": "manual answer table"
+  },
+  {
+   "text": "At least 10% of toilets in the asset should be observed by the assessor on site.",
+   "source": "manual Assessor checks"
+  },
+  {
+   "text": "Answer A is 'Question not answered' and B is '>6 litres per flush' (0 credits). Credit-earning options start at C (1 credit).",
+   "source": "manual answer table"
+  },
+  {
+   "text": "Do not include urinals in the toilet count; urinals are assessed separately in WAT 03.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "A prior answer in a photo index, tracker sheet or earlier register row is not evidence. Work from photos, documents and the assessor's statements only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Count every toilet by floor and room, confirming the list matches the WAT 09 inventory and defines the WC areas for WAT 08.",
+  "Observe at least 10% of toilets across the building and record the inspection date.",
+  "Identify each toilet model, single- or dual-flush mechanism, and photograph cistern markings, labels, or flush buttons.",
+  "Obtain manufacturer datasheets or correspondence confirming full and reduced flush volumes for every installed toilet type."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Inventory of water-using fixtures (toilet count and locations)",
+   "owner": "WAT 09",
+   "used_by": [
+    "WAT 02",
+    "WAT 08",
+    "WAT 09"
+   ],
+   "rule": "Use the same toilet count and WC room/floor locations as WAT 09 and WAT 08. Record in the Facts sheet."
+  },
+  {
+   "fact": "Toilet flush volumes and EFV by model/type",
+   "owner": "WAT 02",
+   "used_by": [
+    "WAT 02"
+   ],
+   "rule": "Record each toilet model, count, single/dual flush volumes, calculated EFV, and evidence source in the Facts sheet."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "WAT 09",
+   "title": "Isolation valves",
+   "kind": "shared_fact",
+   "why": "WAT 09 owns the water-using fixture inventory; toilet count and locations must match."
+  },
+  {
+   "code": "WAT 08",
+   "title": "Leak prevention",
+   "kind": "shared_fact",
+   "why": "Toilets in the inventory define the WC areas assessed for supply flow control in WAT 08."
+  },
+  {
+   "code": "WAT 03",
+   "title": "Water efficient equipment: urinals",
+   "kind": "distinguish",
+   "why": "Urinals are assessed separately in WAT 03; do not include urinals in the toilet count."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row per toilet type/model: item = 'model/type: count, single/dual flush, EFV, source', value = 'n of m at <=X L'. Add threshold summary rows and the final answer."
+ },
+ "outputs": {
+  "spec": "specs/drafts/WAT02/spec.json",
+  "comment": "specs/drafts/WAT02/comment.txt",
+  "notes": "specs/drafts/WAT02/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

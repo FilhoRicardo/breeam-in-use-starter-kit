@@ -1,0 +1,251 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "RSC 01",
+ "title": "Condition survey",
+ "category": "RSC",
+ "max_credits": 7,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "multi",
+ "manual": {
+  "section": "Rsc 01 Condition survey",
+  "manual_pages": "201-203",
+  "find_in_text_file": "Rsc 01 Condition survey",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Support planned upkeep by assessing building condition and fixing defects.",
+ "question": "Has a condition survey been completed within the last five years?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No condition survey has been carried out",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "A condition survey has been carried out by the organisation managing the asset",
+   "credits": 1
+  },
+  {
+   "letter": "D",
+   "label": "A condition survey has been carried out by the organisation managing the asset following a third-party procedure",
+   "credits": 2
+  },
+  {
+   "letter": "E",
+   "label": "A condition survey has been carried out by an independent third party",
+   "credits": 3
+  },
+  {
+   "letter": "F",
+   "label": "No works have been carried out to rectify defects identified and there is no action plan",
+   "credits": 0
+  },
+  {
+   "letter": "G",
+   "label": "No works have been carried out to rectify defects identified, but there is an action plan in place which establishes when defects will be rectified",
+   "credits": 1
+  },
+  {
+   "letter": "H",
+   "label": "All major defects have been rectified",
+   "credits": 2
+  },
+  {
+   "letter": "I",
+   "label": "All major defects have been rectified and an action plan confirms when the remaining minor defects will be rectified",
+   "credits": 3
+  },
+  {
+   "letter": "J",
+   "label": "All identified major and minor defects have been rectified",
+   "credits": 4
+  }
+ ],
+ "answer_rule": "Two sequential single-select sub-questions (7 credits max total): select one option from A–E for the condition survey (0–3 credits); only if C, D or E is selected, also select one option from F–J for defect rectification (0–4 credits). Total credits equal the sum of the two selected answers. Filter out if under 5 years old with no survey (criterion 1). Where evidence is incomplete, give the lower option.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "All",
+   "summary": "Filtering: if the asset is less than 5 years old and no condition survey has been undertaken, this issue can be filtered out of the assessment (manual page 202)."
+  },
+  {
+   "n": 2,
+   "applies": "C–E",
+   "summary": "The condition survey must cover external and internal fabric, building services and components, including structural, mechanical, electrical, plumbing, fire protection, communications/life safety systems, and health, safety and environmental conditions (damp, cold, draughts, acoustic/noise penetration, ventilation, daylight, pests) (manual page 202)."
+  },
+  {
+   "n": 3,
+   "applies": "G, I",
+   "summary": "Repair or renewal criteria must be established to prioritise works, including categorising defects as major (need addressing for the asset to operate and function correctly) or minor (non-functional/cosmetic) (manual pages 202-203)."
+  },
+  {
+   "n": 4,
+   "applies": "G–J",
+   "summary": "The condition survey must include recommendations for ongoing maintenance, repair, replacement and refurbishment for the remaining life of the asset (manual page 202)."
+  },
+  {
+   "n": 5,
+   "applies": "C–J",
+   "summary": "A competent person—trained and qualified under any applicable legislation and having led or significantly contributed to at least two condition surveys of assets of a comparable function type, size and age in the last 5 years—must carry out the survey (manual pages 202-203)."
+  }
+ ],
+ "asset_type_note": "If the asset is less than 5 years old and no condition survey has been undertaken, this issue can be filtered out of the assessment with proof of asset age (manual criterion 1, pages 202-203).",
+ "evidence_required": [
+  "Criterion 1 (filtering): appropriate documentation demonstrating the asset is less than 5 years old (e.g., public property registration records).",
+  "Criteria 2–5: current condition survey documentation completed within the last 5 years.",
+  "Criterion 5: name and organisation (and third-party certification where available) of the surveying party, plus qualifications and comparable experience of the person who undertook the survey.",
+  "Defect rectification and action plans (G–J): records confirming major/minor defect rectification works and/or a dated action plan establishing rectification timescales."
+ ],
+ "inputs_required": [
+  {
+   "item": "Asset completion or registration date (age), to confirm whether criterion 1 filtering (<5 years old, no survey) applies and whether any survey falls within the last 5 years.",
+   "if_missing": "Do not filter out the credit without documented proof of age. Log the missing date as a doubt in notes.md."
+  },
+  {
+   "item": "Condition survey report(s) completed within the last 5 years, plus surveyor name, organisation, independence from owner/manager/occupier, third-party procedure details (if internal), qualifications and comparable survey experience.",
+   "if_missing": "If no survey within 5 years is provided, answer B (0 credits) and do not select F–J. If scope, competence or third-party status is unverified, select the lower option and log gaps in notes.md."
+  },
+  {
+   "item": "List of identified major and minor defects, evidence of completed rectification works, and any dated action plan setting rectification timescales.",
+   "if_missing": "Where C, D or E is met but rectification or action-plan evidence is missing, answer F (0 credits for Q2) and list missing records in notes.md."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Confirm asset age first: if under 5 years old with no survey and documentary proof of age is present, filter the credit out (criterion 1).",
+  "Check whether a condition survey was completed within the last 5 years. If not, answer B (0 credits) and stop without answering F–J.",
+  "Check survey scope against criterion 2: confirm coverage of structure, mechanical, electrical, plumbing, fire protection, communications/life safety systems, and health, safety and environmental conditions (damp, cold, draughts, acoustics/noise, ventilation, daylight, pests). If any mandatory item is absent, C–E cannot be awarded.",
+  "Verify surveyor competence (criterion 5: qualifications and at least two comparable surveys in the last 5 years) and independence (manual page 203 definitions). Select C (managing organisation), D (managing organisation using a third-party procedure) or E (independent third party).",
+  "Check criterion 4 (ongoing maintenance, repair, replacement and refurbishment recommendations for remaining asset life) and criterion 3 (major/minor prioritisation criteria). Without criterion 4, G–J cannot be awarded; without criterion 3, G and I cannot be awarded.",
+  "Review defect rectification records and any action plan to select one option from F–J, choosing the lower option wherever evidence is incomplete.",
+  "Record the survey date, surveyor/organisation, scope, competence, lifecycle recommendations and defect rectification status in the comment, citing documents, page numbers and dates."
+ ],
+ "traps": [
+  {
+   "text": "A survey completed more than 5 years ago does not qualify for C–E.",
+   "source": "manual question 1"
+  },
+  {
+   "text": "Filtering under criterion 1 applies only if the asset is under 5 years old, no survey has been undertaken, and documentary proof of asset age is provided.",
+   "source": "manual criterion 1 and Evidence table"
+  },
+  {
+   "text": "Omitting any mandatory item in criterion 2—including health, safety and environmental checks such as damp, cold, draughts, acoustics/noise, ventilation, daylight or pests—disqualifies the survey from C–E.",
+   "source": "manual criterion 2"
+  },
+  {
+   "text": "Option D requires the managing organisation to follow a third-party procedure; an internal template alone is at most C.",
+   "source": "manual answers C and D"
+  },
+  {
+   "text": "For option E, the third party must be independent of all organisations that manage, own or occupy the asset.",
+   "source": "manual Definitions (Third party)"
+  },
+  {
+   "text": "Competent person status requires relevant training/qualifications and leading or significantly contributing to at least two condition surveys of assets of a comparable function type, size and age in the last 5 years.",
+   "source": "manual criterion 5 and Definitions (Competent person)"
+  },
+  {
+   "text": "Options G and I require prioritisation criteria distinguishing major defects (affecting operation/function) and minor defects (non-functional/cosmetic); options G–J require ongoing maintenance, repair, replacement and refurbishment recommendations for remaining asset life.",
+   "source": "manual criteria 3 and 4"
+  },
+  {
+   "text": "Do not select any option from F–J when A or B is selected for the first question.",
+   "source": "manual question 2"
+  },
+  {
+   "text": "A prior answer in a photo index, tracker sheet or earlier register row is not evidence. Work from the survey report, competence records, rectification evidence and dated assessor statements only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "What is the asset's completion or registration date? If under 5 years old and no survey exists, provide proof of age.",
+  "Has a condition survey been carried out within the last 5 years? Provide the full report with date, covered elements and remaining-life maintenance recommendations.",
+  "Who conducted the survey (name, organisation, independence from owner/manager/occupier, qualifications, and at least two comparable surveys in the last 5 years)? If internal, which third-party procedure was followed?",
+  "What major and minor defects were identified, which have been rectified (with completion records), and is there a dated action plan with timescales for any remaining defects?"
+ ],
+ "shared_facts": [
+  {
+   "fact": "Condition survey date, scope, surveyor independence and major/minor defect rectification status",
+   "owner": "RSC 01",
+   "used_by": [
+    "RSC 01",
+    "RSL 04",
+    "RSC 04"
+   ],
+   "rule": "Record the survey date, surveyor role and defect/rectification summary in the Facts sheet so linked credits reference the same asset condition baseline."
+  },
+  {
+   "fact": "Asset age / completion date",
+   "owner": "RSC 01",
+   "used_by": [
+    "RSC 01",
+    "ENE 03",
+    "RSC 04"
+   ],
+   "rule": "Record the verified asset completion/registration date and source in the Facts sheet."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "RSL 04",
+   "title": "Durable and resilient features",
+   "kind": "shared_fact",
+   "why": "Condition of building fabric and services from the survey informs durability and resilience assessments."
+  },
+  {
+   "code": "RSC 04",
+   "title": "Future adaptation",
+   "kind": "shared_fact",
+   "why": "Remaining-life maintenance, replacement and refurbishment recommendations share the same survey baseline."
+  },
+  {
+   "code": "ENE 03",
+   "title": "Fabric performance",
+   "kind": "shared_fact",
+   "why": "External and internal fabric condition (including damp, cold and draughts) relates to the envelope assessed in ENE 03.",
+   "one_way": true,
+   "one_way_reason": "Condition survey may inspect fabric defects tied to ENE 03; ENE 03 only inputs U-values/areas."
+  },
+  {
+   "code": "RSC 03",
+   "title": "Resources inventory",
+   "kind": "distinguish",
+   "why": "RSC 01 evaluates physical condition surveys and defect rectification; RSC 03 inventories material resources for repair and refurbishment."
+  },
+  {
+   "code": "HEA 17",
+   "title": "Acoustic conditions",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 HEA 17: Condition surveys and maintenance/refurbishment records help verify whether building fabric or services changed after commissioning or earlier acoustic testing."
+  },
+  {
+   "code": "MAN 03",
+   "title": "Maintenance policies and procedures",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 MAN 03: Building fabric and services maintenance reports in MAN 03 must align with the building condition and any defects/actions recorded in RSC 01."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. Include rows for: asset age / criterion 1 filtering check, survey date and surveyor/procedure status (Q1 answer and credits), criterion 2 scope check, criterion 5 competence check, criteria 3–4 prioritisation and lifecycle recommendations, defect rectification/action plan status (Q2 answer and credits), and total credits."
+ },
+ "outputs": {
+  "spec": "specs/drafts/RSC01/spec.json",
+  "comment": "specs/drafts/RSC01/comment.txt",
+  "notes": "specs/drafts/RSC01/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

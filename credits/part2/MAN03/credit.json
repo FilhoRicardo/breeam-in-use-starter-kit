@@ -1,0 +1,358 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 2,
+  "part_name": "Management Performance"
+ },
+ "code": "MAN 03",
+ "title": "Maintenance policies and procedures",
+ "category": "MAN",
+ "max_credits": 13,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "multi",
+ "manual": {
+  "section": "Man 03 Maintenance policies and procedures",
+  "manual_pages": "261-263",
+  "find_in_text_file": "Man 03 Maintenance policies and procedures",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Promote structured, best-practice building maintenance management.",
+ "question": "Which listed maintenance policies and procedures are in place?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "A full set of operation and maintenance (O&M) manuals available and accessible by building management/facilities management staff",
+   "credits": 1
+  },
+  {
+   "letter": "C",
+   "label": "A proactive maintenance policy/procedure for the external site",
+   "credits": 2
+  },
+  {
+   "letter": "D",
+   "label": "A proactive maintenance policy/procedure for the Building fabric",
+   "credits": 2
+  },
+  {
+   "letter": "E",
+   "label": "A proactive maintenance policy/procedure for Heating, Ventilation and Cooling (HVAC) systems, as applicable, and hot water",
+   "credits": 2
+  },
+  {
+   "letter": "F",
+   "label": "A proactive maintenance policy/procedure for Lighting",
+   "credits": 2
+  },
+  {
+   "letter": "G",
+   "label": "Regular review of the Building Management Systems by suitably qualified staff from the in-house Facilities Management team",
+   "credits": 2
+  },
+  {
+   "letter": "H",
+   "label": "Regular review of the Building Management Systems by an accredited third party auditor",
+   "credits": 4
+  }
+ ],
+ "answer_rule": "Multi-select credit (maximum 13 credits): select all applicable options from B-F, plus either G (2 credits) or H (4 credits) — never both G and H. Select A only if the question is not answered (note the manual table header says 'A - F', where A is 'Question not answered'). Options C-H require both formal proactive maintenance/review documentation and actual maintenance reports or BMS review logs meeting all applicable criteria; a policy alone does not qualify.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "All",
+   "summary": "Where particular building systems are not installed in the asset, the associated options can be filtered out of the assessment."
+  },
+  {
+   "n": 2,
+   "applies": "B",
+   "summary": "Building O&M manuals must cover all current and relevant building services and fabric elements, including heating, cooling, water distribution, ventilation, lighting, external shading, fabric specifications, and any renewable or low-carbon technologies."
+  },
+  {
+   "n": 3,
+   "applies": "C-H",
+   "summary": "Maintenance reports must state at minimum: person or organisation carrying out the work, maintenance date, description of the maintained service or element, outcomes, follow-up actions, and the date of the next maintenance interval."
+  },
+  {
+   "n": 4,
+   "applies": "G, H",
+   "summary": "Options G and H apply only to full building management systems; individual automated controls such as lighting PIR sensors do not qualify as a BMS."
+  },
+  {
+   "n": 5,
+   "applies": "G, H",
+   "summary": "In-house facilities management team members must be trained to operate the building management system to high efficiency standards."
+  },
+  {
+   "n": 6,
+   "applies": "G, H",
+   "summary": "Building management systems must be reviewed at least every 6 months."
+  },
+  {
+   "n": 7,
+   "applies": "H",
+   "summary": "Accredited third-party auditors must be experts in operating the specific BMS under assessment, such as members of a relevant building automation and controls association."
+  }
+ ],
+ "asset_type_note": "If systems such as cooling, heating, mechanical ventilation, or a full BMS are not installed, the associated options can be filtered out (manual criterion 1). Cross-check Part 1 credits (ENE 05, ENE 06, ENE 08) and the site survey to confirm which systems exist.",
+ "evidence_required": [
+  "Copy of the front cover and table of contents of the O&M manuals, plus a list of all current and relevant building services and elements (criteria 1, 2).",
+  "Formal organisational documentation illustrating proactive maintenance schedules covering preventive and predictive maintenance (criteria 3-6).",
+  "Copies of the latest maintenance reports (cover page, table of contents, or report extract) clearly stating the person or organisation carrying out the maintenance, the date carried out, the maintained service or element, outcomes, follow-up actions, and next maintenance interval date (criteria 3-6).",
+  "For BMS review options (G, H): confirmation of a full BMS, training records showing in-house FM staff are trained to operate it to high efficiency standards, and review records at least every 6 months (criteria 4-6).",
+  "Copy of the inspection log or report from the accredited third-party auditor with evidence of relevant expertise/accreditation (criterion 7, option H)."
+ ],
+ "documents_required": [
+  {
+   "document": "List of all current and relevant building services and fabric elements",
+   "must_show": "Every installed service and fabric element (heating, cooling, ventilation, hot water, water distribution, lighting, external shading, building fabric, renewables, BMS) so O&M completeness and criterion 1 filtering can be checked."
+  },
+  {
+   "document": "O&M manuals (front cover, table of contents, and access procedure)",
+   "must_show": "Coverage of all current and relevant services and fabric elements, and confirmation that FM staff and contractors can easily obtain and use copies on-site even if manuals are held off-site."
+  },
+  {
+   "document": "Proactive maintenance policies, procedures, and schedules (for each claimed option among C-F)",
+   "must_show": "Formal organisational documentation covering both preventive maintenance (routine servicing, tests, parts replacement) and predictive maintenance techniques for the external site, building fabric, HVAC and hot water, or lighting."
+  },
+  {
+   "document": "Most recent maintenance reports/records (for each claimed option among C-H)",
+   "must_show": "All six criterion 3 items: person or organisation carrying out work, maintenance date, maintained service or element, outcomes, follow-up actions, and date of the next maintenance interval."
+  },
+  {
+   "document": "BMS specification and in-house FM training records (for G, H)",
+   "must_show": "Confirmation of a full Building Management System (not standalone controls like PIRs) and documented training for in-house FM staff in operating the BMS to high efficiency standards."
+  },
+  {
+   "document": "BMS review logs or third-party audit reports and auditor accreditation (for G, H)",
+   "must_show": "BMS reviews carried out at least every 6 months; for option H, an inspection log or report from an accredited third-party expert in the specific BMS."
+  }
+ ],
+ "interview_questions": [
+  "Where are the O&M manuals kept (on-site or off-site with a contractor), and how quickly can FM staff and visiting contractors access and use them?",
+  "Have any plant, lighting, or fabric systems been replaced or added recently, and were the O&M manuals updated to include them?",
+  "Beyond the written maintenance policy, how are preventive and predictive maintenance tasks actually scheduled, executed, and verified on site?",
+  "When a maintenance report identifies defects or follow-up actions, how are those actions tracked to completion?",
+  "Does the asset have a full Building Management System (BMS) rather than standalone local controls (such as PIRs or timeclocks), and which in-house FM staff are trained to operate it efficiently?",
+  "How frequently is the BMS reviewed (must be at least every 6 months), and if an external auditor performs the review, what accreditation or specialist qualification do they hold for this BMS?"
+ ],
+ "dating_rules": {
+  "how_dated": "Every maintenance report and BMS review log must state both the date the maintenance or review was carried out (criterion 3b) and the date of the next scheduled maintenance interval (criterion 3f). O&M manuals must align with the current installed asset configuration.",
+  "period_covered": "Maintenance reports must represent the latest completed maintenance cycle within the assessment reporting period; BMS review records for options G and H must demonstrate reviews at least once every 6 months.",
+  "out_of_date": "A maintenance report whose next scheduled maintenance interval has passed with no newer report, a BMS review older than 6 months, or O&M manuals missing recently installed or replaced systems are out of date and cannot support the corresponding option."
+ },
+ "inputs_required": [
+  {
+   "item": "Verified inventory of installed building services and fabric elements (aligned with Part 1 credits ENE 05, ENE 06, ENE 08, WAT 09 and the site survey).",
+   "if_missing": "Stop and request the installed-systems list or check the Facts sheet before determining criterion 1 filtering or O&M manual completeness."
+  },
+  {
+   "item": "O&M manual cover pages, tables of contents, and dated statement or procedure confirming accessibility for FM staff and contractors.",
+   "if_missing": "Do not award option B. Log the missing O&M evidence in notes.md."
+  },
+  {
+   "item": "Proactive maintenance schedules/policies AND most recent dated maintenance reports for each element claimed under C, D, E, and F.",
+   "if_missing": "Do not award the affected option. Never accept a written policy or schedule without actual maintenance reports."
+  },
+  {
+   "item": "BMS specification/confirmation, in-house FM BMS training records, and dated BMS review logs or accredited third-party audit reports covering 6-monthly intervals (for G or H).",
+   "if_missing": "Do not award G or H. Log missing BMS or training evidence in notes.md."
+  },
+  {
+   "item": "Assessment reporting period and site inspection date from the register Facts sheet.",
+   "if_missing": "Record the document dates observed and log the missing reporting-period verification as a doubt in notes.md."
+  }
+ ],
+ "method": [
+  "Check inputs_required and cross-check the installed systems list against Part 1 Facts (ENE 05, ENE 06, ENE 08, WAT 09) to determine which elements exist and whether any options are filtered out (criterion 1).",
+  "Assess option B: confirm O&M manuals cover all current and relevant services and fabric elements (criterion 2) and are accessible to FM staff and contractors on-site (Methodology).",
+  "Assess options C, D, E, and F individually: for each claimed scope, verify formal proactive maintenance schedules covering preventive and predictive maintenance AND latest maintenance reports containing all six criterion 3 items.",
+  "Assess BMS eligibility for options G and H: confirm a full BMS is installed rather than standalone controls like PIR sensors (criterion 4), in-house FM staff are trained in high-efficiency BMS operation (criterion 5), and reviews occur at least every 6 months (criterion 6).",
+  "Award G (2 credits) if regular 6-monthly BMS reviews are conducted by suitably qualified in-house FM staff, or H (4 credits) if conducted by an accredited third-party expert in the specific BMS (criterion 7). Never award both G and H.",
+  "Check every report date, next-interval date, and BMS review interval against the assessment reporting period; withhold any option backed only by a policy, an incomplete report, or an out-of-date record.",
+  "Write spec.json, comment.txt, and notes.md, citing exact document titles, pages, dates, and interview confirmations for every option."
+ ],
+ "traps": [
+  {
+   "text": "A written maintenance policy or schedule alone is not proof of actual maintenance practice. Options C-H require maintenance reports/logs showing work was actually performed.",
+   "source": "manual criterion 3 and Evidence table"
+  },
+  {
+   "text": "Always check the maintenance date and next maintenance interval date against the assessment reporting period. Overdue maintenance reports or BMS reviews older than 6 months are out of date and do not earn credits.",
+   "source": "manual criteria 3 and 6; kit note (not BRE)"
+  },
+  {
+   "text": "A maintenance report missing any of the six criterion 3 items (who carried it out, date, service/element description, outcomes, follow-up actions, next interval date) does not satisfy C-H.",
+   "source": "manual criterion 3"
+  },
+  {
+   "text": "Options G and H are mutually exclusive ('select either answer G or H'). Never award both G (2) and H (4); maximum credits for MAN 03 is 13.",
+   "source": "manual Credits table"
+  },
+  {
+   "text": "Individual automated controls such as lighting PIR sensors or local timers are not a full Building Management System and cannot earn G or H.",
+   "source": "manual criterion 4"
+  },
+  {
+   "text": "The manual's Credits table says 'Select all the answers from A - F that apply', even though A is 'Question not answered' (0 credits). Never combine A with B-H.",
+   "source": "manual Credits table; kit note (not BRE)"
+  },
+  {
+   "text": "Notice that criterion 5 (in-house FM team trained to operate the BMS efficiently) lists both G and H in the manual's Applicable Answer column; check in-house FM BMS training even when claiming third-party review under H.",
+   "source": "manual criterion 5"
+  },
+  {
+   "text": "Off-site O&M manuals held by a building management contractor satisfy option B only if FM staff and contractors can easily obtain copies and use them on-site.",
+   "source": "manual Methodology"
+  },
+  {
+   "text": "If a report or policy omits predictive maintenance, follow-up actions, or BMS review dates, state what the document contains and what is omitted — never write that it states none occurred.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Verify where the O&M manuals are stored (or how off-site contractor copies are obtained) and confirm they reflect the building services and fabric currently installed.",
+  "Confirm which systems exist on site (heating, cooling, mechanical ventilation, hot water, lighting, external site features, renewables, BMS) so filtering and O&M scope are accurate.",
+  "If a BMS is claimed, inspect and photograph the BMS head-end/panel on site to verify it is a full building management system rather than standalone local controls.",
+  "Spot-check on-site plant room logs or equipment service stickers against submitted maintenance reports to verify practice matches documentation."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Installed HVAC systems (heating, cooling, mechanical ventilation) and hot water plant",
+   "owner": "ENE 05",
+   "used_by": [
+    "ENE 05",
+    "ENE 06",
+    "ENE 08",
+    "MAN 03"
+   ],
+   "rule": "Use the exact installed HVAC systems established in Part 1 to verify MAN 03 criterion 1 filtering, O&M manual completeness (B), and option E maintenance coverage."
+  },
+  {
+   "fact": "Assessment reporting period and maintenance cycle reference dates",
+   "owner": "MAN 03",
+   "used_by": [
+    "MAN 03",
+    "POL 07",
+    "HEA 18",
+    "RSC 01"
+   ],
+   "rule": "Record the assessment reporting period in the register Facts sheet once and check all maintenance reports, BMS reviews, and inspection records against the same window."
+  },
+  {
+   "fact": "Presence and type of Building Management System (full BMS vs standalone local controls)",
+   "owner": "MAN 03",
+   "used_by": [
+    "MAN 03"
+   ],
+   "rule": "Record in the Facts sheet whether a full BMS is installed and ensure it matches site photos and Part 1 plant/control descriptions."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "MAN 01",
+   "title": "Building user guide",
+   "kind": "distinguish",
+   "why": "O&M manuals in MAN 03 are technical documents for FM staff and contractors, whereas MAN 01 covers a user guide for occupants; do not count one for the other.",
+   "one_way": true,
+   "one_way_reason": "Distinguishes technical O&M manuals for FM staff from occupant building user guides; MAN 01 does not assess O&M manuals."
+  },
+  {
+   "code": "MAN 02",
+   "title": "Management engagement and feedback",
+   "kind": "shared_fact",
+   "why": "FM organisational structure and contractor management arrangements should be consistent across MAN 02 and MAN 03."
+  },
+  {
+   "code": "MAN 04",
+   "title": "Environmental policies and procedures",
+   "kind": "distinguish",
+   "why": "MAN 03 covers proactive building fabric/services maintenance and BMS reviews, whereas MAN 04 covers environmental policies, targets, and EMS/ISO 14001; keep their evidence separate."
+  },
+  {
+   "code": "RSC 01",
+   "title": "Condition survey",
+   "kind": "shared_fact",
+   "why": "Building fabric and services maintenance reports in MAN 03 must align with the building condition and any defects/actions recorded in RSC 01."
+  },
+  {
+   "code": "ENE 05",
+   "title": "Cooling",
+   "kind": "shared_fact",
+   "why": "Establishes whether cooling systems are installed for MAN 03 criterion 1 filtering, O&M manual scope (B), and HVAC maintenance coverage (E)."
+  },
+  {
+   "code": "ENE 06",
+   "title": "Heating",
+   "kind": "shared_fact",
+   "why": "Establishes whether heating and hot water systems are installed for MAN 03 criterion 1 filtering, O&M manual scope (B), and HVAC/hot water maintenance coverage (E)."
+  },
+  {
+   "code": "ENE 08",
+   "title": "Ventilation",
+   "kind": "shared_fact",
+   "why": "Establishes whether mechanical ventilation systems are installed for MAN 03 criterion 1 filtering, O&M manual scope (B), and HVAC maintenance coverage (E)."
+  },
+  {
+   "code": "WAT 09",
+   "title": "Isolation valves",
+   "kind": "shared_fact",
+   "why": "Confirms water distribution systems and fixtures present so O&M manual completeness under MAN 03 criterion 2(b) can be checked."
+  },
+  {
+   "code": "POL 07",
+   "title": "Inspection of watercourse pollution prevention features",
+   "kind": "distinguish",
+   "why": "External site proactive maintenance (MAN 03 option C) is separate from specific inspection and maintenance of watercourse pollution prevention features (POL 07), though site maintenance logs and dates should align."
+  },
+  {
+   "code": "HEA 18",
+   "title": "Legionella risk management",
+   "kind": "distinguish",
+   "why": "Hot water system maintenance under MAN 03 option E is distinct from Legionella risk assessments and hygiene controls under HEA 18, though hot water plant details and reporting dates must agree."
+  },
+  {
+   "code": "HEA 19",
+   "title": "Drinking water management",
+   "kind": "shared_fact",
+   "why": "Drinking water outlet review and maintenance checks in HEA 19 align with water system maintenance in MAN 03."
+  },
+  {
+   "code": "LUE 04",
+   "title": "Biodiversity management plan",
+   "kind": "shared_fact",
+   "why": "Biodiversity management practices align with external site and grounds maintenance procedures in MAN 03."
+  },
+  {
+   "code": "RSC 05",
+   "title": "Sustainable procurement",
+   "kind": "shared_fact",
+   "why": "Contractor sustainable procurement requirements in RSC 05 apply to maintenance and repair contracts in MAN 03."
+  },
+  {
+   "code": "RSL 09",
+   "title": "Fire risk management",
+   "kind": "shared_fact",
+   "why": "Fire protection system maintenance considerations in RSL 09 align with HVAC/building services maintenance in MAN 03."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row each for options B-H: item = 'Option <letter>: <scope>, O&M/policy status, latest report/review date and criteria check, source', value = '<credits> credit(s)' or '0 (not met)' or 'filtered out'. Note G/H exclusivity where relevant. The last row is the selected options and total credits.",
+  "part2_pack_spec_note": "Part 2 pack spec note: build_credit_doc.py has no dedicated fields for document issue/review dates, period covered, interview records, or separate exemplary credits. Put each document's title, date, and period covered, plus interviewee name/role and interview date, in calc_rows as [item, value] pairs and in why; attach every policy, record, or interview note in files[] with kind='doc'; and record any exemplary credits in answer_label, answer_text, and calc_result while keeping credits_expected as standard credits only."
+ },
+ "outputs": {
+  "spec": "specs/drafts/MAN03/spec.json",
+  "comment": "specs/drafts/MAN03/comment.txt",
+  "notes": "specs/drafts/MAN03/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

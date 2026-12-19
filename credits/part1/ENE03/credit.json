@@ -1,0 +1,260 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "ENE 03",
+ "title": "Fabric performance",
+ "category": "ENE",
+ "answer_mode": "calculator",
+ "max_credits": 0,
+ "energy_calculator_pool": 40,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "manual": {
+  "section": "Ene 03 Fabric performance",
+  "manual_pages": "107-109",
+  "find_in_text_file": "Ene 03 Fabric performance",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Lower energy demand and carbon through better building fabric efficiency.",
+ "question": "What thermal, shading, glazing, and area inputs describe the envelope?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Average U-value of the external walls",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "Average U-value of the roof",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Average U-value of the windows",
+   "credits": 0
+  },
+  {
+   "letter": "D",
+   "label": "External wall area (excluding windows)",
+   "credits": 0
+  },
+  {
+   "letter": "E",
+   "label": "Roof area",
+   "credits": 0
+  },
+  {
+   "letter": "F",
+   "label": "Window area",
+   "credits": 0
+  },
+  {
+   "letter": "G",
+   "label": "Volume of building",
+   "credits": 0
+  },
+  {
+   "letter": "H",
+   "label": "Average g-value of the glazing",
+   "credits": 0
+  },
+  {
+   "letter": "I",
+   "label": "Is external solar shading to reduce excess solar gains during the cooling season fitted?",
+   "credits": 0
+  },
+  {
+   "letter": "J",
+   "label": "In what year were the windows last replaced?",
+   "credits": 0
+  },
+  {
+   "letter": "K",
+   "label": "Does the asset use any renewable electricity generated on-site",
+   "credits": 0
+  },
+  {
+   "letter": "L",
+   "label": "What percent of annual electricity use is from renewable electricity generated on-site",
+   "credits": 0
+  }
+ ],
+ "answer_rule": "ENE 03 awards 0 standalone credits; its 12 inputs feed the 40-credit Asset Energy Rating calculator (ENE 01-09). Enter every evidenced numerical value or Yes/No answer; leave any unverified input blank (the calculator will apply a pessimistic default) rather than guessing.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "A-L",
+   "summary": "All inputs feed the Asset energy calculator for heat loss through the building fabric and internal heat gains (manual page 108, Methodology)."
+  },
+  {
+   "n": 2,
+   "applies": "A-C, H",
+   "summary": "Average U-values (external walls, roof, windows in W/m2K) and average glazing g-value must be calculated as an area-weighted average across all different constructions of each element (manual pages 107-108)."
+  },
+  {
+   "n": 3,
+   "applies": "D-G",
+   "summary": "External wall area (m2) must exclude windows; building volume (m3) must be calculated from plans and facade drawings (manual pp. 107-108; kit practice extends drawings/plans to roof and window areas)."
+  },
+  {
+   "n": 4,
+   "applies": "I",
+   "summary": "External solar shading should be provided where cooling-season solar heat gains are significant, judged from window orientation to direct sunlight, overall window size, and window size relative to the space (manual page 108)."
+  },
+  {
+   "n": 5,
+   "applies": "K-L",
+   "summary": "Any entered percentage of annual electricity use from on-site renewable generation can be supported by metering data for on-site generation and metering or billing data for grid electricity consumption (manual page 108)."
+  },
+  {
+   "n": 6,
+   "applies": "A-L",
+   "summary": "Enter as much evidenced data as possible to maximise Asset Energy Calculator credits; where no value is entered, the calculator assumes a pessimistic default (manual page 109)."
+  }
+ ],
+ "evidence_required": [
+  "For U-values and g-value: Energy Performance Certificate, photographic evidence of building element construction, building design plans, written National Building Regulations minimum U-value details at time of construction, expert report by a building surveyor or equivalent estimating the U-value, or manufacturer's literature specifying U-values.",
+  "For building volume: Plans and facade drawings demonstrating the calculation (kit practice: also use for roof/window areas).",
+  "For external solar shading: Photographic evidence or the Assessor's Site Inspection report.",
+  "For on-site renewable electricity percentage: Metering data for renewable electricity generated on-site and metering or billing data for grid supply electricity consumption supporting the calculation."
+ ],
+ "inputs_required": [
+  {
+   "item": "Architectural plans, facade drawings, and area/volume schedule showing external wall area excluding windows (m2), roof area (m2), window area (m2), and building volume (m3).",
+   "if_missing": "Do not guess dimensions. Leave unverified area or volume fields blank and log the missing drawings or schedule in notes.md."
+  },
+  {
+   "item": "Evidenced U-values for external walls, roof, and windows (W/m2K) and glazing g-value, with area breakdown per construction type for area-weighted averaging.",
+   "if_missing": "Leave unverified U-value or g-value inputs blank (pessimistic calculator defaults apply) and log the missing evidence in notes.md."
+  },
+  {
+   "item": "Photos and Assessor's Site Inspection report covering external solar shading (with window orientation and glazing proportion context) and records confirming the year windows were last replaced.",
+   "if_missing": "Do not claim external solar shading without photographic or inspection evidence, and leave replacement year blank if unverified; log gaps in notes.md."
+  },
+  {
+   "item": "Confirmation of whether on-site generated renewable electricity is used (Yes/No) and, if Yes, annual on-site generation metering data plus grid electricity metering or billing data for the same period.",
+   "if_missing": "Do not enter a renewable electricity percentage without supporting generation metering and grid billing/metering records; log in notes.md."
+  }
+ ],
+ "method": [
+  "Check inputs_required and the Facts sheet for any shared envelope, window area, or glazing data.",
+  "Calculate external wall area (excluding windows), roof area, window area, and building volume from plans and facade drawings; verify window area is excluded from external wall area.",
+  "Calculate area-weighted average U-values for external walls, roof, and windows, and the area-weighted average g-value for glazing across all distinct constructions.",
+  "Verify from photos and the Assessor's Site Inspection report whether external solar shading is fitted where cooling-season solar heat gains are significant, and record the evidenced window replacement year.",
+  "Confirm whether the asset uses on-site renewable electricity; if Yes, calculate its share of annual electricity use from on-site generation metering data and grid supply metering or billing data.",
+  "Record every evidenced input value, calculation, and source (document, page, photo number, or inspection date) in spec.json and comment.txt; leave unverified fields blank and log all gaps and doubts in notes.md."
+ ],
+ "traps": [
+  {
+   "text": "External wall area must exclude window area. Do not enter gross facade area including glazing.",
+   "source": "manual page 107 (Question table)"
+  },
+  {
+   "text": "Where walls, roof, or glazing have more than one construction, use an area-weighted average U-value or g-value rather than a simple average or single-zone value.",
+   "source": "manual page 108 (Methodology: Average U-value and g-value calculation)"
+  },
+  {
+   "text": "Internal blinds or curtains do not count as external solar shading; verify external shading via photos or the Assessor's Site Inspection report.",
+   "source": "manual page 108 (Evidence); kit note (not BRE)"
+  },
+  {
+   "text": "On-site renewable electricity percentage can be supported by metering data for on-site generation and metering or billing data for grid electricity consumption (kit conservative rule: avoid relying on capacity estimates alone).",
+   "source": "manual page 108 (Evidence table); kit note (not BRE)"
+  },
+  {
+   "text": "Any calculator field left blank receives a pessimistic default value in the Asset Energy Calculator, reducing pool credits—gather evidence for all 12 inputs wherever available, but never guess.",
+   "source": "manual page 109 (Additional information: Asset energy calculator)"
+  },
+  {
+   "text": "Window areas and glazing properties (such as g-value and replacement year) must match the figures and Facts sheet wording used in HEA 01.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "A prior entry in a tracker sheet or earlier register row is not evidence. Work from plans, EPCs, technical literature, metering/billing data, photos, and the assessor's statements only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Confirm the construction types of all external walls, roofs, and windows, and photograph representative wall/roof build-ups and window frames or glazing markings.",
+  "Check each facade for external solar shading (such as overhangs, brise-soleil, or external louvers) and photograph facades exposed to direct cooling-season sunlight.",
+  "Confirm the year the windows were last replaced (or original construction year if unreplaced) and collect supporting records.",
+  "Confirm whether any on-site renewable electricity system supplies the asset; if yes, photograph the installation and generation meter and obtain annual generation and grid electricity data.",
+  "Verify on site that window openings, external wall geometry, and roof layout match the plans and facade drawings."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Glazed wall/roof areas & window properties (window area, glazing type, g-value, replacement year)",
+   "owner": "ENE 03",
+   "used_by": [
+    "HEA 01",
+    "ENE 05",
+    "ENE 06"
+   ],
+   "rule": "Use the same window area, roof area, and glazing specifications across ENE 03 and HEA 01, and align with ENE 05 and ENE 06 envelope inputs."
+  },
+  {
+   "fact": "Building envelope areas, U-values, and building volume (external wall area excluding windows, roof area, building volume)",
+   "owner": "ENE 03",
+   "used_by": [
+    "ENE 04",
+    "ENE 05",
+    "ENE 06"
+   ],
+   "rule": "Record exact external wall area (excluding windows), roof area, and building volume from plans and facade drawings in the Facts sheet."
+  },
+  {
+   "fact": "On-site renewable electricity use and percentage of annual electricity consumption",
+   "owner": "ENE 03",
+   "used_by": [
+    "ENE 03"
+   ],
+   "rule": "Record annual on-site generation kWh, annual grid electricity kWh, metering/billing period, and resulting percentage in the Facts sheet."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "HEA 01",
+   "title": "Daylighting",
+   "kind": "shared_fact",
+   "why": "Shares glazed wall/roof areas and window properties; window area and glazing specifications must match."
+  },
+  {
+   "code": "ENE 04",
+   "title": "Air permeability of the fabric",
+   "kind": "shared_fact",
+   "why": "Both assess building fabric performance for the Asset Energy Calculator using consistent envelope geometry and construction details."
+  },
+  {
+   "code": "ENE 05",
+   "title": "Cooling",
+   "kind": "feeds",
+   "why": "Fabric U-values, glazing g-value, window area, external solar shading, and building volume drive cooling loads in the Asset Energy Calculator.",
+   "one_way": true,
+   "one_way_reason": "Fabric U-values and g-values feed cooling demand, whereas ENE 05 only records cooling system specs."
+  },
+  {
+   "code": "ENE 06",
+   "title": "Heating",
+   "kind": "feeds",
+   "why": "Fabric U-values, envelope areas, and building volume determine fabric heat loss in the Asset Energy Calculator alongside ENE 06.",
+   "one_way": true,
+   "one_way_reason": "Fabric U-values feed heating demand, whereas ENE 06 only records heating system specs."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the entered calculator value. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. Provide one row per ENE 03 input question (A-L): item = 'input name and source/method', value = 'evidenced value with unit (or blank if unverified)'. Include area-weighted calculation lines where multiple constructions exist."
+ },
+ "outputs": {
+  "spec": "specs/drafts/ENE03/spec.json",
+  "comment": "specs/drafts/ENE03/comment.txt",
+  "notes": "specs/drafts/ENE03/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

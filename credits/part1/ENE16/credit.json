@@ -1,0 +1,213 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "ENE 16",
+ "title": "Monitoring tenanted areas",
+ "category": "ENE",
+ "max_credits": 4,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "multi",
+ "manual": {
+  "section": "Ene 16 Monitoring tenanted areas",
+  "manual_pages": "143-145",
+  "find_in_text_file": "Ene 16 Monitoring tenanted areas",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Enable better energy tracking across tenant and distinct functional zones.",
+ "question": "Is energy use sub-metered for separately tenanted and functional areas?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "All separately tenanted areas with significant energy consumption are sub-metered.",
+   "credits": 1
+  },
+  {
+   "letter": "C",
+   "label": "All end uses with significant energy consumption within each separately tenanted area are sub-metered.",
+   "credits": 1
+  },
+  {
+   "letter": "D",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "E",
+   "label": "Functional areas with significant energy consumption are sub-metered.",
+   "credits": 1
+  },
+  {
+   "letter": "F",
+   "label": "All end uses with significant energy consumption within each functional area are sub-metered.",
+   "credits": 1
+  }
+ ],
+ "answer_rule": "Two 'Select all that apply' sub-questions: A-C cover separately tenanted areas (up to 2 credits: B=1, C=1; A=0 if not answered) and D-F cover functional areas (up to 2 credits: E=1, F=1; D=0 if not answered), for 4 credits maximum. Claim each option only when every area or end use above the significance threshold is evidenced; otherwise give the lower option.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "A-F",
+   "summary": "Separately tenanted areas (A-C) or functional areas with different energy use patterns (D-F) can be filtered out if none exist or their estimated energy consumption is not significant."
+  },
+  {
+   "n": 2,
+   "applies": "A-F",
+   "summary": "Energy consumption is significant when it exceeds 8,500 kWh/year for electricity or 67,000 kWh/year for other energy sources."
+  },
+  {
+   "n": 3,
+   "applies": "D-F",
+   "summary": "Functional areas must be separately sub-metered where expected energy use patterns differ significantly from the main asset, such as different occupancy hours, services density, commercial kitchens, sports facilities, conference suites, server rooms, or cold storage."
+  },
+  {
+   "n": 4,
+   "applies": "C, F",
+   "summary": "Where multiple HVAC system types serve a single end use, the end-use sub-metering requirement applies to the main HVAC system."
+  },
+  {
+   "n": 5,
+   "applies": "C, F",
+   "summary": "Where one HVAC component supplies multiple end uses, their combined energy consumption may be sub-metered together."
+  }
+ ],
+ "asset_type_note": "Sub-question 1 (A-C) may be filtered out if there are no tenanted areas or their estimated energy use is not significant; sub-question 2 (D-F) may be filtered out if there are no functional areas with significantly different energy use patterns or their estimated energy use is not significant (manual criterion 1).",
+ "evidence_required": [
+  "Estimated energy consumption for separately tenanted areas, functional areas with different energy patterns, and high-energy-intensity equipment or areas.",
+  "Verified sub-meter data for the first and last dates of the specified 12-month period (BEMS/AMR outputs or automatic/manual readings), OR a line diagram showing sub-meters and the energy uses or tenanted areas they monitor, or evidence to show that the tenanted area can be monitored separately."
+ ],
+ "inputs_required": [
+  {
+   "item": "Schedule of all separately tenanted areas and functional areas with significantly different occupancy hours, environmental conditions, or services density (floor areas and functions), confirmed by the assessor with date.",
+   "if_missing": "Do not draft an answer or claim filtering. Return notes.md listing what is missing."
+  },
+  {
+   "item": "Estimated annual energy consumption (kWh/year per fuel: electricity vs other fuels) for each tenanted and functional area; for tenanted areas only, total asset energy use per m2 times tenanted floor area may be used to estimate it (manual p. 144).",
+   "if_missing": "Where significance (>8,500 kWh/yr electricity or >67,000 kWh/yr other fuels) cannot be determined, log a doubt in notes.md and select A or D for the unverified sub-question."
+  },
+  {
+   "item": "Sub-meter schedule, electrical/fuel line diagram, and verified 12-month start/end meter readings (or subtraction calculations from main utility meters) plus photos of sub-meters/panels.",
+   "if_missing": "Select only options supported by verified readings or a line diagram; select A or D where evidence is missing."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Confirm whether the asset has separately tenanted areas and/or functional areas with significantly different energy use patterns (occupancy hours, internal conditions, or equipment density).",
+  "For each tenanted area, functional area, and fuel type, compare estimated annual energy consumption against the significance thresholds (>8,500 kWh/yr electricity; >67,000 kWh/yr other fuels); for tenanted areas only, total asset kWh/m2 times floor area may be used when detailed data is unavailable.",
+  "For separately tenanted areas (A-C): select B if every tenanted area above the threshold is sub-metered (or evidence shows it can be monitored separately); select C as well if all significant end uses within each tenanted area are sub-metered per ENE 15 (including subtraction of sub-metered end uses from main utility meters; apply criteria 4 and 5 for HVAC). Otherwise select A (or note filtering under criterion 1).",
+  "For functional areas (D-F): select E if every functional area with different patterns and significant consumption is sub-metered; select F as well if all significant end uses within each functional area are sub-metered (including subtraction of other sub-metered end uses from main utility meters; applying criteria 4 and 5 for HVAC). Otherwise select D (or note filtering under criterion 1).",
+  "State in the comment which areas exist, whether each meets the significance threshold, whether area-level and end-use sub-metering are provided, and cite every source (diagram, meter logs, calculation, or photo)."
+ ],
+ "traps": [
+  {
+   "text": "Using the wrong significance threshold: electricity is >8,500 kWh/year, while other fuels are >67,000 kWh/year.",
+   "source": "manual criterion 2"
+  },
+  {
+   "text": "Treating ordinary rooms as different functional areas, or missing areas with different hours or loads such as server rooms, commercial kitchens, conference suites, leisure facilities, or cold storage.",
+   "source": "manual criterion 3"
+  },
+  {
+   "text": "Awarding C or F when a single sub-meter serves a whole tenant or functional zone without separating significant end uses inside that area.",
+   "source": "manual answer table and criteria 4 and 5"
+  },
+  {
+   "text": "Rejecting sub-metering by subtraction: calculating an end use by subtracting other sub-metered end uses from the main utility meter reading is acceptable.",
+   "source": "manual Methodology"
+  },
+  {
+   "text": "Claiming filtering (criterion 1) without evidence showing no tenanted or functional areas exist or that their estimated energy use is below the significance thresholds.",
+   "source": "manual criterion 1"
+  },
+  {
+   "text": "A prior answer in a photo index, tracker sheet, or earlier register row is not evidence. Work from verified meter data, line diagrams, energy estimates, and photos only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "List every separately tenanted area and any functional area with different occupancy hours or services (kitchens, server rooms, leisure, conference suites, cold storage), with its floor area.",
+  "For each area, is there a dedicated sub-meter on each significant fuel supply, and are significant end uses within the area also sub-metered?",
+  "Obtain the electrical/fuel line diagram and 12-month start/end sub-meter readings (or energy estimates per area/fuel to test the 8,500 kWh/yr electricity and 67,000 kWh/yr other-fuel thresholds).",
+  "Photograph sub-meter panels, meter labels, and BEMS/AMR displays showing which areas and end uses each meter monitors."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Schedule of separately tenanted areas and functional areas with different energy use patterns (names, floor areas, and estimated kWh/year per fuel)",
+   "owner": "ENE 16",
+   "used_by": [
+    "ENE 15",
+    "ENE 16"
+   ],
+   "rule": "Use the same area list, floor areas, and significance estimates in ENE 15 and ENE 16."
+  },
+  {
+   "fact": "Sub-meter schedule and electrical/fuel line diagram (meters, labels, and served areas or end uses)",
+   "owner": "ENE 15",
+   "used_by": [
+    "ENE 15",
+    "ENE 16"
+   ],
+   "rule": "ENE 16 uses the ENE 15 sub-meter inventory and line diagram wording, distinguishing tenant/functional area meters from whole-building end-use meters."
+  },
+  {
+   "fact": "Operational assessment reporting period (11-13 months) and assessed GIA boundary",
+   "owner": "ENE 19",
+   "used_by": [
+    "ENE 19",
+    "ENE 15",
+    "ENE 16",
+    "WAT 01",
+    "WAT 11"
+   ],
+   "rule": "Part 1 sub-metering and Part 2 operational energy/water consumption must align to the same reporting period and assessed GIA."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "ENE 15",
+   "title": "Monitoring energy end uses",
+   "kind": "shared_fact",
+   "why": "ENE 16 follows ENE 15 methodology for end-use sub-metering within tenanted and functional areas and shares the sub-meter schedule and line diagram."
+  },
+  {
+   "code": "WAT 01",
+   "title": "Water monitoring",
+   "kind": "distinguish",
+   "why": "WAT 01 covers water sub-meters while ENE 16 covers energy sub-meters in tenanted and functional areas; do not mix water and energy meter schedules.",
+   "one_way": true,
+   "one_way_reason": "Both check tenant-level sub-metering, for energy (ENE 16) vs water (WAT 01); WAT 01 does not depend on energy meters."
+  },
+  {
+   "code": "ENE 19",
+   "title": "Energy consumption",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 ENE 19: Tenant sub-metering clarifies whether utility bills cover the whole building or exclude tenanted consumption relative to the assessed GIA."
+  },
+  {
+   "code": "MAN 05",
+   "title": "Green lease",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 MAN 05: Shares whether tenanted areas exist (filtering rule) and tenanted floor area; separate tenant metering supports green lease data sharing."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row per tenanted or functional area (item = 'area: fuel, est. kWh/yr, area meter, end-use meters, source', value = 'area+end-use / area only / filtered / none'), followed by summary rows for sub-question 1 (A-C) and sub-question 2 (D-F). The last row is the total credits."
+ },
+ "outputs": {
+  "spec": "specs/drafts/ENE16/spec.json",
+  "comment": "specs/drafts/ENE16/comment.txt",
+  "notes": "specs/drafts/ENE16/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

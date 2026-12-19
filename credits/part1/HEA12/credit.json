@@ -1,0 +1,216 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "HEA 12",
+ "title": "Inclusive design",
+ "category": "HEA",
+ "max_credits": 4,
+ "minimum_standard": false,
+ "exemplary_credit": true,
+ "answer_mode": "single",
+ "exemplary_credits": 1,
+ "manual": {
+  "section": "Hea 12 Inclusive design",
+  "manual_pages": "75-80",
+  "find_in_text_file": "Hea 12 Inclusive design",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Promote inclusive access so every person can use the asset comfortably.",
+ "question": "Does the asset include accessibility features for all user needs?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No features",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Yes, limited standard accessibility features",
+   "credits": 1
+  },
+  {
+   "letter": "D",
+   "label": "Yes, several standard accessibility features",
+   "credits": 2
+  },
+  {
+   "letter": "E",
+   "label": "Yes, several standard and advanced accessibility (Universal Design) features",
+   "credits": 4
+  },
+  {
+   "letter": "F",
+   "label": "Yes, extensive standard and advanced accessibility (Universal Design) features",
+   "credits": 0,
+   "exemplary": true
+  }
+ ],
+ "answer_rule": "C (1 credit) requires at least one standard feature in each of the four sections of Checklist Hea 12a. D (2 credits) requires at least 50% of applicable standard features in each of the four sections of Checklist Hea 12a. E (4 credits) adds at least one applicable advanced feature in sections 1 to 3 of Checklist Hea 12b. F (Exemplary, 1 exemplary credit) requires at least 50% of applicable standard features in each of the four sections of Checklist Hea 12a, at least 50% of applicable advanced features in sections 1 to 3 of Checklist Hea 12b, and at least one additional advanced feature under section 4 of Checklist Hea 12b. Otherwise B. Never round across 50% in any section.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "C",
+   "summary": "At least one standard accessibility feature is present in each of the four sections of Checklist Hea 12a (manual p. 75)."
+  },
+  {
+   "n": 2,
+   "applies": "D",
+   "summary": "At least 50% of the applicable standard accessibility features are present in each of the four sections of Checklist Hea 12a (manual p. 75)."
+  },
+  {
+   "n": 3,
+   "applies": "E",
+   "summary": "Criterion 2 is met, plus at least one applicable advanced accessibility (Universal Design) feature from sections 1 to 3 of Checklist Hea 12b is present (manual p. 75)."
+  },
+  {
+   "n": 4,
+   "applies": "F",
+   "summary": "Criterion 2 is met, plus at least 50% of applicable advanced accessibility features in sections 1 to 3 of Checklist Hea 12b and at least one additional advanced feature in accordance with section 4 of Checklist Hea 12b are present (manual p. 76)."
+  }
+ ],
+ "evidence_required": [
+  "Photographic evidence of listed features (manual p. 78).",
+  "Building plans outlining installed features (manual p. 78).",
+  "Specifications of installed features (manual p. 79)."
+ ],
+ "inputs_required": [
+  {
+   "item": "Checklist Hea 12a applicability and feature record across all four sections (access, circulation, use of facilities, sanitary accommodation), stating which conditional items apply, the assessor's inspection date, and the international or local standard used for judgement.",
+   "if_missing": "Stop and write notes.md listing the missing applicability and section checks. Do not guess applicability or assign C or higher without evidence for all four sections."
+  },
+  {
+   "item": "Checklist Hea 12b feature record across sections 1 to 4 (orientation and wayfinding, assistive technologies, inclusive spaces, and additional best-practice features), including whether HEA 11 Answer Option E is selected and the cited guidance for any section 4 feature.",
+   "if_missing": "Assess only Checklist Hea 12a (answers B, C, or D) and record the missing Hea 12b evidence in notes.md."
+  },
+  {
+   "item": "Photos, building plans, and specifications for all claimed features, with photo numbers, floor or area locations, and document references.",
+   "if_missing": "Count only features supported by photos, plans, specifications, or dated assessor inspection statements."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Confirm which conditional items in Checklist Hea 12a (such as car parking, parent/child users, drinking water, audience/spectator seating, sleeping accommodation, and showers/changing rooms) apply to the asset.",
+  "Verify each claimed feature against photos, plans, specifications, and the assessor's judgement against a listed accessibility standard or equivalent local standard (manual Methodology, p. 76).",
+  "Calculate the count and percentage of applicable features met separately for each of the four sections of Checklist Hea 12a. Every section must meet the threshold independently; do not average across sections.",
+  "If all four sections of Checklist Hea 12a reach at least 50%, check Checklist Hea 12b sections 1 to 3 (including linked credit HEA 11 for item 3g). Answer E applies if at least one applicable feature in sections 1 to 3 is evidenced.",
+  "For F (Exemplary), confirm at least 50% of applicable features in Checklist Hea 12b sections 1 to 3 and at least one additional feature under section 4 based on the listed best-practice guidance.",
+  "Select the highest answer whose full criteria are evidenced; if any required section lacks evidence, give the lower answer and log open doubts in notes.md.",
+  "State each section's applicable count, met count, standard used for judgement, and evidence sources in the comment and pack."
+ ],
+ "traps": [
+  {
+   "text": "Each of the four sections of Checklist Hea 12a must meet the threshold on its own (at least one feature per section for C; at least 50% per section for D-F). A high score in one section never compensates for another section below the threshold.",
+   "source": "manual criteria 1-4"
+  },
+  {
+   "text": "Several items in Checklist Hea 12a are conditional ('Where car parking is provided...', 'Where drinking water outlets are provided...', etc.). Exclude items that genuinely do not apply from the denominator, and keep applicability consistent with linked credits.",
+   "source": "manual Checklist Hea 12a; kit note (not BRE)"
+  },
+  {
+   "text": "Checklist Hea 12a item 4a requires accessible toilet(s) with an assistance alarm, with at least one being a gender-neutral facility. An accessible cubicle inside a single-sex block without an alarm or without a gender-neutral option does not meet 4a.",
+   "source": "manual Checklist Hea 12a item 4a"
+  },
+  {
+   "text": "Checklist Hea 12b item 3b (Changing Places facility) requires a WC, hoist, basin, adult-sized changing bench, and optional shower for users needing up to two assistants. Do not count a standard accessible toilet as a Changing Places facility.",
+   "source": "manual Definitions p. 79; Checklist Hea 12b item 3b"
+  },
+  {
+   "text": "Checklist Hea 12b section 4 ('Others') requires an additional Universal Design feature from best-practice guidance beyond the features already listed in sections 1 to 3.",
+   "source": "manual criterion 4; Checklist Hea 12b section 4"
+  },
+  {
+   "text": "Checklist Hea 12b item 3g requires Answer Option E to be selected in HEA 11 (Provision of rest areas). Verify HEA 11 before claiming 3g.",
+   "source": "manual Checklist Hea 12b item 3g"
+  },
+  {
+   "text": "External access routes (Checklist Hea 12a section 1) and sanitary facilities (section 4 and 12b items 3a-3b) share physical facts with TRA 04 and WAT 02. Keep site descriptions and facility counts consistent.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "A prior answer in a photo index, tracker sheet or earlier register row is not evidence. Work from photos, plans, specifications and the assessor's dated statements only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Checklist Hea 12a section 1 (Access): is there step-free external access from site boundary to entrance, handrails on external steps/ramps, wide accessible entrance doors, and (if parking exists) accessible and parent-with-pram spaces near the entrance? Photograph each.",
+  "Checklist Hea 12a section 2 (Circulation): are corridors and internal doors wide enough for wheelchairs, do internal stairs/ramps have handrails, do accessible lifts reach all accessible levels, and are there accessible evacuation routes/chairs or an assisted evacuation plan? Photograph and note the plan.",
+  "Checklist Hea 12a section 3 (Facilities): are there power-operated entrance doors, easy-to-use controls/switches at suitable heights, accessible drinking water outlets (at least one per regularly occupied floor, if provided), and (if applicable) accessible spectator seating or sleeping accommodation? Photograph examples.",
+  "Checklist Hea 12a section 4 (Sanitary): is there at least one gender-neutral wheelchair-accessible toilet with an assistance alarm, plus (if applicable) gender-neutral baby changing and accessible showers/changing rooms? Photograph interiors and signage.",
+  "Checklist Hea 12b (Universal Design): document wayfinding, lighting, visual contrast, tactile and audible cues (section 1); hearing loops, audible/visual alarms, voice/touch controls (section 2); all-gender/family toilets, Changing Places, resting places, quiet/prayer/lactation rooms, assistance animal relief, inclusive fitness/social spaces (section 3); and any extra best-practice features (section 4).",
+  "Record which accessibility standard (such as ISO 21542, BS 8300, ADA, or equivalent local standard) was used to judge reasonable provision and design."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Selected Answer Option E in HEA 11 (Provision of rest areas)",
+   "owner": "HEA 11",
+   "used_by": [
+    "HEA 12"
+   ],
+   "rule": "Checklist Hea 12b item 3g can only be claimed if HEA 11 is answered E."
+  },
+  {
+   "fact": "External access routes, step-free paths, and entrances",
+   "owner": "TRA 04",
+   "used_by": [
+    "HEA 12"
+   ],
+   "rule": "Use consistent site boundary and external pedestrian access descriptions across TRA 04 and HEA 12."
+  },
+  {
+   "fact": "Sanitary facilities list (accessible toilets, gender-neutral toilets, Changing Places)",
+   "owner": "WAT 02",
+   "used_by": [
+    "HEA 12"
+   ],
+   "rule": "Accessible and all-gender WC descriptions in Checklist Hea 12a (4a) and 12b (3a, 3b) must match the sanitary facility inventory."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "HEA 11",
+   "title": "Provision of rest areas",
+   "kind": "shared_fact",
+   "why": "Checklist Hea 12b item 3g directly requires Answer Option E in HEA 11, and item 3c shares resting place provision."
+  },
+  {
+   "code": "TRA 04",
+   "title": "Pedestrian and cyclist safety",
+   "kind": "shared_fact",
+   "why": "Checklist Hea 12a section 1 (step-free external access, handrails, entrance access) shares external pedestrian route facts with TRA 04."
+  },
+  {
+   "code": "WAT 02",
+   "title": "Water efficient equipment: toilets",
+   "kind": "shared_fact",
+   "why": "Checklist Hea 12a item 4a and 12b items 3a-3b assess accessible and all-gender toilets; the WC room list must match WAT 02.",
+   "one_way": true,
+   "one_way_reason": "HEA 12 checks accessible WC provision, whereas WAT 02 only assesses toilet flush volumes."
+  },
+  {
+   "code": "RSL 08",
+   "title": "Social risks and opportunities",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 RSL 08: Inclusive physical features for diverse and underrepresented users support mitigation of cascading social impacts on underrepresented groups."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row per checklist section (Hea 12a sections 1-4, and Hea 12b sections 1-4 if assessed): item = 'section: applicable items, standard used, source', value = 'n of m (pct%)'. The last row is the result."
+ },
+ "outputs": {
+  "spec": "specs/drafts/HEA12/spec.json",
+  "comment": "specs/drafts/HEA12/comment.txt",
+  "notes": "specs/drafts/HEA12/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

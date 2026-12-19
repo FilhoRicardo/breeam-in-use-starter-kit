@@ -1,0 +1,181 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "HEA 13",
+ "title": "Drinking water provision",
+ "category": "HEA",
+ "max_credits": 2,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "single",
+ "manual": {
+  "section": "Hea 13 Drinking water provision",
+  "manual_pages": "81-82",
+  "find_in_text_file": "Hea 13 Drinking water provision",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Supply clean, fresh drinking water conveniently to building occupants.",
+ "question": "Is drinking water available for asset users?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Yes, some or all drinking water outlets are not connected to a public utility water supply network",
+   "credits": 1
+  },
+  {
+   "letter": "D",
+   "label": "Yes, all drinking water outlets are connected to a public utility water supply network",
+   "credits": 2
+  }
+ ],
+ "answer_rule": "Award D (2 credits) only if every occupied floor has at least one compliant outlet meeting criteria 1 and 2 and all compliant outlets are connected to a public utility water supply network. Award C (1 credit) if every occupied floor has compliant outlets meeting criteria 1 and 2, but some or all outlets are not connected to a public utility network (such as bottled water or treated harvested rainwater). Otherwise B (0 credits). Answer A is 'Question not answered'.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "C, D",
+   "summary": "Drinking water outlets must be free of charge, accessible to all regular users including people with disabilities, in a hygienic location and condition, capable of refilling water bottles, and appropriate in number and placement for regular users as determined by the Assessor's best judgement (at least one per occupied floor)."
+  },
+  {
+   "n": 2,
+   "applies": "C, D",
+   "summary": "Kitchen taps, water coolers and water fountains count as compliant drinking water outlets, whereas taps in toilet areas do not comply due to potential hygiene issues."
+  }
+ ],
+ "asset_type_note": "Hotels: applicable areas include, but are not limited to, common areas and staff work areas (lobby/reception, staff offices, dining areas); guest bedrooms do not need assessment. Assets with large numbers of visitors (e.g. shopping centres, malls): compliant outlets must also serve visitors, though outlets shared with regular users are acceptable (manual specific notes 1 and 2).",
+ "evidence_required": [
+  "Photographic evidence of drinking water outlets.",
+  "Building plans showing the location of drinking water outlets."
+ ],
+ "inputs_required": [
+  {
+   "item": "Floor-by-floor list of occupied spaces (rooms or spaces continuously occupied for 30 minutes or more per day by an asset user) and whether hotel or high-visitor rules apply, from the assessor with the inspection date.",
+   "if_missing": "Do not draft an answer. Return notes.md listing the missing occupied-floor information."
+  },
+  {
+   "item": "List of drinking water outlets by floor and room (type, supply source such as public utility mains vs bottle/tank, and whether free, accessible including disabilities, hygienic, and bottle-refillable), reconciled with the WAT 09 fixture inventory for mains-fed units.",
+   "if_missing": "Treat floors without documented compliant outlets as unserved (answer B) and log the gap in notes.md."
+  },
+  {
+   "item": "Building plans showing outlet locations and photos of each drinking water outlet (with photo number, floor and room).",
+   "if_missing": "Cite only what is photographed or shown on plans; do not award C or D without evidence for every occupied floor."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Without the occupied-floor list, stop and ask for it.",
+  "Check whether hotel or large-visitor specific notes apply to the asset's spaces.",
+  "List every drinking water outlet by floor and room, reconciling mains-fed kitchen taps and plumbed coolers or fountains with the WAT 09 fixture inventory.",
+  "Filter out non-compliant outlets: exclude any tap inside a toilet area (criterion 2) and any outlet that fails criterion 1 (not free, inaccessible to disabled users, unhygienic, or unable to refill water bottles).",
+  "Check floor coverage: confirm at least one compliant outlet on every occupied floor (criterion 1a) and visitor access if applicable. If any occupied floor lacks a compliant outlet, answer B.",
+  "Check supply connections across all compliant outlets: if all are connected to a public utility water supply network, answer D; if any or all are non-utility (such as bottled water or treated harvested rainwater), answer C.",
+  "State the floor coverage, supply type and evidence sources (photo numbers, plan references, or dated assessor inspection) in comment.txt and spec.json."
+ ],
+ "traps": [
+  {
+   "text": "Taps in toilet areas are never compliant drinking water outlets due to potential hygiene issues, even if labelled as drinking water.",
+   "source": "manual criterion 2"
+  },
+  {
+   "text": "Every floor with occupied space (continuously occupied for 30 minutes or more per day) needs at least one compliant outlet. Extra outlets on one floor do not make up for an unserved occupied floor.",
+   "source": "manual criterion 1a; manual Definitions"
+  },
+  {
+   "text": "Combining utility-connected outlets with non-utility outlets (such as bottled water coolers or treated harvested rainwater) restricts the award to 1 credit (option C), not 2 credits (option D).",
+   "source": "manual Methodology (Combination of drinking water supplies)"
+  },
+  {
+   "text": "Outlets must be able to refill water bottles, be free of charge, hygienic and accessible to users with disabilities. Small hand-wash spouts or locked restricted rooms can fail criterion 1.",
+   "source": "manual criterion 1"
+  },
+  {
+   "text": "Bottle-fed or tank-fed water coolers count as non-utility drinking water outlets in HEA 13 (option C) but are excluded from the mains-fed fixture inventory in WAT 09.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "A prior answer in a photo index, tracker sheet or earlier register row is not evidence. Work from photos, building plans, documents and the assessor's dated statements only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Which floors have occupied space (continuously occupied for 30 minutes or more per day), and does the asset operate as a hotel or serve large numbers of visitors?",
+  "On each occupied floor, where are the drinking water outlets (kitchen taps, plumbed water coolers, water fountains, bottled water dispensers)? Mark each on the building plans.",
+  "Is each outlet connected to the public utility mains water supply, or fed by bottles, tanks or harvested rainwater? Inspect behind or beneath coolers to confirm.",
+  "Is each outlet free of charge, in a hygienic non-toilet location, accessible to users with disabilities, and able to refill a water bottle?",
+  "Photograph every drinking water outlet in place (showing refill clearance and supply connection where visible), noting floor, room and inspection date."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Inventory of water-using fixtures (list and total)",
+   "owner": "WAT 09",
+   "used_by": [
+    "WAT 02",
+    "WAT 03",
+    "WAT 04",
+    "WAT 05",
+    "WAT 06",
+    "HEA 13"
+   ],
+   "rule": "Mains-fed kitchen taps and plumbed water coolers counted as drinking water outlets in HEA 13 must match the WAT 09 fixture inventory list and total in the Facts sheet."
+  },
+  {
+   "fact": "Drinking water outlets by floor and supply type (utility mains vs non-mains)",
+   "owner": "HEA 13",
+   "used_by": [
+    "HEA 13",
+    "WAT 09"
+   ],
+   "rule": "Record each outlet's floor, room, type, supply connection and inspection date in the Facts sheet. Non-mains coolers count in HEA 13 (option C) but stay out of the WAT 09 mains-fed inventory."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "WAT 09",
+   "title": "Isolation valves",
+   "kind": "shared_fact",
+   "why": "Mains-fed kitchen taps, water fountains and plumbed coolers assessed in HEA 13 are water-using fixtures in the WAT 09 inventory, whereas bottle-fed coolers are excluded from WAT 09."
+  },
+  {
+   "code": "WAT 04",
+   "title": "Water efficient equipment: hand washing basin taps",
+   "kind": "distinguish",
+   "why": "Hand washing basin taps in toilet areas belong in WAT 04 and are excluded from HEA 13 (criterion 2), whereas kitchen drinking taps count in HEA 13 and not in WAT 04."
+  },
+  {
+   "code": "HEA 18",
+   "title": "Legionella risk management",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 HEA 18: Drinking-water outlets and plumbed coolers in HEA 13 form part of the cold-water distribution system covered by HEA 18."
+  },
+  {
+   "code": "HEA 19",
+   "title": "Drinking water management",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 HEA 19: HEA 13 assesses the physical asset provision of compliant drinking water outlets across occupied-space floors using the same compliance criteria; HEA 19 adds the annual and post-change management review."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row per occupied floor: item = 'floor: outlet type, room, mains/non-mains, source', value = 'compliant / non-compliant'. Include a supply summary row and the final result row."
+ },
+ "outputs": {
+  "spec": "specs/drafts/HEA13/spec.json",
+  "comment": "specs/drafts/HEA13/comment.txt",
+  "notes": "specs/drafts/HEA13/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

@@ -1,0 +1,274 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "TRA 01",
+ "title": "Alternative modes of transport",
+ "category": "TRA",
+ "max_credits": 8,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "multi",
+ "manual": {
+  "section": "Tra 01 Alternative modes of transport",
+  "manual_pages": "156-162",
+  "find_in_text_file": "Tra 01 Alternative modes of transport",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Encourage lower-carbon commuting via on-site sustainable transport facilities.",
+ "question": "Which cycling, EV, or shared-transport facilities serve the site?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "Minimum number of compliant cycle storage spaces",
+   "credits": 2
+  },
+  {
+   "letter": "C",
+   "label": "Two compliant cycle facilities",
+   "credits": 1
+  },
+  {
+   "letter": "D",
+   "label": "Three compliant cycle facilities",
+   "credits": 2
+  },
+  {
+   "letter": "E",
+   "label": "Minimum number of compliant electric car recharging stations",
+   "credits": 1
+  },
+  {
+   "letter": "F",
+   "label": "Additional electric car recharging stations",
+   "credits": 1
+  },
+  {
+   "letter": "G",
+   "label": "Minimum number of compliant cars sharing priority spaces",
+   "credits": 2
+  }
+ ],
+ "answer_rule": "Multi-select credit (max 8 credits). Select all answers from B to G that apply (select A alone only if unanswered). Award B (2 credits) when compliant cycle storage meets the calculated requirement; where B applies, select either C (1 credit, two compliant cycle facilities) or D (2 credits, all three), never both. Award E (1 credit) for the minimum EV recharging stations (>=7 kW) and F (1 credit) for 2x that minimum (or >=50 stations). Award G (2 credits) for compliant car sharing priority spaces and occupant marketing. Where no car parking is provided, filter out E, F and G. Always round fractional space or station requirements up to the next whole number.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "E, F, G",
+   "summary": "Where no car parking spaces are provided on site, answer options E, F and G can be filtered out of the assessment."
+  },
+  {
+   "n": 2,
+   "applies": "B",
+   "summary": "Compliant cycle storage spaces must meet the Methodology calculation (10% of first 500 staff, 7% of next 500, 5% of remaining staff, rounded up) and all Compliant cycle storage definition requirements (wheel-and-frame lockable, covered, permanent/surveilled, accessible spacing, visible/signed, lit, not folding-bike/scooter-only, majority within 100m of the main building entrance)."
+  },
+  {
+   "n": 3,
+   "applies": "C, D",
+   "summary": "The three compliant cycle facilities are: (a) gender-specific changing facilities or gender-neutral individual cubicles including lockers; (b) shower facilities; and (c) a designated, heated and ventilated drying area for wet clothes in a sheltered space."
+  },
+  {
+   "n": 4,
+   "applies": "C, D",
+   "summary": "Lockers must at least equal the number of cycle spaces required (exceeding minimum cycle spaces does not require extra lockers) and be accessible to users regardless of gender."
+  },
+  {
+   "n": 5,
+   "applies": "C, D",
+   "summary": "Provide 1 shower per 10 cycle storage spaces (minimum 1 for staff), or 8+ showers regardless of cycle space count; accommodate all genders (50-50 split in gender-specific rooms or single cubicles with gender-neutral changing space) and keep showers available to others in addition to cyclists."
+  },
+  {
+   "n": 6,
+   "applies": "B",
+   "summary": "Up to 50% of required cycle spaces may be met by a qualifying municipal/PPP public bicycle sharing system (casual one-way bicycle transit, unattended citywide terminals <=500m apart in inner city, a terminal within 500m of the main entrance), provided cyclist facilities are still sized for the full total including shared spaces."
+  },
+  {
+   "n": 7,
+   "applies": "E, F",
+   "summary": "Provide compliant electric car recharging stations rated at least 7 kW meeting the Methodology target (3% of first 200 parking spaces, 2% of next 200, 1% above 400, rounded up) for E, or 2x that minimum (or >=50 stations regardless of car park size) for F."
+  },
+  {
+   "n": 8,
+   "applies": "G",
+   "summary": "Establish a car sharing group/facility with priority spaces for >=5% of total car parking capacity, separate from EV recharging bays, located in the nearest available spaces to the main building entrance without displacing disabled or parent-and-child parking, and communicate awareness marketing material to occupants."
+  }
+ ],
+ "asset_type_note": "Specific notes & Methodology adjustments: (1) Multi-building sites may assess cycle provisions standalone, site-wide (route between nearest cycle storage, facilities and entrances <=500m via a safe convenient route), or combined (site-wide facilities with standalone storage must size facilities for site users near the storage). (2) Where most users are non-staff (e.g. retail), size staff cycle spaces/facilities and car-share bays on staff numbers, plus customer cycle spaces at 5% of customer parking bays excluding disabled/parent-and-child bays (min 10; 50 customer spaces complies regardless; public bike-share reduces customer spaces up to 50% but not facilities). (3) Rural sites (>10 / >20 / >30 miles from nearest urban cover >=3,000 people in >=20 ha) reduce required cycle spaces by 50% / 70% / 90%; cannot stack with the 50% TRA 02 public transport reduction (available when >=50% of TRA 02 credits are awarded, rounded to nearest whole credit, and capped at 50% total reduction with public bike-share).",
+ "evidence_required": [
+  "Photographic evidence (where applicable) of cycle racks, showers, lockers, changing facilities, drying space, electric car recharging stations and car sharing priority spaces.",
+  "Calculations showing the required numbers of cycle storage spaces and cycle facilities (criteria 1-6).",
+  "Site or building plan showing the location and numbers of cycle storage spaces and cycle facilities (criteria 1-6).",
+  "Calculations showing the percentage/number of electric car recharging stations, and site plan showing their location and number (criterion 7).",
+  "Calculations showing the percentage of car sharing spaces, site plan showing their location and number, and internal marketing material showing how the scheme and space locations were communicated to occupants (criterion 8)."
+ ],
+ "inputs_required": [
+  {
+   "item": "Confirmed staff headcount (and non-staff/customer profile if applicable), plus site context: standalone vs multi-building approach, urban vs rural distance, and TRA 02 score.",
+   "if_missing": "Stop and ask in notes.md. Do not guess headcounts or apply reductions without confirmed inputs."
+  },
+  {
+   "item": "Total car parking bay count (and disabled, parent-and-child and customer bay counts if applicable), or confirmation that no car parking is provided.",
+   "if_missing": "Cannot apply Criterion 1 filtering or verify E, F, G or customer cycle targets. Log missing data in notes.md and do not award E, F or G."
+  },
+  {
+   "item": "Cycle storage count, site/building plan and photos showing rack design (wheel-and-frame lockable), cover, fixing/security, clearance, lighting, visibility/signage and distance to main entrance (plus any public bike-share terminal within 500m).",
+   "if_missing": "Treat unverified racks or distance as non-compliant; do not award B."
+  },
+  {
+   "item": "Inventory and photos of changing cubicles/rooms, lockers (count and gender access), showers (count, gender arrangement, non-cyclist access, matching WAT 05) and designated heated/ventilated drying area.",
+   "if_missing": "Count only fully evidenced facilities; if fewer than two facilities comply or B is not met, do not award C or D."
+  },
+  {
+   "item": "EV charger count, site plan, photos and kW specification (>=7 kW), plus car-share bay count, site plan, photos (showing proximity and separation from EV/disabled/parent-and-child bays) and occupant marketing material.",
+   "if_missing": "Do not award E, F or G for any unverified element; log missing items in notes.md."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Confirm staff count, parking count (or no-parking confirmation), site type/rural status and TRA 02 score before calculating targets.",
+  "Calculate required cycle storage spaces from staff (and customer parking if non-staff majority), apply only eligible reductions (rural OR TRA 02/public bike-share capped at 50%), and round any fraction up to the next whole number.",
+  "Verify every Definition requirement for compliant cycle storage (wheel+frame locking, overhead cover, permanent/locked structure, access clearance, overlooked or signed, adequate lighting, standard bikes, majority <=100m from main entrance) to decide B.",
+  "Only if B is awarded, check the three cycle facilities: changing/lockers (>= required cycle spaces, gender-inclusive), showers (1 per 10 spaces min 1, or >=8; gender-inclusive; open to non-cyclists; consistent with WAT 05), and designated heated/ventilated drying space (not a plant room). Award C for two or D for all three.",
+  "If no car parking exists, filter out E, F and G (Criterion 1). Otherwise calculate EV targets (3%/2%/1% rounded up) and verify >=7 kW rating to decide E and F (2x min or >=50 stations).",
+  "For G, verify >=5% car-sharing priority spaces, separation from EV bays, nearest location to main entrance without displacing disabled or parent-and-child bays, and occupant marketing evidence.",
+  "Record all calculations, counts, exclusions and sources (files, pages, plans, photo numbers) in comment.txt and spec.json."
+ ],
+ "traps": [
+  {
+   "text": "Options C and D only apply where B is achieved, and only one of C or D can be selected. Never award C or D if compliant cycle storage (B) fails.",
+   "source": "manual answer table; manual criterion 3"
+  },
+  {
+   "text": "Wheel-only racks that cannot lock both frame and wheel, uncovered racks, unlit/obscured racks, folding-bike/scooter-only racks, or racks mostly >100m from the main building entrance do not comply.",
+   "source": "manual criterion 2; manual definitions"
+  },
+  {
+   "text": "A plant room used to dry wet clothes does not comply. The drying space must be a specially designed, designated, sheltered space with adequate heating and ventilation.",
+   "source": "manual definitions"
+  },
+  {
+   "text": "Showers must accommodate all genders and be available to other occupants in addition to cyclists, and locker counts must at least match required cycle spaces.",
+   "source": "manual criteria 4 and 5"
+  },
+  {
+   "text": "The 50% TRA 02 reduction and rural-location reductions cannot be stacked, and combining TRA 02 with public bicycle sharing still caps the total cycle space reduction at 50%.",
+   "source": "manual specific note 3; manual methodology"
+  },
+  {
+   "text": "Always round fractional required cycle spaces and EV recharging stations up to the next whole number.",
+   "source": "manual methodology"
+  },
+  {
+   "text": "EV recharging stations must be rated at a minimum of 7 kW; lower-power outlets do not count.",
+   "source": "manual criterion 7"
+  },
+  {
+   "text": "Car sharing priority spaces must be separate from EV recharging spaces, must not displace disabled or parent-and-child bays, and require communicated occupant marketing material.",
+   "source": "manual criterion 8"
+  },
+  {
+   "text": "Where no car parking spaces exist on site, filter out E, F and G rather than marking them non-compliant.",
+   "source": "manual criterion 1"
+  },
+  {
+   "text": "A prior answer in a photo index, tracker sheet or earlier register row is not evidence. Work from photos, plans, calculations and dated assessor statements only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "What is the total staff headcount (and if non-staff majority such as retail, what is the customer car parking count)?",
+  "How many cycle spaces are provided, can each lock both wheel and frame, are they covered, lit, fixed, clearly signed/overlooked and within 100m of the main building entrance? Photograph racks, cover and signage.",
+  "Are there changing rooms/cubicles with lockers (count lockers and gender access), showers (count, gender split/cubicles, non-cyclist access) and a dedicated heated/ventilated drying room? Photograph each.",
+  "How many car parking spaces exist in total (including disabled and parent-and-child bays), or is there no car parking on site?",
+  "How many EV recharging stations exist and what is their kW rating (>=7 kW)? Photograph chargers, rating labels/specs and locations.",
+  "Are >=5% of parking bays signed as car sharing priority spaces near the main entrance and separate from EV/disabled/parent-and-child bays, and what marketing material was issued to occupants? Photograph bays and obtain marketing copy."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Shower facilities count, gender arrangement and locations",
+   "owner": "WAT 05",
+   "used_by": [
+    "TRA 01",
+    "WAT 05"
+   ],
+   "rule": "Use the same shower count and locations across Facts sheet, WAT 05 and TRA 01; TRA 01 additionally checks 1-per-10 ratio, gender split and access for non-cyclists."
+  },
+  {
+   "fact": "Staff headcount and building user profile",
+   "owner": "TRA 01",
+   "used_by": [
+    "TRA 01"
+   ],
+   "rule": "Record confirmed staff headcount (and customer parking count if non-staff majority) with source and date in the Facts sheet."
+  },
+  {
+   "fact": "Total car parking bay count and bay breakdown (EV, car-share, disabled, parent-and-child)",
+   "owner": "TRA 01",
+   "used_by": [
+    "TRA 01",
+    "HEA 12"
+   ],
+   "rule": "Keep one consistent total parking count and accessible bay count across EV, car-share, customer cycle and HEA 12 checks."
+  },
+  {
+   "fact": "TRA 02 Proximity to public transport credit score (>=50% reduction eligibility)",
+   "owner": "TRA 02",
+   "used_by": [
+    "TRA 01"
+   ],
+   "rule": "Check TRA 02 result before applying the 50% cycle space/facility reduction in TRA 01."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "WAT 05",
+   "title": "Water efficient equipment: showers",
+   "kind": "shared_fact",
+   "why": "Showers counted as cyclist facilities here are the same showers assessed in WAT 05; total shower count and locations must match."
+  },
+  {
+   "code": "TRA 02",
+   "title": "Proximity to public transport",
+   "kind": "feeds",
+   "why": "TRA 02 score (>=50% of available credits, rounded to nearest whole credit) feeds into TRA 01 by allowing a 50% reduction in required cycle spaces and facilities."
+  },
+  {
+   "code": "TRA 04",
+   "title": "Pedestrian and cyclist safety",
+   "kind": "distinguish",
+   "why": "TRA 01 assesses cycle storage and end-of-trip facilities, whereas TRA 04 assesses safe pedestrian/cyclist routes and crossings on site."
+  },
+  {
+   "code": "HEA 12",
+   "title": "Inclusive design",
+   "kind": "shared_fact",
+   "why": "Accessible parking bays, main entrance routes and accessible changing/shower facilities overlap with inclusive design features in HEA 12.",
+   "one_way": true,
+   "one_way_reason": "Accessible cycle/parking provisions intersect HEA 12; HEA 12 assesses inclusive design directly."
+  },
+  {
+   "code": "MAN 01",
+   "title": "Building user guide",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 MAN 01: Criterion 2g covers cyclist and pedestrian transport facilities in the guide, which must reflect site provisions in TRA 01."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. Include rows for: staff/user baseline & eligible reductions; compliant cycle storage provided vs required (B); compliant cycle facilities met (C/D); total parking & EV >=7 kW stations provided vs required (E/F); car sharing spaces & marketing (G). The last row is the selected answer letters and total credits."
+ },
+ "outputs": {
+  "spec": "specs/drafts/TRA01/spec.json",
+  "comment": "specs/drafts/TRA01/comment.txt",
+  "notes": "specs/drafts/TRA01/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

@@ -1,0 +1,213 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "HEA 03",
+ "title": "Internal and external lighting levels",
+ "category": "HEA",
+ "max_credits": 6,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "manual": {
+  "section": "Hea 03 Internal and external lighting levels",
+  "manual_pages": "47-51",
+  "find_in_text_file": "Hea 03 Internal and external lighting levels",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Provide adequate illuminance so occupants carry out visual tasks comfortably.",
+ "question": "Do indoor and outdoor lighting areas meet recommended lux levels?",
+ "answer_mode": "multi",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Yes, ≥ 50% of occupied space meets best practice illuminance (lux) levels for internal lighting",
+   "credits": 2
+  },
+  {
+   "letter": "D",
+   "label": "Yes, ≥ 80% of occupied space meets best practice illuminance (lux) levels for internal lighting",
+   "credits": 4
+  },
+  {
+   "letter": "E",
+   "label": "Yes, ≥ 80% of relevant external space meets best practice illuminance (lux) levels for external lighting",
+   "credits": 2
+  }
+ ],
+ "answer_rule": "Select either B, C or D for internal lighting, and select E independently if external lighting complies (maximum 6 credits). Internal percentage = compliant net internal occupied floor area / total net internal occupied floor area x 100 (≥50% to <80% is C; ≥80% is D; <50% or unverified is B). External percentage = compliant relevant external space area / total relevant external space area x 100 (≥80% is E, unless external lighting is filtered out under criterion 1). Never round across a threshold (79.9% is C, not D, and does not achieve E).",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "E",
+   "summary": "External lighting credits can be filtered out if no external light fittings are installed (on the asset or separate) and external lighting is not needed for safety or task performance, or if external spaces are outside the assessment scope."
+  },
+  {
+   "n": 2,
+   "applies": "C-E",
+   "summary": "Credits depend on the proportion of internal or external space where task areas meet best practice average illuminance and illuminance uniformity per EN 12464-1:2011 (indoor), EN 12464-2:2014 (outdoor), SLL Code for Lighting 2012, IES Lighting Handbook 10th Edition 2011, or an equivalent local standard."
+  },
+  {
+   "n": 3,
+   "applies": "C-E",
+   "summary": "A suitably qualified person must measure illuminance in occupied space following the standard's procedure or the manual's methodology. Adding, removing or covering light fittings during measurement disqualifies that occupied space."
+  },
+  {
+   "n": 4,
+   "applies": "E",
+   "summary": "Relevant external spaces include pedestrian walkways, slow vehicle areas (up to 10 km/h), regular vehicle traffic areas (up to 40 km/h), turning/loading/unloading points and parking areas (list not exhaustive)."
+  }
+ ],
+ "asset_type_note": "External lighting (answer E) can be filtered out under criterion 1 if (a) no external light fittings are installed on the roof, facade or grounds and external lighting is not required for safety or task performance, or (b) external spaces are outside the assessment scope. Occupied space means any room or space likely to be continuously occupied for 30 minutes or more per day by an asset user (manual Definitions, p. 51).",
+ "evidence_required": [
+  "Documentation confirming illuminance levels in occupied space meet best practice levels and were measured in accordance with the manual's Procedure for measuring illuminance or the relevant best practice standard (manual Evidence table, p. 50)."
+ ],
+ "inputs_required": [
+  {
+   "item": "Schedule of all internal occupied spaces (spaces continuously occupied for ≥30 minutes per day) with net internal floor area (m2) and task type per space, matching the Facts sheet.",
+   "if_missing": "Stop and ask the orchestrator. Do not guess floor areas or select C or D without the occupied space area schedule."
+  },
+  {
+   "item": "Schedule of relevant external spaces within scope (criterion 4) with area (m2), plus confirmation of whether external light fittings exist and whether external spaces are within assessment scope (criterion 1).",
+   "if_missing": "Record missing external scope or areas as a doubt in notes.md and do not award E."
+  },
+  {
+   "item": "Illuminance measurement report (or design/construction study if the asset is under 5 years old with unchanged lighting) prepared by a suitably qualified person, showing: person's qualifications/experience, standard used, measurement date (within 5 years and after any lighting changes), calibrated meter details, average illuminance and uniformity ratio (min/average) per space, and confirmation of daylight exclusion and methodology compliance.",
+   "if_missing": "If no valid measurement report exists for internal or external spaces, answer B for internal lighting (and omit E) and state what is missing in notes.md."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Without the internal occupied space area schedule, stop and list what is missing in notes.md.",
+  "Confirm the measurement report is valid: undertaken by a suitably qualified person, dated within the last 5 years and after any lighting system changes (or a design/construction study if the asset is under 5 years old with no lighting changes), and following the chosen best practice standard (criterion 2) or the manual's Procedure for measuring illuminance (p. 48-50).",
+  "Check each measured occupied space for both average illuminance and illuminance uniformity ratio (minimum / average) against the target standard for all task area types in that space. Exclude any space where fittings were added, removed or covered during testing (criterion 3), or where representative sampling is used without identical layouts/lighting and justification by the suitably qualified person.",
+  "Calculate the compliant internal percentage using net internal occupied floor areas. Select B (<50% or insufficient evidence), C (≥50% to <80%), or D (≥80%).",
+  "Check criterion 1 for external lighting: if filtered out, document the justification in notes.md and comment.txt. Otherwise calculate the compliant relevant external area percentage using criterion 4 spaces and select E only if ≥80% complies.",
+  "Record the exact area sums, percentages, report reference, measurement date and standard used in comment.txt and spec.json."
+ ],
+ "traps": [
+  {
+   "text": "Both average illuminance AND illuminance uniformity (minimum / average) must meet the standard for every task area type in a space. Meeting average lux alone is not compliance.",
+   "source": "manual criterion 2 and methodology"
+  },
+  {
+   "text": "Where the best practice standard does not stipulate its own measurement procedure, measurements should be taken by a suitably qualified person using a calibrated colour- and cosine-corrected meter, ideally after dusk (if blinds are fitted, these should be closed to minimise stray light) indoors and in full darkness outdoors, after lighting output has stabilised (at least 20 minutes for fluorescent, discharge or LED).",
+   "source": "manual criterion 3 and methodology"
+  },
+  {
+   "text": "Measurements expire after 5 years or after any change to the lighting system. Design or construction studies are only valid if the asset is under 5 years old and lighting has not changed.",
+   "source": "manual methodology"
+  },
+  {
+   "text": "If fittings are added, removed or covered during measurement to reach target lux levels, that occupied space fails.",
+   "source": "manual criterion 3"
+  },
+  {
+   "text": "Unmeasured spaces cannot be assumed compliant unless the asset has identical lighting systems and floor layouts across areas/floors and the suitably qualified person confirms representative sampling reflects all relevant spaces.",
+   "source": "manual methodology"
+  },
+  {
+   "text": "Occupied space is defined by continuous occupancy of 30 minutes or more per day and is measured by net internal floor area, not gross internal area or luminaire count.",
+   "source": "manual methodology and definition"
+  },
+  {
+   "text": "External lighting (E) is assessed independently of internal lighting (B/C/D) and is only filtered out when no external fittings exist (and none are needed for safety/tasks) or external spaces are out of scope.",
+   "source": "manual answer table and criterion 1"
+  },
+  {
+   "text": "A prior answer in a tracker sheet, photo index or earlier register row is not evidence. Work only from the measurement documentation, area schedules and assessor statements.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "List every internal occupied space (continuously occupied ≥30 min/day), its task types and its net internal floor area (m2).",
+  "List all relevant external areas (walkways, vehicle routes, loading bays, parking) and their areas (m2), or confirm whether external lighting exists and is within scope.",
+  "Is there an illuminance survey report from a suitably qualified person dated within the last 5 years (and after the latest lighting changes)?",
+  "Did the survey measure both average illuminance and uniformity, exclude daylight indoors, use a calibrated meter, and avoid altering/covering luminaires during testing?",
+  "Have any luminaires been replaced, removed, added or reconfigured since the survey or original construction?"
+ ],
+ "shared_facts": [
+  {
+   "fact": "List and net internal floor area of occupied spaces (≥30 min/day continuous occupancy)",
+   "owner": "HEA 01",
+   "used_by": [
+    "HEA 01",
+    "HEA 03",
+    "HEA 04",
+    "HEA 05"
+   ],
+   "rule": "Use the same occupied space list and net internal floor areas across HEA 01, HEA 03, HEA 04 and HEA 05. Explain any space-scope differences in notes.md."
+  },
+  {
+   "fact": "Date and scope of latest lighting system changes and external lighting presence",
+   "owner": "ENE 07",
+   "used_by": [
+    "HEA 03",
+    "ENE 07",
+    "ENE 17"
+   ],
+   "rule": "Lighting modifications recorded in ENE 07 or ENE 17 invalidate older HEA 03 lux measurements; external fitting presence must match between HEA 03 criterion 1 and ENE 17."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "HEA 01",
+   "title": "Daylighting",
+   "kind": "shared_fact",
+   "why": "Shares the occupied space list and net internal floor areas; HEA 01 assesses daylight while HEA 03 measures artificial illuminance with daylight excluded."
+  },
+  {
+   "code": "HEA 04",
+   "title": "Lighting control",
+   "kind": "shared_fact",
+   "why": "Shares the internal occupied space and lighting zone inventory."
+  },
+  {
+   "code": "HEA 05",
+   "title": "Minimising flicker from lighting systems",
+   "kind": "shared_fact",
+   "why": "Shares the occupied space list and installed internal luminaire schedule."
+  },
+  {
+   "code": "ENE 07",
+   "title": "Internal lighting",
+   "kind": "shared_fact",
+   "why": "Shares the internal lighting schedule; any luminaire upgrade or change recorded in ENE 07 requires new HEA 03 illuminance measurements."
+  },
+  {
+   "code": "ENE 17",
+   "title": "External lighting",
+   "kind": "shared_fact",
+   "why": "Presence and scope of external light fittings must align between HEA 03 criterion 1 filtering and ENE 17."
+  },
+  {
+   "code": "POL 06",
+   "title": "Reduction of nighttime light pollution",
+   "kind": "distinguish",
+   "why": "Cross-part link with Part 2 POL 06: HEA 03 assesses sufficient external illuminance for safety, whereas POL 06 limits upward light, spill, and post-curfew brightness; check that safety lighting claims match across both."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. Put one row per space or lighting zone ('Space/zone (task type, standard, pass/fail)', 'X m2 of Y m2'), an internal total row ('Internal compliant area / total occupied area', 'X m2 / Y m2 (Z%) -> B/C/D'), an external total row ('External compliant area / total relevant area (or filtered out)', 'X m2 / Y m2 (Z%) -> E or N/A'), and a final result row ('Selected answers and credits', 'e.g. D + E (6 credits)')."
+ },
+ "outputs": {
+  "spec": "specs/drafts/HEA03/spec.json",
+  "comment": "specs/drafts/HEA03/comment.txt",
+  "notes": "specs/drafts/HEA03/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

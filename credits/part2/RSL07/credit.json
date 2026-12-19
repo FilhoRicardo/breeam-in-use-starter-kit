@@ -1,0 +1,212 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 2,
+  "part_name": "Management Performance"
+ },
+ "code": "RSL 07",
+ "title": "Climate-related transition risks and opportunities",
+ "category": "RSL",
+ "max_credits": 4,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "single",
+ "manual": {
+  "section": "Rsl 07 Climate-related transition risks and opportunities",
+  "manual_pages": "344-345",
+  "find_in_text_file": "Rsl 07 Climate-related transition risks and opportunities",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Assess asset exposure to climate transition risks and opportunities.",
+ "question": "Has a transition risk and opportunity assessment been completed?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Yes, the asset has been assessed for climate-related transition risks and opportunities",
+   "credits": 2
+  },
+  {
+   "letter": "D",
+   "label": "Yes, the asset has been assessed for climate-related transition risks and opportunities and has externally disclosed the metrics used by the asset to assess these risks and opportunities",
+   "credits": 4
+  }
+ ],
+ "answer_rule": "Single-select. Select C (2 credits) only if criteria 1 and 2 are fully met; select D (4 credits) only if criteria 1, 2, and 3 are fully met and external disclosure of the metrics is evidenced. Otherwise select B (No). Lower option wins where evidence is missing, undated, older than five years, or competency or external disclosure is unverified.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "C, D",
+   "summary": "The assessment evaluates at least one transition risk or opportunity affecting asset value, tenants, communities (especially underserved populations), continuity of operations, or people working with or for the asset."
+  },
+  {
+   "n": 2,
+   "applies": "C, D",
+   "summary": "A suitably qualified person or organisation, preferably independent of the asset owner or manager, carried out the assessment within the last five years."
+  },
+  {
+   "n": 3,
+   "applies": "D",
+   "summary": "Assessment metrics cover energy, water, land use, and waste management where relevant and applicable, and evidence shows those metrics are externally disclosed."
+  }
+ ],
+ "evidence_required": [
+  "Transition risks and opportunities report detailing the identified risks and opportunities, the assessment methodology, and key metrics where applicable (criteria 1, 3).",
+  "Evidence of the competency (knowledge, training, and experience) of the individual or organisation that carried out the assessment (criterion 2).",
+  "Evidence showing how the assessment metrics have been externally disclosed (criterion 3)."
+ ],
+ "documents_required": [
+  {
+   "document": "Climate-related transition risks and opportunities assessment report",
+   "must_show": "Asset-specific scope, completion or review date within the last five years, methodology used, identified transition risks and opportunities (policy, legal, technology, or market shifts to a lower-carbon economy) evaluated against at least one required impact area (asset value, tenants, communities, operational continuity, or workforce), and key metrics where applicable."
+  },
+  {
+   "document": "Assessor or consultant competency evidence (CV, qualifications, accreditation, or capability statement)",
+   "must_show": "Identity of the person or organisation that carried out the assessment, relevant knowledge, training, and experience in climate-related risk assessment, and whether they are third-party or internal to the asset owner or manager."
+  },
+  {
+   "document": "External disclosure record (e.g. published ESG, annual, or TCFD report, public webpage, or investor/regulatory filing)",
+   "must_show": "How and where the asset's transition-risk metrics (energy, water, land use, and waste management where relevant and applicable) are externally disclosed, with publication date or reporting period."
+  }
+ ],
+ "interview_questions": [
+  "Who carried out the climate-related transition risk assessment, when was it completed or last updated, and are they independent of the asset owner or manager?",
+  "Which policy, legal, technology, or market transition risks and opportunities were evaluated for this asset, and which impact areas (asset value, tenants, communities, operational continuity, workforce) were covered?",
+  "Which metrics (energy, water, land use, waste management) are used to monitor transition risks, and where are those metrics externally disclosed?",
+  "If a corporate or portfolio risk assessment is used, how are this specific asset's exposure and metrics represented in it?"
+ ],
+ "dating_rules": {
+  "how_dated": "The transition risk assessment report must show an explicit completion, issue, or review date; external disclosure records must show a publication date or reporting year.",
+  "period_covered": "Criterion 2 requires the assessment to have been completed within the five years preceding the assessment date. External disclosure for option D must cover the metrics from the active assessment.",
+  "out_of_date": "An assessment completed more than five years before the assessment date, or an undated report whose age cannot be confirmed, fails criterion 2 (answer B). Undated or superseded external disclosures do not support option D."
+ },
+ "inputs_required": [
+  {
+   "item": "Transition risks and opportunities assessment report for the asset, showing date, methodology, evaluated impact areas, and metrics.",
+   "if_missing": "If confirmed that no assessment exists, answer B (No). If status is unclear, stop and log the missing report in notes.md without drafting C or D."
+  },
+  {
+   "item": "Competency evidence for the person or organisation that undertook the assessment, plus confirmation of third-party or internal status.",
+   "if_missing": "Criterion 2 is unverified; do not award C or D. Record the gap in notes.md."
+  },
+  {
+   "item": "Evidence of external disclosure of the transition-risk metrics (required for option D).",
+   "if_missing": "Cannot award option D; cap at C if criteria 1 and 2 are met, and log the missing disclosure evidence in notes.md."
+  },
+  {
+   "item": "Assessment reference date from the orchestrator or Facts sheet to verify the five-year validity window.",
+   "if_missing": "Ask for the assessment reference date before confirming criterion 2 compliance; log as a doubt in notes.md."
+  }
+ ],
+ "method": [
+  "Check inputs_required and obtain the assessment reference date so the five-year window in criterion 2 can be checked.",
+  "Verify that the submitted report actually assesses climate-related transition risks and opportunities (policy, legal, technology, and market changes related to a lower-carbon economy), rather than only physical climate hazards (RSL 06) or social risks (RSL 08).",
+  "Check criterion 1: confirm the report explains the methodology and evaluates at least one transition risk or opportunity affecting asset value, tenants, communities (with attention to underserved populations), operational continuity, or people working with or for the asset.",
+  "Check criterion 2: confirm the assessment date is within five years of the assessment reference date and verify competency evidence for the assessor or organisation (note whether third-party or internal).",
+  "If criteria 1 and 2 are met, check criterion 3 for option D: verify that metrics include energy, water, land use, and waste management where relevant and applicable, and inspect evidence showing how those metrics are externally disclosed.",
+  "Select B if criteria 1 and 2 are not met, C if criteria 1 and 2 are met without verified metric coverage and external disclosure, or D only if all three criteria are evidenced. State only what each document explicitly shows."
+ ],
+ "traps": [
+  {
+   "text": "Document date and the five-year validity window determine compliance: an assessment older than five years or an undated report fails criterion 2. Always check the report date against the assessment reference date.",
+   "source": "manual criterion 2"
+  },
+  {
+   "text": "Do not confuse transition risks with physical climate risks (RSL 06) or social risks (RSL 08). A physical hazard or emergency-plan report does not satisfy RSL 07 unless it explicitly assesses lower-carbon transition risks and opportunities.",
+   "source": "manual Definitions (Transition risks and opportunities); RSL 06; RSL 08"
+  },
+  {
+   "text": "A policy, strategy statement, or written procedure (e.g. MAN 04) is not proof of a completed risk assessment process. Require an actual assessment report with methodology and identified risks and opportunities.",
+   "source": "manual criterion 1 and Evidence table; kit note (not BRE)"
+  },
+  {
+   "text": "Option D requires both applicable metrics (energy, water, land use, waste management) and verified external disclosure of those metrics. Internal-only dashboards or general TCFD statements without disclosed asset metrics cap the score at C.",
+   "source": "manual answer D, criterion 3, and Evidence table"
+  },
+  {
+   "text": "Do not infer competency or third-party independence without evidence; criterion 2 prefers third-party assessors but allows internal assessors if suitably qualified.",
+   "source": "manual criterion 2, Evidence table, and Definitions"
+  },
+  {
+   "text": "If a portfolio or corporate report is submitted, confirm that the assessed asset is explicitly in scope; if a report does not mention a metric, competency detail, or disclosure, state that it does not mention it rather than claiming none exists.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Confirm whether a climate-related transition risk and opportunities assessment has been carried out for the asset, who prepared it, and its completion date.",
+  "Ask how transition-risk metrics (energy, water, land use, waste) are tracked and whether they are published in an external ESG, annual, or TCFD report.",
+  "If a group or portfolio assessment is used, confirm with management how this specific asset is covered."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Assessment reference date for verifying the five-year risk assessment validity window",
+   "owner": "RSL 07",
+   "used_by": [
+    "RSL 06",
+    "RSL 07",
+    "RSL 08"
+   ],
+   "rule": "Use the same agreed assessment reference date across RSL 06, RSL 07, and RSL 08 when checking the five-year recency requirement."
+  },
+  {
+   "fact": "Climate-related transition risk assessment report, completion date, and external disclosure record",
+   "owner": "RSL 07",
+   "used_by": [
+    "RSL 07",
+    "ENE 24"
+   ],
+   "rule": "Record exact report title, completion date, assessor competency status, and external disclosure source in the Facts sheet so related carbon-reduction disclosures align."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "RSL 06",
+   "title": "Emergency plans and climate-related physical risks",
+   "kind": "distinguish",
+   "why": "RSL 06 covers physical climate risks and emergency plans, whereas RSL 07 covers transition risks and opportunities. Both share the five-year recency and competency pattern; verify separate coverage if a single climate risk report is provided."
+  },
+  {
+   "code": "RSL 08",
+   "title": "Social risks and opportunities",
+   "kind": "distinguish",
+   "why": "RSL 08 covers social risks and opportunities, whereas RSL 07 covers climate transition risks and opportunities. Check combined ESG risk assessments carefully so each credit evaluates its distinct scope."
+  },
+  {
+   "code": "MAN 04",
+   "title": "Environmental policies and procedures",
+   "kind": "distinguish",
+   "why": "MAN 04 covers written policies and procedures, whereas RSL 07 requires an executed transition risk assessment process. A policy alone cannot meet RSL 07.",
+   "one_way": true,
+   "one_way_reason": "Distinguishes transition risk assessment from general environmental policy; MAN 04 option E covers policy climate risks."
+  },
+  {
+   "code": "ENE 24",
+   "title": "Reduction of carbon emissions",
+   "kind": "shared_fact",
+   "why": "Carbon reduction pathways and energy/emission metrics tracked under ENE 24 may support or align with the transition-risk metrics and external disclosures checked in RSL 07."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. Use one row per requirement: Criterion 1 (transition risk methodology and impact areas), Criterion 2 (qualified assessor and date within five years), Criterion 3 (energy/water/land-use/waste metrics and external disclosure), plus a final result row.",
+  "part2_pack_spec_note": "Part 2 pack spec note: build_credit_doc.py has no dedicated fields for document issue/review dates, period covered, interview records, or separate exemplary credits. Put each document's title, date, and period covered, plus interviewee name/role and interview date, in calc_rows as [item, value] pairs and in why; attach every policy, record, or interview note in files[] with kind='doc'; and record any exemplary credits in answer_label, answer_text, and calc_result while keeping credits_expected as standard credits only."
+ },
+ "outputs": {
+  "spec": "specs/drafts/RSL07/spec.json",
+  "comment": "specs/drafts/RSL07/comment.txt",
+  "notes": "specs/drafts/RSL07/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

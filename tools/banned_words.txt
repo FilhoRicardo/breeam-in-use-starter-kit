@@ -1,0 +1,1 @@
+# Add building-specific banned words (site name, client, address, refs), one per line.

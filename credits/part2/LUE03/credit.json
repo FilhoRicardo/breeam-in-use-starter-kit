@@ -1,0 +1,241 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 2,
+  "part_name": "Management Performance"
+ },
+ "code": "LUE 03",
+ "title": "Ecology report",
+ "category": "LUE",
+ "max_credits": 4,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "single",
+ "manual": {
+  "section": "Lue 03 Ecology report",
+  "manual_pages": "356-359",
+  "find_in_text_file": "Lue 03 Ecology report",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Assess and raise site biodiversity using ecologist-led surveys.",
+ "question": "Has an ecological survey been carried out and reported within three years?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Yes, and all of the SQE's minor recommendations for increasing the site's ecological value have been implemented on-site.",
+   "credits": 2
+  },
+  {
+   "letter": "D",
+   "label": "Yes, and all of the SQE's minor and major recommendations for increasing the site's ecological value have been implemented on-site to make a significant contribution to local biodiversity, given the scope and scale of the asset",
+   "credits": 4
+  },
+  {
+   "letter": "E",
+   "label": "Yes, and all of the SQE's minor recommendations for increasing the site's ecological value have been implemented on-site. In addition, off-site enhancement has been carried out within the local area, according to the SQE's recommendations for making a significant contribution to local biodiversity, given the scope and scale of the asset",
+   "credits": 3
+  },
+  {
+   "letter": "F",
+   "label": "Yes, and the SQE has confirmed that there are no or very limited opportunities to improve the site's ecological value. Off-site enhancement has been carried out within the local area, according to the SQE's recommendations for making a significant contribution to local biodiversity, given the scope and scale of the asset",
+   "credits": 2
+  }
+ ],
+ "answer_rule": "Select a single answer option. Credits are non-monotonic across options (C=2, D=4, E=3, F=2). Award C-F only when a compliant SQE survey/report dated within the last 3 years exists, existing ecological value is protected under the mitigation hierarchy, and the required recommendations are evidenced as implemented; otherwise answer B (or A if unanswered).",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "C-F",
+   "summary": "Existing ecological value must be protected and maintained in line with the SQE's recommendations and the mitigation hierarchy (avoidance, mitigation, compensation) before any ecological enhancement or creation is recognised."
+  },
+  {
+   "n": 2,
+   "applies": "C-F",
+   "summary": "The Suitably Qualified Ecologist (SQE) should be independent of the organisation."
+  },
+  {
+   "n": 3,
+   "applies": "F",
+   "summary": "Where no ecological features are found on-site, credits may be awarded for enhancing an area within 2 km of the asset per SQE guidance, provided the enhanced area exceeds 60% of the asset footprint."
+  }
+ ],
+ "asset_type_note": "Assets with no outdoor space (Specific Note 1): the manual directs assets with no outside space or area for an ecology plan to answer option E and notes that enhancement beyond 2 km may be considered under special circumstances if justification is submitted to BRE. Note that Option E wording still refers to implementing minor on-site recommendations plus off-site enhancement, whereas Criterion 3 (no ecological features on-site, within 2 km, >60% of asset footprint) applies to Option F; record any no-outdoor-space interpretation issue in notes.md and do not accept >2 km off-site measures without documented BRE approval.",
+ "evidence_required": [
+  "Copy of the ecological survey and report covering baseline, risks, capacity/feasibility for enhancement, and SQE recommendations.",
+  "Evidence of the ecologist's competence and independence (relevant degree/qualifications, CV, or industry membership; plus SQE review confirmation if the report was written by a non-SQE).",
+  "Evidence that SQE recommendations for protecting and improving ecological value have been implemented (such as site surveys, biodiversity/ecological management plans, works records, and site photos)."
+ ],
+ "documents_required": [
+  {
+   "document": "Ecological survey report",
+   "must_show": "Survey and report dates within the last 3 years, appropriate seasonal timing for active habitats/species, ecological baseline for the site and zone of influence, direct and indirect risks, enhancement feasibility, and clear minor and major recommendations by the SQE."
+  },
+  {
+   "document": "SQE credentials, independence confirmation, and SQE review sign-off (if applicable)",
+   "must_show": "Independence from the organisation, ecology (or related) degree with significant ecology component, and at least 3 years of relevant built-environment ecology advisory experience within the last 5 years in the country of assessment; if authored by a non-SQE, written SQE confirmation of good practice, objectivity, and suitability."
+  },
+  {
+   "document": "Implementation records for protection and enhancement recommendations",
+   "must_show": "Dated evidence (site surveys, management plans, contractor/grounds works records, or dated site photographs) confirming existing features are protected under the mitigation hierarchy and all required minor (C, E), minor and major (D), or off-site (E, F) SQE recommendations are implemented."
+  },
+  {
+   "document": "Off-site enhancement and asset footprint evidence (if claiming E or F)",
+   "must_show": "SQE confirmation of no or very limited on-site improvement opportunities (for F), location within 2 km of the asset (or BRE approval for >2 km special circumstances), area >60% of the asset footprint (Criterion 3 for F), and SQE confirmation of significant contribution to local biodiversity."
+  }
+ ],
+ "interview_questions": [
+  "When was the ecological survey carried out, in which season(s), and who commissioned and wrote the report?",
+  "Is the SQE (or reviewing SQE) independent of the organisation, and where are their degree, CV, and experience records held?",
+  "Which protection measures and minor or major enhancement recommendations from the SQE report have been physically implemented on-site, and when were they completed?",
+  "How do current grounds maintenance practices, lighting, noise, water run-off, or planned works avoid disturbing existing habitats or species on-site?",
+  "If off-site enhancement is used, where is the off-site land relative to the asset (distance within 2 km), what is its size compared to the asset footprint, and what ongoing management secures its biodiversity value?"
+ ],
+ "dating_rules": {
+  "how_dated": "The ecology report must show the field survey date(s) and report issue date (plus SQE review date if authored by a non-SQE), and implementation evidence must be dated.",
+  "period_covered": "The ecological survey must have been carried out and reported within the last 3 years prior to assessment, at appropriate time(s) of the year for habitats and species likely to be active on the site.",
+  "out_of_date": "A survey carried out or reported more than 3 years ago is out of date and cannot achieve C-F (answer B). Implementation evidence must confirm recommendations are currently implemented, not merely planned."
+ },
+ "inputs_required": [
+  {
+   "item": "Dated ecological survey report from within the last 3 years, plus SQE competence and independence documentation.",
+   "if_missing": "If no survey report within 3 years is provided (or the report is missing), answer B (or stop and list missing inputs in notes.md if the survey status itself is unconfirmed)."
+  },
+  {
+   "item": "Dated evidence showing which SQE protection, minor, and major recommendations have been implemented on-site (or off-site with asset footprint and 2 km distance data).",
+   "if_missing": "Do not credit unimplemented or unverified recommendations; drop to the highest option supported by confirmed implementation evidence, or answer B if protection/implementation is unverified."
+  },
+  {
+   "item": "Asset footprint / site boundary and LUE 01-LUE 02 status (whether outdoor space or on-site ecological features exist).",
+   "if_missing": "Check the Facts sheet and LUE 01/LUE 02 before assessing Specific Note 1 or Criterion 3; log any gap in notes.md."
+  }
+ ],
+ "method": [
+  "Check inputs_required and the Facts sheet for the ecological survey report date, SQE credentials, site boundary/asset footprint, and linked LUE 01/LUE 02/LUE 04 facts.",
+  "Verify the survey and report were completed within the last 3 years and conducted at appropriate time(s) of year for active habitats and species (Methodology).",
+  "Verify SQE qualifications, 3-in-5-year in-country experience, and organisational independence (Criterion 2, Definitions); if written by a non-SQE, verify written SQE review confirmation (Methodology).",
+  "Check that the report covers the baseline (site and zone of influence), direct and indirect risks, enhancement capacity/feasibility, and clearly identifies protection, minor, and major recommendations.",
+  "Confirm from dated implementation evidence, site checks, and management interviews that existing ecological value is protected and maintained under the mitigation hierarchy (Criterion 1) before crediting any enhancement.",
+  "Map implemented recommendations to the answer table: C if all minor on-site recommendations are implemented; D if all minor and major on-site recommendations are implemented for a significant local biodiversity contribution; E if all minor on-site recommendations plus local off-site enhancement are implemented; F if SQE confirms no/very limited on-site opportunities and qualifying off-site enhancement (>60% of asset footprint within 2 km) is implemented.",
+  "State exact document names, survey/report dates, SQE evidence, and implementation sources in comment.txt, and log any doubts or manual ambiguities in notes.md."
+ ],
+ "traps": [
+  {
+   "text": "The survey must be both carried out and reported within the last 3 years; a report older than 3 years fails even if recommendations were later implemented.",
+   "source": "manual question; dating_rules"
+  },
+  {
+   "text": "A survey conducted at an inappropriate time of year for active habitats and species does not meet the Methodology even if it is less than 3 years old.",
+   "source": "manual Methodology"
+  },
+  {
+   "text": "A report by an internal staff member or an ecologist lacking the required degree and 3-in-5-year in-country built-environment experience fails Criterion 2 and Definitions unless independently reviewed and confirmed by a qualifying SQE.",
+   "source": "manual criterion 2, Methodology and Definitions"
+  },
+  {
+   "text": "An ecology report or list of recommendations is never proof of implementation; Options C-F require separate evidence that protection and enhancement measures are physically implemented.",
+   "source": "manual answers C-F and Evidence table"
+  },
+  {
+   "text": "Do not credit enhancements if existing on-site ecological features or habitats are not protected and maintained under the mitigation hierarchy.",
+   "source": "manual criterion 1"
+  },
+  {
+   "text": "Credits do not rise monotonically from C to F: D awards 4 credits, E awards 3 credits, and C and F award 2 credits each.",
+   "source": "manual answer table"
+  },
+  {
+   "text": "Specific Note 1 directs assets with no outdoor space to Option E (and BRE approval for >2 km off-site measures), whereas Option E requires minor on-site recommendations to be implemented and Criterion 3 (within 2 km, >60% of asset footprint) applies to Option F; never assume >2 km off-site measures qualify without documented BRE approval.",
+   "source": "manual criterion 3 and Specific note 1"
+  },
+  {
+   "text": "A prior answer in a tracker sheet or earlier register row is not evidence; assess only from dated reports, SQE credentials, implementation records, and verified site/interview facts.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Verify on site whether existing habitats, trees, planted areas, or built-structure ecological features (such as roosting/nesting features) are intact and protected from maintenance or operational disturbance.",
+  "Inspect and photograph each implemented minor and major ecological enhancement recommendation listed in the SQE report (for example habitat boxes, planting, pollinator features, or management zones).",
+  "Check whether external lighting, drainage/run-off, noise, or site works pose unmitigated risks to ecological features identified in the report.",
+  "If no outdoor space or no ecological features exist on-site, confirm site boundaries and external surfaces so LUE 01, LUE 02, and LUE 03 align."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Ecology survey baseline, survey/report dates (within 3 years), SQE credentials/independence, and minor/major recommendations",
+   "owner": "LUE 03",
+   "used_by": [
+    "LUE 03",
+    "LUE 04"
+   ],
+   "rule": "Record the report date, survey date(s), SQE verification, and list of protection/minor/major recommendations in the Facts sheet so LUE 04 uses the same baseline and actions."
+  },
+  {
+   "fact": "Asset footprint, site boundary, and presence of outdoor space",
+   "owner": "LUE 01",
+   "used_by": [
+    "LUE 01",
+    "LUE 03"
+   ],
+   "rule": "Use the same site boundary and asset footprint definition across LUE 01 and LUE 03, including for the >60% off-site area calculation in Criterion 3 and Specific Note 1."
+  },
+  {
+   "fact": "On-site ecological features inventory",
+   "owner": "LUE 02",
+   "used_by": [
+    "LUE 02",
+    "LUE 03",
+    "LUE 04"
+   ],
+   "rule": "Existing ecological features reported in LUE 03 must match LUE 02; do not claim 'no ecological features found on-site' under Criterion 3 if LUE 02 identifies features."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "LUE 01",
+   "title": "Planted area",
+   "kind": "shared_fact",
+   "why": "Establishes whether outdoor space exists (Specific Note 1) and the site boundary / asset footprint used for the >60% off-site enhancement check (Criterion 3)."
+  },
+  {
+   "code": "LUE 02",
+   "title": "Ecological features of planted area",
+   "kind": "shared_fact",
+   "why": "On-site ecological features in LUE 02 must match the LUE 03 baseline and govern whether Criterion 3 (no on-site ecological features) can apply."
+  },
+  {
+   "code": "LUE 04",
+   "title": "Biodiversity management plan",
+   "kind": "feeds",
+   "why": "LUE 03 baseline findings, mitigation hierarchy protections, and SQE enhancement recommendations feed into the biodiversity management plan and ongoing practices assessed in LUE 04."
+  },
+  {
+   "code": "POL 06",
+   "title": "Reduction of nighttime light pollution",
+   "kind": "shared_fact",
+   "why": "Light-sensitive nocturnal habitats identified in LUE 03 inform nighttime lighting risk assessment in POL 06."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line stating what the reader will see in that document (such as survey/report date, SQE credentials, or implemented recommendations) and why it supports the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. Include rows for: 'Survey and report date (within 3 years)', 'SQE independence and credentials (or SQE review)', 'Mitigation hierarchy protection of existing value (Criterion 1)', 'Minor recommendations implemented', 'Major recommendations implemented (or off-site enhancement / >60% footprint within 2 km)', and the final result row.",
+  "part2_pack_spec_note": "Part 2 pack spec note: build_credit_doc.py has no dedicated fields for document issue/review dates, period covered, interview records, or separate exemplary credits. Put each document's title, date, and period covered, plus interviewee name/role and interview date, in calc_rows as [item, value] pairs and in why; attach every policy, record, or interview note in files[] with kind='doc'; and record any exemplary credits in answer_label, answer_text, and calc_result while keeping credits_expected as standard credits only."
+ },
+ "outputs": {
+  "spec": "specs/drafts/LUE03/spec.json",
+  "comment": "specs/drafts/LUE03/comment.txt",
+  "notes": "specs/drafts/LUE03/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

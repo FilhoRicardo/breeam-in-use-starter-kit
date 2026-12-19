@@ -1,0 +1,191 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "WAT 07",
+ "title": "Leak detection system",
+ "category": "WAT",
+ "max_credits": 4,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "single",
+ "manual": {
+  "section": "Wat 07 Leak detection system",
+  "manual_pages": "190-191",
+  "find_in_text_file": "Wat 07 Leak detection system",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Reduce overall building water use lost through leaks.",
+ "question": "Does the water supply have automated leak detection installed?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Yes",
+   "credits": 4
+  }
+ ],
+ "answer_rule": "Yes (C, 4 credits) only if an automated leak detection system covers all owner/occupier-responsible water supply pipework including emergency systems (fire hydrants, sprinklers) and meets criteria 1-5. Otherwise B. The answer letters are A, B, C: the Yes option is C, not A.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "C",
+   "summary": "The system must automatically detect water leaks throughout the building water supply, using either direct leak sensors or abnormally high flow detection at meters or sub-meters (manual p. 190)."
+  },
+  {
+   "n": 2,
+   "applies": "C",
+   "summary": "The system must easily identify detected leaks, trigger when continuous flow exceeds a pre-set minimum rate for a pre-set period, and cover all pipework for which the owner or occupier is responsible (manual p. 190)."
+  },
+  {
+   "n": 3,
+   "applies": "C",
+   "summary": "The system is not required to shut off the water supply when the alarm triggers (manual p. 190)."
+  },
+  {
+   "n": 4,
+   "applies": "C",
+   "summary": "Where a water utility meter sits at the site or building boundary, a separate downstream flow meter or utility-agreed leak detection on the utility meter is acceptable (manual p. 191)."
+  },
+  {
+   "n": 5,
+   "applies": "C",
+   "summary": "Emergency water systems such as fire hydrants and sprinklers must also be covered by a leak detection system to comply (manual p. 191)."
+  }
+ ],
+ "asset_type_note": "If the asset contains no water-using equipment and no water supply, assess the water supply to the facilities most likely to be used by occupants and visitors; the same applies to an extension with no new water-using equipment (manual specific note 1, p. 191).",
+ "evidence_required": [
+  "Photographic evidence of the leak detection system (manual, Evidence table, p. 191).",
+  "Manufacturer specifications of the leak detection system (manual, Evidence table, p. 191)."
+ ],
+ "inputs_required": [
+  {
+   "item": "Water supply scope from the assessor: confirmation of all owner/occupier-responsible pipework, boundary utility meter arrangement, and whether emergency systems (fire hydrants, sprinklers) are present.",
+   "if_missing": "If no automated leak detection system is found on site, you may answer B (No) and log the missing schematic or pipework boundary as a doubt in notes.md. Never answer C without confirming full pipework and emergency-system coverage."
+  },
+  {
+   "item": "Assessor inspection statement (with date) on whether an automated leak detection system is fitted, what pipework and emergency systems it covers, and how continuous-flow alarms are configured.",
+   "if_missing": "Treat as none found and state what was and was not looked at."
+  },
+  {
+   "item": "Photos of the leak detection controller, flow meter or sensor, and manufacturer specifications confirming automated continuous-flow threshold detection.",
+   "if_missing": "Cite only what is photographed and documented. A standard water meter without documented continuous-flow leak alarm logic does not reach C."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Confirm the scope of owner/occupier-responsible water pipework, boundary meter arrangement (criterion 4), and any fire hydrants or sprinklers (criterion 5).",
+  "Check whether an automated leak detection system (flow-based at meters/sub-meters or sensor-based) is installed (criterion 1). Match the main meter and BMS description with WAT 01.",
+  "Check manufacturer specifications and site evidence against criterion 2: easy identification of leaks, activation on continuous flow above a pre-set minimum for a pre-set time, and coverage of all owner/occupier pipework.",
+  "Check that emergency systems (fire hydrants and sprinklers, if present) are also covered (criterion 5). Do not require automatic supply shut-off (criterion 3).",
+  "Answer C only if criteria 1-5 are met with photographic evidence and manufacturer specifications. Otherwise answer B.",
+  "State in the comment what was looked for, what was found, and the source of each (photo number, specification document and page, or assessor inspection and date)."
+ ],
+ "traps": [
+  {
+   "text": "A water meter with BMS or pulsed output (WAT 01) only satisfies WAT 07 if automated logic detects continuous flow above a pre-set minimum rate for a pre-set period and raises an identifiable leak alarm.",
+   "source": "manual criteria 1 and 2"
+  },
+  {
+   "text": "Emergency systems such as fire hydrants and sprinklers must also be covered by a leak detection system. Leaving fire-main pipework uncovered fails compliance.",
+   "source": "manual criterion 5"
+  },
+  {
+   "text": "Automatic shut-off of the water supply is not required for WAT 07. Do not penalise a leak detection alarm that does not cut off supply.",
+   "source": "manual criterion 3"
+  },
+  {
+   "text": "If the utility meter at the boundary cannot host leak detection without utility agreement, check for a separate downstream flow meter.",
+   "source": "manual criterion 4"
+  },
+  {
+   "text": "WC area demand flow-control devices (WAT 08) and manual or automatic fixture isolation valves (WAT 09) are not whole-supply leak detection systems.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "The Yes option is C (4 credits). Answer A is 'Question not answered'. Use the letters from credit.json, not from memory.",
+   "source": "manual answer table"
+  },
+  {
+   "text": "A prior answer in a photo index, tracker sheet or earlier register row is not evidence. Work from photos, documents and the assessor's statements only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Where does the water supply enter the building, where is the utility boundary meter, and is there a downstream flow meter or leak detection device?",
+  "Is there an automated leak detection system (flow-based on meters/sub-meters or sensor-based) covering all owner/occupier pipework? Photograph the controller, sensors or meter interface.",
+  "Does the system alarm automatically when continuous flow exceeds a pre-set minimum rate for a pre-set duration, and how are leaks identified?",
+  "Are there fire hydrants or sprinklers on site? If so, are they covered by a leak detection system?",
+  "Obtain the manufacturer specifications or BMS control description showing the leak detection thresholds and coverage."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Main water meter, sub-meters, and BMS or pulsed output arrangement",
+   "owner": "WAT 01",
+   "used_by": [
+    "WAT 07"
+   ],
+   "rule": "Use the same meter and BMS wording as WAT 01. Do not claim automated leak detection unless continuous-flow alarm logic is documented."
+  },
+  {
+   "fact": "Automated leak detection coverage of water supply and emergency systems",
+   "owner": "WAT 07",
+   "used_by": [
+    "WAT 07",
+    "WAT 08"
+   ],
+   "rule": "Record in the Facts sheet what system exists, whether emergency systems (fire hydrants, sprinklers) are covered, and whether it is distinct from WC demand flow control."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "WAT 01",
+   "title": "Water monitoring",
+   "kind": "shared_fact",
+   "why": "Flow-based leak detection often relies on the main meter or sub-meters with pulsed/BMS output; meter descriptions must match WAT 01."
+  },
+  {
+   "code": "WAT 08",
+   "title": "Leak prevention",
+   "kind": "distinguish",
+   "why": "WAT 07 covers automated leak detection on the whole supply (no shut-off required); WAT 08 covers demand-based flow control devices on each WC area."
+  },
+  {
+   "code": "WAT 09",
+   "title": "Isolation valves",
+   "kind": "distinguish",
+   "why": "Manual or automatic isolation valves on fixtures or areas belong to WAT 09 and do not detect leaks.",
+   "one_way": true,
+   "one_way_reason": "Distinguishes automated leak detection from manual/automatic isolation valves; WAT 09 does not depend on leak detection."
+  },
+  {
+   "code": "WAT 14",
+   "title": "Water strategy",
+   "kind": "distinguish",
+   "why": "Cross-part link with Part 2 WAT 14: WAT 07 assesses physical leak detection hardware in Part 1, distinct from the proactive maintenance policy in WAT 14 option E (though maintenance logs may include installed leak-detection systems)."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row per supply branch or system checked (domestic water supply, sub-meters, fire hydrants/sprinklers): item = 'system: device or none, source', value = 'Covered' or 'Not covered'. The last row is the result."
+ },
+ "outputs": {
+  "spec": "specs/drafts/WAT07/spec.json",
+  "comment": "specs/drafts/WAT07/comment.txt",
+  "notes": "specs/drafts/WAT07/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

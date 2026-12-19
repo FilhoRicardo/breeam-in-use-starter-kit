@@ -1,0 +1,234 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "POL 03",
+ "title": "Local air quality",
+ "category": "POL",
+ "max_credits": 4,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "single",
+ "manual": {
+  "section": "Pol 03 Local air quality",
+  "manual_pages": "244-246",
+  "find_in_text_file": "Pol 03 Local air quality",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Limit local air pollutants from space heating and hot water plant.",
+ "question": "Do heating and hot water systems emit local NOx, PM, or VOC pollutants?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "Yes, emissions from combustion appliance(s) exceed the limits in Table 26",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Yes, emissions from biomass or solid fuel combustion appliance(s) comply with the limits in Table 26",
+   "credits": 1
+  },
+  {
+   "letter": "D",
+   "label": "Yes, emissions from oil combustion appliance(s) comply with the limits in Table 26",
+   "credits": 2
+  },
+  {
+   "letter": "E",
+   "label": "Yes, emissions from gas combustion appliance(s) comply with the limits in Table 26",
+   "credits": 3
+  },
+  {
+   "letter": "F",
+   "label": "No, all heating and hot water is supplied by non-combustion system(s), e.g. powered by electricity",
+   "credits": 4
+  }
+ ],
+ "answer_rule": "Answer F (4 credits) only if all primary heating and hot water comes from non-combustion systems (e.g. electricity). If any primary combustion appliance is installed, assess against Table 26 using the worst-performing appliance (criterion 4): E (3 credits) for gas, D (2 credits) for oil, C (1 credit) for biomass or solid fuel. Answer B (0 credits) if any primary combustion appliance exceeds Table 26 limits, lacks manufacturer emission data in the required units, or is a type excluded from Table 26 (criterion 6).",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "All",
+   "summary": "Filtering: the issue may be filtered out if the asset is connected to a district heating system outside the building owner or manager's control."
+  },
+  {
+   "n": 2,
+   "applies": "B-E",
+   "summary": "Credits are awarded when emissions from combustion appliances serving space heating and domestic hot water do not exceed Table 26 limits."
+  },
+  {
+   "n": 3,
+   "applies": "B-E",
+   "summary": "Manufacturer emission figures must match Table 26 units: NOx in mg/kWh fuel input (GCV) for gas/oil, and PM/VOC in mg/m3 dry basis (10% O2 for boilers, 13% O2 for local heaters) for solid fuel/biomass; otherwise obtain converted figures from the manufacturer."
+  },
+  {
+   "n": 4,
+   "applies": "B-F",
+   "summary": "Where multiple appliances are installed, the worst-performing appliance determines the credits awarded."
+  },
+  {
+   "n": 5,
+   "applies": "B-F",
+   "summary": "Back-up space or water heating appliances used only in an emergency may be excluded from assessment."
+  },
+  {
+   "n": 6,
+   "applies": "B-E",
+   "summary": "No credits may be awarded if any non-excluded combustion appliance is not covered by Table 26, such as open-fronted or open-flue heaters."
+  },
+  {
+   "n": 7,
+   "applies": "B-F",
+   "summary": "District heating outside the owner or manager's control does not need assessment, whereas owner- or manager-controlled district heating must be assessed."
+  }
+ ],
+ "asset_type_note": "Where the asset connects to a district heating system outside the owner or manager's control, that system is excluded from assessment (criterion 7) and the issue can be filtered out if it supplies all heating and hot water (criterion 1).",
+ "evidence_required": [
+  "Copy of manufacturer's details for installed appliance(s) and their emission levels (manual, Evidence table).",
+  "Photographic evidence of heating and hot water system(s) (manual, Evidence table)."
+ ],
+ "inputs_required": [
+  {
+   "item": "Complete list of space heating and domestic hot water systems from the assessor and Facts sheet (matching ENE 06 and ENE 09), stating fuel type, appliance type, primary vs emergency back-up role, and district heating control.",
+   "if_missing": "Do not draft an answer. Write notes.md listing the missing heating and hot water system information."
+  },
+  {
+   "item": "Manufacturer datasheets or technical specifications for each primary combustion appliance, showing model, fuel, and emission figures in Table 26 units.",
+   "if_missing": "Lower option wins: if combustion appliances exist without verified manufacturer emission data in Table 26 units, answer B (0 credits) and log the missing datasheet or unit conversion in notes.md."
+  },
+  {
+   "item": "Photographs of each heating and hot water appliance and its rating plate, with photo numbers and locations.",
+   "if_missing": "Cite only photographed or documented appliances; record unphotographed claims as doubts in notes.md unless backed by a dated assessor statement."
+  }
+ ],
+ "method": [
+  "Check inputs_required against the Facts sheet, ENE 06, and ENE 09. Stop and write notes.md if the heating and hot water inventory is missing.",
+  "Check whether district heating applies (criteria 1 and 7). Exclude external district heating outside owner/manager control; assess owner/manager-controlled district plant.",
+  "Separate primary appliances from emergency back-up appliances (criterion 5). Record back-up units in notes.md with the basis for exclusion.",
+  "If all remaining heating and hot water systems are non-combustion (e.g. electric heat pumps, electric boilers, electric point-of-use water heaters), select F (4 credits).",
+  "If any combustion appliance remains, verify its appliance category and fuel in Table 26 (criterion 6; open-fronted or open-flue heaters receive 0 credits, B) and compare manufacturer emissions in exact Table 26 units (criterion 3).",
+  "Apply the worst-performing appliance across all primary combustion appliances (criterion 4) to choose B, C, D, or E.",
+  "State every system, fuel, emission value, unit, and source (datasheet page or photo number) in the comment and pack."
+ ],
+ "traps": [
+  {
+   "text": "When multiple systems serve the building (for example electric heat pumps plus a gas domestic hot water boiler), the worst-performing primary appliance governs the entire score. Do not answer F unless all primary heating and hot water is non-combustion.",
+   "source": "manual criterion 4"
+  },
+  {
+   "text": "Units must match Table 26: gas and oil NOx limits are in mg/kWh fuel input on a Gross Calorific Value (GCV) basis, not Net Calorific Value (NCV) or mg/m3. If a datasheet gives another unit, manufacturer confirmation in the required unit is needed before awarding C-E.",
+   "source": "manual criterion 3"
+  },
+  {
+   "text": "Combustion appliances not listed in Table 26, such as open-fronted or open-flue heaters, force 0 credits (B) even if another compliant boiler is present.",
+   "source": "manual criterion 6"
+  },
+  {
+   "text": "Only emergency back-up space or water heating appliances can be excluded. Peak-lopping, seasonal, or regular supplementary combustion heaters are not emergency back-up and must be assessed.",
+   "source": "manual criterion 5"
+  },
+  {
+   "text": "A district heating connection is only excluded or filtered out if it is outside the building owner or manager's control; campus or estate plant under their control must be assessed.",
+   "source": "manual criteria 1 and 7"
+  },
+  {
+   "text": "Point-of-use gas water heaters or kitchen domestic hot water boilers count as domestic hot water systems and can lower the score from F to E or B if missed.",
+   "source": "manual criterion 2; kit note (not BRE)"
+  },
+  {
+   "text": "A prior answer in a photo index, tracker sheet or earlier register row is not evidence. Work from manufacturer datasheets, photos and dated assessor statements only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "List every space heating and domestic hot water system in the asset, including small point-of-use water heaters. What fuel does each use?",
+  "If district heating serves the asset, is the plant outside the building owner or manager's control?",
+  "Are any heating or water heating units emergency back-up only? Confirm how and when they operate.",
+  "Photograph each boiler, heater, heat pump or water heater and its rating plate showing make and exact model number.",
+  "Collect manufacturer datasheets showing NOx (mg/kWh GCV for gas/oil) and PM/VOC (mg/m3 dry at 10% or 13% O2 for biomass/solid fuel)."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Space heating systems, fuel types, and primary vs emergency back-up status",
+   "owner": "ENE 06",
+   "used_by": [
+    "POL 03",
+    "HEA 08",
+    "HEA 10"
+   ],
+   "rule": "Use the exact same space heating plant list, fuel types, and district heating control status in ENE 06 and POL 03."
+  },
+  {
+   "fact": "Domestic hot water systems, fuel types, and primary vs emergency back-up status",
+   "owner": "ENE 09",
+   "used_by": [
+    "POL 03",
+    "HEA 08",
+    "HEA 10"
+   ],
+   "rule": "Use the exact same domestic hot water plant list and fuel types in ENE 09 and POL 03."
+  },
+  {
+   "fact": "Combustion appliance presence, fuel types, and emission compliance",
+   "owner": "POL 03",
+   "used_by": [
+    "POL 03",
+    "HEA 08",
+    "HEA 10"
+   ],
+   "rule": "Record every combustion appliance, its fuel, manufacturer NOx/PM/VOC figures with units, and exhaust/flue presence in the Facts sheet."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "ENE 06",
+   "title": "Heating",
+   "kind": "shared_fact",
+   "why": "Shares the inventory of space heating appliances, fuels, and primary vs back-up or district heating status."
+  },
+  {
+   "code": "ENE 09",
+   "title": "Hot water",
+   "kind": "shared_fact",
+   "why": "Shares the inventory of domestic hot water appliances, fuels, and primary vs back-up status."
+  },
+  {
+   "code": "HEA 10",
+   "title": "Carbon monoxide detection",
+   "kind": "shared_fact",
+   "why": "Any combustion appliance identified for POL 03 triggers CO detection checks in HEA 10."
+  },
+  {
+   "code": "HEA 08",
+   "title": "Ventilation system air intakes and exhausts",
+   "kind": "shared_fact",
+   "why": "Combustion appliance flues and exhausts are pollution sources that must be separated from ventilation air intakes."
+  },
+  {
+   "code": "HEA 16",
+   "title": "Indoor air quality management",
+   "kind": "distinguish",
+   "why": "Cross-part link with Part 2 HEA 16: POL 03 addresses local/external air quality, whereas HEA 16 addresses indoor air quality management; HEA 16 methodology notes external air quality only as context for tailoring IAQ plans."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row per heating or hot water system: item = 'system and fuel, emission figure and unit (or non-combustion), source', value = 'complies / exceeds Table 26 / non-combustion / excluded back-up'. Add a row for worst-performing appliance if mixed, then the final result row."
+ },
+ "outputs": {
+  "spec": "specs/drafts/POL03/spec.json",
+  "comment": "specs/drafts/POL03/comment.txt",
+  "notes": "specs/drafts/POL03/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

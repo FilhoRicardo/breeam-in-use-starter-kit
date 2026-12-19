@@ -1,0 +1,217 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 2,
+  "part_name": "Management Performance"
+ },
+ "code": "POL 08",
+ "title": "Refrigerant replacement",
+ "category": "POL",
+ "max_credits": 2,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "single",
+ "manual": {
+  "section": "Pol 08 Refrigerant replacement",
+  "manual_pages": "373-374",
+  "find_in_text_file": "Pol 08 Refrigerant replacement",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Phase down environmental impact from installed high-GWP refrigerants.",
+ "question": "Is a strategy and timetable in place to replace refrigerants with low-impact types?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "No, low environmental impact refrigerants (GWP ≤10) already in use",
+   "credits": 2
+  },
+  {
+   "letter": "D",
+   "label": "Yes, all refrigerants will be replaced with low environmental impact alternatives (GWP ≤10)",
+   "credits": 2
+  }
+ ],
+ "answer_rule": "Select a single answer option. Filter out the issue if no refrigerants are used or only small hermetic systems with ≤5 kg charge each are installed (criterion 1). Award C (2 credits) only if evidence proves all relevant systems already use refrigerants with GWP ≤10. Award D (2 credits) only if a current documented strategy and timetable covering all relevant systems and criteria 2–3 is in place. Otherwise B (0 credits); lower option wins if evidence is incomplete.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "All",
+   "summary": "The issue can be filtered out if the asset uses no refrigerants or only contains small hermetic systems with a refrigerant charge of ≤5 kg in each system."
+  },
+  {
+   "n": 2,
+   "applies": "D",
+   "summary": "The replacement strategy must identify the on-site refrigerant-containing equipment to be replaced, the low environmental impact replacement refrigerants, and a reasonable delivery timescale."
+  },
+  {
+   "n": 3,
+   "applies": "D",
+   "summary": "The strategy must cover air conditioning and refrigeration equipment across walk-in cold storage enclosures, commercial cold storage and display cabinets (excluding residential-scale white goods), comfort cooling and heating such as heat pumps, and process-based cooling loads such as servers or IT equipment."
+  },
+  {
+   "n": 4,
+   "applies": "All",
+   "summary": "Table 27 in issue Pol 04 Global warming potential of refrigerants provides a reference list of typical low-GWP refrigerants."
+  }
+ ],
+ "asset_type_note": "Filtering (manual criterion 1): if no refrigerants are used in the asset, or only small hermetic systems each having a refrigerant charge ≤5 kg are installed, Pol 08 can be filtered out of the assessment. Confirm residential-scale white goods (excluded under criterion 3b) are distinguished from commercial cold storage or display cabinets.",
+ "evidence_required": [
+  "For filtering (criterion 1): statement from the building manager confirming no refrigerant-containing systems exist or that total charge is ≤5 kg in any systems present.",
+  "For Option C: equipment schedule, F-gas log, manufacturer datasheets, or site records proving all relevant systems already use refrigerants with GWP ≤10 (checked against POL 04 Table 27 or equivalent GWP data).",
+  "For Option D (criteria 2 and 3): copy of the strategy or objectives relating to replacing refrigerants covering all relevant equipment, target low-GWP refrigerants, and timescale."
+ ],
+ "documents_required": [
+  {
+   "document": "Refrigerant replacement strategy or objectives document",
+   "must_show": "Specific on-site refrigerant-containing equipment to be replaced across all applicable uses (walk-in cold storage, commercial cold storage/display cabinets, comfort cooling and heating including heat pumps, process cooling), target replacement refrigerants with GWP ≤10, a reasonable delivery timescale, and a document date or approval."
+  },
+  {
+   "document": "On-site refrigerant plant inventory, F-gas log, or HVAC asset register (cross-checked with POL 04)",
+   "must_show": "Complete list of installed cooling, heating/heat pump, cold storage, and process cooling equipment, refrigerant types, GWP values, hermetic status, and refrigerant charge (kg) per system."
+  },
+  {
+   "document": "Building manager statement (only if claiming filtering under criterion 1)",
+   "must_show": "Dated confirmation that the asset contains no refrigerant-containing systems or that every installed system is a small hermetic unit with a charge ≤5 kg."
+  }
+ ],
+ "interview_questions": [
+  "Confirm whether any comfort cooling, heat pumps, walk-in cold rooms, commercial food/drink display cabinets, or server/IT process cooling units exist anywhere in the asset (including tenant-operated or roof/plant-room units).",
+  "If a refrigerant replacement strategy is provided, who approved it, when was it last reviewed, and is the stated replacement timetable still active and on track?",
+  "Have any systems already been replaced or retrofitted since the strategy or F-gas log was dated?",
+  "For any systems claimed to be ≤5 kg hermetic (filtering) or already using GWP ≤10 refrigerants, how were the refrigerant type and charge weight verified on site?"
+ ],
+ "dating_rules": {
+  "how_dated": "Strategy documents, F-gas logs, and building manager filtering statements must show an issue or revision date, authorising role or signature, and version where applicable.",
+  "period_covered": "Must reflect the asset's currently installed plant and active management strategy as of the assessment date; the replacement timetable must specify target dates or milestones.",
+  "out_of_date": "An undated strategy, a superseded draft, a strategy whose replacement target dates have already passed without implementation or updated revision, or a plant statement predating major HVAC changes cannot be accepted as current compliance."
+ },
+ "inputs_required": [
+  {
+   "item": "Complete on-site refrigerant plant inventory from POL 04 / ENE 05 / ENE 06 / site inspection (equipment type, use category, refrigerant type, GWP, hermetic status, and charge weight in kg).",
+   "if_missing": "Do not award Option C, Option D, or filtering without knowing what refrigerant equipment is installed. Record the missing inventory in notes.md and ask for it."
+  },
+  {
+   "item": "Dated refrigerant replacement strategy or objectives document, or dated building manager filtering statement.",
+   "if_missing": "If neither a valid replacement strategy nor proof of GWP ≤10 refrigerants nor a valid filtering statement is provided, answer B (No) and note the missing documents in notes.md."
+  },
+  {
+   "item": "FM or building management interview notes confirming completeness of the equipment list and current status of the strategy timetable.",
+   "if_missing": "Log the missing confirmation as a doubt in notes.md; do not assume unverified strategy coverage or unconfirmed filtering."
+  }
+ ],
+ "method": [
+  "Check inputs_required and align the equipment list with the shared refrigerant inventory in POL 04, POL 05, ENE 05, and ENE 06.",
+  "First check filtering (criterion 1): if a dated building manager statement and plant inventory confirm no refrigerants are present, or only small hermetic systems with ≤5 kg charge each are installed, recommend filtering POL 08 out.",
+  "If not filtered out, check whether equipment records, F-gas logs, or datasheets prove all relevant on-site systems already use refrigerants with GWP ≤10 (criterion 4 / POL 04 Table 27). If proven for every relevant system, select C (2 credits).",
+  "Otherwise, examine the refrigerant replacement strategy for Option D: verify it is dated and active, names the on-site equipment to be replaced across all applicable uses in criterion 3a–d, specifies target replacement refrigerants with GWP ≤10, and sets a reasonable delivery timescale (criterion 2).",
+  "Verify that a general HVAC maintenance policy or F-gas inspection log is not treated as a replacement strategy; if any element of criteria 2–3 is missing or the timetable has expired without update, give the lower option B (0 credits).",
+  "State every document title, date, and page or section in the comment and pack; log any gaps, omitted plant categories, or unconfirmed dates in notes.md."
+ ],
+ "traps": [
+  {
+   "text": "Filtering requires no refrigerants or only small (≤5 kg charge per system) hermetic systems. Non-hermetic systems with ≤5 kg charge do not qualify for filtering under criterion 1.",
+   "source": "manual criterion 1"
+  },
+  {
+   "text": "A strategy covering only comfort cooling while omitting heat pumps, walk-in cold storage, commercial display cabinets, or server/IT process cooling present on site fails criterion 3.",
+   "source": "manual criterion 3"
+  },
+  {
+   "text": "Residential-scale white goods (such as domestic fridges and freezers) are excluded under criterion 3b, whereas commercial food/drink display cabinets are included.",
+   "source": "manual criterion 3b"
+  },
+  {
+   "text": "A general F-gas compliance log or maintenance policy that does not identify equipment to be replaced, target GWP ≤10 refrigerants, and a delivery timescale does not meet Option D.",
+   "source": "manual criterion 2"
+  },
+  {
+   "text": "Check document dates and the replacement timescale: an undated strategy or one whose target replacement dates have already passed without replacement occurring or an updated revision is out of date and cannot support Option D.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "Both C and D award 2 credits, B is No (0 credits), and A is Question not answered (0 credits). Option C requires proof of actual refrigerants in use (GWP ≤10), not merely a policy statement.",
+   "source": "manual answer table; kit note (not BRE)"
+  },
+  {
+   "text": "Never write 'the strategy says there are no server cooling units' when the strategy simply does not mention them; distinguish omission from confirmed absence.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Inspect and photograph nameplates or F-gas labels on comfort cooling chillers, VRF/split units, heat pumps, walk-in cold rooms, commercial display cabinets, and server/IT cooling units to confirm refrigerant type and charge (kg).",
+  "Verify whether any small cooling units are hermetic and confirm their charge weight (≤5 kg) if filtering is being considered.",
+  "Check whether tenant-demised areas or server rooms contain independent refrigerant-based cooling units omitted from the landlord's strategy."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Inventory of refrigerant-containing systems (equipment list, use category, refrigerant types, GWP values, hermetic status, and charge weights in kg)",
+   "owner": "POL 04",
+   "used_by": [
+    "POL 04",
+    "POL 05",
+    "POL 08",
+    "ENE 05",
+    "ENE 06"
+   ],
+   "rule": "POL 08 uses the exact same refrigerant plant list, refrigerant types, GWP values, and charge weights as POL 04, POL 05, ENE 05, and ENE 06."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "POL 04",
+   "title": "Global warming potential of refrigerants",
+   "kind": "shared_fact",
+   "why": "Shares the on-site refrigerant inventory, GWP values, and Table 27 list of typical low-GWP refrigerants referenced in POL 08 criterion 4."
+  },
+  {
+   "code": "POL 05",
+   "title": "Refrigerant leak detection systems",
+   "kind": "shared_fact",
+   "why": "Shares the refrigerant plant list and system charge sizes (kg) across the asset."
+  },
+  {
+   "code": "ENE 05",
+   "title": "Cooling",
+   "kind": "shared_fact",
+   "why": "Comfort cooling and process cooling plant recorded in ENE 05 must be accounted for in POL 08 if they use refrigerants."
+  },
+  {
+   "code": "ENE 06",
+   "title": "Heating",
+   "kind": "shared_fact",
+   "why": "Heat pumps recorded in ENE 06 are explicitly covered under POL 08 criterion 3c."
+  },
+  {
+   "code": "MAN 03",
+   "title": "Maintenance policies and procedures",
+   "kind": "distinguish",
+   "why": "Routine HVAC or F-gas maintenance procedures in MAN 03 do not satisfy POL 08 unless a documented replacement strategy with target GWP ≤10 refrigerants and a delivery timescale is in place.",
+   "one_way": true,
+   "one_way_reason": "Distinguishes refrigerant phase-out strategy from routine F-gas maintenance; MAN 03 does not require a replacement timetable."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the file is (with its date) and what requirement it proves or fails to prove. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. Include rows for: filtering check (no refrigerants / ≤5 kg hermetic), each criterion 3 equipment category present on site, criterion 2a/2b/2c elements (or GWP ≤10 verification for Option C), document date/status, and the final result.",
+  "part2_pack_spec_note": "Part 2 pack spec note: build_credit_doc.py has no dedicated fields for document issue/review dates, period covered, interview records, or separate exemplary credits. Put each document's title, date, and period covered, plus interviewee name/role and interview date, in calc_rows as [item, value] pairs and in why; attach every policy, record, or interview note in files[] with kind='doc'; and record any exemplary credits in answer_label, answer_text, and calc_result while keeping credits_expected as standard credits only."
+ },
+ "outputs": {
+  "spec": "specs/drafts/POL08/spec.json",
+  "comment": "specs/drafts/POL08/comment.txt",
+  "notes": "specs/drafts/POL08/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

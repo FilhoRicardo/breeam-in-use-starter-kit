@@ -1,0 +1,227 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "WAT 05",
+ "title": "Water efficient equipment: showers",
+ "category": "WAT",
+ "max_credits": 4,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "single",
+ "manual": {
+  "section": "Wat 05 Water efficient equipment: showers",
+  "manual_pages": "186-187",
+  "find_in_text_file": "Wat 05 Water efficient equipment: showers",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Reduce water consumption by encouraging water-efficient showers.",
+ "question": "What share of showers is low water use?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "0%",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "≥1 to <50%",
+   "credits": 1
+  },
+  {
+   "letter": "D",
+   "label": "≥50 to <75%",
+   "credits": 2
+  },
+  {
+   "letter": "E",
+   "label": "≥75 to <100%",
+   "credits": 3
+  },
+  {
+   "letter": "F",
+   "label": "100%",
+   "credits": 4
+  }
+ ],
+ "answer_rule": "percentage = low water use showers (<= 6 L/min) / total showers in scope x 100. Never round across a threshold (74.9% is D, not E). If no showers exist in the asset and no nearby or TRA 01 cyclist facility showers are used, this issue can be filtered out (record shower count as 0).",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "All",
+   "summary": "Filtering: if no showers exist in the asset and no nearby facility showers (for example an adjacent building) will be used by occupants and visitors, this issue can be filtered out (see Specific note 1)."
+  },
+  {
+   "n": 2,
+   "applies": "B-F",
+   "summary": "To earn credits, showers must have a maximum flow rate of 6 litres per minute or less."
+  },
+  {
+   "n": 3,
+   "applies": "B-F",
+   "summary": "Showers included as a Compliant Cyclist Facility in TRA 01 Alternative modes of transport must be assessed under this issue even if located outside the asset."
+  },
+  {
+   "n": 4,
+   "applies": "B-F",
+   "summary": "This issue excludes instances where low water use fittings are inappropriate for medical or health-related reasons, justified by the design specification or building management."
+  }
+ ],
+ "asset_type_note": "If the asset has no water-using equipment (no water supply) or is solely an extension with no new water-using equipment, assess the showers in the nearby or existing facility used by occupants and visitors (manual specific note 1). If no showers exist in the asset or nearby facilities (and none under TRA 01), the issue can be filtered out (criterion 1).",
+ "evidence_required": [
+  "Photographic evidence of installed showers; a representative sample is sufficient (manual Evidence table, criteria 2-3).",
+  "Manufacturer or supplier literature showing water-efficient flow rate specifications (manual Evidence table, criteria 2-3).",
+  "Asset floor plans and/or an inventory of sanitary elements showing the location and number of showers (manual Evidence table, criteria 2-3).",
+  "Where manufacturer information is unavailable, measured flow rates or manufacturer confirmation that installed showers meet the <= 6 L/min criterion (manual Evidence table, criteria 2-3).",
+  "Where medical or health-related exemptions apply, written justification from the design specification or building management (manual criterion 4)."
+ ],
+ "inputs_required": [
+  {
+   "item": "Shower inventory from the assessor: count and location (floor/room) of every shower in the asset, plus any nearby facility showers or TRA 01 Compliant Cyclist Facility showers, with inspection date. Must match the WAT 09 inventory (including count 0 if none).",
+   "if_missing": "Do not draft an answer. Return notes.md listing what is missing. A count taken only from photos is a lower bound, not an inventory."
+  },
+  {
+   "item": "Flow rate evidence for each shower model or location: manufacturer/supplier spec, manufacturer confirmation, or measured flow rate in L/min.",
+   "if_missing": "Count any shower without confirmed maximum flow rate <= 6 L/min as non-compliant."
+  },
+  {
+   "item": "Representative photos of installed showers (at least 10% of showers observed on site per Assessor checks methodology), with photo numbers and locations.",
+   "if_missing": "Log the missing observation or photo gap in notes.md; do not claim flow compliance without evidence."
+  },
+  {
+   "item": "Written justification from design specification or building management for any medical/health exemption (if applicable).",
+   "if_missing": "Keep all showers in the denominator."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Confirm the shower count from the WAT 09 fixture inventory and check TRA 01 for any Compliant Cyclist Facility showers (criterion 3) and nearby facilities (criterion 1 and specific note 1).",
+  "If total showers in scope is 0 (none in asset, none in nearby facilities used, and none in TRA 01), confirm filtering out per criterion 1 and record count 0 in the Facts sheet.",
+  "Exclude any showers with documented medical or health-related justification under criterion 4.",
+  "Verify that at least 10% of showers within the building have been observed (manual Methodology - Assessor checks).",
+  "For each shower or shower type, check whether maximum flow rate is <= 6 L/min using manufacturer literature, manufacturer confirmation, or measured flow rates (criterion 2).",
+  "Calculate the exact percentage of compliant showers out of total showers in scope without rounding across a threshold, and select the matching answer (B-F).",
+  "State the counts, flow rates, and sources (photo numbers, documents and pages, or assessor inspection and date) in the comment and the pack."
+ ],
+ "inventory_rules": [
+  {
+   "rule": "When the building has no showers and no nearby or TRA 01 cyclist facility showers are used, record showers in the Facts sheet as count 0 with its source so filtering out (criterion 1) is documented.",
+   "source": "manual criterion 1; WAT 09 shared_fact"
+  },
+  {
+   "rule": "Showers counted as a Compliant Cyclist Facility in TRA 01 must be included in WAT 05 even if located outside the asset boundary.",
+   "source": "manual criterion 3"
+  },
+  {
+   "rule": "If the asset has no water supply or is solely an extension without new water-using equipment, assess the showers in the nearby or existing facility used by occupants and visitors.",
+   "source": "manual specific note 1"
+  },
+  {
+   "rule": "Exclude showers for medical or health-related reasons only when written justification from the design specification or building management is provided.",
+   "source": "manual criterion 4"
+  },
+  {
+   "rule": "At least 10% of showers within the building must be observed on site by the assessor.",
+   "source": "manual Methodology - Assessor checks"
+  }
+ ],
+ "traps": [
+  {
+   "text": "Omitting off-site or adjacent showers claimed as Compliant Cyclist Facilities in TRA 01, or nearby facility showers used when the asset has no water supply.",
+   "source": "manual criterion 3 and specific note 1"
+  },
+  {
+   "text": "Counting a shower as low water use without evidence of maximum flow rate <= 6 L/min (spec sheet, manufacturer confirmation, or measured flow rate).",
+   "source": "manual criterion 2 and Evidence table"
+  },
+  {
+   "text": "Observing fewer than 10% of installed showers on site.",
+   "source": "manual Methodology - Assessor checks"
+  },
+  {
+   "text": "Rounding across a percentage threshold (for example, 74.9% is D, not E).",
+   "source": "manual answer table"
+  },
+  {
+   "text": "Using a different shower count than WAT 09 (or failing to record count 0 when filtered out).",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "A prior answer in a photo index, tracker sheet or earlier register row is not evidence. Work from photos, documents and the assessor's statements only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Are there any showers in the asset, in a nearby facility used by occupants/visitors, or included as cyclist facilities in TRA 01?",
+  "How many showers exist in total, and where is each located (floor and room)?",
+  "Observe and photograph a representative sample (at least 10% of showers) and note the manufacturer and model.",
+  "Obtain manufacturer/supplier specifications showing maximum flow rate (L/min), or measure the flow rate on site if specifications are unavailable.",
+  "Are any showers exempt for medical or health-related reasons? If so, obtain written justification from the design specification or building management."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Shower inventory and count (including 0 if none)",
+   "owner": "WAT 09",
+   "used_by": [
+    "WAT 05",
+    "WAT 09",
+    "TRA 01"
+   ],
+   "rule": "WAT 05 uses the WAT 09 shower count (including 0 when filtered out) and reconciles any cyclist facility showers with TRA 01."
+  },
+  {
+   "fact": "Cyclist facility showers claimed under TRA 01",
+   "owner": "TRA 01",
+   "used_by": [
+    "TRA 01",
+    "WAT 05"
+   ],
+   "rule": "If TRA 01 counts showers as Compliant Cyclist Facilities (even off-site), WAT 05 must include them."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "WAT 09",
+   "title": "Isolation valves",
+   "kind": "shared_fact",
+   "why": "WAT 09 owns the water-using fixture inventory, including shower count (and count 0 if none). Same shower total."
+  },
+  {
+   "code": "TRA 01",
+   "title": "Alternative modes of transport",
+   "kind": "shared_fact",
+   "why": "Showers included as a Compliant Cyclist Facility in TRA 01 must be assessed in WAT 05 even if located outside the asset (criterion 3)."
+  },
+  {
+   "code": "WAT 04",
+   "title": "Water efficient equipment: hand washing basin taps",
+   "kind": "distinguish",
+   "why": "Both use the same percentage bands, but WAT 05 applies <= 6 L/min specifically to showers."
+  },
+  {
+   "code": "HEA 18",
+   "title": "Legionella risk management",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 HEA 18: Showers present aerosol-related legionella risk; any showers recorded in WAT 05 must be covered by the HEA 18 risk assessment and controls."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row per shower type/location: item = 'location/type: count, flow rate L/min, source', value = 'n of m'. The last row is the result."
+ },
+ "outputs": {
+  "spec": "specs/drafts/WAT05/spec.json",
+  "comment": "specs/drafts/WAT05/comment.txt",
+  "notes": "specs/drafts/WAT05/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

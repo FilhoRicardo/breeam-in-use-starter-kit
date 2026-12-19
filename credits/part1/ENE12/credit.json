@@ -1,0 +1,307 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "ENE 12",
+ "title": "Local energy performance asset rating",
+ "category": "ENE",
+ "max_credits": 3,
+ "answer_mode": "points",
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "manual": {
+  "section": "Ene 12 Local energy performance asset rating",
+  "manual_pages": "134-136",
+  "find_in_text_file": "Ene 12 Local energy performance asset rating",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Promote benchmarking of asset energy use against local efficiency standards.",
+ "question": "Has the building been rated against a local energy benchmark standard?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Yes",
+   "credits": 1,
+   "sub_question": 1
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0,
+   "sub_question": 1
+  },
+  {
+   "letter": "C",
+   "label": "Legal or regulatory",
+   "credits": 0,
+   "sub_question": 2
+  },
+  {
+   "letter": "D",
+   "label": "voluntary",
+   "credits": 0,
+   "sub_question": 2
+  },
+  {
+   "letter": "E",
+   "label": "Yes",
+   "credits": 1,
+   "sub_question": 3
+  },
+  {
+   "letter": "F",
+   "label": "No",
+   "credits": 0,
+   "sub_question": 3
+  },
+  {
+   "letter": "G",
+   "label": "Heating",
+   "credits": 0,
+   "sub_question": 4
+  },
+  {
+   "letter": "H",
+   "label": "Cooling",
+   "credits": 0,
+   "sub_question": 4
+  },
+  {
+   "letter": "I",
+   "label": "Hot water",
+   "credits": 0,
+   "sub_question": 4
+  },
+  {
+   "letter": "J",
+   "label": "Mechanical ventilation",
+   "credits": 0,
+   "sub_question": 4
+  },
+  {
+   "letter": "K",
+   "label": "Lighting",
+   "credits": 0,
+   "sub_question": 4
+  },
+  {
+   "letter": "L",
+   "label": "Transport systems",
+   "credits": 0,
+   "sub_question": 4
+  },
+  {
+   "letter": "M",
+   "label": "Building control systems",
+   "credits": 0,
+   "sub_question": 4
+  },
+  {
+   "letter": "N",
+   "label": "Communication systems",
+   "credits": 0,
+   "sub_question": 4
+  },
+  {
+   "letter": "O",
+   "label": "Specialist energy uses e.g., swimming pools, server rooms",
+   "credits": 0,
+   "sub_question": 4
+  },
+  {
+   "letter": "P",
+   "label": "Other energy uses",
+   "credits": 0,
+   "sub_question": 4
+  },
+  {
+   "letter": "Q",
+   "label": "Calculated",
+   "credits": 0,
+   "sub_question": 5
+  },
+  {
+   "letter": "R",
+   "label": "Measured",
+   "credits": 0,
+   "sub_question": 5
+  },
+  {
+   "letter": "S",
+   "label": "kgCO2/m2",
+   "credits": 0,
+   "sub_question": 6
+  },
+  {
+   "letter": "T",
+   "label": "kWh delivered energy/m2 for each fuel",
+   "credits": 0,
+   "sub_question": 6
+  },
+  {
+   "letter": "U",
+   "label": "kWh heating and cooling demand per m2",
+   "credits": 0,
+   "sub_question": 6
+  },
+  {
+   "letter": "V",
+   "label": "kWh primary energy per m2",
+   "credits": 0,
+   "sub_question": 6
+  },
+  {
+   "letter": "W",
+   "label": "Dimensionless metric",
+   "credits": 0,
+   "sub_question": 6
+  },
+  {
+   "letter": "X",
+   "label": "Other (please state)",
+   "credits": 0,
+   "sub_question": 6
+  },
+  {
+   "letter": "Y",
+   "label": "Enter value here",
+   "credits": 0,
+   "sub_question": 7
+  },
+  {
+   "letter": "Z",
+   "label": "Enter value here",
+   "credits": 1,
+   "sub_question": 8
+  }
+ ],
+ "answer_rule": "Multi-question points credit (max 3 credits). Select one option each for Q1-Q3 and Q5-Q6; select all that apply for Q4; enter numeric values for Q7 and Q8. Award 1 credit for Q1 Yes (local standard meets criterion 1 or 2), 1 credit for Q3 Yes (third-party verified against a recognised industry standard), and 1 credit for Q7-Q8 only if both values are entered and the asset energy performance is lower than the typical/average benchmark for the asset type (Methodology, page 135). Q2, Q4, Q5, and Q6 carry 0 credits. Where evidence does not prove a point, give the lower option.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "A",
+   "summary": "Inside the European Union (EU), local energy performance standards must come from national policy frameworks implementing the EU Energy Performance of Buildings Directive (EPBD) (manual criterion 1, page 135)."
+  },
+  {
+   "n": 2,
+   "applies": "A",
+   "summary": "Outside the EU, local energy performance standards must come from relevant national policy frameworks (manual criterion 2, page 135)."
+  },
+  {
+   "n": 3,
+   "applies": "Y-Z",
+   "summary": "Benchmarks must represent the typical or average energy performance value for the asset type, using the midpoint if the benchmark is given as an interval (manual criterion 3, page 135)."
+  }
+ ],
+ "evidence_required": [
+  "Certificate or rating output document (manual Evidence table, page 136).",
+  "Scheme name and version and scheme documentation (manual Evidence table, page 136).",
+  "Refer also to the BREEAM evidential requirements section in the scope of the manual for appropriate evidence types (manual Evidence note, page 136)."
+ ],
+ "inputs_required": [
+  {
+   "item": "Local energy performance certificate or rating output document for the existing asset, showing issue/validity dates and asset identification.",
+   "if_missing": "Do not award credits without a certificate or rating output document. Answer Q1 as No (B) if no assessment exists, or stop and log missing documentation in notes.md."
+  },
+  {
+   "item": "Scheme name, version, and scheme documentation confirming the national policy framework basis (criteria 1-2), legal/regulatory vs voluntary status (Q2), and third-party verification against a recognised industry standard (Q3).",
+   "if_missing": "Do not assume national framework compliance or third-party verification; give the lower option for Q1 and Q3 and log the gap in notes.md."
+  },
+  {
+   "item": "Rating details for Q4-Q8: energy uses included (Q4), calculated or measured basis (Q5), metric used (Q6), asset performance value (Q7), and typical/average asset-type benchmark value (Q8).",
+   "if_missing": "Record only items explicitly shown in the documents. If either the asset value (Q7) or a valid typical/average asset-type benchmark (Q8) is missing, award 0 credits for the third credit and log in notes.md."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Without the certificate or rating output document and scheme documentation, stop or give 0 credits and log what is missing in notes.md.",
+  "Question 1: Check whether the standard comes from an EU EPBD national framework (criterion 1) or a relevant non-EU national policy framework (criterion 2). Select 1. Yes (A, 1 credit) only if confirmed; otherwise 1. No (B, 0 credits).",
+  "Question 2: Record whether the assessment was 2. Legal or regulatory (C) or 2. voluntary (D) (0 credits).",
+  "Question 3: Check whether the rating was verified by a third party against a recognised industry standard (Methodology, page 135). Select 3. Yes (E, 1 credit) only with explicit verification evidence; otherwise 3. No (F, 0 credits).",
+  "Questions 4-6: From the certificate and scheme documentation, select all covered energy uses for Q4 (G-P), select 5. Calculated (Q) or 5. Measured (R) for Q5, and select the performance metric for Q6 (S-X).",
+  "Questions 7-8: Enter the asset energy performance value (Q7) and the typical or average benchmark value for the asset type (Q8) in the Q6 metric. If the benchmark is an interval, calculate and use the midpoint (criterion 3).",
+  "Award the third credit (1 credit) only if both Q7 and Q8 are confirmed in the same metric and the asset energy performance is strictly lower than the benchmark (Methodology, page 135).",
+  "Sum the credits from Q1, Q3, and Q7-Q8 (maximum 3). Cite document names, versions, pages, and dates in the comment."
+ ],
+ "traps": [
+  {
+   "text": "A voluntary or private rating scheme does not meet Question 1 unless it is a local energy performance standard derived from a national policy framework (EPBD in the EU, or relevant national framework outside the EU).",
+   "source": "manual criteria 1 and 2"
+  },
+  {
+   "text": "The third credit is awarded only if the asset energy performance value is lower than the typical/average benchmark for the asset type; matching the benchmark or lacking a benchmark earns 0.",
+   "source": "manual criterion 3; manual Methodology"
+  },
+  {
+   "text": "When a benchmark is given as an interval, you must use its midpoint rather than the more favourable bound.",
+   "source": "manual criterion 3"
+  },
+  {
+   "text": "Do not compare Question 7 and Question 8 values in different metrics (for example primary energy vs delivered energy or kgCO2/m2); both must match Question 6.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "Do not confuse BREEAM Asset Energy Calculator inputs (ENE 01) or energy sub-metering (ENE 15) with a local energy performance asset rating required here.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "A prior answer in a tracker sheet or earlier register row is not evidence. Work only from the certificate, scheme documentation, and verified benchmark source.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Does the building hold a current local energy performance certificate or asset rating (such as an EPC or national equivalent) for existing buildings?",
+  "Obtain the certificate or rating output document and check the scheme name, version, issue/expiry date, and asset scope.",
+  "Confirm from scheme documentation whether the rating was a legal/regulatory requirement or voluntary, and whether it was third-party verified against a recognised industry standard.",
+  "Extract the covered energy uses, calculated vs measured basis, performance metric, asset value, and typical/average asset-type benchmark value."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Local energy performance certificate / asset rating (scheme, version, metric, asset value, benchmark)",
+   "owner": "ENE 12",
+   "used_by": [
+    "ENE 12"
+   ],
+   "rule": "Record the certificate date, scheme name and version, metric, asset value, and asset-type benchmark in the Facts sheet."
+  },
+  {
+   "fact": "Energy end uses present in the asset (heating, cooling, hot water, mechanical ventilation, lighting, transport, controls, specialist uses)",
+   "owner": "ENE 01",
+   "used_by": [
+    "ENE 12",
+    "ENE 15"
+   ],
+   "rule": "Cross-check building energy uses across ENE 01, ENE 12 Q4, and ENE 15; explain in notes.md if the local rating scheme excludes an end use present on site."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "ENE 01",
+   "title": "Building services",
+   "kind": "distinguish",
+   "why": "ENE 01 feeds the BREEAM Asset Energy Calculator, whereas ENE 12 assesses a local/national energy performance asset rating. Building energy uses should be consistent.",
+   "one_way": true,
+   "one_way_reason": "ENE 12 checks energy uses covered by local rating against ENE 01 services; ENE 01 does not depend on benchmarking."
+  },
+  {
+   "code": "ENE 15",
+   "title": "Monitoring energy end uses",
+   "kind": "shared_fact",
+   "why": "ENE 12 Q4 lists energy uses included in the rating and Q5 records calculated vs measured energy; cross-check energy end uses present in the asset."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row per sub-question (Q1-Q8) showing the selected answer or value and credits awarded, plus a final total credits row."
+ },
+ "outputs": {
+  "spec": "specs/drafts/ENE12/spec.json",
+  "comment": "specs/drafts/ENE12/comment.txt",
+  "notes": "specs/drafts/ENE12/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

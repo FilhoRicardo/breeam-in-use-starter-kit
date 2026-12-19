@@ -1,0 +1,229 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "HEA 01",
+ "title": "Daylighting",
+ "category": "HEA",
+ "max_credits": 4,
+ "minimum_standard": false,
+ "exemplary_credit": true,
+ "answer_mode": "single",
+ "exemplary_credits": 1,
+ "manual": {
+  "section": "Hea 01 Daylighting",
+  "manual_pages": "40-43",
+  "find_in_text_file": "Hea 01 Daylighting",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Ensure asset users have access to good daylight levels.",
+ "question": "Do relevant occupied spaces have glazing that lets users experience daylight?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Yes, ≥ 10% of the total area of the asset’s external walls and roof is glazed",
+   "credits": 1
+  },
+  {
+   "letter": "D",
+   "label": "Yes, ≥ 50% of occupied space meets the minimum performance requirements for glazed area as a percentage of floor area",
+   "credits": 2
+  },
+  {
+   "letter": "E",
+   "label": "Yes, ≥ 80% of occupied space meets the minimum performance requirements for glazed area as a percentage of floor area",
+   "credits": 4
+  },
+  {
+   "letter": "F",
+   "label": "Yes, all occupied space meets the minimum performance requirements for glazed area as a percentage of floor area",
+   "credits": 0,
+   "exemplary": true
+  }
+ ],
+ "answer_rule": "Select a single answer. Award D (≥50%, 2 credits), E (≥80%, 4 credits), or F (all relevant occupied space, Exemplary +1 credit) based on the floor-area-weighted percentage of relevant occupied space meeting Criteria 2-4 and the Methodology (or compliant existing daylighting studies for D or E). Never round across a threshold. Award C (1 credit) only if higher options are not met and ≥10% of total external wall and roof area is glazed for direct daylight (Criterion 2). Otherwise B.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "All",
+   "summary": "The issue can be filtered out only where the only relevant occupied space requires daylight exclusion or strict lighting control (manual p. 40)."
+  },
+  {
+   "n": 2,
+   "applies": "C - F",
+   "summary": "Counted glazed areas (side windows and roof lights) must let daylight pass directly into the asset (manual p. 40)."
+  },
+  {
+   "n": 3,
+   "applies": "D - F",
+   "summary": "Each compliant relevant occupied space must meet the Table 15 glazed-area-to-floor-area minimum for the asset's latitude under the Methodology, with credits weighted by net internal floor area (manual pp. 40-42)."
+  },
+  {
+   "n": 4,
+   "applies": "D - F",
+   "summary": "Assess only relevant occupied spaces (continuously occupied 30+ minutes/day per Definitions, p. 42); spaces such as changing rooms, breakout spaces, meeting/conference rooms, toilets, and circulation spaces do not need assessment (manual p. 41)."
+  }
+ ],
+ "asset_type_note": "Filter out the entire issue only if all relevant occupied spaces require daylight to be excluded or lighting conditions strictly controlled (Criterion 1, p. 40). Where only specific spaces (such as media/arts production areas, special education needs sensory space, or x-ray rooms) require daylight exclusion or strict control, exclude those spaces and assess the rest (Methodology, p. 41).",
+ "evidence_required": [
+  "Documentation specifying the floor area and glazed area in occupied spaces and calculations in accordance with the Methodology (manual p. 42).",
+  "Photographic evidence of building elevations, glazed areas in occupied space and any obstructions (manual p. 42).",
+  "Where using the alternative route (manual p. 42): existing daylighting calculation, measurement, or simulation studies showing ≥50% or ≥80% of relevant occupied space meets local good practice, plus confirmation of no layout, glazing, or external obstruction changes."
+ ],
+ "inputs_required": [
+  {
+   "item": "Asset latitude and complete room/space schedule (floor, use, net internal area in m2) identifying relevant occupied spaces (30+ min/day continuous occupancy) and any spaces excluded under Criterion 4 or strict lighting control.",
+   "if_missing": "Do not draft D, E, or F without the space schedule and latitude. Check whether Option C data exists; otherwise log what is missing in notes.md."
+  },
+  {
+   "item": "For each relevant occupied space: net internal area (m2), window and roof-light glass area excluding frames (m2), glazing type (clear/low-e, tinted, or diffusing) and light transmittance T if known, height from floor to top of glazing (m), and max plan distance from any point in the space to the glazing (m).",
+   "if_missing": "Treat any space missing verified geometry or glazing data as non-compliant for D-F; never guess dimensions or transmittance."
+  },
+  {
+   "item": "Details of external obstructions (height above centre of glazing and horizontal distance from glazing) plus photos of building elevations, occupied-space glazing, and obstructions.",
+   "if_missing": "If photos or plans show an unmeasured external obstruction near glazing, exclude that obstructed glazing until measured and log the doubt in notes.md."
+  },
+  {
+   "item": "If assessing Option C: total area of the asset's external walls and roof (m2) and total direct-daylight glazed area (m2), with drawings/calculations and elevation photos.",
+   "if_missing": "Do not claim Option C without verified total wall/roof and glazed areas."
+  },
+  {
+   "item": "If relying on existing daylighting studies (manual p. 42): the study report plus dated confirmation that room layouts, glazing, and external obstructions have not changed.",
+   "if_missing": "Do not accept historic studies without confirmation of no changes; use Methodology steps 1-9 or give the lower supported option."
+  }
+ ],
+ "method": [
+  "Check inputs_required and Criterion 1 filtering. Confirm whether all relevant occupied spaces require strict lighting control (filter out) or only specific spaces should be excluded (Methodology, p. 41).",
+  "Build the schedule of relevant occupied spaces using the same space names and net internal areas as the Facts sheet and linked credits (HEA 02, HEA 06). Exclude non-relevant spaces listed in Criterion 4.",
+  "For each relevant occupied space, verify Criterion 2 (direct daylight via side windows or roof lights) and apply Methodology steps 1-8 (pp. 41-42): measure glass area excluding frames; apply transmittance weighting for tinted/diffusing glazing (T/0.8, or 0.25 tinted / 0.60 diffusing if T unknown); verify max plan distance to glazing is ≤3x height from floor to top of glazing; exclude any glazing with an external obstruction whose horizontal distance is not greater than its height above the glazing centre; compare weighted glazed-to-floor percentage against Table 15 for the asset's latitude.",
+  "Sum the net internal area of compliant relevant occupied spaces, divide by total net internal area of all relevant occupied spaces, and multiply by 100 (Methodology step 9). Assign D (≥50%), E (≥80%), or F (all relevant occupied space, Exemplary).",
+  "If using existing daylighting studies (p. 42), verify they cover ≥50% (D) or ≥80% (E) of relevant occupied space to local good practice and confirm no changes to layout, glazing, or external obstructions.",
+  "If D-F thresholds are not met, check Option C: whether direct-daylight glazed area is ≥10% of total external wall and roof area (Criterion 2). Otherwise select B (No).",
+  "Cite every source (drawing/schedule and page, photo numbers, dated inspection) in the pack and comment, and put any doubts or missing data in notes.md."
+ ],
+ "traps": [
+  {
+   "text": "Counting window frames in the glazed area: Methodology step 3 includes only the area of glass.",
+   "source": "manual Methodology step 3 (p. 41)"
+  },
+  {
+   "text": "Omitting transmittance weighting on tinted or diffusing glazing: multiply glazed-to-floor % by T/0.8, or by 0.25 (tinted) or 0.60 (diffusing) if T is unknown. Clear and low-e glazing require no weighting.",
+   "source": "manual Methodology step 5 (p. 41)"
+  },
+  {
+   "text": "Ignoring the 3x height room-depth limit: if any part of a space is further on plan than three times the height from floor to top of glazing, that space cannot comply even if its glazed % exceeds Table 15.",
+   "source": "manual Methodology step 6 (p. 41)"
+  },
+  {
+   "text": "Counting obstructed glazing: if an external obstruction's horizontal distance is not greater than its height above the glazing centre, exclude the obstructed glazing from the space's glazed area.",
+   "source": "manual Methodology step 7 (p. 41)"
+  },
+  {
+   "text": "Misapplying space exclusions: changing rooms, breakout spaces, meeting/conference rooms, toilets, and circulation spaces do not need assessment under Criteria 3-4, but other rooms continuously occupied 30+ minutes/day must be included.",
+   "source": "manual criterion 4 and Definitions (pp. 41-42)"
+  },
+  {
+   "text": "Using historic design/construction daylighting studies without confirming layouts, glazing, and external obstructions are unchanged, or using them to claim Option F (exemplary) where the manual specifies ≥50% or ≥80%.",
+   "source": "manual Daylighting calculations, measurement and simulation (p. 42)"
+  },
+  {
+   "text": "Claiming Option C (≥10% external wall and roof glazing) without verifying direct daylight (Criterion 2) or without measured external wall and roof areas.",
+   "source": "manual answer table and criterion 2 (p. 40)"
+  },
+  {
+   "text": "Confusing daylight provision (HEA 01) with glare control (HEA 02) or view out (HEA 06); each has distinct compliance checks on the same occupied spaces.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Confirm the asset's latitude and obtain as-built floor plans or area schedules showing net internal areas (m2) and room uses.",
+  "Identify all spaces continuously occupied 30+ minutes/day, and note non-relevant spaces (meeting/conference rooms, breakout, changing rooms, toilets, circulation) and any strict-lighting-control spaces.",
+  "Measure or verify from drawings and site inspection: glass area excluding frames, height from floor to top of glazing, and max plan distance from any point in each space to the glazing.",
+  "Identify glazing type (clear, low-e, tinted, or diffusing) and obtain light transmittance (T) data where tinted or diffusing.",
+  "Photograph building elevations, glazing in relevant occupied spaces, and nearby external obstructions (buildings, structures, trees); record obstruction height above glazing centre and horizontal distance.",
+  "If existing daylighting calculations or simulations exist, verify on site that layouts, glazing, and external obstructions are unchanged."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Relevant occupied spaces (list, net internal areas in m2, and any spaces excluded for strict lighting control)",
+   "owner": "HEA 01",
+   "used_by": [
+    "HEA 01",
+    "HEA 02",
+    "HEA 06"
+   ],
+   "rule": "Use the exact same occupied-space list, floor areas, and exclusions in HEA 01, HEA 02, and HEA 06."
+  },
+  {
+   "fact": "Glazed areas (glass only), glazing types/transmittance, and external wall/roof areas",
+   "owner": "HEA 01",
+   "used_by": [
+    "HEA 01",
+    "HEA 02",
+    "HEA 06",
+    "ENE 03"
+   ],
+   "rule": "Record glazing areas, glazing types, and envelope areas once in the Facts sheet and keep consistent across HEA and ENE 03."
+  },
+  {
+   "fact": "External obstructions (height above glazing centre and horizontal distance)",
+   "owner": "HEA 01",
+   "used_by": [
+    "HEA 01",
+    "HEA 06"
+   ],
+   "rule": "Record measured external obstructions consistently for daylighting and view-out checks."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "HEA 02",
+   "title": "Control of glare from sunlight",
+   "kind": "shared_fact",
+   "why": "Both assess windows and roof lights in relevant occupied spaces; use the same occupied-space schedule and glazing inventory."
+  },
+  {
+   "code": "HEA 06",
+   "title": "View out",
+   "kind": "shared_fact",
+   "why": "Both assess glazing in relevant occupied spaces and external obstructions; share the space list, floor areas, and window data."
+  },
+  {
+   "code": "HEA 03",
+   "title": "Internal and external lighting levels",
+   "kind": "distinguish",
+   "why": "HEA 01 covers natural daylight via glazing (and can filter out dark/controlled spaces), whereas HEA 03 assesses artificial lighting levels."
+  },
+  {
+   "code": "ENE 03",
+   "title": "Fabric performance",
+   "kind": "shared_fact",
+   "why": "Both use external wall, roof, and glazed areas and glazing specifications (clear, low-e, tinted, diffusing); keep envelope figures consistent."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. For D-F: one row per relevant occupied space: item = 'space (floor): NIA m2, glass m2, weighted % vs Table 15 %, depth check, obstruction check, source', value = 'Compliant / Non-compliant (NIA m2)'; then '[Compliant occupied space, X m2 of Y m2 (Z%)]'. For C: rows for external wall/roof area, direct-daylight glazed area, and percentage. Last row is the result."
+ },
+ "outputs": {
+  "spec": "specs/drafts/HEA01/spec.json",
+  "comment": "specs/drafts/HEA01/comment.txt",
+  "notes": "specs/drafts/HEA01/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

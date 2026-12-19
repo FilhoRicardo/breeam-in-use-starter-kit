@@ -1,0 +1,169 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "RSL 02",
+ "title": "Surface water run-off impact mitigation",
+ "category": "RSL",
+ "max_credits": 2,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "single",
+ "manual": {
+  "section": "Rsl 02 Surface water run-off impact mitigation",
+  "manual_pages": "220-221",
+  "find_in_text_file": "Rsl 02 Surface water run-off impact mitigation",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Slow rainfall runoff to lower local flooding risk on- and off-site.",
+ "question": "Are features installed to reduce and delay site stormwater runoff?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Yes",
+   "credits": 2
+  }
+ ],
+ "answer_rule": "Yes (C, 2 credits) only if on-site measures are verified and, individually or in combination, produce a reasonable reduction in the rate of surface water runoff. Otherwise B. The Yes option is C, not A.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "C",
+   "summary": "Appropriate runoff-minimising measures include, but are not limited to, Sustainable Drainage Systems (SuDS), permeable surfaces, infiltration trenches, green or blue roofs, and rainwater tanks."
+  },
+  {
+   "n": 2,
+   "applies": "C",
+   "summary": "The measures must, either individually or in combination, produce a reasonable reduction in the rate of surface water runoff."
+  }
+ ],
+ "evidence_required": [
+  "Annotated photographic evidence of on-site measures (manual, Evidence table, criteria 1 and 2; non-exhaustive — other appropriate BREEAM evidence types may also be used)."
+ ],
+ "inputs_required": [
+  {
+   "item": "Description or site plan of the asset's roofs and external hard/soft surfaces, plus a list of any installed runoff mitigation measures from the assessor with inspection date.",
+   "if_missing": "Do not guess roof or surface build-ups. Stop and list what is missing in notes.md, or answer B if the assessor confirms no measures exist."
+  },
+  {
+   "item": "Annotated photographs showing each on-site runoff mitigation measure in context (photo number, location, and feature shown).",
+   "if_missing": "Do not credit unphotographed or unannotated measures unless another verified BREEAM evidence source confirms them; otherwise answer B and log the gap in notes.md."
+  },
+  {
+   "item": "Supporting details showing how the measures reduce runoff rate (for example, catchment served, permeable build-up, blue/green roof construction, or rainwater tank purpose and capacity).",
+   "if_missing": "Evaluate criterion 2 conservatively. If a reasonable reduction in runoff rate cannot be demonstrated, answer B and record the doubt in notes.md."
+  }
+ ],
+ "method": [
+  "Check inputs_required and review the site plan, roof details, and external surface areas.",
+  "List every installed runoff mitigation measure on site (criterion 1 examples: SuDS, permeable surfaces, infiltration trenches, green or blue roofs, rainwater tanks).",
+  "Verify each measure against annotated on-site photographs (and supporting specifications or drainage drawings where available).",
+  "Assess criterion 2: confirm whether the verified measure(s), individually or in combination, achieve a reasonable reduction in the site's surface water runoff rate.",
+  "Answer C (2 credits) only if criteria 1 and 2 are both met with evidence. Otherwise answer B (0 credits).",
+  "State in the comment which measures were found, how they mitigate runoff, and the source of each (photo numbers, document and page, or assessor inspection and date)."
+ ],
+ "traps": [
+  {
+   "text": "A minor or token measure (such as a small water butt on a large impermeable site) may not produce a reasonable reduction in the rate of surface water runoff. Check site scale before answering C.",
+   "source": "manual criterion 2"
+  },
+  {
+   "text": "General planted areas counted under LUE 01 are not automatically runoff-attenuation measures unless shown to function as SuDS, permeable surfaces, infiltration trenches, or green/blue roofs.",
+   "source": "manual criterion 1; kit note (not BRE)"
+  },
+  {
+   "text": "A blue roof is specifically designed to store water (open water, porous media, modular surface, or under raised decking); an ordinary flat roof does not qualify.",
+   "source": "manual additional information"
+  },
+  {
+   "text": "Unannotated photographs or design drawings alone without annotated photos (or equivalent verified BREEAM evidence) of installed on-site measures do not satisfy the Evidence table.",
+   "source": "manual evidence table"
+  },
+  {
+   "text": "The Yes option is C (2 credits). Answer A is 'Question not answered'. Use the letters from credit.json, not from memory.",
+   "source": "manual answer table"
+  },
+  {
+   "text": "A prior answer in a photo index, tracker sheet or earlier register row is not evidence. Work from annotated photos, documents and the assessor's statements only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Are there any Sustainable Drainage Systems (SuDS) on site (for example swales, detention basins, rain gardens, soakaways, or attenuation tanks), and which areas drain to them?",
+  "Are external hardstandings, car parks, or paths surfaced with permeable paving or permeable sub-bases rather than sealed impermeable surfaces?",
+  "Are there any infiltration trenches, green roofs, or blue roofs designed to store water?",
+  "Are rainwater tanks installed on site? What is their capacity and which roofs or hard surfaces discharge into them?",
+  "Take annotated photographs clearly identifying each installed measure and its site location."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Rainwater harvesting or attenuation tanks (presence, capacity, and connected catchment)",
+   "owner": "WAT 10",
+   "used_by": [
+    "RSL 02"
+   ],
+   "rule": "Use the same rainwater tank presence, capacity, and catchment wording in WAT 10 and RSL 02."
+  },
+  {
+   "fact": "On-site SuDS, permeable surfaces, infiltration trenches, and green or blue roofs (type, location, and extent)",
+   "owner": "RSL 02",
+   "used_by": [
+    "LUE 01",
+    "POL 01",
+    "RSL 01"
+   ],
+   "rule": "Keep the description of installed drainage, permeable surfacing, and vegetated roof measures consistent across RSL 02, LUE 01, POL 01, and RSL 01."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "WAT 10",
+   "title": "Reducing utility-supplied water consumption",
+   "kind": "shared_fact",
+   "why": "Rainwater harvesting tanks reduce mains water demand in WAT 10 and can also attenuate surface water runoff in RSL 02."
+  },
+  {
+   "code": "RSL 01",
+   "title": "Flood risk assessment",
+   "kind": "distinguish",
+   "why": "RSL 01 assesses site flood risk level and flood resilience/mitigation plans, whereas RSL 02 credits installed physical measures that reduce the rate of surface water runoff."
+  },
+  {
+   "code": "LUE 01",
+   "title": "Planted area",
+   "kind": "shared_fact",
+   "why": "Green roofs and vegetated SuDS may also be recorded as planted area in LUE 01, but ordinary landscaping alone does not automatically satisfy RSL 02."
+  },
+  {
+   "code": "POL 01",
+   "title": "Minimising watercourse pollution",
+   "kind": "shared_fact",
+   "why": "SuDS, permeable surfaces, and attenuation features that slow runoff in RSL 02 can also help prevent contaminated surface runoff reaching watercourses in POL 01."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row per verified measure or site surface check (with source), one row assessing reasonable runoff reduction (criterion 2), and the last row is the result."
+ },
+ "outputs": {
+  "spec": "specs/drafts/RSL02/spec.json",
+  "comment": "specs/drafts/RSL02/comment.txt",
+  "notes": "specs/drafts/RSL02/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

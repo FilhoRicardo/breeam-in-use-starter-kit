@@ -1,0 +1,38 @@
+{
+ "code": "HEA01",
+ "issue_code": "HEA 01",
+ "title": "Daylighting",
+ "status": "Targeted",
+ "credits_expected": 1,
+ "credits_max": 4,
+ "answer_label": "Answer C",
+ "answer_text": "C) <exact option wording from the manual> - 1 credit",
+ "why": [
+  "<conclusion 1>",
+  "<conclusion 2>",
+  "<why the higher option is out>"
+ ],
+ "calc_rows": [
+  [
+   "<item and its source>",
+   "<value>"
+  ],
+  [
+   "<result row>",
+   "<value>"
+  ]
+ ],
+ "calc_result": "<met or not met>",
+ "files": [
+  {
+   "kind": "doc",
+   "path": "evidence/HEA01/<drawing>.pdf",
+   "why": "<what the reader will see>"
+  },
+  {
+   "kind": "photo",
+   "path": "pictures/HEA01_001_FRONT_<what>.jpeg",
+   "why": "<what it shows>"
+  }
+ ]
+}

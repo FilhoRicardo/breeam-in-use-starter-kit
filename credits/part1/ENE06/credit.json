@@ -1,0 +1,304 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "ENE 06",
+ "title": "Heating",
+ "category": "ENE",
+ "max_credits": 0,
+ "answer_mode": "calculator",
+ "energy_calculator_pool": 40,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "manual": {
+  "section": "Ene 06 Heating",
+  "manual_pages": "116-119",
+  "find_in_text_file": "Ene 06 Heating",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Cut heating energy use and carbon via efficient plant and district supply.",
+ "question": "What on-site or district heating plant, fuel, efficiency, and losses apply?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Is space heating generated on-site?",
+   "credits": 0,
+   "sub_question": "1",
+   "options_note": "Yes / No"
+  },
+  {
+   "letter": "B",
+   "label": "What is the main generation type for on-site space heating?",
+   "credits": 0,
+   "sub_question": "2",
+   "options_note": "Question not answered / Boiler / Heat pump/reversible chiller / Direct electricity consumption / Other on-site heat generation e.g., CHP/Solar thermal / Other (user entry)"
+  },
+  {
+   "letter": "C",
+   "label": "Please enter the efficiency or COP of the main on-site heat generator.",
+   "credits": 0,
+   "sub_question": "3",
+   "options_note": "Enter efficiency"
+  },
+  {
+   "letter": "D",
+   "label": "What is the main fuel used for on-site heat generation?",
+   "credits": 0,
+   "sub_question": "4",
+   "options_note": "Question not answered / Electricity / Natural gas / Burning oil/ Kerosene / Gas oil / Fuel oil / Diesel / Petrol / LPG / Other petroleum gas / Coal / Biodiesel / Landfill gas / Other biogas / Wood / Renewable heat source / Renewable cooling"
+  },
+  {
+   "letter": "E",
+   "label": "Is the on-site main space heating system centralised or local?",
+   "credits": 0,
+   "sub_question": "5",
+   "options_note": "Centralised / Local"
+  },
+  {
+   "letter": "F",
+   "label": "Is heat distributed around the building via air?",
+   "credits": 0,
+   "sub_question": "6",
+   "options_note": "Yes / No"
+  },
+  {
+   "letter": "G",
+   "label": "In what year was the main heat generator/heating system last replaced (if known)?",
+   "credits": 0,
+   "sub_question": "7",
+   "options_note": "Enter year"
+  },
+  {
+   "letter": "H",
+   "label": "Do you know what types of heat generation are used for the network heat supply?",
+   "credits": 0,
+   "sub_question": "8a",
+   "options_note": "Yes / No"
+  },
+  {
+   "letter": "I",
+   "label": "What are the main heat generation sources?",
+   "credits": 0,
+   "sub_question": "8b",
+   "options_note": "Heat source 1 / Heat source 2 / Heat source 3 / Heat source n"
+  },
+  {
+   "letter": "J",
+   "label": "What is the percentage distribution losses for the heat network (if known)?",
+   "credits": 0,
+   "sub_question": "8c",
+   "options_note": "Enter %"
+  }
+ ],
+ "answer_rule": "Asset Energy Calculator input credit with no standalone credit table; inputs feed the 40-credit asset energy rating pool. Select one option for Q1-Q6 and Q8a-Q8b; enter a numeric value for Q3 and Q8c, or a year for Q7. Enter all verified values because blank fields trigger a pessimistic default in the calculator (manual p. 119). District heating inputs (Q8a-Q8c) are specified here in SD6063 but entered under Ene 9b in the BREEAM In-Use Online Platform (manual p. 117).",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "B",
+   "summary": "Where more than one heat generation type exists in the asset, verify that the selected main generation type has the largest heat output capacity (manual Methodology 1-2, p. 117)."
+  },
+  {
+   "n": 2,
+   "applies": "C",
+   "summary": "Where multiple heat generation units serve the main heating system type, calculate the capacity-weighted average energy efficiency or COP across units (manual Methodology, p. 117)."
+  },
+  {
+   "n": 3,
+   "applies": "C",
+   "summary": "Calculate heat pump COP as heating or cooling output divided by electrical energy input, and never enter a COP higher than 7 (manual Methodology and Definitions, p. 118)."
+  },
+  {
+   "n": 4,
+   "applies": "C",
+   "summary": "Calculate CHP overall efficiency as thermal efficiency plus two times electrical efficiency (manual Methodology, p. 118)."
+  },
+  {
+   "n": 5,
+   "applies": "H-J",
+   "summary": "District heating questions (Q8a-Q8c) are defined under Ene 06 in SD6063 (there is no ENE 09b section in the manual) and entered under Ene 9b in the BREEAM In-Use Online Platform (manual Credits table, p. 117)."
+  },
+  {
+   "n": 6,
+   "applies": "A-J",
+   "summary": "Enter as much verified information as possible because any unanswered field receives a pessimistic default value in the Asset Energy Calculator (manual Additional information, p. 119)."
+  }
+ ],
+ "evidence_required": [
+  "Visual inspection and photographs of the listed space heating system indicating the distribution method (manual Evidence table, p. 118).",
+  "Extract of O&M manuals or manufacturer information for all heating systems present in the asset (manual Evidence table, p. 118).",
+  "Evidence demonstrating whether the main heating system is local or centralised (manual Evidence table, p. 118).",
+  "Installation diagrams of the space heating system (manual Evidence table, p. 118).",
+  "Documentation showing when the main heat generator or heating system was installed or last replaced, such as O&M manuals, manufacturer information, service records, installation records, or maintenance records (manual Evidence table, p. 118).",
+  "For district heating (Q8): documentation provided by the district heating operator (manual Evidence table, p. 118)."
+ ],
+ "inputs_required": [
+  {
+   "item": "Space heating inventory from the assessor: whether heating is generated on-site (Q1) or supplied by district heating (Q8), whether centralised or local (Q5), and whether distributed via air (Q6), with inspection date.",
+   "if_missing": "Stop and log missing items in notes.md. Do not guess the heating arrangement or distribution method."
+  },
+  {
+   "item": "Schedule of all on-site heat generators with rated heat output capacity (kW), generation type (Q2), efficiency or COP (Q3), main fuel (Q4), and year installed or last replaced (Q7), backed by O&M manuals, datasheets, installation diagrams, and service or maintenance records.",
+   "if_missing": "Leave unverified numeric or year inputs blank rather than guessing, and log the gap in notes.md. Blank entries receive a pessimistic default in the calculator."
+  },
+  {
+   "item": "If district heating is present (Q8): documentation from the district heating operator stating network generation types/sources (Q8a-Q8b) and percentage distribution losses (Q8c).",
+   "if_missing": "Set Q8a to No if network sources are undocumented, leave Q8c blank if losses are unknown, and log in notes.md."
+  },
+  {
+   "item": "Photographs of the space heating plant, nameplates, and distribution pipework or air-handling ductwork, with photo numbers and locations.",
+   "if_missing": "Cite only what is photographed or verified in O&M/installation records; list unphotographed units in notes.md."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Confirm whether space heating is generated on-site (Q1) or supplied by a district heating network (Q8), and list every heat generator with its heat output capacity, fuel, and efficiency or COP.",
+  "Identify the main generation type (Q2) by comparing respective heat output capacities across all space heating systems (manual Methodology 1-2, p. 117), and record the main fuel (Q4) for that main system.",
+  "Compute Q3: if multiple units serve the main heating type, take the capacity-weighted average efficiency or COP; cap heat pump COP at 7; for CHP, compute thermal efficiency + (2 x electrical efficiency) (manual Methodology, pp. 117-118).",
+  "Verify centralised vs local operation (Q5) and air vs non-air distribution (Q6) from installation diagrams and inspection photos, and record the latest replacement year (Q7) from O&M, installation, or service records.",
+  "If district heating applies, record Q8a-Q8c from operator documentation and note that SD6063 holds Q8 under ENE 06 (no separate ENE 09b section exists in the manual), while the online platform enters it under Ene 9b.",
+  "Record each verified input with exact file, page, and photo citations; leave unverified values blank rather than guessing."
+ ],
+ "traps": [
+  {
+   "text": "SD6063 has no separate ENE 09b manual section: district heating questions (Q8a-Q8c) live in ENE 06, even though the manual notes they are entered under Ene 9b in the BREEAM In-Use Online Platform.",
+   "source": "manual Credits table, p. 117"
+  },
+  {
+   "text": "Where more than one heat generation type exists, picking the main type by unit count or served floor area instead of heat output capacity is wrong.",
+   "source": "manual Methodology 1-2, p. 117"
+  },
+  {
+   "text": "Where multiple units serve the main heating system type, taking a simple average instead of a capacity-weighted average efficiency or COP is wrong.",
+   "source": "manual Methodology, p. 117"
+  },
+  {
+   "text": "Do not enter a heat pump COP higher than 7.",
+   "source": "manual Methodology, p. 118"
+  },
+  {
+   "text": "For a CHP unit, overall efficiency is thermal efficiency + (2 x electrical efficiency), not thermal efficiency alone.",
+   "source": "manual Methodology, p. 118"
+  },
+  {
+   "text": "In the manual Evidence table (p. 118), the installation/replacement documentation row is labelled '6' (alongside an 'All' row for replacement date), even though replacement year is Question 7; always gather replacement-year evidence for Q7.",
+   "source": "manual Evidence table, p. 118"
+  },
+  {
+   "text": "On-site combustion space heating appliances must match HEA 10 and POL 03, and shared heating/DHW or reversible heat pump plant must align with ENE 09 and ENE 05.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "A prior answer in a photo index, tracker sheet, or earlier register row is not evidence. Work from photos, O&M/operator documents, and assessor inspection records only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Is space heating generated on-site, supplied by district heating, or absent? List every heating unit and its location.",
+  "For each on-site generator, record make, model, fuel, rated heat output capacity (kW), rated efficiency or COP, and year installed or last replaced; photograph the unit and nameplate.",
+  "Is the main heating system centralised or local, and is heat distributed around the building via air (ducted air/AHUs) or water/direct? Photograph the distribution plant.",
+  "If connected to district heating, obtain operator documentation showing network heat generation sources and percentage distribution losses."
+ ],
+ "shared_facts": [
+  {
+   "fact": "On-site space heating system type, fuel, capacity, and presence of combustion appliances",
+   "owner": "ENE 06",
+   "used_by": [
+    "HEA 10",
+    "POL 03",
+    "ENE 01",
+    "ENE 11"
+   ],
+   "rule": "Use the exact same list of installed space heating generators, fuels, and combustion appliances across ENE 06, HEA 10, POL 03, ENE 01, and ENE 11."
+  },
+  {
+   "fact": "District heating connection and heat network supply details (Q8a-Q8c)",
+   "owner": "ENE 06",
+   "used_by": [
+    "ENE 09"
+   ],
+   "rule": "If district heating serves both space heating and domestic hot water, cite the same operator documentation and network figures."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "HEA 10",
+   "title": "Carbon monoxide detection",
+   "kind": "shared_fact",
+   "why": "On-site combustion heating appliances identified in ENE 06 determine where CO detection is required in HEA 10."
+  },
+  {
+   "code": "POL 03",
+   "title": "Local air quality",
+   "kind": "shared_fact",
+   "why": "Combustion heating plant and main fuel recorded in ENE 06 determine NOx emission applicability in POL 03."
+  },
+  {
+   "code": "ENE 01",
+   "title": "Building services",
+   "kind": "shared_fact",
+   "why": "Space heating systems and distribution recorded in ENE 06 must match the building services scope in ENE 01."
+  },
+  {
+   "code": "ENE 09",
+   "title": "Hot water",
+   "kind": "distinguish",
+   "why": "Space heating (ENE 06) and domestic hot water (ENE 09) are separate inputs, though shared boilers, CHP, or district heating must align."
+  },
+  {
+   "code": "ENE 05",
+   "title": "Cooling",
+   "kind": "distinguish",
+   "why": "Reversible chillers and heat pumps can serve both heating and cooling; confirm roles consistently between ENE 06 and ENE 05."
+  },
+  {
+   "code": "ENE 11",
+   "title": "Installed controls",
+   "kind": "feeds",
+   "why": "The heating generators and centralised/local arrangement in ENE 06 define the space heating systems needing controls in ENE 11."
+  },
+  {
+   "code": "ENE 09b",
+   "title": "District heating",
+   "kind": "feeds",
+   "why": "Question 8a-8c in ENE 06 feeds the Ene 9b District heating platform entry for space heating."
+  },
+  {
+   "code": "ENE 20",
+   "title": "Carbon intensity district heating and cooling",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 ENE 20: Part 1 ENE 06 identifies whether space heating is supplied by a district heating network; align with Question 1."
+  },
+  {
+   "code": "HEA 14",
+   "title": "Thermal comfort",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 HEA 14: Heating system coverage defines thermally conditioned occupied spaces and aligns with Criterion 4 evaluation parameters."
+  },
+  {
+   "code": "MAN 03",
+   "title": "Maintenance policies and procedures",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 MAN 03: Establishes whether heating and hot water systems are installed for MAN 03 criterion 1 filtering, O&M manual scope (B), and HVAC/hot water maintenance coverage (E)."
+  },
+  {
+   "code": "POL 08",
+   "title": "Refrigerant replacement",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 POL 08: Heat pumps recorded in ENE 06 are explicitly covered under POL 08 criterion 3c."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row per ENE 06 sub-question (Q1-Q7, and Q8a-Q8c if district heating applies) showing parameter, basis/source, and selected option or capacity-weighted value."
+ },
+ "outputs": {
+  "spec": "specs/drafts/ENE06/spec.json",
+  "comment": "specs/drafts/ENE06/comment.txt",
+  "notes": "specs/drafts/ENE06/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

@@ -1,0 +1,197 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 2,
+  "part_name": "Management Performance"
+ },
+ "code": "HEA 15",
+ "title": "Smoking policy",
+ "category": "HEA",
+ "max_credits": 1,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "single",
+ "manual": {
+  "section": "Hea 15 Smoking policy",
+  "manual_pages": "276-277",
+  "find_in_text_file": "Hea 15 Smoking policy",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Protect health and cut fire risk with smoke-free site policies.",
+ "question": "Does a policy ban smoking inside and right outside the asset?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Yes",
+   "credits": 1
+  }
+ ],
+ "answer_rule": "Select C (Yes, 1 credit) only if a current policy satisfies all of criteria 1(a) to 1(e) (plus Specific note 1 where external areas are absent or small) and is supported by compliance evidence (manual Evidence table is not exhaustive; examples include tenancy agreements where applicable and photos of 'No Smoking' signage and separation infrastructure). Otherwise select B (No).",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "C",
+   "summary": "The smoking policy must cover all smoking and vaping sources (tobacco, e-cigarettes, non-tobacco), apply to all asset users (staff, tenants, contractors, visitors), ban smoking in all internal areas including tenant spaces (with no dedicated smoking rooms permitted), ban smoking in all regularly occupied external areas (such as rest spaces, balconies, patios, and terraces), and ban asset-user smoking in external areas within 10 m horizontally (or the local legal minimum) of all entrances, openable windows, and ventilation system air intakes. Per Specific note 1 (p. 277), criterion 1 does not apply to members of the public who are not asset users."
+  }
+ ],
+ "asset_type_note": "Specific note 1 (Assets with no or small external areas): where no external areas under the asset's control are at least 10 m horizontally from the asset (for example, an entrance directly borders a public street), the policy must identify compliant external smoking locations for asset users meeting criterion 1(e) for both the asset and adjacent assets, and should include measures such as signage to discourage non-asset users from smoking close to entrances, openable windows, and ventilation air intakes.",
+ "evidence_required": [
+  "Copy of the smoke-free policy and, where applicable, tenancy agreement(s) (manual, Evidence table).",
+  "Photographic evidence of 'No Smoking' signage and other infrastructure demonstrating separation, such as outdoor shelters or shade structures (manual, Evidence table)."
+ ],
+ "documents_required": [
+  {
+   "document": "Smoke-free / smoking policy",
+   "must_show": "Explicit coverage of all smoking and vaping products (criterion 1a), application to staff, tenants, contractors, and visitors (1b), prohibition in all internal areas with no smoking rooms (1c), prohibition in all regularly occupied external areas (1d), prohibition within 10 m horizontally or local legal minimum of entrances, openable windows, and ventilation intakes (1e), and compliant designated locations plus non-user discouragement measures if external areas are absent or small (Specific note 1)."
+  },
+  {
+   "document": "Tenancy agreement(s) or lease rules (where the asset has tenants)",
+   "must_show": "Tenant obligations prohibiting smoking in demised internal spaces and external common or boundary areas, unless internal prohibition is already mandated by national or local legislation."
+  },
+  {
+   "document": "National or local smoke-free legislation (only if relied on for criteria 1c or 1e)",
+   "must_show": "Legal prohibition of indoor smoking including tenant spaces (for 1c) or the statutory minimum separation distance where different from 10 m (for 1e)."
+  }
+ ],
+ "interview_questions": [
+  "How are the smoking and vaping prohibitions communicated to and enforced for staff, tenants, contractors, and visitors?",
+  "Are there any internal smoking rooms, or any balconies, patios, terraces, or outdoor rest areas where smoking is allowed?",
+  "Where are any permitted outdoor smoking areas or shelters located, and how was the 10 m horizontal separation from entrances, openable windows, and ventilation air intakes verified?",
+  "If the building borders a public street with little or no controlled external space, where are asset users directed to smoke and what signage discourages passers-by from smoking near openings?"
+ ],
+ "dating_rules": {
+  "how_dated": "The smoking policy must carry an issue, effective, or review date (or formal version approval date). Supporting tenancy agreements and inspection photos must be dated.",
+  "period_covered": "The policy must be active and in force during the assessment reporting period / at the time of assessment, and photos must reflect current site conditions.",
+  "out_of_date": "An undated, draft, superseded, or expired policy without dated confirmation that it remains in force cannot be used to award C. Photos predating changes to entrances, openable windows, air intakes, or external smoking shelters are invalid."
+ },
+ "inputs_required": [
+  {
+   "item": "Copy of the asset's current smoking policy, with issue/review date and confirmation of the assessment reporting period.",
+   "if_missing": "Do not award C. Answer B if evidence shows no compliant policy, or stop and log the missing policy and reporting period confirmation in notes.md."
+  },
+  {
+   "item": "Tenancy status (owner-occupied vs multi-/single-tenanted) and relevant tenancy agreement clauses or legislation if relied on under criterion 1(c).",
+   "if_missing": "Note the missing tenancy confirmation or legal reference as a doubt in notes.md; do not assume tenant coverage without evidence."
+  },
+  {
+   "item": "Site inspection photos (with photo numbers, locations, and inspection date) showing 'No Smoking' signage and any designated smoking shelter or separation infrastructure, plus assessor confirmation of entrances, openable windows, ventilation intakes, and regularly occupied external areas.",
+   "if_missing": "Do not award C from a written policy alone; cite only what is photographed or confirmed on site and log gaps in notes.md."
+  }
+ ],
+ "method": [
+  "Check inputs_required and dating_rules. Confirm the smoking policy is dated and active for the assessment reporting period.",
+  "Audit the policy text line by line against criteria 1(a) through 1(e): (a) all tobacco, e-cigarettes, and non-tobacco smoking/vaping sources; (b) staff, tenants, contractors, and visitors; (c) all internal areas including tenant spaces with no smoking rooms (or cite applicable national/local law); (d) all regularly occupied external areas; (e) within 10 m horizontally (or local legal minimum) of all entrances, openable windows, and ventilation system air intakes.",
+  "Check whether Specific note 1 applies (no or small controlled external areas). If it applies, verify the policy identifies compliant external smoking locations for both the asset and adjacent assets and includes measures such as signage to discourage non-asset users near openings.",
+  "Verify implementation evidence: check tenancy agreement(s) where applicable, and review site photos for 'No Smoking' signage and separation infrastructure (such as shelters or boundary markers) matching actual entrances, openable windows, air intakes, and occupied outdoor areas.",
+  "Check linked credits (HEA 08 for ventilation air intake locations, MAN 01, MAN 04, RSL 09) for consistency.",
+  "Award C only if every applicable criterion (1a-1e and Specific note 1 if triggered) and both documentary and photographic evidence requirements are met. Otherwise award B. Record exact document sections, dates, and photo numbers."
+ ],
+ "traps": [
+  {
+   "text": "A policy that mentions only tobacco or cigarettes fails criterion 1(a) if it omits electronic cigarettes/vaping and other non-tobacco smoking sources.",
+   "source": "manual criterion 1(a)"
+  },
+  {
+   "text": "A policy covering only employees fails criterion 1(b); it must explicitly cover tenants, contractors, and visitors as well as staff.",
+   "source": "manual criterion 1(b)"
+  },
+  {
+   "text": "Dedicated indoor smoking rooms are not permitted, and external terraces, balconies, patios, and rest spaces must also be smoke-free.",
+   "source": "manual criteria 1(c) and 1(d)"
+  },
+  {
+   "text": "Checking 10 m only from the main entrance is not enough: criterion 1(e) applies to all asset entrances, all openable windows, and all ventilation system air intakes.",
+   "source": "manual criterion 1(e)"
+  },
+  {
+   "text": "The Yes option is C (1 credit). Do not accept a written policy document alone without supporting evidence (the Evidence table is not exhaustive and includes tenancy agreements where applicable and photos of 'No Smoking' signage and separation infrastructure).",
+   "source": "manual answer table and Evidence table (not exhaustive)"
+  },
+  {
+   "text": "An undated, draft, or expired policy outside the assessment reporting period cannot establish compliance; always check the policy effective/review date against the reporting period.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "If a policy does not mention e-cigarettes, contractors, or air intakes, state that the document does not mention them; never write that the document says they are exempt or absent.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Photograph 'No Smoking' signage at entrances, external common/rest areas, and any designated outdoor smoking shelter or boundary.",
+  "Confirm whether there are any indoor smoking rooms, or any smoking/ashtrays on balconies, patios, terraces, or rest spaces.",
+  "Identify all entrances, openable windows, and ventilation system air intakes, and verify whether any permitted smoking area or shelter is at least 10 m horizontally (or local legal minimum) from them.",
+  "If the asset has no or small controlled external areas (e.g. direct street frontage), note where asset users are directed to smoke and photograph signage discouraging passers-by from smoking near openings."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Locations of ventilation system air intakes on the building envelope and roof",
+   "owner": "HEA 08",
+   "used_by": [
+    "HEA 15"
+   ],
+   "rule": "Use the same ventilation air intake locations identified in HEA 08 when checking the 10 m smoking exclusion zone under HEA 15 criterion 1(e)."
+  },
+  {
+   "fact": "Fire risk controls for smoking and external ignition sources",
+   "owner": "RSL 09",
+   "used_by": [
+    "HEA 15"
+   ],
+   "rule": "Ensure any designated external smoking locations, bins/ashtrays, and prohibition enforcement align with fire risk management records in RSL 09."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "HEA 08",
+   "title": "Ventilation system air intakes and exhausts",
+   "kind": "shared_fact",
+   "why": "Criterion 1(e) requires smoking to be banned within 10 m horizontally of ventilation system air intakes; intake locations must match HEA 08."
+  },
+  {
+   "code": "MAN 01",
+   "title": "Building user guide",
+   "kind": "distinguish",
+   "why": "A summary of smoking rules in the building user guide supports occupant communication, but does not replace a policy meeting all criteria 1(a)-1(e), tenancy agreements (where applicable), and signage photos.",
+   "one_way": true,
+   "one_way_reason": "Distinguishes standalone smoking policy from user guide summaries; MAN 01 already tracks general guide topics."
+  },
+  {
+   "code": "MAN 04",
+   "title": "Environmental policies and procedures",
+   "kind": "distinguish",
+   "why": "Environmental policies assessed under MAN 04 are separate from the smoke-free policy criteria here, though policy effective dates and reporting period alignment should be consistent.",
+   "one_way": true,
+   "one_way_reason": "Distinguishes standalone smoking policy from environmental policy; MAN 04 does not assess smoking rules."
+  },
+  {
+   "code": "RSL 09",
+   "title": "Fire risk management",
+   "kind": "shared_fact",
+   "why": "HEA 15 aims to minimise fire risk as well as protect health; external smoking controls and designated smoking areas must be consistent with RSL 09."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line stating what the file shows (for example, policy clauses, tenancy clause, signage photo) and why it supports or fails the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. Include rows for policy date/currency, criteria 1(a)-1(e) individually, Specific note 1 (if applicable), tenancy agreement check (if applicable), and signage/separation photos, with value = 'Met' / 'Not met' / 'N/A'. The last row is the result.",
+  "part2_pack_spec_note": "Part 2 pack spec note: build_credit_doc.py has no dedicated fields for document issue/review dates, period covered, interview records, or separate exemplary credits. Put each document's title, date, and period covered, plus interviewee name/role and interview date, in calc_rows as [item, value] pairs and in why; attach every policy, record, or interview note in files[] with kind='doc'; and record any exemplary credits in answer_label, answer_text, and calc_result while keeping credits_expected as standard credits only."
+ },
+ "outputs": {
+  "spec": "specs/drafts/HEA15/spec.json",
+  "comment": "specs/drafts/HEA15/comment.txt",
+  "notes": "specs/drafts/HEA15/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

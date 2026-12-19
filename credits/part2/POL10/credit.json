@@ -1,0 +1,225 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 2,
+  "part_name": "Management Performance"
+ },
+ "code": "POL 10",
+ "title": "Response to pollution incidents",
+ "category": "POL",
+ "max_credits": 2,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "single",
+ "manual": {
+  "section": "Pol 10 Response to pollution incidents",
+  "manual_pages": "378-379",
+  "find_in_text_file": "Pol 10 Response to pollution incidents",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Limit environmental harm via prepared pollution-incident response plans.",
+ "question": "Is a pollution-incident response plan in place meeting standards or guidance?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Yes",
+   "credits": 2
+  }
+ ],
+ "answer_rule": "Select a single answer option. Answer C (Yes, 2 credits) only if all applicable criteria (2, 3, and 4) are fully evidenced, unless the issue is filtered out under criterion 1 because no pollution sources exist on site. Otherwise answer B (No, 0 credits). Lower option wins when evidence is incomplete or out of date. The Yes option is C, not A.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "All",
+   "summary": "Filtering: this issue may be filtered out of the assessment if there are no sources of pollution located on the site."
+  },
+  {
+   "n": 2,
+   "applies": "C",
+   "summary": "An emergency response plan is in place covering procedures for potential pollution incidents, including sources such as fuel storage (for example diesel for back-up generators) and refrigerants used or stored on site (list not exhaustive)."
+  },
+  {
+   "n": 3,
+   "applies": "C",
+   "summary": "The response plan is reviewed at least every 5 years and following any accidents or emergency situations."
+  },
+  {
+   "n": 4,
+   "applies": "C",
+   "summary": "Where practical, the emergency response procedures are tested periodically."
+  }
+ ],
+ "asset_type_note": "Criterion 1 (Filtering): where no sources of pollution are located on the site, POL 10 can be filtered out of the assessment. Confirm from site inspection and HVAC/plant/chemical records that no fuels, oils, chemicals, or refrigerants are present before filtering out.",
+ "evidence_required": [
+  "Copy of the pollution incident response plan outlining emergency response procedures (criteria 2 and 3), showing review within the last 5 years and after any accidents or emergencies.",
+  "Records of periodic testing of emergency response procedures, where practical (criterion 4).",
+  "If filtering out under criterion 1, documented confirmation that no potential pollution sources exist on site."
+ ],
+ "documents_required": [
+  {
+   "document": "Pollution incident response plan (or site emergency plan section covering pollution incidents)",
+   "must_show": "Site-specific emergency response procedures for potential pollution incidents covering actual site sources (such as fuel storage, chemicals, oils, and refrigerants), issue or last-review date, and review cycle."
+  },
+  {
+   "document": "Document review log or revision history (if not shown inside the plan) and incident/accident log",
+   "must_show": "Dates confirming the plan was reviewed at least every 5 years and reviewed again after any accident or emergency situation."
+  },
+  {
+   "document": "Emergency response testing or drill records",
+   "must_show": "Dates, scenarios tested, participants, and outcomes demonstrating periodic testing of pollution response procedures (or a site-specific justification if testing is not practical)."
+  },
+  {
+   "document": "Site inventory of fuels, oils, chemicals, and refrigerants (if confirming scope or filtering out)",
+   "must_show": "All potential pollution sources present on site (including generator fuel and HVAC/chiller refrigerants) or confirmation that none exist."
+  }
+ ],
+ "interview_questions": [
+  "What potential pollution sources are present on site (including emergency generator fuel, stored oils or chemicals, and refrigerants in HVAC or cooling equipment)?",
+  "Where is the pollution incident response plan held, and what steps do site staff follow if a spill or refrigerant leak occurs?",
+  "When was the response plan last reviewed, and have any accidents or emergency situations occurred that triggered or should have triggered a review?",
+  "When were the pollution incident response procedures last tested (for example via a spill drill or tabletop exercise), and what records were kept? If not tested, why is testing considered not practical?"
+ ],
+ "dating_rules": {
+  "how_dated": "The response plan must show a clear issue date or last-review date (with revision history if tracked separately), and testing records must show the date of each drill or test.",
+  "period_covered": "The response plan must have been reviewed within the 5 years preceding the assessment date and after any accident or emergency situation; testing records must show periodic testing during building operation where practical.",
+  "out_of_date": "A plan last reviewed more than 5 years before the assessment date, an undated plan, or a plan not updated/reviewed after a known accident or emergency is out of date for criterion 3. A draft or unapproved plan, or missing/stale testing records without justification, cannot support answer C."
+ },
+ "inputs_required": [
+  {
+   "item": "Confirmed list of potential pollution sources on site (fuel storage, oils, chemicals, refrigerants) from site inspection and linked credits.",
+   "if_missing": "Do not filter out POL 10. Request confirmation from the assessor and cross-check POL 02 and HVAC/generator records before choosing an answer."
+  },
+  {
+   "item": "Copy of the site pollution incident response plan with its issue date, revision/review history, and incident history confirmation.",
+   "if_missing": "If pollution sources exist and no dated response plan is provided, answer B (No) or stop and request the document; record what is missing in notes.md."
+  },
+  {
+   "item": "Dated records of periodic testing of the emergency response procedures (or documented justification where testing is not practical).",
+   "if_missing": "Criterion 4 is not evidenced; do not answer C. Log the missing testing records as a gap in notes.md."
+  }
+ ],
+ "method": [
+  "Check inputs_required and establish from site inspection and linked credits whether any potential pollution sources exist on site (including fuel storage such as generator diesel, stored chemicals/oils, and refrigerants).",
+  "Check criterion 1 (Filtering): only if confirmed that no potential pollution sources exist on site, filter POL 10 out and record the evidence basis in notes.md.",
+  "If any pollution source is present, examine the response plan (criterion 2): confirm it outlines concrete emergency response procedures (not just a high-level environmental policy) and covers the specific pollution sources on site.",
+  "Check criterion 3 (Review): verify from the document date and revision history that the plan has been reviewed at least every 5 years relative to the assessment date, and confirm via FM interview or incident logs whether any accidents or emergencies required an additional review.",
+  "Check criterion 4 (Testing): verify dated records of periodic testing of the pollution response procedures (such as spill drills or tabletop exercises). If no testing occurred, record the reason in notes.md and do not assume impracticability without clear site-specific justification.",
+  "Cross-check RSL 06 if pollution incident procedures sit inside a wider site emergency plan, ensuring dates and testing records align.",
+  "Award C (Yes, 2 credits) only if criteria 2, 3, and 4 are all demonstrated by dated evidence; otherwise award B (No, 0 credits). Draft spec.json, comment.txt, and notes.md, citing exact document titles, dates, and pages."
+ ],
+ "traps": [
+  {
+   "text": "Filtering out POL 10 when refrigerants or backup-generator fuel are on site. Criterion 2 explicitly lists fuel storage (for example diesel for emergency back-up generators) and refrigerants used or stored on site as potential pollution sources.",
+   "source": "manual criteria 1 and 2"
+  },
+  {
+   "text": "Accepting an undated plan or one reviewed more than 5 years before the assessment date. Criterion 3 requires review at least every 5 years and after any accidents or emergency situations; always check the review date against the assessment date.",
+   "source": "manual criterion 3"
+  },
+  {
+   "text": "Accepting a written response plan alone without records of periodic testing. Criterion 4 is required for answer C wherever testing is practical.",
+   "source": "manual criteria 2 and 4"
+  },
+  {
+   "text": "Treating a general environmental policy statement as a response plan. A policy stating intent to prevent pollution without operational emergency response steps does not satisfy criterion 2.",
+   "source": "manual criterion 2; kit note (not BRE)"
+  },
+  {
+   "text": "Writing that 'no incidents occurred' solely because a document does not mention incidents. State only what the document says and confirm incident history via FM interview or logs.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "Answer letters are A ('Question not answered'), B ('No'), and C ('Yes', 2 credits). The Yes option is C, not A.",
+   "source": "manual answer table"
+  }
+ ],
+ "site_questions": [
+  "Are there any fuel tanks (such as diesel for emergency generators), oil-filled plant, stored chemicals, or refrigerant-containing HVAC/cooling systems on site?",
+  "Where are spill kits and pollution containment equipment located, and do they match the site response plan?",
+  "Are emergency pollution response instructions and contact numbers displayed near fuel storage, plant rooms, or chemical areas?",
+  "Ask site management when the pollution incident response plan was last reviewed, whether any spills or emergencies occurred, and when the response procedure was last tested."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Presence of on-site chemical, oil, or fuel storage and pollution sources",
+   "owner": "POL 02",
+   "used_by": [
+    "POL 10",
+    "POL 07"
+   ],
+   "rule": "Any chemical, oil, or fuel storage identified in POL 02 (together with refrigerants in HVAC/cooling plant) counts as a potential pollution source for POL 10, so POL 10 cannot be filtered out under criterion 1."
+  },
+  {
+   "fact": "Assessment date / reporting period for 5-year plan review validity",
+   "owner": "POL 10",
+   "used_by": [
+    "POL 10"
+   ],
+   "rule": "Check the response plan's last review date against the assessment date to verify review within 5 years and after any accident or emergency."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "POL 01",
+   "title": "Minimising watercourse pollution",
+   "kind": "shared_fact",
+   "why": "Watercourse pollution prevention features identified in POL 01 indicate potential site runoff pathways and pollution risks that the POL 10 response plan should cover."
+  },
+  {
+   "code": "POL 02",
+   "title": "Chemical storage",
+   "kind": "shared_fact",
+   "why": "Stored chemicals, oils, and fuels identified in POL 02 are potential pollution sources; if present, POL 10 cannot be filtered out and the response plan must address them."
+  },
+  {
+   "code": "POL 07",
+   "title": "Inspection of watercourse pollution prevention features",
+   "kind": "distinguish",
+   "why": "POL 07 covers routine inspection and maintenance of physical pollution prevention features, whereas POL 10 covers having a reviewed and tested emergency response plan for pollution incidents."
+  },
+  {
+   "code": "POL 09",
+   "title": "Land contamination mitigation",
+   "kind": "distinguish",
+   "why": "POL 09 addresses investigating and mitigating existing or suspected land contamination, whereas POL 10 addresses emergency response planning for potential future pollution incidents."
+  },
+  {
+   "code": "RSL 06",
+   "title": "Emergency plans and climate-related physical risks",
+   "kind": "shared_fact",
+   "why": "Pollution response procedures and testing records may sit within the wider site emergency plan assessed under RSL 06; document dates, reviews, and drill records must match across both credits."
+  },
+  {
+   "code": "MAN 01",
+   "title": "Building user guide",
+   "kind": "distinguish",
+   "why": "Emergency contacts or high-level procedures in a building user guide do not replace a dedicated, reviewed, and tested pollution incident response plan under POL 10.",
+   "one_way": true,
+   "one_way_reason": "Distinguishes formal pollution incident response plans from user-guide emergency contacts; MAN 01 does not assess spill plans."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file (including document date or review date) and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row each for: Pollution sources on site (filtering check), Response plan in place covering site sources, Plan review frequency (within 5 years and post-incident), Periodic testing records, and Final result.",
+  "part2_pack_spec_note": "Part 2 pack spec note: build_credit_doc.py has no dedicated fields for document issue/review dates, period covered, interview records, or separate exemplary credits. Put each document's title, date, and period covered, plus interviewee name/role and interview date, in calc_rows as [item, value] pairs and in why; attach every policy, record, or interview note in files[] with kind='doc'; and record any exemplary credits in answer_label, answer_text, and calc_result while keeping credits_expected as standard credits only."
+ },
+ "outputs": {
+  "spec": "specs/drafts/POL10/spec.json",
+  "comment": "specs/drafts/POL10/comment.txt",
+  "notes": "specs/drafts/POL10/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

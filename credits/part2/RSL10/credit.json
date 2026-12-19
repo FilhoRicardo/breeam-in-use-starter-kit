@@ -1,0 +1,222 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 2,
+  "part_name": "Management Performance"
+ },
+ "code": "RSL 10",
+ "title": "Security risk assessment",
+ "category": "RSL",
+ "max_credits": 2,
+ "minimum_standard": false,
+ "exemplary_credit": true,
+ "answer_mode": "single",
+ "exemplary_credits": 1,
+ "manual": {
+  "section": "Rsl 10 Security risk assessment",
+  "manual_pages": "351-353",
+  "find_in_text_file": "Rsl 10 Security risk assessment",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Ensure all property security issues are identified to cut crime risk.",
+ "question": "Has a security risk assessment been carried out?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Yes, a security risk assessment has been carried out",
+   "credits": 2
+  },
+  {
+   "letter": "D",
+   "label": "A risk-based security rating scheme has been used. The performance against the scheme has been confirmed by independent assessment and verification",
+   "credits": 0,
+   "exemplary": true
+  }
+ ],
+ "answer_rule": "Select a single answer option. Award C (2 standard credits) only when criteria 1 and 2 are both met: a competent person's documented security risk assessment with an update procedure, plus implemented or reasonably scheduled controls. Award D (1 exemplary credit, exemplary: true) only when criterion 3 is also met through independent assessment and verification (such as certification) against a BRE-recognised risk-based security rating scheme (such as SABRE). Otherwise award the lower option supported by evidence (B if criteria 1 and 2 are not met).",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "C",
+   "summary": "A competent person has documented a property-level security risk assessment describing deployed security controls (if any) and a procedure to keep the assessment up to date."
+  },
+  {
+   "n": 2,
+   "applies": "C",
+   "summary": "Security controls described in the security risk assessment are already implemented or scheduled for completion within a reasonable timescale."
+  },
+  {
+   "n": 3,
+   "applies": "D",
+   "summary": "Independent assessment and verification (such as certification) of performance against a recognised risk-based security rating scheme has been achieved."
+  }
+ ],
+ "evidence_required": [
+  "Copy of the security risk assessment prepared by a competent person, showing deployed controls and an update procedure (criteria 1 and 2).",
+  "Evidence of the author's competence meeting the manual's Competent person definition: either a SABRE Registered Professional for 'Risk' or a practising security consultant/manager with >=3 years relevant built-environment experience in the last 5 years, a relevant security qualification, and full membership of a professional body with a code of conduct (criterion 1, Definitions).",
+  "Photographic evidence and/or documentation demonstrating implementation of the security controls described in the assessment, or a realistic completion schedule where controls are pending (criterion 2).",
+  "Certification or equivalent independent verification against a recognised risk-based security rating scheme such as SABRE, if claiming Option D (criterion 3)."
+ ],
+ "documents_required": [
+  {
+   "document": "Security risk assessment (SRA) report",
+   "must_show": "Asset scope, identified property-related security risks, deployed security controls (if any), author name and date, and a procedure for keeping the SRA up to date."
+  },
+  {
+   "document": "Competent person credentials (SABRE 'Risk' listing, or CV, security qualification, and professional body membership)",
+   "must_show": "Either current SABRE Registered Professional ('Risk') registration or >=3 years relevant built-environment security risk assessment experience in the last 5 years, a suitable security qualification, and full membership of a relevant professional body with a code of conduct."
+  },
+  {
+   "document": "Security control implementation evidence or action plan",
+   "must_show": "Installation/commissioning records, maintenance logs, site photos, or a dated implementation schedule with reasonable completion timescales for controls identified in the SRA."
+  },
+  {
+   "document": "Risk-based security rating scheme certificate or verification (for Option D only)",
+   "must_show": "Valid independent assessment and verification/certification against a BRE-recognised risk-based security rating scheme (currently SABRE) for the assessed asset."
+  }
+ ],
+ "interview_questions": [
+  "Who authored the security risk assessment, and how do their qualifications, professional membership, and recent built-environment experience meet the competent-person criteria?",
+  "What procedure is used to review and update the security risk assessment, and when was the most recent review carried out?",
+  "Which security controls from the assessment are currently in place on site, and what are the target completion dates for any controls still scheduled?",
+  "Have any security incidents, tenant/layout changes, or physical access changes occurred since the assessment was last updated?"
+ ],
+ "dating_rules": {
+  "how_dated": "Check the preparation and review dates on the SRA, the currency of the competent person's experience (within the last 5 years) and professional membership/SABRE listing, the dates on control implementation records or action-plan deadlines, and the validity period on any Option D certificate.",
+  "period_covered": "The SRA must represent current site conditions and have an active procedure to keep it up to date; scheduled security controls must carry reasonable completion timescales relative to the assessment date.",
+  "out_of_date": "An undated SRA, an SRA lacking an update procedure or overdue for review without explanation, controls left unimplemented past scheduled completion dates without justification, or an expired professional membership or rating-scheme certificate."
+ },
+ "inputs_required": [
+  {
+   "item": "Copy of the property-level security risk assessment (SRA) and its update procedure.",
+   "if_missing": "Without a documented SRA for the asset, award B (No) and record what is missing in notes.md."
+  },
+  {
+   "item": "Credentials proving the SRA author meets the manual's Competent person definition (SABRE 'Risk' listing or 3-in-5 years experience + qualification + professional body membership).",
+   "if_missing": "Without competent-person verification, do not award C; give the lower option (B) and log the missing credentials in notes.md."
+  },
+  {
+   "item": "Evidence of implementation or reasonable-timescale scheduling for the SRA's security controls (photos, work/maintenance records, or dated action plan).",
+   "if_missing": "Without implementation or scheduling evidence, do not award C; give B and record the gap in notes.md."
+  },
+  {
+   "item": "For Option D only: independent certificate or verification against a BRE-recognised risk-based security rating scheme (such as SABRE).",
+   "if_missing": "Do not award D without independent verification under a recognised scheme; evaluate C or B instead."
+  }
+ ],
+ "method": [
+  "Check inputs_required: gather the SRA, competent-person credentials, control implementation records/photos or schedule, and any rating-scheme certificate.",
+  "Verify author competence against the manual's two permitted routes (SABRE Registered Professional for 'Risk', or practising security consultant/manager with >=3 years relevant built-environment experience in the last 5 years, suitable security qualification, and full membership of a relevant professional body with a code of conduct).",
+  "Review the SRA to confirm it covers the assessed asset, describes deployed security controls (if any), and includes a procedure to keep the assessment up to date (criterion 1).",
+  "Verify actual implementation of the described controls through site photos/records, or confirm a dated schedule with reasonable completion timescales (criterion 2). Do not treat an SRA or policy statement alone as proof of implementation.",
+  "If criteria 1 and 2 are fully satisfied, check whether independent assessment and verification against a recognised risk-based security rating scheme (e.g. SABRE) is evidenced for Option D (criterion 3). Otherwise award C, or B if any criterion 1-2 requirement is unmet.",
+  "Cross-check deployed security/alarm controls and risk-management records against linked credits (RSL 05, RSL 06, RSL 09, TRA 04) and cite exact document dates, sections/pages, and photo numbers in the comment."
+ ],
+ "traps": [
+  {
+   "text": "A generic corporate security policy or procedure without an asset-specific security risk assessment is not enough for criterion 1.",
+   "source": "manual criterion 1"
+  },
+  {
+   "text": "An SRA prepared by an internal staff member or general H&S practitioner who does not meet either competent-person route (SABRE 'Risk' or >=3 years relevant built-environment experience in the last 5 years + security qualification + full professional body membership with a code of conduct) fails criterion 1.",
+   "source": "manual criterion 1; Definitions"
+  },
+  {
+   "text": "Listing recommended security controls in an SRA does not satisfy criterion 2; actual implementation or a schedule over a reasonable timescale must be evidenced.",
+   "source": "manual criterion 2"
+  },
+  {
+   "text": "Pay close attention to document dates and the assessment reporting period: an undated SRA, an assessment without an active update procedure, or overdue scheduled controls without explanation cannot support C.",
+   "source": "manual criteria 1 and 2; kit note (not BRE)"
+  },
+  {
+   "text": "Only BRE-recognised risk-based security rating schemes (currently SABRE, unless BRE Global has listed another provider) qualify for Option D. General ISO certificates or alarm installer certificates do not satisfy criterion 3.",
+   "source": "manual criterion 3; Definitions"
+  },
+  {
+   "text": "Answer letters start with A ('Question not answered') and B ('No'). C is 'Yes' (2 credits) and D is Exemplary (1 exemplary credit).",
+   "source": "manual answer table"
+  },
+  {
+   "text": "Do not state that a document 'says there is no X' when it simply does not mention X; state accurately what the document covers and what is omitted.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Verify and photograph the physical and electronic security controls described in the SRA (e.g. perimeter barriers, access control, CCTV, security lighting, intruder alarms, reception controls).",
+  "Confirm with building management which controls from the SRA are operational on site and whether any scheduled actions remain pending or overdue.",
+  "Check whether external pedestrian/vehicle access controls and lighting described in the SRA match observed site conditions."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Security risk assessment date, competent-person status, update procedure, and control implementation status",
+   "owner": "RSL 10",
+   "used_by": [
+    "RSL 10"
+   ],
+   "rule": "Record the SRA date, author competence verification route, update procedure reference, and implementation/schedule dates in the Facts sheet."
+  },
+  {
+   "fact": "Deployed intruder/security alarm hardware on site",
+   "owner": "RSL 05",
+   "used_by": [
+    "RSL 10"
+   ],
+   "rule": "Any alarm systems cited as deployed security controls in the RSL 10 SRA must align with physical alarm equipment recorded under RSL 05."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "RSL 05",
+   "title": "Alarm systems",
+   "kind": "shared_fact",
+   "why": "Intruder or security alarm systems cited as deployed controls in the SRA must be consistent with site alarm hardware assessed under RSL 05."
+  },
+  {
+   "code": "RSL 06",
+   "title": "Emergency plans and climate-related physical risks",
+   "kind": "distinguish",
+   "why": "Security incident response may interface with building emergency plans, but RSL 06 covers emergency and climate-related physical risks rather than crime security risk assessment.",
+   "one_way": true,
+   "one_way_reason": "Distinguishes security risk assessment from emergency plans; RSL 06 covers physical/climate emergency planning."
+  },
+  {
+   "code": "RSL 09",
+   "title": "Fire risk management",
+   "kind": "distinguish",
+   "why": "Both require a competent-person risk assessment and implemented/scheduled actions, but fire risk (RSL 09) and security risk (RSL 10) are separate assessments that cannot substitute for one another.",
+   "one_way": true,
+   "one_way_reason": "Distinguishes security risk assessment from fire risk management; RSL 09 covers fire safety only."
+  },
+  {
+   "code": "TRA 04",
+   "title": "Pedestrian and cyclist safety",
+   "kind": "distinguish",
+   "why": "Exterior lighting, barriers, or access controls noted in the security risk assessment may also relate to external pedestrian/cyclist safety paths without replacing TRA 04 requirements."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line stating what the document or photo shows (e.g. SRA report, author competence proof, control implementation record/photo, or SABRE certificate) and its date. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. Include one row per check: Competent person verified, SRA documented with update procedure, Security controls implemented or reasonably scheduled, Independent risk-based rating scheme verification (if D claimed), and Final result.",
+  "part2_pack_spec_note": "Part 2 pack spec note: build_credit_doc.py has no dedicated fields for document issue/review dates, period covered, interview records, or separate exemplary credits. Put each document's title, date, and period covered, plus interviewee name/role and interview date, in calc_rows as [item, value] pairs and in why; attach every policy, record, or interview note in files[] with kind='doc'; and record any exemplary credits in answer_label, answer_text, and calc_result while keeping credits_expected as standard credits only."
+ },
+ "outputs": {
+  "spec": "specs/drafts/RSL10/spec.json",
+  "comment": "specs/drafts/RSL10/comment.txt",
+  "notes": "specs/drafts/RSL10/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

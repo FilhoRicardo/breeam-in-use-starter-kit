@@ -1,0 +1,194 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "WAT 06",
+ "title": "Water efficient equipment: white goods",
+ "category": "WAT",
+ "max_credits": 4,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "single",
+ "manual": {
+  "section": "Wat 06 Water efficient equipment: white goods",
+  "manual_pages": "188-189",
+  "find_in_text_file": "Wat 06 Water efficient equipment: white goods",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Reduce water consumption by encouraging water-efficient white goods.",
+ "question": "What share of water-using white goods uses low water (dishwashers, washers)?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "0%",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "≥1 to <25%",
+   "credits": 1
+  },
+  {
+   "letter": "D",
+   "label": "≥25 to <50%",
+   "credits": 2
+  },
+  {
+   "letter": "E",
+   "label": "≥50 to <75%",
+   "credits": 3
+  },
+  {
+   "letter": "F",
+   "label": "≥75%",
+   "credits": 4
+  }
+ ],
+ "answer_rule": "Filter out if no white goods exist in the asset or nearby facilities used by occupants and visitors (criterion 1). Otherwise: percentage = compliant owner-controlled or owner-fitted dishwashers and washing machines / all assessed dishwashers and washing machines x 100. Never round across a threshold (for example, 24.9% is C, not D). Unknown water consumption counts as non-compliant.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "All",
+   "summary": "Filtering: if no white goods are present in the asset and occupants and visitors will not use white goods in a nearby facility (such as an adjacent building), this issue can be filtered out (see Specific Note 1)."
+  },
+  {
+   "n": 2,
+   "applies": "B-F",
+   "summary": "To earn credits, baseline water usage of installed white goods must be equal to or below Table 23 limits: commercial dishwasher 5 litres per rack, domestic dishwasher 12 litres per cycle, commercial/industrial washing machine 7.5 litres per kg, domestic washing machine 40 litres per load."
+  },
+  {
+   "n": 3,
+   "applies": "B-F",
+   "summary": "Assess only water-consuming white goods under the building owner's operational control and/or fitted by the building owner."
+  }
+ ],
+ "asset_type_note": "Filter out if no white goods exist in the asset and none in nearby facilities will be used by occupants and visitors (criterion 1). If the asset (or an extension) contains no water-using equipment or supply, assess the white goods in a nearby facility or the existing building used by occupants and visitors (manual specific note 1).",
+ "evidence_required": [
+  "Photographic evidence of listed white goods (manual, Evidence table).",
+  "Manufacturer specifications of white goods installed in the asset (manual, Evidence table).",
+  "Copies of asset floor plans and/or an inventory demonstrating the location and number of white goods installed (manual, Evidence table)."
+ ],
+ "inputs_required": [
+  {
+   "item": "Count and list of all dishwashers and washing machines (commercial or domestic, floor, room, ownership/operational control, inspection date) from the WAT 09 fixture inventory and Facts sheet, including 0 if none exist.",
+   "if_missing": "Do not draft an answer. Write notes.md listing what is missing and stop."
+  },
+  {
+   "item": "Confirmation of whether an asset with no water-using equipment relies on white goods in a nearby facility or existing building (Specific Note 1).",
+   "if_missing": "If 0 white goods are in the asset and nearby-facility use is unconfirmed, log as a doubt in notes.md before recommending filtering out."
+  },
+  {
+   "item": "Photos (photo number, floor, room, unit/rating plate) and manufacturer specifications showing water usage in litres per rack, cycle, kg or load for every owner-controlled or owner-fitted appliance.",
+   "if_missing": "Count any appliance without confirmed model identification and manufacturer water-use data as non-compliant (lower option wins), and log the gap in notes.md."
+  }
+ ],
+ "method": [
+  "Check inputs_required against the Facts sheet and WAT 09 inventory. If the white goods count or operational-control status is missing, stop and ask in notes.md.",
+  "Check filtering (criterion 1 and Specific Note 1): if the count is 0 in the asset and no nearby facility white goods are used by occupants and visitors, recommend filtering out in notes.md with the Facts sheet source.",
+  "Exclude white goods not under the building owner's operational control and not fitted by the building owner (criterion 3), and record the exclusion in notes.md.",
+  "Classify each assessed dishwasher or washing machine as commercial or domestic and compare its manufacturer specification against the Table 23 baseline (5 L/rack commercial dishwasher, 12 L/cycle domestic dishwasher, 7.5 L/kg commercial/industrial washing machine, 40 L/load domestic washing machine).",
+  "Count any appliance without verified water-use data or above the Table 23 baseline as non-compliant. Calculate the exact percentage and select the answer from B-F without rounding across thresholds.",
+  "State counts, makes/models, water-use figures against Table 23 baselines, and exact evidence sources (file/page, photo number, or assessor inspection date) in comment.txt and spec.json."
+ ],
+ "inventory_rules": [
+  {
+   "rule": "White goods in WAT 06 means dishwashers and washing machines only. Do not include fridges, water coolers, kettles or coffee machines.",
+   "source": "manual question; Table 23"
+  },
+  {
+   "rule": "If there are 0 dishwashers and 0 washing machines, ensure the Facts sheet records count 0 with its source from WAT 09 before filtering out.",
+   "source": "WAT 09 shared_fact; kit note (not BRE)"
+  },
+  {
+   "rule": "Exclude tenant-fitted appliances outside the building owner's operational control (criterion 3). Record their count and exclusion reason in notes.md while keeping WAT 09 total alignment clear.",
+   "source": "manual criterion 3; kit note (not BRE)"
+  },
+  {
+   "rule": "An assessor statement with no photo may support presence or ownership ('seen by the assessor on <date>'), but manufacturer specifications or identifiable rating plate data are still needed to verify Table 23 water usage.",
+   "source": "manual Evidence table; project rule"
+  }
+ ],
+ "traps": [
+  {
+   "text": "Fridges, plumbed-in dispensers, kettles and coffee machines are not white goods for WAT 06. Assess dishwashers and washing machines only.",
+   "source": "manual question; Table 23"
+  },
+  {
+   "text": "Tenant-owned and tenant-fitted appliances outside the building owner's operational control must be excluded, not counted as compliant or non-compliant.",
+   "source": "manual criterion 3"
+  },
+  {
+   "text": "Do not mix up commercial and domestic Table 23 baselines or units: commercial dishwasher 5 litres per rack vs domestic 12 litres per cycle; commercial/industrial washing machine 7.5 litres per kg vs domestic 40 litres per load.",
+   "source": "manual criterion 2; Table 23"
+  },
+  {
+   "text": "Filtering out requires confirming both zero white goods in the asset and that occupants and visitors do not use white goods in a nearby facility or existing building (for extensions).",
+   "source": "manual criterion 1; specific note 1"
+  },
+  {
+   "text": "The 0% option is B and Question not answered is A. Never select A when 0% applies or when filtering status is confirmed.",
+   "source": "manual answer table"
+  },
+  {
+   "text": "Do not assume an appliance is low water use from an energy rating label or marketing claim without checking the litres per rack, cycle, kg or load figure against Table 23.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "A prior answer in a photo index, tracker sheet or earlier register row is not evidence. Work from photos, manufacturer specifications, floor plans/inventory and assessor statements only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Are there any dishwashers or washing machines in the building (kitchens, tea points, laundry, canteen)? If none, do occupants or visitors use white goods in a nearby or existing building?",
+  "For each dishwasher or washing machine, is it fitted by or under the operational control of the building owner, or fitted and controlled by a tenant?",
+  "Is each unit domestic or commercial/industrial? Photograph the machine in situ and its rating plate showing exact make and model.",
+  "Record floor, room and inspection date for each unit, and check whether an isolation valve serves it (for WAT 09)."
+ ],
+ "shared_facts": [
+  {
+   "fact": "White goods inventory (dishwashers and washing machines count, including 0 if none)",
+   "owner": "WAT 09",
+   "used_by": [
+    "WAT 06",
+    "WAT 09"
+   ],
+   "rule": "WAT 09 owns the building-wide fixture and appliance inventory. WAT 06 uses the exact dishwasher and washing machine counts (including 0) and inspection date from the Facts sheet, then applies criterion 3 operational-control filtering."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "WAT 09",
+   "title": "Isolation valves",
+   "kind": "shared_fact",
+   "why": "WAT 09 owns the white goods (dishwashers/washing machines) count, including 0 if none. Both credits must match the Facts sheet."
+  },
+  {
+   "code": "WAT 05",
+   "title": "Water efficient equipment: showers",
+   "kind": "distinguish",
+   "why": "Both are water-efficient equipment credits fed by the WAT 09 inventory and filtered out when count is 0, but each covers different equipment.",
+   "one_way": true,
+   "one_way_reason": "Both share WAT 09 zero-count filtering; WAT 05 (showers) does not depend on white goods."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file (photo of unit/rating plate, manufacturer datasheet, floor plan or inventory) and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row per appliance or model group: item = 'type (commercial/domestic), location, make/model, owner-controlled Y/N, water use vs Table 23 baseline, source', value = 'compliant / non-compliant / excluded (n of m)'. Last row is the percentage and result."
+ },
+ "outputs": {
+  "spec": "specs/drafts/WAT06/spec.json",
+  "comment": "specs/drafts/WAT06/comment.txt",
+  "notes": "specs/drafts/WAT06/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

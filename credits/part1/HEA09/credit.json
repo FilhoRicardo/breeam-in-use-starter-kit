@@ -1,0 +1,203 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "HEA 09",
+ "title": "Carbon dioxide sensors",
+ "category": "HEA",
+ "max_credits": 4,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "single",
+ "manual": {
+  "section": "Hea 09 Carbon dioxide sensors",
+  "manual_pages": "66-68",
+  "find_in_text_file": "Hea 09 Carbon dioxide sensors",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Support healthy indoor air by tracking carbon dioxide concentrations.",
+ "question": "Are CO2 sensors installed to monitor indoor air quality?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Yes, in areas subject to large and unpredictable or variable occupancy patterns",
+   "credits": 2
+  },
+  {
+   "letter": "D",
+   "label": "Yes, in areas subject to large and unpredictable or variable occupancy patterns and in all regularly occupied space",
+   "credits": 4
+  }
+ ],
+ "answer_rule": "D (4 credits) only if all areas with large and unpredictable or variable occupancy patterns and all regularly occupied spaces meet criteria 1 and 2. C (2 credits) if all areas with large and unpredictable or variable occupancy patterns meet criteria 1 and 2. Otherwise B (0 credits). Answer A is 'Question not answered'.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "C, D",
+   "summary": "In mechanically ventilated spaces, CO2 sensors must either link to the mechanical ventilation system for demand-controlled ventilation or visibly/audibly alert the owner, manager, or users when CO2 exceeds the set point. In naturally ventilated spaces, sensors must either visibly/audibly alert those parties or link to controls that adjust fresh air (such as automatic windows or roof vents)."
+  },
+  {
+   "n": 2,
+   "applies": "C, D",
+   "summary": "Sensors must be installed, tested, calibrated, and maintained per manufacturer instructions, and should be wall-mounted at an average seated or standing head height for the space's main activity to provide representative readings."
+  }
+ ],
+ "evidence_required": [
+  "Photographic evidence of the sensors (manual, Evidence table).",
+  "Description of how the sensors work in terms of actuating ventilation or alerting users (manual, Evidence table).",
+  "Operation and maintenance manuals or records for the installed system(s) (manual, Evidence table)."
+ ],
+ "inputs_required": [
+  {
+   "item": "Schedule of spaces from the assessor: every space occupied for 30 minutes or more (and any areas with large and unpredictable or variable occupancy such as auditoria, gyms, retail stores/malls, cinemas, or waiting rooms), excluding atria, concourses, entrance halls, reception areas, and ancillary spaces, with each space's ventilation mode (mechanical or natural) and inspection date.",
+   "if_missing": "Do not draft C or D without the space schedule. If no CO2 sensors are installed on site, you may answer B (No) and log the missing space list in notes.md."
+  },
+  {
+   "item": "Photos of the installed CO2 sensors showing wall-mounting height and room/floor locations.",
+   "if_missing": "Cite only photographed or assessor-confirmed sensors; treat undocumented spaces as having no qualifying sensor."
+  },
+  {
+   "item": "Controls description or BMS/system documentation showing how sensors actuate demand-controlled ventilation or automatic fresh-air openings, or trigger visible/audible alerts at the set point (and the set point value if recorded).",
+   "if_missing": "Sensors without evidence of ventilation actuation or visible/audible alerting do not meet criterion 1."
+  },
+  {
+   "item": "O&M manuals, commissioning records, or calibration and maintenance logs confirming installation, testing, calibration, and maintenance per manufacturer instructions.",
+   "if_missing": "Sensors without O&M or calibration/maintenance records do not meet criterion 2; log the gap in notes.md and give the lower option."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Align the space list and mechanical vs natural ventilation split with the Facts sheet and ENE 02.",
+  "Separate spaces into: (1) areas with large and unpredictable or variable occupancy, (2) other regularly occupied spaces (occupied 30 minutes or more), and (3) excluded spaces (atria, concourses, entrance halls, reception areas, circulation, storerooms, plant rooms).",
+  "For each space in groups (1) and (2), check photos and site notes to confirm CO2 sensors are installed and wall-mounted at seated or standing head height for the main activity (criterion 2).",
+  "Check controls documentation to confirm criterion 1: demand-controlled ventilation or visible/audible alerts in mechanically ventilated spaces; automatic fresh-air opening controls or visible/audible alerts in naturally ventilated spaces.",
+  "Check O&M manuals and calibration/maintenance logs for criterion 2 compliance, and note any configured set points against manual Table 16 guidance (Category II 1200 ppm recommended; should not exceed 1750 ppm).",
+  "Select D only if both all variable-occupancy areas and all regularly occupied spaces comply; select C if all variable-occupancy areas comply; otherwise select B. If evidence is incomplete or the asset has no variable-occupancy spaces, give the lower defensible option and log the doubt in notes.md.",
+  "State in the comment which spaces were checked, ventilation mode, sensor placement, actuation or alert method, O&M/calibration status, and exact sources (file, page, photo numbers)."
+ ],
+ "traps": [
+  {
+   "text": "Sensors should be wall-mounted at head height to provide representative readings; ceiling or return-air-duct locations may not provide representative occupied-zone readings (manual criterion 2; kit note (not BRE)).",
+   "source": "manual criterion 2; kit note (not BRE)"
+  },
+  {
+   "text": "A CO2 sensor that only logs data or shows a passive readout without actuating ventilation/fresh-air controls or triggering a visible/audible alert does not comply.",
+   "source": "manual criterion 1"
+  },
+  {
+   "text": "Atria, concourses, entrance halls, reception areas, and ancillary spaces (circulation areas, storerooms, plant rooms) are excluded from the 'occupied space' definition, as are spaces occupied for less than 30 minutes.",
+   "source": "manual definition: Occupied space"
+  },
+  {
+   "text": "Installed sensors without O&M manuals or testing, calibration, and maintenance records fail criterion 2.",
+   "source": "manual criterion 2; Evidence table"
+  },
+  {
+   "text": "Do not confuse carbon dioxide (CO2) sensors in HEA 09 with carbon monoxide (CO) detectors in HEA 10, or with temperature/humidity/occupancy-only sensors.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "Answer D requires coverage in BOTH areas with large and unpredictable/variable occupancy AND all regularly occupied spaces. Partial coverage of regularly occupied spaces cannot earn D.",
+   "source": "manual answer table"
+  },
+  {
+   "text": "The assessment criteria specify no mandatory ppm target set point. Table 16 (Additional information) advises not exceeding 1750 ppm and recommends Category II (1200 ppm) as a minimum; record the set point and log any concern in notes.md.",
+   "source": "manual Additional information, Table 16"
+  },
+  {
+   "text": "A prior answer in a photo index, tracker sheet or earlier register row is not evidence. Work from photos, documents and the assessor's statements only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "List all spaces occupied for 30 minutes or more and identify any with large and unpredictable or variable occupancy (auditoria, gyms, retail stores/malls, cinemas, waiting rooms). State whether each is mechanically or naturally ventilated.",
+  "Which of these spaces have wall-mounted CO2 sensors? Photograph each sensor type and show its mounting height relative to seated or standing head height.",
+  "How do the sensors operate: do they actuate demand-controlled mechanical ventilation or automatic windows/vents, or do they trigger a visible or audible alert when a set point is exceeded?",
+  "What CO2 set point (ppm) is configured, and where are the O&M manuals, commissioning records, and calibration/maintenance logs kept?"
+ ],
+ "shared_facts": [
+  {
+   "fact": "Occupied space schedule and ventilation mode (mechanical vs natural)",
+   "owner": "ENE 02",
+   "used_by": [
+    "HEA 09",
+    "HEA 08",
+    "HEA 07"
+   ],
+   "rule": "Use the same space list and mechanical vs natural ventilation classification across HEA 09, ENE 02, HEA 07, and HEA 08."
+  },
+  {
+   "fact": "CO2 sensor locations, actuation/alert mechanism, and O&M/calibration status",
+   "owner": "HEA 09",
+   "used_by": [
+    "HEA 09",
+    "ENE 11"
+   ],
+   "rule": "Record sensor coverage, demand-controlled ventilation or alert operation, and maintenance records in the Facts sheet using wording consistent with ENE 11."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "ENE 02",
+   "title": "Percentage of mechanical ventilation",
+   "kind": "shared_fact",
+   "why": "Criterion 1 sets different rules for mechanically and naturally ventilated spaces. Use the same ventilation breakdown as ENE 02."
+  },
+  {
+   "code": "ENE 11",
+   "title": "Installed controls",
+   "kind": "shared_fact",
+   "why": "CO2 demand-controlled ventilation or automatic window/vent controls claimed here must match the installed controls recorded in ENE 11."
+  },
+  {
+   "code": "HEA 07",
+   "title": "User comfort control",
+   "kind": "distinguish",
+   "why": "User-operated comfort controls in HEA 07 are distinct from automatic CO2 sensors that monitor indoor air and actuate ventilation or trigger alerts in HEA 09."
+  },
+  {
+   "code": "HEA 08",
+   "title": "Ventilation system air intakes and exhausts",
+   "kind": "shared_fact",
+   "why": "Uses the same mechanical and natural ventilation system inventory across the asset's spaces.",
+   "one_way": true,
+   "one_way_reason": "Uses ventilation system context from HEA 08; intake/exhaust placement does not depend on CO2 sensors."
+  },
+  {
+   "code": "HEA 10",
+   "title": "Carbon monoxide detection",
+   "kind": "distinguish",
+   "why": "HEA 10 covers carbon monoxide (CO) detectors; HEA 09 covers carbon dioxide (CO2) sensors. Do not count one for the other."
+  },
+  {
+   "code": "HEA 16",
+   "title": "Indoor air quality management",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 HEA 16: Real-time CO2 sensor networks verified in HEA 09 can support HEA 16 Criterion 5 CO2 monitoring, but Criterion 5 also requires at least two other pollutants, surveys, moisture inspections, and airflow checks."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. Use one row per space group (variable-occupancy spaces; other regularly occupied spaces) showing ventilation mode, sensor coverage, actuation/alert type, and source; one row for O&M/calibration evidence; and a final row for the result."
+ },
+ "outputs": {
+  "spec": "specs/drafts/HEA09/spec.json",
+  "comment": "specs/drafts/HEA09/comment.txt",
+  "notes": "specs/drafts/HEA09/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

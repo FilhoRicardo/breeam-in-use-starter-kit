@@ -1,0 +1,222 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "RSL 01",
+ "title": "Flood risk assessment",
+ "category": "RSL",
+ "max_credits": 4,
+ "minimum_standard": true,
+ "exemplary_credit": true,
+ "exemplary_credits": 1,
+ "answer_mode": "multi",
+ "manual": {
+  "section": "Rsl 01 Flood risk assessment",
+  "manual_pages": "217-219",
+  "find_in_text_file": "Rsl 01 Flood risk assessment",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Promote flood risk assessment and suitable on-site flood mitigation.",
+ "question": "What flood risk level and mitigation scope apply from any FRA?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "FRA scope included Fluvial (rivers) and Tidal (sea) sources and flood risk from these sources is Medium or High",
+   "credits": 1
+  },
+  {
+   "letter": "C",
+   "label": "FRA scope included all sources and flood risk is Medium or High",
+   "credits": 2
+  },
+  {
+   "letter": "D",
+   "label": "Flood mitigation measures were required and have been implemented",
+   "credits": 2
+  },
+  {
+   "letter": "E",
+   "label": "FRA scope included Fluvial (rivers) and Tidal (sea) sources flood risk from these sources is zero or low",
+   "credits": 3
+  },
+  {
+   "letter": "F",
+   "label": "FRA scope included all sources and flood risk is zero or low",
+   "credits": 4
+  },
+  {
+   "letter": "G",
+   "label": "The Flood Risk Assessment contains an allowance for climate change",
+   "credits": 0,
+   "exemplary": true
+  }
+ ],
+ "answer_rule": "Select one main answer from B (1), C (2), E (3) or F (4), or A (0) if no compliant FRA exists. Select D (+2) only in addition to B or C when mitigation measures were required and implemented (never with E or F). Maximum standard score is 4 credits (F, or C+D). Select G (1 exemplary credit) in addition to any main answer (B, C, E, F) when criteria 1, 2, 3, and 5 are met (note manual Criterion 1 lists C, F, G; Criteria 2-3 list B, C, E-G; Criterion 5 allows selecting G independently). Where national flood risk definitions do not exist, use manual Table 25. If evidence is incomplete or uncertain, give the lower answer.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "C, F, G",
+   "summary": "The FRA must account for all seven flooding sources: fluvial (rivers), tidal (sea), surface water sheet run-off, groundwater, sewers, artificial sources (reservoirs, canals), and any nearby functional flood plain (pages 217-218)."
+  },
+  {
+   "n": 2,
+   "applies": "B, C, E-G",
+   "summary": "Local or National Authority flood risk maps can support an FRA but are not sufficient on their own; verify which flood sources the maps cover (page 218)."
+  },
+  {
+   "n": 3,
+   "applies": "B, C, E-G",
+   "summary": "The FRA must be by a relevant authority or competent individual (specialist hydrological engineer for complex work, per Definitions p. 219), state covered sources, be written or reviewed within the last 5 years, match site size and density (<2,000m2 brief; >10,000m2 detailed), and include mitigation measures if required (pages 218-219)."
+  },
+  {
+   "n": 4,
+   "applies": "D",
+   "summary": "Documentary or photographic evidence must show that recommended flood mitigation measures have been implemented (pages 218-219)."
+  },
+  {
+   "n": 5,
+   "applies": "G",
+   "summary": "Selectable independently of the main answer: the FRA includes a climate change allowance based on a Medium or High Emissions Scenario from a robust Climate Model over a reasonable building timeframe such as the 2050s or beyond (page 218)."
+  }
+ ],
+ "evidence_required": [
+  "Flood risk maps showing building location, flood risk levels, and sources of flooding covered (manual criteria 1, 2).",
+  "Flood Risk Assessment from a relevant body or competent individual, including evidence of their competence (manual criterion 3).",
+  "Photographic or documentary evidence that recommended mitigation measures have been implemented (manual criterion 4).",
+  "Highlighted sections of the FRA showing the Emissions Scenario, Climate Model used, and timeframe for the climate change allowance (manual criterion 5)."
+ ],
+ "inputs_required": [
+  {
+   "item": "The Flood Risk Assessment report (or formal review) with author/organisation name, issue or review date, site size/context, flood sources assessed, assigned risk level, and any recommended mitigation measures.",
+   "if_missing": "Do not award B-G. Return notes.md listing what is missing; if confirmed no FRA exists, select A (Question not answered)."
+  },
+  {
+   "item": "Evidence of author competence (authority status, qualifications/experience, or specialist hydrological engineer credentials where complex calculations/prevention are needed).",
+   "if_missing": "Log as a doubt in notes.md and do not award B-F until competence is verified."
+  },
+  {
+   "item": "Flood risk maps referenced by the FRA showing the building location, risk levels, and covered sources.",
+   "if_missing": "Note the missing map details in notes.md; do not accept authority maps alone as an FRA."
+  },
+  {
+   "item": "Site inspection photos or completion/O&M records confirming implementation of any recommended flood mitigation measures (for D).",
+   "if_missing": "Do not select D. Select only B or C as supported by the FRA and log the missing implementation evidence in notes.md."
+  },
+  {
+   "item": "FRA section or extract detailing the Emissions Scenario, Climate Model, and timeframe (for G).",
+   "if_missing": "Do not select G. Log in notes.md whether the FRA omits climate change or lacks the required model/scenario details."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Confirm an FRA (not just a flood map) exists and was written or reviewed within 5 years of the assessment.",
+  "Verify author competence (criterion 3) and confirm the detail level suits the site area (<2,000m2 brief vs >10,000m2 detailed) and building arrangement.",
+  "List every flood source explicitly assessed in the FRA against the seven sources in criterion 1 (a-g). Award C or F only if all seven are addressed (or explicitly screened out with justification); otherwise limit scope to fluvial and tidal (B or E) if those two are covered.",
+  "Check the assigned flood risk level (using national definitions, or manual Table 25 where none exist). Select B/C for Medium or High risk, or E/F for zero or low risk. If multiple sources have different risk levels under an all-sources scope, the highest applicable risk governs the overall risk band.",
+  "If B or C is selected and the FRA required mitigation measures, check photos and documentary evidence of implementation (criterion 4) before adding D.",
+  "Check independently for criterion 5 (Medium/High Emissions Scenario, robust Climate Model, reasonable timeframe such as 2050s or beyond) before adding G.",
+  "State in the comment the FRA title/date, author competence basis, sources covered, assigned risk level, mitigation status, climate change allowance (if applicable), and exact file/page/photo citations."
+ ],
+ "traps": [
+  {
+   "text": "Authority flood risk maps alone are not a compliant FRA. They can support an FRA, but a report by a relevant body or competent individual is still required.",
+   "source": "manual criteria 2 and 3"
+  },
+  {
+   "text": "An FRA older than 5 years without a documented review within the last 5 years fails criterion 3.",
+   "source": "manual criterion 3"
+  },
+  {
+   "text": "Do not select C, F, or G unless all seven flood sources in criterion 1 (fluvial, tidal, surface water, groundwater, sewers, artificial sources, functional flood plain) are accounted for.",
+   "source": "manual criterion 1 (C, F, G)"
+  },
+  {
+   "text": "Answer D (+2 credits) can only be selected alongside B or C. Never combine D with E or F, and never award D without evidence that measures were actually implemented.",
+   "source": "manual answer table and criterion 4"
+  },
+  {
+   "text": "Answer G is exemplary (+1 exemplary credit) and can be awarded alongside any main answer (B, C, E, F) only if the FRA meets criterion 5 (Medium or High Emissions Scenario, robust Climate Model, timeframe such as the 2050s or beyond) alongside applicable criteria 1 (C, F, G) and 2-3 (B, C, E-G).",
+   "source": "manual criteria 1-3 and 5, pp. 217-218"
+  },
+  {
+   "text": "This credit is a Minimum Standard for higher BREEAM rating levels (4-6 stars on the manual scale). Verify eligibility carefully and never guess missing details.",
+   "source": "manual header and kit note (not BRE)"
+  },
+  {
+   "text": "A prior answer in a tracker sheet or earlier register row is not evidence. Work from the FRA, maps, competence records, and site photos only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Is there a Flood Risk Assessment written or reviewed within the last 5 years, and who prepared it (author qualifications/organisation)?",
+  "Does the FRA cover only fluvial and tidal sources, or all seven sources including surface water, groundwater, sewers, artificial sources, and functional flood plains?",
+  "What flood risk level was assigned, and did the FRA recommend any mitigation measures?",
+  "If mitigation measures were recommended (e.g., flood barriers, non-return valves, raised plant, drainage upgrades), are they installed and operational on site? Photograph each measure.",
+  "Does the FRA include a climate change allowance stating the Emissions Scenario, Climate Model, and future timeframe (e.g., 2050s or beyond)?"
+ ],
+ "shared_facts": [
+  {
+   "fact": "FRA report date, author competence, flood sources covered, and assigned flood risk level",
+   "owner": "RSL 01",
+   "used_by": [
+    "RSL 02",
+    "RSL 03"
+   ],
+   "rule": "Use the same FRA date, site area context, and surface water flood findings across RSL 01 and RSL 02; keep natural hazard boundaries distinct from RSL 03."
+  },
+  {
+   "fact": "Implemented site flood mitigation and drainage measures",
+   "owner": "RSL 01",
+   "used_by": [
+    "RSL 02",
+    "POL 01"
+   ],
+   "rule": "Describe installed flood or run-off control features consistently across RSL 01, RSL 02, and POL 01 without double-claiming purpose."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "RSL 02",
+   "title": "Surface water run-off impact mitigation",
+   "kind": "distinguish",
+   "why": "RSL 01 evaluates overall flood risk via an FRA and FRA-recommended mitigation; RSL 02 evaluates site permeability and engineered surface water run-off attenuation/mitigation."
+  },
+  {
+   "code": "RSL 03",
+   "title": "Natural hazard risk assessment",
+   "kind": "distinguish",
+   "why": "RSL 01 covers flood risk specifically; RSL 03 covers other natural hazards and must not rely on an FRA alone."
+  },
+  {
+   "code": "POL 01",
+   "title": "Minimising watercourse pollution",
+   "kind": "shared_fact",
+   "why": "Site drainage, nearby watercourses, and surface water infrastructure appear in both assessments, though POL 01 assesses pollution prevention rather than flood risk."
+  },
+  {
+   "code": "RSL 06",
+   "title": "Emergency plans and climate-related physical risks",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 RSL 06: Flooding is a key natural hazard and acute/chronic physical climate risk; flood risks in RSL 01 should align with the RSL 06 emergency plan and physical risk assessment."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. Include rows for: FRA report date & review age, Author competence, Site size & detail level, Flood sources covered (1a-1g), Assigned risk level, Mitigation required & implemented (if B/C), Climate change allowance (Scenario, Model, Timeframe), and Result (answer letters and credits)."
+ },
+ "outputs": {
+  "spec": "specs/drafts/RSL01/spec.json",
+  "comment": "specs/drafts/RSL01/comment.txt",
+  "notes": "specs/drafts/RSL01/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

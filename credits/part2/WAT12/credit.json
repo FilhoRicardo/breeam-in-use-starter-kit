@@ -1,0 +1,241 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 2,
+  "part_name": "Management Performance"
+ },
+ "code": "WAT 12",
+ "title": "Water recycling",
+ "category": "WAT",
+ "max_credits": 2,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "points",
+ "manual": {
+  "section": "Wat 12 Water recycling",
+  "manual_pages": "320-321",
+  "find_in_text_file": "Wat 12 Water recycling",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Promote alternative water supplies to cut utility water demand.",
+ "question": "What is the annual water volume (m3) from alternative supplies?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "<5%",
+   "credits": 0,
+   "options_note": "Manual Answer box enters annual alternative water volume in m3; Table 34 allocates credits based on proportion of total annual water consumption in WAT 11.",
+   "note": "m3 consumed from alternative supplies (<5% of total annual water consumption)"
+  },
+  {
+   "letter": "C",
+   "label": "≥ 5% to <15%",
+   "credits": 1,
+   "note": "m3 consumed from alternative supplies (>= 5% to <15% of total annual water consumption)"
+  },
+  {
+   "letter": "D",
+   "label": "≥ 15%",
+   "credits": 2,
+   "note": "m3 consumed from alternative supplies (>= 15% of total annual water consumption)"
+  }
+ ],
+ "answer_rule": "Verify WAT 11 option B is achieved first. Enter the annual alternative water volume in m3 and compute percentage = (annual alternative supply m3 / WAT 11 total annual water consumption m3) x 100. Award credits per Table 34: <5% = 0, ≥ 5% to <15% = 1, ≥ 15% = 2 (A-D are internal kit row labels for validation, not portal option letters). Never round up across a threshold (kit conservative rule, not BRE).",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "All",
+   "summary": "Answer option B has been selected in WAT 11 Water consumption and all relevant WAT 11 assessment criteria are met."
+  },
+  {
+   "n": 2,
+   "applies": "All",
+   "summary": "Alternative water supply consumption data covers the exact same reporting period and floor area as WAT 11 Water consumption."
+  },
+  {
+   "n": 3,
+   "applies": "All",
+   "summary": "Alternative water supplies may be either treated or untreated prior to reuse."
+  },
+  {
+   "n": 4,
+   "applies": "All",
+   "summary": "Rainwater, blackwater, and greywater are eligible alternative water supplies."
+  },
+  {
+   "n": 5,
+   "applies": "All",
+   "summary": "Other water sources are eligible provided the alternative supply reduces utility-supplied water demand for unregulated water uses."
+  }
+ ],
+ "evidence_required": [
+  "Verified meter readings for the alternative water supplies (manual Evidence table).",
+  "Robust estimates for annual water consumption from alternative supplies, if metered data or meter readings cannot be provided (manual Evidence table)."
+ ],
+ "documents_required": [
+  {
+   "document": "WAT 11 Water consumption summary or register record",
+   "must_show": "Confirmation that WAT 11 option B is achieved with all criteria met, plus the exact reporting period, floor area, and total annual water consumption (m3)."
+  },
+  {
+   "document": "Verified meter readings or sub-meter logs for alternative water supplies",
+   "must_show": "Meter identifier, water source type, start and end reading dates matching the WAT 11 reporting period, floor area served, and annual volume in m3."
+  },
+  {
+   "document": "Robust annual consumption estimate calculation (only where meter readings are unavailable)",
+   "must_show": "Documented calculation basis, assumptions, reporting period and floor area matching WAT 11, why metered data could not be provided, and resulting annual volume in m3."
+  },
+  {
+   "document": "System description or schematic for alternative water supplies (where source or end-use needs confirmation)",
+   "must_show": "Source classification (rainwater, greywater, blackwater, or other), whether treated or untreated before reuse, and for other sources confirmation that it displaces utility-supplied water for unregulated uses."
+  }
+ ],
+ "interview_questions": [
+  "Which alternative water supplies (rainwater, greywater, blackwater, or other non-utility sources) are in operation during the reporting period?",
+  "Are the alternative water supplies metered separately, and if not, how were the annual consumption estimates calculated and checked?",
+  "Do the alternative supply readings or estimates cover the exact same reporting period and floor area as WAT 11 Water consumption?",
+  "If a source other than rainwater, greywater, or blackwater is used, which unregulated water uses does it serve to reduce utility-supplied water demand?"
+ ],
+ "dating_rules": {
+  "how_dated": "Meter logs, sub-meter exports, or documented estimation calculations must display explicit reading or calculation dates and the start and end dates of the period covered.",
+  "period_covered": "Annual consumption over the exact same reporting period and floor area as WAT 11 Water consumption (criterion 2).",
+  "out_of_date": "Records or estimates covering a different reporting period or floor area from WAT 11, or undated figures that cannot be verified against the WAT 11 period, are not acceptable."
+ },
+ "inputs_required": [
+  {
+   "item": "WAT 11 status (whether option B is met), reporting period, floor area, and total annual water consumption (m3) from the Facts sheet or WAT 11 specialist.",
+   "if_missing": "Stop and log the missing WAT 11 data in notes.md. Do not award WAT 12 credits without confirmed WAT 11 option B and denominator."
+  },
+  {
+   "item": "Verified meter readings or robust annual consumption estimates (m3) for each alternative water supply, with source type, period dates, and floor area.",
+   "if_missing": "If no alternative supply exists or no verified data/robust estimate is available for the WAT 11 reporting period, record the <5% band (0 credits) if WAT 11 is met and log gaps in notes.md; otherwise do not guess."
+  },
+  {
+   "item": "Confirmation of source type and end-use where alternative sources other than rainwater, blackwater, or greywater are claimed.",
+   "if_missing": "Exclude unconfirmed alternative sources from the numerator and log the exclusion in notes.md."
+  }
+ ],
+ "method": [
+  "Check inputs_required and confirm WAT 11 Water consumption has answer option B with all relevant criteria met (criterion 1).",
+  "Verify that the alternative supply consumption data covers the exact same reporting period and floor area as WAT 11 (criterion 2).",
+  "Confirm each claimed alternative supply is eligible: rainwater, blackwater, greywater (treated or untreated, criteria 3-4), or another source reducing utility-supplied water demand for unregulated uses (criterion 5).",
+  "Verify annual alternative water volume (m3) from verified meter readings, or from a robust documented estimate only if metered readings cannot be provided.",
+  "Calculate percentage = (annual alternative supply volume m3 / total annual water consumption m3 from WAT 11) x 100 without rounding up across thresholds (kit conservative rule, not BRE), and assign credits per Table 34 (<5% = 0, ≥ 5% to <15% = 1, ≥ 15% = 2).",
+  "Record the m3 volume, WAT 11 denominator, resulting percentage, and evidence sources (file name, page or sheet, and reporting dates) in spec.json and comment.txt."
+ ],
+ "traps": [
+  {
+   "text": "WAT 12 cannot earn credits unless WAT 11 Water consumption has answer option B selected and all relevant WAT 11 criteria met.",
+   "source": "manual criterion 1"
+  },
+  {
+   "text": "Alternative water data from a different reporting period or floor area than WAT 11 is non-compliant and cannot be used.",
+   "source": "manual criterion 2"
+  },
+  {
+   "text": "Never round percentages up across Table 34 thresholds (e.g. 4.9% is 0 credits, 14.9% is 1 credit).",
+   "source": "manual Table 34; kit note (not BRE)"
+  },
+  {
+   "text": "Do not count utility-supplied mains water as an alternative supply. Note the manual definitions: kitchen and utility sink wastewater is blackwater, not greywater.",
+   "source": "manual Definitions, criteria 4 and 5"
+  },
+  {
+   "text": "Alternative sources other than rainwater, blackwater, and greywater only qualify if they reduce utility-supplied water demand for unregulated water uses.",
+   "source": "manual criterion 5"
+  },
+  {
+   "text": "A water strategy, policy, or installed system capacity alone does not prove actual annual consumption; require verified meter readings or a robust documented estimate.",
+   "source": "manual Evidence table; kit note (not BRE)"
+  },
+  {
+   "text": "A prior answer in a tracker sheet or earlier register row is not evidence. Work from verified consumption data, WAT 11 Facts, and documented estimates only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Confirm which alternative water supplies (rainwater harvesting, greywater, blackwater, or other) are installed and active, and check whether they are treated or untreated.",
+  "Locate any dedicated meters or sub-meters for alternative water supplies, photograph the meter face and serial/label if accessible, and confirm how readings are logged.",
+  "Verify which end-uses (e.g. toilet flushing, irrigation, cooling, unregulated uses) are served by the alternative water supply."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Water consumption reporting period and floor area",
+   "owner": "WAT 11",
+   "used_by": [
+    "WAT 11",
+    "WAT 12"
+   ],
+   "rule": "WAT 12 alternative water consumption data must cover the exact same reporting period and floor area as WAT 11."
+  },
+  {
+   "fact": "WAT 11 option B status and total annual water consumption (m3)",
+   "owner": "WAT 11",
+   "used_by": [
+    "WAT 12"
+   ],
+   "rule": "WAT 12 uses WAT 11 option B compliance as a prerequisite and WAT 11 total annual water consumption (m3) as the Table 34 denominator."
+  },
+  {
+   "fact": "Annual alternative water consumption (m3 and percentage of total consumption)",
+   "owner": "WAT 12",
+   "used_by": [
+    "WAT 12",
+    "WAT 10",
+    "WAT 13"
+   ],
+   "rule": "Record verified alternative supply m3 by source type, reporting period, and Table 34 percentage in the Facts sheet."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "WAT 11",
+   "title": "Water consumption",
+   "kind": "shared_fact",
+   "why": "Criterion 1 requires WAT 11 option B with all criteria met; criterion 2 requires the same reporting period and floor area; Table 34 divides alternative supply m3 by WAT 11 total annual consumption."
+  },
+  {
+   "code": "WAT 10",
+   "title": "Reducing utility-supplied water consumption",
+   "kind": "distinguish",
+   "why": "WAT 10 tracks utility-supplied water consumption reduction, whereas WAT 12 tracks alternative non-utility supplies. Keep utility and alternative volumes distinct."
+  },
+  {
+   "code": "WAT 01",
+   "title": "Water monitoring",
+   "kind": "shared_fact",
+   "why": "Sub-metering under WAT 01 may provide the verified meter readings used for alternative water supplies in WAT 12."
+  },
+  {
+   "code": "WAT 13",
+   "title": "Water consumption reporting",
+   "kind": "shared_fact",
+   "why": "Water consumption reporting should align with the reporting period and consumption totals established in WAT 11 and WAT 12."
+  },
+  {
+   "code": "WAT 14",
+   "title": "Water strategy",
+   "kind": "shared_fact",
+   "why": "Water strategy goals or targets may reference recycling initiatives, but policy intent does not substitute for WAT 12 consumption data."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file (e.g. meter readings, calculation, reporting period) and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. Include rows for: WAT 11 status & reporting period/floor area, each eligible alternative supply source with m3 and evidence type (metered or robust estimate), total alternative supply m3, WAT 11 total water consumption m3, calculated percentage, and the resulting Table 34 credit band.",
+  "part2_pack_spec_note": "Part 2 pack spec note: build_credit_doc.py has no dedicated fields for document issue/review dates, period covered, interview records, or separate exemplary credits. Put each document's title, date, and period covered, plus interviewee name/role and interview date, in calc_rows as [item, value] pairs and in why; attach every policy, record, or interview note in files[] with kind='doc'; and record any exemplary credits in answer_label, answer_text, and calc_result while keeping credits_expected as standard credits only."
+ },
+ "outputs": {
+  "spec": "specs/drafts/WAT12/spec.json",
+  "comment": "specs/drafts/WAT12/comment.txt",
+  "notes": "specs/drafts/WAT12/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

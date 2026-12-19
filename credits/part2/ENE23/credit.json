@@ -1,0 +1,232 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 2,
+  "part_name": "Management Performance"
+ },
+ "code": "ENE 23",
+ "title": "Energy consumption reporting",
+ "category": "ENE",
+ "max_credits": 4,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "single",
+ "manual": {
+  "section": "Ene 23 Energy consumption reporting",
+  "manual_pages": "311-312",
+  "find_in_text_file": "Ene 23 Energy consumption reporting",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Cut operational energy via target tracking and stakeholder reporting.",
+ "question": "How is collected energy consumption data analysed and reported?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "Asset energy consumption data not collected",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Asset energy consumption data collected and compared against asset targets",
+   "credits": 2
+  },
+  {
+   "letter": "D",
+   "label": "Asset energy consumption data collected and compared against asset targets and reported on internally",
+   "credits": 3
+  },
+  {
+   "letter": "E",
+   "label": "Asset energy consumption data collected and compared against asset targets and reported on internally and published in an annual public report",
+   "credits": 4
+  }
+ ],
+ "answer_rule": "Select a single answer option. Options C, D, and E require both Criterion 1 (MAN 04 option D achieved with all relevant criteria met) and Criterion 2 (monitored, targeted, and reported to the appropriate organisational level with meaningful segmentation). Where evidence is incomplete or does not reach a higher tier, award the lower option.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "C-E",
+   "summary": "MAN 04 Environmental policies and procedures must be answered at option D with all relevant assessment criteria met."
+  },
+  {
+   "n": 2,
+   "applies": "C-E",
+   "summary": "Asset energy consumption must be monitored, measured against targets, and reported to the appropriate level within the occupants' organisational structure using meaningful segmentation such as portfolio, fund, location, or asset type."
+  }
+ ],
+ "evidence_required": [
+  "Records of energy consumption analysis (compared against asset targets per criteria), such as spreadsheets or summary reports (manual, Evidence table).",
+  "Copies of documents showing energy consumption and analysis reported internally (manual, Evidence table).",
+  "Copies of documents showing energy consumption and analysis reported publicly (annual public report per option E) (manual, Evidence table).",
+  "Reporting of total energy consumption by meaningful segmentation, such as portfolio, fund, geographic location, or asset type (manual, Evidence table for criterion 2)."
+ ],
+ "documents_required": [
+  {
+   "document": "Energy consumption analysis records (spreadsheets, monitoring exports, or summary reports)",
+   "must_show": "Collected asset energy consumption data for the assessment reporting period compared against defined asset targets, segmented meaningfully (e.g., by portfolio, fund, geographic location, or asset type)."
+  },
+  {
+   "document": "Internal energy reporting records (management packs, dashboards, meeting minutes, or internal emails/newsletters)",
+   "must_show": "Asset energy consumption and target-comparison analysis communicated internally to the appropriate level within the building occupants' organisational structure, with dates and audience."
+  },
+  {
+   "document": "Annual public report (ESG/sustainability report, annual report, or public disclosure)",
+   "must_show": "Asset energy consumption and analysis against targets published publicly on an annual basis with meaningful segmentation (required for option E)."
+  },
+  {
+   "document": "MAN 04 assessment confirmation or supporting record",
+   "must_show": "Confirmation that MAN 04 Environmental policies and procedures has option D selected and all relevant assessment criteria met."
+  }
+ ],
+ "interview_questions": [
+  "How is asset energy consumption data collected, checked, and compared against asset-level energy targets, and at what frequency?",
+  "Who receives internal energy consumption reports within the occupants' or management's organisational structure, and what actions are taken when consumption exceeds target?",
+  "Is the asset's energy consumption published in an annual public report, and how is consumption segmented in that publication?",
+  "If a document does not explicitly mention internal distribution or target comparison, how can those practices be evidenced by dated records?"
+ ],
+ "dating_rules": {
+  "how_dated": "Analysis spreadsheets, internal reports, and public reports must carry a clear issue or publication date and state the energy consumption period covered.",
+  "period_covered": "Kit practice (not stated directly in ENE 23 pp. 311-312): align energy data and reporting with the assessment reporting period used in ENE 19, and reflect an annual cycle for public reporting under option E.",
+  "out_of_date": "Target comparisons or reports predating the current assessment reporting period, undated spreadsheets, or legacy reports with no current-period reporting are out of date and cannot support options C-E."
+ },
+ "inputs_required": [
+  {
+   "item": "Assessment reporting period dates (aligned with ENE 19) and confirmed MAN 04 option and criteria status.",
+   "if_missing": "Do not award C, D, or E without confirming MAN 04 option D is met and knowing the reporting period. Log what is missing in notes.md."
+  },
+  {
+   "item": "Energy consumption analysis records comparing collected asset energy data against asset targets.",
+   "if_missing": "If no collected consumption data or target comparison is evidenced, award B (or A if unanswered) and record what was checked in notes.md."
+  },
+  {
+   "item": "Dated copies of internal energy reports (for D/E) and annual public report (for E).",
+   "if_missing": "Apply the lower-option rule: drop to C if internal reporting is not evidenced, or to D if annual public publication is not evidenced."
+  }
+ ],
+ "method": [
+  "Check inputs_required: confirm the assessment reporting period (from ENE 19) and verify whether MAN 04 achieves option D with all relevant criteria met (Criterion 1).",
+  "Examine energy consumption records to verify that actual asset consumption data is collected and compared against defined asset targets—not merely stated in a policy.",
+  "Verify Criterion 2 and the page 312 segmentation requirement: consumption must be monitored, targeted, reported to the appropriate organisational level, and segmented meaningfully (e.g., portfolio, fund, geographic location, or asset type).",
+  "For option D, verify dated documentary proof that energy consumption and target-comparison analysis were reported internally.",
+  "For option E, verify both internal reporting and publication in an annual public report covering the asset's energy consumption and analysis.",
+  "Report strictly what each document shows (never state 'says there is no X' when a document simply omits X) and apply the lower-option rule whenever evidence is incomplete or out of date."
+ ],
+ "traps": [
+  {
+   "text": "MAN 04 option D with all relevant assessment criteria met is a strict prerequisite for options C, D, and E. Never award C-E if MAN 04 is below D or unconfirmed.",
+   "source": "manual criterion 1"
+  },
+  {
+   "text": "A written policy or energy target without actual consumption analysis records does not meet option C. Data must be collected and compared against asset targets.",
+   "source": "manual answers C-E and evidence table"
+  },
+  {
+   "text": "Internal reporting alone reaches option D (3 credits). Option E (4 credits) requires publication in an annual public report as well as internal reporting.",
+   "source": "manual answer table"
+  },
+  {
+   "text": "Total energy consumption must be reported using meaningful segmentation (such as portfolio, fund, geographic location, or asset type); an unsegmented headline figure fails the Criterion 2 evidence requirement.",
+   "source": "manual evidence table (criterion 2, page 312)"
+  },
+  {
+   "text": "Check document dates against the assessment reporting period: an expired or prior-period annual report, or undated target spreadsheet, does not verify compliance for the current reporting period.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "A prior answer in a tracker sheet or earlier register row is not evidence. Rely only on dated records, internal distributions, public reports, and documented FM interview responses.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Ask FM/building management to demonstrate the spreadsheet or monitoring report used to track asset energy consumption against targets.",
+  "Confirm which roles within the occupants' or landlord's organisational structure receive internal energy reports and request dated copies.",
+  "Confirm whether the asset's energy data is included in an annual public report and record the report name, publication date, segmentation used, and public link or file."
+ ],
+ "shared_facts": [
+  {
+   "fact": "MAN 04 answer option D achieved and all relevant assessment criteria met",
+   "owner": "MAN 04",
+   "used_by": [
+    "ENE 23"
+   ],
+   "rule": "ENE 23 options C-E require MAN 04 option D and all its assessment criteria to be met."
+  },
+  {
+   "fact": "Assessment energy reporting period and collected asset energy consumption dataset",
+   "owner": "ENE 19",
+   "used_by": [
+    "ENE 23"
+   ],
+   "rule": "Kit cross-part rule: keep the reporting period and collected energy consumption figures reported against targets in ENE 23 aligned with ENE 19."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "MAN 04",
+   "title": "Environmental policies and procedures",
+   "kind": "shared_fact",
+   "why": "Criterion 1 requires MAN 04 option D with all relevant assessment criteria met before ENE 23 options C-E can be awarded."
+  },
+  {
+   "code": "ENE 19",
+   "title": "Energy consumption",
+   "kind": "shared_fact",
+   "why": "Reporting period dates and collected operational energy consumption data reported in ENE 23 must align with ENE 19."
+  },
+  {
+   "code": "ENE 15",
+   "title": "Monitoring energy end uses",
+   "kind": "feeds",
+   "why": "Sub-metered or monitored energy end-use data from ENE 15 supports the energy consumption analysis and target comparisons in ENE 23."
+  },
+  {
+   "code": "ENE 22",
+   "title": "Energy audit",
+   "kind": "distinguish",
+   "why": "ENE 22 assesses periodic energy audits, whereas ENE 23 assesses ongoing collection, target comparison, and internal/public reporting of energy consumption data."
+  },
+  {
+   "code": "ENE 24",
+   "title": "Reduction of carbon emissions",
+   "kind": "shared_fact",
+   "why": "Asset energy consumption data and targets tracked in ENE 23 underpin carbon emission monitoring and reduction reporting in ENE 24."
+  },
+  {
+   "code": "WAT 13",
+   "title": "Water consumption reporting",
+   "kind": "distinguish",
+   "why": "Parallel reporting credit for water consumption; shared internal dashboards or annual public ESG reports may cover both, but each credit requires its own evidenced analysis."
+  },
+  {
+   "code": "MAN 02",
+   "title": "Management engagement and feedback",
+   "kind": "distinguish",
+   "why": "MAN 02 covers stakeholder engagement and feedback loops, whereas ENE 23 specifically requires monitored energy consumption compared against targets and reported internally/publicly."
+  },
+  {
+   "code": "MAN 05",
+   "title": "Green lease",
+   "kind": "shared_fact",
+   "why": "Green lease energy data sharing aligns with energy consumption reporting in ENE 23."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file (e.g. target-comparison spreadsheet, dated internal report, annual public report, MAN 04 record) and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row per check: MAN 04 option D prerequisite, consumption collected & compared to targets, meaningful segmentation, internal reporting evidenced, annual public report evidenced, and the final row as the result.",
+  "part2_pack_spec_note": "Part 2 pack spec note: build_credit_doc.py has no dedicated fields for document issue/review dates, period covered, interview records, or separate exemplary credits. Put each document's title, date, and period covered, plus interviewee name/role and interview date, in calc_rows as [item, value] pairs and in why; attach every policy, record, or interview note in files[] with kind='doc'; and record any exemplary credits in answer_label, answer_text, and calc_result while keeping credits_expected as standard credits only."
+ },
+ "outputs": {
+  "spec": "specs/drafts/ENE23/spec.json",
+  "comment": "specs/drafts/ENE23/comment.txt",
+  "notes": "specs/drafts/ENE23/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

@@ -1,0 +1,329 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "ENE 07",
+ "title": "Internal lighting",
+ "category": "ENE",
+ "max_credits": 0,
+ "answer_mode": "calculator",
+ "energy_calculator_pool": 40,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "manual": {
+  "section": "Ene 07 Internal lighting",
+  "manual_pages": "120-122",
+  "find_in_text_file": "Ene 07 Internal lighting",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Reduce lighting energy demand and carbon through efficient lamps and controls.",
+ "question": "What shares of lit area use each lamp, ballast, and control type?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "What percentage of lit asset floor area is fitted with LED lamps?",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "What percentage of LED lighting is fitted with constant illuminance controls?",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "What percentage of lit asset floor area is fitted with Compact Fluorescent lamps?",
+   "credits": 0
+  },
+  {
+   "letter": "D",
+   "label": "What percentage of Compact Fluorescent lamps have diffusers or shades fitted?",
+   "credits": 0
+  },
+  {
+   "letter": "E",
+   "label": "What percentage of lit asset floor area is fitted with Tungsten Halogen lamps?",
+   "credits": 0
+  },
+  {
+   "letter": "F",
+   "label": "What percentage of Tungsten Halogen lamps have diffusers or shades fitted?",
+   "credits": 0
+  },
+  {
+   "letter": "G",
+   "label": "What percentage of lit asset floor area is fitted with Incandescent lamps?",
+   "credits": 0
+  },
+  {
+   "letter": "H",
+   "label": "What percentage of Incandescent lamps have diffusers or shades fitted?",
+   "credits": 0
+  },
+  {
+   "letter": "I",
+   "label": "What percentage of lit asset floor area is fitted with T12 fluorescent tubes?",
+   "credits": 0
+  },
+  {
+   "letter": "J",
+   "label": "What percentage of T12 fluorescent tubes have diffusers or shades fitted?",
+   "credits": 0
+  },
+  {
+   "letter": "K",
+   "label": "What percentage of lit asset floor area is fitted with T8 fluorescent tubes?",
+   "credits": 0
+  },
+  {
+   "letter": "L",
+   "label": "What percentage of T8 fluorescent tubes have diffusers or shades fitted?",
+   "credits": 0
+  },
+  {
+   "letter": "M",
+   "label": "What percentage of lit asset floor area is fitted with T5 fluorescent tubes?",
+   "credits": 0
+  },
+  {
+   "letter": "N",
+   "label": "What percentage of T5 fluorescent tubes have diffusers or shades fitted?",
+   "credits": 0
+  },
+  {
+   "letter": "O",
+   "label": "What percentage fluorescent tubes are fitted with constant illuminance controls?",
+   "credits": 0
+  },
+  {
+   "letter": "P",
+   "label": "What percentage of fluorescent tubes are fitted with high frequency ballasts?",
+   "credits": 0
+  },
+  {
+   "letter": "Q",
+   "label": "What percentage of lit asset floor area is fitted with metal halide lamps?",
+   "credits": 0
+  },
+  {
+   "letter": "R",
+   "label": "What percentage of metal halide lamps have diffusers or shades fitted?",
+   "credits": 0
+  },
+  {
+   "letter": "S",
+   "label": "What percentage of lit asset floor area has access to daylight?",
+   "credits": 0
+  },
+  {
+   "letter": "T",
+   "label": "What percentage of day lit space is fitted with dimmable photoelectric control?",
+   "credits": 0
+  },
+  {
+   "letter": "U",
+   "label": "What percentage of day lit space is fitted with photoelectric switching controls?",
+   "credits": 0
+  },
+  {
+   "letter": "V",
+   "label": "What percentage of the lit asset floor area is occasionally occupied?",
+   "credits": 0
+  },
+  {
+   "letter": "W",
+   "label": "What percentage of occasionally occupied space is fitted with auto off (manual on) presence detection?",
+   "credits": 0
+  },
+  {
+   "letter": "X",
+   "label": "What percentage of occasionally occupied space is fitted with auto on and off presence detection?",
+   "credits": 0
+  }
+ ],
+ "answer_rule": "Asset Energy Calculator input credit contributing to the 40-credit Asset Energy Rating pool (0 standalone credits). Enter verified percentages (0-100%) for each input A-X: lamp-type floor areas (A, C, E, G, I, K, M, Q) must sum to 100%; sub-questions (B, D, F, H, J, L, N, R) are percentages of that lamp type; T+U must not exceed 100% of daylit space (S); W+X must not exceed 100% of occasionally occupied space (V). Unentered values receive a pessimistic default in the calculator.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "A, C, E, G, I, K, M, Q",
+   "summary": "Percentages of lit asset floor area served by all installed lamp types (Questions 1-7 and 10) must sum to 100% (manual Methodology, page 121)."
+  },
+  {
+   "n": 2,
+   "applies": "B, D, F, H, J, L, N, R",
+   "summary": "Sub-questions 1a-7a and 10a record the percentage of each specific lamp type fitted with constant illuminance controls (LEDs) or diffusers or shades (other lamp types) (manual Questions 1a-7a and 10a, page 120)."
+  },
+  {
+   "n": 3,
+   "applies": "O, P",
+   "summary": "Questions 8 and 9 record the percentage of fluorescent tubes fitted with constant illuminance controls and high frequency ballasts (manual Questions 8-9, pages 120-121)."
+  },
+  {
+   "n": 4,
+   "applies": "S, T, U",
+   "summary": "Question 11 records the percentage of lit asset floor area with daylight access; sub-questions 11a and 11b record dimmable photoelectric and photoelectric switching controls within daylit space, whose sum must not exceed 100% (manual Methodology, page 121)."
+  },
+  {
+   "n": 5,
+   "applies": "V, W, X",
+   "summary": "Question 12 records the percentage of lit asset floor area that is occasionally occupied (such as toilets, office kitchenettes, and storage areas); sub-questions 12a and 12b record auto-off (manual on) and auto on/off presence detection within that space, whose sum must not exceed 100% (manual Methodology and Definitions, pages 121-122)."
+  },
+  {
+   "n": 6,
+   "applies": "B, D, F, H, J, L, N, O, R",
+   "summary": "A diffuser or shade scatters emitted light in all directions; constant illuminance control dims light sources early in life when output is higher (for example via dimming ballasts or integral LED drivers with photodetectors) to maintain task illuminance (manual Definitions, page 122)."
+  },
+  {
+   "n": 7,
+   "applies": "A-X",
+   "summary": "Entering full verified data maximises calculator credits; where no value is entered, the Asset Energy Rating calculator assumes a pessimistic default value (manual Additional information, page 122)."
+  }
+ ],
+ "evidence_required": [
+  "Photographic evidence of visual inspection of lighting types identified (manual Evidence table, page 122).",
+  "Copy of the building plans highlighting areas which use the mentioned lighting types, daylight and occupancy sensors for lighting (manual Evidence table, page 122).",
+  "Evidence to demonstrate how the percentage was calculated (manual Evidence table, page 122)."
+ ],
+ "inputs_required": [
+  {
+   "item": "Total lit asset floor area (m2) and marked-up building plans or room/zone schedule showing floor areas for each lamp type, daylit space, and occasionally occupied space.",
+   "if_missing": "Stop and write notes.md listing the missing floor areas, plans, or zone breakdown. Do not invent percentages."
+  },
+  {
+   "item": "Dated site inspection photos and visual inspection notes confirming each lamp type, diffusers/shades, high-frequency ballasts, constant illuminance controls, daylight sensors, and presence-detection mode.",
+   "if_missing": "Do not claim a control, diffuser, or high-frequency ballast without photo, specification, or dated assessor inspection evidence. Log unverified features as doubts in notes.md."
+  },
+  {
+   "item": "Luminaire schedules, lighting specifications, or O&M/commissioning records where ballast type, LED driver constant-illuminance capability, or sensor control logic cannot be seen in photos.",
+   "if_missing": "Rely only on confirmed photos and dated assessor inspection statements, and log technical gaps in notes.md."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Without total lit asset floor area and zone plans or area breakdown, stop and ask for them.",
+  "Confirm total lit asset floor area (m2) and verify that the floor areas across all lamp types (Questions 1-7 and 10) sum to 100%.",
+  "For each installed lamp type, determine the percentage with constant illuminance controls (Question 1a for LEDs) or diffusers/shades (Questions 2a-7a, 10a) from photos and luminaire specifications.",
+  "If fluorescent tubes (T12, T8, T5) are present, determine the percentage fitted with constant illuminance controls (Question 8) and high frequency ballasts (Question 9).",
+  "Calculate the percentage of lit asset floor area with daylight access (Question 11), and within daylit space, the percentages with dimmable photoelectric control (11a) and photoelectric switching controls (11b), checking that 11a + 11b <= 100%.",
+  "Calculate the percentage of lit asset floor area that is occasionally occupied (Question 12), and within that space, the percentages with auto-off (manual on) presence detection (12a) and auto-on and off presence detection (12b), checking that 12a + 12b <= 100%.",
+  "Cross-check internal luminaire types, ballasts, and controls against HEA 03, HEA 04, HEA 05, and ENE 01 so the Facts sheet and linked credits stay consistent.",
+  "Record every percentage, floor-area calculation, and evidence source (photo number, plan sheet, document page, or dated assessor inspection) in spec.json and comment.txt."
+ ],
+ "traps": [
+  {
+   "text": "Lamp-type percentages (Questions 1-7 and 10) are shares of lit asset floor area summing to 100%, not counts of fittings.",
+   "source": "manual Methodology (page 121)"
+  },
+  {
+   "text": "Sub-questions 1a-7a and 10a are percentages of that specific lamp type, not percentages of total building floor area. Likewise, 11a-11b are shares of daylit space and 12a-12b are shares of occasionally occupied space.",
+   "source": "manual Question and Methodology (pages 120-121)"
+  },
+  {
+   "text": "11a + 11b must not exceed 100% of daylit space, and 12a + 12b must not exceed 100% of occasionally occupied space.",
+   "source": "manual Methodology (page 121)"
+  },
+  {
+   "text": "Constant illuminance control (dimming sources early in life to maintain task illuminance) is different from simple daylight switching or a standard diffuser.",
+   "source": "manual Definitions (page 122)"
+  },
+  {
+   "text": "Auto off (manual on) presence detection (12a) and auto on and off presence detection (12b) are distinct inputs; verify switch behaviour on site rather than assuming from a sensor head alone.",
+   "source": "manual Question 12 (page 121)"
+  },
+  {
+   "text": "External lighting and unlit spaces are excluded from lit asset floor area; external lighting belongs in ENE 17 and HEA 03.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "Leaving calculator inputs blank causes the Asset Energy Rating calculator to apply pessimistic default values; explicitly verify 0% where a lamp type or control is absent.",
+   "source": "manual Additional information (page 122)"
+  },
+  {
+   "text": "A prior answer in a photo index, tracker sheet, or earlier register row is not evidence. Work from floor-area calculations, marked-up plans, specs, photos, and dated assessor statements only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Obtain or measure the lit floor area (m2) of every internal zone and mark on floor plans which lamp type serves each zone (LED, CFL, tungsten halogen, incandescent, T12, T8, T5, metal halide).",
+  "Photograph representative luminaires in every zone showing the lamp type, any diffuser or shade, and driver/ballast labels (for fluorescent tubes, check whether ballasts are high frequency).",
+  "Check luminaire and control specifications to confirm whether LEDs or fluorescent tubes have constant illuminance controls (photodetectors dimming output over lamp life).",
+  "Mark all daylit internal zones on the floor plans and check whether daylight controls are dimmable photoelectric, photoelectric switching, or manual only.",
+  "Mark all occasionally occupied spaces (toilets, office kitchenettes, storage areas, etc.) on the floor plans and test whether presence sensors operate as auto-off (manual on) or auto-on and auto-off."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Internal lighting installation: lamp/luminaire types, ballasts, diffusers, and lit floor-area breakdown (%)",
+   "owner": "ENE 07",
+   "used_by": [
+    "ENE 07",
+    "HEA 03",
+    "HEA 04",
+    "HEA 05",
+    "ENE 01"
+   ],
+   "rule": "Use the same internal lighting zone schedule and luminaire/ballast wording across ENE 07, HEA 03, HEA 04, HEA 05, and ENE 01."
+  },
+  {
+   "fact": "Internal lighting controls (daylight photoelectric dimming/switching, constant illuminance, and presence detection by zone)",
+   "owner": "ENE 07",
+   "used_by": [
+    "ENE 07",
+    "HEA 04"
+   ],
+   "rule": "Describe zone lighting controls identically in ENE 07 (Q1a, Q8, Q11a-b, Q12a-b) and HEA 04."
+  },
+  {
+   "fact": "Total lit asset floor area (m2)",
+   "owner": "ENE 07",
+   "used_by": [
+    "ENE 07"
+   ],
+   "rule": "Record total lit asset floor area, zone areas, and calculation source in the Facts sheet."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "HEA 03",
+   "title": "Internal and external lighting levels",
+   "kind": "shared_fact",
+   "why": "Shares the internal luminaire and lit-zone inventory; internal lighting systems must match."
+  },
+  {
+   "code": "HEA 04",
+   "title": "Lighting control",
+   "kind": "shared_fact",
+   "why": "Shares daylight, presence detection, and zone lighting controls recorded in ENE 07 Q11-Q12."
+  },
+  {
+   "code": "HEA 05",
+   "title": "Minimising flicker from lighting systems",
+   "kind": "shared_fact",
+   "why": "Fluorescent tube high-frequency ballasts (ENE 07 Q9) and LED drivers are shared physical equipment governing flicker control."
+  },
+  {
+   "code": "ENE 01",
+   "title": "Building services",
+   "kind": "feeds",
+   "why": "Both feed the 40-credit Asset Energy Rating calculator pool and must describe consistent building services."
+  },
+  {
+   "code": "ENE 17",
+   "title": "External lighting",
+   "kind": "distinguish",
+   "why": "ENE 07 covers internal lit asset floor area only; external lighting is assessed separately in ENE 17."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row per ENE 07 input (Q1 to Q12b): item = 'Q#: description, floor area or count, source', value = 'XX%'. Include sum checks (lamp types = 100%, 11a+11b <= 100%, 12a+12b <= 100%)."
+ },
+ "outputs": {
+  "spec": "specs/drafts/ENE07/spec.json",
+  "comment": "specs/drafts/ENE07/comment.txt",
+  "notes": "specs/drafts/ENE07/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

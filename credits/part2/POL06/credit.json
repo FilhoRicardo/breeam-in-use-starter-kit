@@ -1,0 +1,254 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 2,
+  "part_name": "Management Performance"
+ },
+ "code": "POL 06",
+ "title": "Reduction of nighttime light pollution",
+ "category": "POL",
+ "max_credits": 4,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "single",
+ "manual": {
+  "section": "Pol 06 Reduction of nighttime light pollution",
+  "manual_pages": "367-370",
+  "find_in_text_file": "Pol 06 Reduction of nighttime light pollution",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Limit night light pollution by keeping exterior lighting well directed.",
+ "question": "Has an assessment checked night-time external lighting pollution?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Yes, qualitative assessment performed",
+   "credits": 2
+  },
+  {
+   "letter": "D",
+   "label": "Yes, quantitative assessment performed by a lighting professional",
+   "credits": 4
+  },
+  {
+   "letter": "E",
+   "label": "Exterior lighting is not provided, and it is not required from a safety perspective",
+   "credits": 4
+  }
+ ],
+ "answer_rule": "Single select. Answer E (4 credits) requires no exterior lighting and written confirmation from a lighting professional under criterion 3. Answer D (4 credits) requires a lighting professional's quantitative assessment meeting all parts of criterion 2 and Table 36 for the applicable Table 37 zone. Answer C (2 credits) requires a qualitative assessment meeting all four parts of criterion 1, including zero illuminated signs. Otherwise answer B (0 credits); lower option wins.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "C",
+   "summary": "For a qualitative assessment where external lighting is present, all fittings must point downwards, be directed away from or screened/baffled against neighbouring buildings and open spaces, include no illuminated signs, and be automatically controlled to switch off or dim substantially between 23:00 and 07:00."
+  },
+  {
+   "n": 2,
+   "applies": "D",
+   "summary": "For a quantitative assessment where external lighting is present, a lighting professional must confirm compliance with Table 36 pre-curfew and post-curfew limits (except safety and security lighting under pre-curfew limits, and excluding traffic control signs from sign luminance limits; Table 36, pp. 367, 369) and automatic switching off or level reduction between 23:00 and 07:00."
+  },
+  {
+   "n": 3,
+   "applies": "E",
+   "summary": "A lighting professional must confirm that effective design eliminates the need for external lighting without adversely affecting the safety and security of the site and its users."
+  },
+  {
+   "n": 4,
+   "applies": "C - E",
+   "summary": "Illuminance and luminous intensity checks are not needed if all luminaires are cut-off types angled to block light in potentially obtrusive directions, and upward light ratio checks are not needed if all luminaires are downward-only cut-off types."
+  },
+  {
+   "n": 5,
+   "applies": "C - E",
+   "summary": "Flush stud lights used for safety in vehicle manoeuvring areas may be excluded from the assessment."
+  },
+  {
+   "n": 6,
+   "applies": "C - E",
+   "summary": "Both self-illuminated signs and signs lit by reflection from other sources count as illuminated signs and must satisfy the criteria."
+  },
+  {
+   "n": 7,
+   "applies": "C - E",
+   "summary": "External lighting covers both externally mounted fittings and internally mounted fittings intended primarily to enhance exterior appearance or illuminate external spaces after dark."
+  }
+ ],
+ "asset_type_note": "Specific note 1 (Different Curfew times): where another curfew applies (such as noise control), coordinate curfews so lighting can remain on long enough after activities end for safe crowd dispersal. Specific note 2 (Security lighting): fittings specified to meet specific security standards that conflict with the criteria may be excluded only if the assessor obtains evidence confirming those security standards and their applicability to the asset.",
+ "evidence_required": [
+  "Nighttime lighting levels report or other relevant assessment study (qualitative or quantitative, or lighting professional confirmation for no external lighting).",
+  "Photographic evidence confirming that external luminaires are designed to restrict upward light and light spill.",
+  "Confirmation that external lighting is switched off or reduced/dimmed during the 23:00-07:00 curfew period.",
+  "Where quantitative assessment (D) or no-lighting design (E) is claimed: confirmation and supporting judgement, measurements, or original installation lighting design documentation from a lighting professional.",
+  "Where security lighting is excluded under Specific note 2: evidence of the specific security standard and its applicability to the asset."
+ ],
+ "documents_required": [
+  {
+   "document": "Nighttime light pollution assessment report or lighting design documentation",
+   "must_show": "Assessment type (qualitative C, quantitative D, or no-lighting confirmation E), scope of all external and exterior-facing internal luminaires and signs, environmental zone (Table 37) and Table 36 compliance where quantitative, and lighting professional details for D or E."
+  },
+  {
+   "document": "External lighting control schedule, BMS/timeclock screenshots, or operational records",
+   "must_show": "Automatic control switching off, dimming, or reducing lighting to post-curfew levels between 23:00 and 07:00 (or coordinated alternative curfew under Specific note 1)."
+  },
+  {
+   "document": "Luminaire data sheets / cut-off specifications and site external lighting layout",
+   "must_show": "Optics, shielding/baffles, downward-only cut-off classification if claiming criterion 4 exemption, any flush stud vehicle safety lights excluded under criterion 5, and any internal fittings lighting the exterior after dark (criterion 7)."
+  },
+  {
+   "document": "Security standard documentation (only if claiming Specific note 2 exclusion)",
+   "must_show": "The specific security standard, why it conflicts with POL 06 criteria, and that it applies to the assessed asset."
+  }
+ ],
+ "interview_questions": [
+  "Which external luminaires, illuminated or externally lit signs, facade lights, and interior fittings aimed outward after dark are currently installed and operating?",
+  "How are external lights automatically controlled during the 23:00-07:00 curfew (timeclock, BMS schedule, photocell override), and which lights remain on after 23:00 for safety, security, or night operations?",
+  "Has a lighting professional carried out a quantitative nighttime lighting study or confirmed that no external lighting is needed for safety and security, and have any fittings or controls changed since that study?",
+  "Are any external luminaires required by a specific security standard that prevents curfew dimming or cut-off shielding?"
+ ],
+ "dating_rules": {
+  "how_dated": "Assessment reports, lighting professional sign-offs, and BMS/control schedules must show an issue or inspection date and author/reviewer. Original installation lighting design documentation is acceptable under the Methodology only if it still matches the installed luminaires and controls.",
+  "period_covered": "Must reflect the current external lighting installation, signage, and active curfew control settings at the time of assessment.",
+  "out_of_date": "An assessment or design study is out of date if luminaires, illuminated signs, building operating hours, neighbouring receptors, or curfew control schedules have changed since it was prepared."
+ },
+ "inputs_required": [
+  {
+   "item": "Dated nighttime light pollution assessment report or lighting professional confirmation (with credentials if claiming D or E).",
+   "if_missing": "If no nighttime lighting levels report or relevant study/confirmation is provided, answer B (No); log the missing assessment as a doubt in notes.md and do not award C, D, or E."
+  },
+  {
+   "item": "Site photos of all external luminaires, illuminated or externally lit signs, facade/exterior-facing interior lights, and curfew control timers/BMS screens (with photo numbers and locations).",
+   "if_missing": "Cite only photographed fixtures and controls; if downward aiming, absence of signs, or cut-off optics cannot be verified, give the lower answer and log the gap in notes.md."
+  },
+  {
+   "item": "Evidence of automatic curfew control (23:00-07:00 switch-off, dimming, or post-curfew level reduction) and building operating hours after 23:00.",
+   "if_missing": "Without proof of automatic curfew control (a written policy or manual switch alone is not proof), answer B."
+  },
+  {
+   "item": "Surrounding environmental lighting zone (Table 37: E0-E4) and neighbouring properties/open spaces context.",
+   "if_missing": "Cannot verify Table 36 limits for Answer D without the environmental zone; drop to C (if all qualitative criteria are met) or B, and note the missing zone in notes.md."
+  }
+ ],
+ "method": [
+  "Check inputs_required and documents_required, including document dates and whether original design records still match current site fittings.",
+  "Confirm from site photos and FM interview whether any external lighting (including exterior-facing internal lighting under criterion 7) or illuminated/externally lit signs (criterion 6) are present.",
+  "If no exterior lighting is provided, verify written confirmation from a lighting professional that design eliminates external lighting without compromising safety and security (criterion 3) before answering E; otherwise answer B.",
+  "Where external lighting is present, verify automatic curfew control (23:00-07:00) via BMS/timer schedules or operational evidence rather than policy statements alone, noting any flush stud vehicle lights (criterion 5) or evidenced security-standard exclusions (Specific note 2).",
+  "Check for a quantitative assessment by a lighting professional (criterion 2) confirming Table 37 zone classification, Table 36 pre-curfew and post-curfew compliance (or valid criterion 4 cut-off exemptions), sign luminance limits, and automatic curfew switching/reduction; if all are verified, answer D.",
+  "Otherwise check qualitative criteria (criterion 1): all external fittings aimed downwards, aimed away from or baffled/screened against neighbours/open spaces, zero illuminated signs, and automatic curfew switch-off or substantial dimming; if all four hold, answer C, else B.",
+  "Cross-check consistency with linked credits (ENE 17, HEA 03, LUE 03, LUE 04) and record exact document/page/photo citations in comment.txt and notes.md."
+ ],
+ "traps": [
+  {
+   "text": "Any illuminated sign—including a sign lit by reflection from another luminaire—disqualifies Answer C, which requires no illuminated signs at all; illuminated signs are only allowed under Answer D if within Table 36 luminance limits.",
+   "source": "manual criterion 1c and criterion 6"
+  },
+  {
+   "text": "Internal lighting intended primarily to enhance exterior appearance or illuminate external spaces after dark counts as external lighting and must be included in the assessment.",
+   "source": "manual criterion 7"
+  },
+  {
+   "text": "A written sustainability policy, tenant handbook, or manual wall switch is not proof of automatic curfew control; require BMS/timer schedules, photocell-plus-timeclock settings, or operational records.",
+   "source": "manual criterion 1d, 2a and Evidence table; kit note (not BRE)"
+  },
+  {
+   "text": "An undated report or original installation lighting design from an earlier fit-out cannot support Answer D if luminaires, LED retrofits, signs, or control schedules have changed since it was issued.",
+   "source": "manual Methodology (p. 369); kit dating check"
+  },
+  {
+   "text": "A photocell (dusk-to-dawn sensor) alone keeps lights on throughout the night and does not satisfy the 23:00-07:00 curfew requirement unless combined with a timeclock or BMS schedule.",
+   "source": "manual criterion 1d and 2a"
+  },
+  {
+   "text": "Answer D and Answer E require confirmation by a lighting professional; a general facilities statement or unverified self-declaration is not enough.",
+   "source": "manual criteria 2 and 3"
+  },
+  {
+   "text": "Security lighting can only be excluded if evidence confirms specific security standards that apply to the asset and conflict with the criteria—general security concerns do not qualify.",
+   "source": "manual Specific note 2 (pp. 368-369)"
+  },
+  {
+   "text": "Never write that a document 'says there is no illuminated sign' or 'says there is no external lighting' if it simply omits to mention them; state only what the document actually reports.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Walk the entire perimeter, roof, car parks, and building facade: photograph every external luminaire, illuminated or externally lit sign, and any interior lighting directed outward after dark.",
+  "Check luminaire mounting and aiming: are all fittings downward-facing cut-off types, or are any tilted upward or toward neighbouring windows or open spaces without baffles or screens?",
+  "Locate the external lighting timer, photocell, or BMS panel and photograph the active 23:00-07:00 curfew switch-off or dimming settings.",
+  "Identify any flush stud lights in vehicle manoeuvring areas (criterion 5) or fittings claimed under a mandatory security standard (Specific note 2).",
+  "Record the surrounding environmental lighting zone (E0-E4 per Table 37) and line of sight to nearby residential windows or natural habitats."
+ ],
+ "shared_facts": [
+  {
+   "fact": "External lighting inventory and luminaire/control hardware",
+   "owner": "ENE 17",
+   "used_by": [
+    "ENE 17",
+    "HEA 03",
+    "POL 06"
+   ],
+   "rule": "All three credits must describe the same external luminaires, illuminated signs, and control hardware (e.g. absence of external lighting, time switches, photocells)."
+  },
+  {
+   "fact": "Nighttime light pollution assessment and 23:00-07:00 curfew mitigation",
+   "owner": "POL 06",
+   "used_by": [
+    "POL 06",
+    "LUE 03",
+    "LUE 04"
+   ],
+   "rule": "Curfew switch-off/dimming and light-spill controls in POL 06 must align with any nocturnal habitat or species mitigation measures in LUE 03 and LUE 04."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "ENE 17",
+   "title": "External lighting",
+   "kind": "shared_fact",
+   "why": "Shares the external lighting inventory and controls; note that a dusk-to-dawn photocell alone counts in ENE 17 but does not meet the 23:00-07:00 curfew in POL 06 without a timer or BMS schedule."
+  },
+  {
+   "code": "HEA 03",
+   "title": "Internal and external lighting levels",
+   "kind": "distinguish",
+   "why": "HEA 03 assesses sufficient external illuminance for safety, whereas POL 06 limits upward light, spill, and post-curfew brightness; check that safety lighting claims match across both."
+  },
+  {
+   "code": "LUE 03",
+   "title": "Ecology report",
+   "kind": "shared_fact",
+   "why": "An ecology report may identify light-sensitive nocturnal habitats or species near the site, informing light-spill mitigation and environmental zone context."
+  },
+  {
+   "code": "LUE 04",
+   "title": "Biodiversity management plan",
+   "kind": "shared_fact",
+   "why": "Biodiversity management actions such as dark corridors, luminaire baffles, or night curfews must match the controls evidenced in POL 06."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. Use one row per check: external luminaires/signs present (with source), aiming/cut-off/shielding (criterion 1/4), automatic curfew control 23:00-07:00 (criterion 1d/2a), assessment type and lighting professional credentials (qualitative C / quantitative Table 36 D / no-lighting E), and the final row as the result.",
+  "part2_pack_spec_note": "Part 2 pack spec note: build_credit_doc.py has no dedicated fields for document issue/review dates, period covered, interview records, or separate exemplary credits. Put each document's title, date, and period covered, plus interviewee name/role and interview date, in calc_rows as [item, value] pairs and in why; attach every policy, record, or interview note in files[] with kind='doc'; and record any exemplary credits in answer_label, answer_text, and calc_result while keeping credits_expected as standard credits only."
+ },
+ "outputs": {
+  "spec": "specs/drafts/POL06/spec.json",
+  "comment": "specs/drafts/POL06/comment.txt",
+  "notes": "specs/drafts/POL06/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

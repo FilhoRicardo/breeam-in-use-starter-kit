@@ -1,0 +1,204 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "TRA 03",
+ "title": "Proximity to amenities",
+ "category": "TRA",
+ "max_credits": 4,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "single",
+ "manual": {
+  "section": "Tra 03 Proximity to amenities",
+  "manual_pages": "166-168",
+  "find_in_text_file": "Tra 03 Proximity to amenities",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Cut vehicle journeys by providing everyday amenities close to the site.",
+ "question": "Is the asset within walking distance of local amenities?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "2 amenities are within 1km of the asset via a safe pedestrian route",
+   "credits": 1
+  },
+  {
+   "letter": "C",
+   "label": "2 amenities are within 500m of the asset via a safe pedestrian route",
+   "credits": 2
+  },
+  {
+   "letter": "D",
+   "label": "4 amenities are within 1km of the asset via a safe pedestrian route",
+   "credits": 2
+  },
+  {
+   "letter": "E",
+   "label": "4 amenities are within 500m of the asset via a safe pedestrian route",
+   "credits": 4
+  },
+  {
+   "letter": "F",
+   "label": "None of the above",
+   "credits": 0
+  }
+ ],
+ "answer_rule": "Single select. Count distinct compliant amenity types (a-h) open during employee working hours and reached by a safe pedestrian route (not straight-line). Choose E (4 credits) for >=4 distinct types within 500m; C (2 credits) for >=2 within 500m; D (2 credits) for >=4 within 1km; B (1 credit) for >=2 within 1km; F (0 credits) otherwise. Where evidence does not fully verify a higher option, give the lower proven option.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "B-E",
+   "summary": "Every counted amenity must be open during employee working hours, defined as the period when over 80% of building users are working in the asset (manual page 166, 168)."
+  },
+  {
+   "n": 2,
+   "applies": "B-E",
+   "summary": "Walking distance must be measured along safe pedestrian routes with pavements and safe or dedicated crossing points, never in a straight line; assessor justification is needed if crossing safety is in doubt (manual page 166, 168)."
+  },
+  {
+   "n": 3,
+   "applies": "B-E",
+   "summary": "Eligible amenity types are (a) suitably sized non-highway outdoor open space, (b) recreation/leisure fitness or sport facility, (c) cash access without prior purchase and with account services (not till cash-back), (d) affordable day-to-day food outlet, (e) childcare/school (not the assessed school itself), (f) inclusive internal community facility, (g) pharmacy over-the-counter services, and (h) public postal facility; each type counts once only (manual pages 166-168)."
+  }
+ ],
+ "evidence_required": [
+  "For external amenities: annotated map showing the safe pedestrian route and distance to each listed amenity (manual page 167).",
+  "For external amenities: photographic evidence of the listed amenities and the safe pedestrian route(s) (manual page 167).",
+  "For internal amenities within the asset: asset floor plans indicating amenity locations (manual page 167).",
+  "For internal amenities within the asset: photographic evidence of the listed amenities and safe pedestrian route(s) (manual page 167)."
+ ],
+ "inputs_required": [
+  {
+   "item": "Employee working hours for the asset (the period when over 80% of building users work on site) and primary user profile, confirmed by the assessor or client.",
+   "if_missing": "Stop or log in notes.md; amenities cannot be confirmed compliant under criterion 1 without verified working hours."
+  },
+  {
+   "item": "List of candidate amenities (external or within the asset), each mapped to a single manual category (a-h), with confirmed opening hours and measured safe pedestrian route distance.",
+   "if_missing": "Do not draft a compliant answer without a verified amenity list. Return notes.md listing what is missing."
+  },
+  {
+   "item": "Annotated route map (external) or marked floor plan (internal), dated photos of each amenity and pedestrian route/crossings, and assessor justification for any crossing point where safety is uncertain.",
+   "if_missing": "Do not count any amenity lacking route distance, opening hours, or visual/plan evidence; drop to the lower proven option."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Without confirmed employee working hours and a candidate amenity list, stop and request them in notes.md.",
+  "Confirm the asset's employee working hours (>80% occupancy window, criterion 1) and check each candidate amenity's opening hours against that window.",
+  "Assign each candidate amenity to one of categories a-h (criterion 3) and verify category definitions (e.g., cash access rules, outdoor space not on public highway, internal community facility, food outlet affordability).",
+  "De-duplicate by category so each amenity type (a-h) is counted at most once.",
+  "Verify safe pedestrian route distances (500m or 1km, not straight-line) using the annotated map or floor plan and route photos, recording assessor justification for crossing points where needed (criterion 2).",
+  "Count distinct qualifying amenity types within 500m and within 1km, select the highest proven answer (note C and D both award 2 credits), and cite every map, floor plan, photo, and opening-hours source in the comment."
+ ],
+ "traps": [
+  {
+   "text": "Straight-line distance does not comply; distances must follow safe pedestrian routes with pavements and safe crossing points.",
+   "source": "manual criterion 2"
+  },
+  {
+   "text": "Each amenity type (a-h) can only be counted once. Multiple restaurants or multiple ATMs still count as one amenity type.",
+   "source": "manual criterion 3"
+  },
+  {
+   "text": "Cash-back at a retail till or cash access requiring a prior purchase does not qualify; an indoor ATM only counts if its opening hours match the assessed building.",
+   "source": "manual criterion 3"
+  },
+  {
+   "text": "An outdoor open space that forms part of the public highway or cannot accommodate a reasonable number of building users does not qualify.",
+   "source": "manual criterion 3"
+  },
+  {
+   "text": "A school cannot count itself as a childcare or school amenity in its own assessment.",
+   "source": "manual criterion 3"
+  },
+  {
+   "text": "Amenities closed during employee working hours (>80% of building users on site) do not count.",
+   "source": "manual criterion 1"
+  },
+  {
+   "text": "Answer A is 'Question not answered', F is 'None of the above', and both C (2 within 500m) and D (4 within 1km) award 2 credits. Use exact letters from credit.json.",
+   "source": "manual answer table"
+  },
+  {
+   "text": "A prior answer in a tracker sheet or earlier register row is not evidence. Verify route maps, floor plans, opening hours, and photos directly.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "What are the asset's normal employee working hours when over 80% of building users are on site?",
+  "Which of the eight amenity types (a-h) exist on site or within 500m and 1km via a safe pedestrian route?",
+  "For each external amenity, walk and measure the safe pedestrian route (pavements and crossings, not straight-line), and note any crossing requiring safety justification.",
+  "Record opening hours for each amenity (including any indoor ATM) to confirm availability across employee working hours.",
+  "Photograph each amenity and the safe pedestrian route/crossings, and mark external routes on a map or internal amenities on a floor plan."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Safe pedestrian routes from the asset (pavements, crossing points, and verified walking distances)",
+   "owner": "TRA 03",
+   "used_by": [
+    "TRA 02",
+    "TRA 03",
+    "TRA 04"
+   ],
+   "rule": "Use consistent site exits, pedestrian routes, and crossing safety descriptions across TRA 02, TRA 03, and TRA 04."
+  },
+  {
+   "fact": "Asset employee working hours (>80% building user occupancy window)",
+   "owner": "TRA 03",
+   "used_by": [
+    "TRA 03"
+   ],
+   "rule": "Record confirmed working hours in the Facts sheet before testing amenity opening hours."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "TRA 02",
+   "title": "Proximity to public transport",
+   "kind": "distinguish",
+   "why": "Both measure safe pedestrian walking routes from the asset, but TRA 02 assesses public transport nodes whereas TRA 03 assesses local or on-site amenities (a-h); transport stops do not count as amenities."
+  },
+  {
+   "code": "TRA 04",
+   "title": "Pedestrian and cyclist safety",
+   "kind": "shared_fact",
+   "why": "Safe pedestrian routes, pavements, and crossing points assessed in TRA 04 support the safe pedestrian route requirement in TRA 03.",
+   "one_way": true,
+   "one_way_reason": "Safe pedestrian routes to amenities connect with site access in TRA 04; TRA 04 assesses on-site separation only."
+  },
+  {
+   "code": "TRA 01",
+   "title": "Alternative modes of transport",
+   "kind": "distinguish",
+   "why": "TRA 01 covers alternative transport facilities on site, whereas TRA 03 covers walkable amenities; cycle parking or EV charging does not count as an amenity.",
+   "one_way": true,
+   "one_way_reason": "Walkable amenities complement sustainable transport in TRA 01; TRA 01 assesses on-site facilities only."
+  },
+  {
+   "code": "MAN 01",
+   "title": "Building user guide",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 MAN 01: Criterion 2h covers access to local amenities in the guide, consistent with amenities recorded in TRA 03."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line stating what the reader will see in that file (annotated route map, floor plan, opening-hours source, or amenity/route photos) and why it matters to the answer. No doubts in 'why'.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row per qualifying amenity type: item = 'category (a-h): amenity description, opening hours, map/photo source', value = 'route distance (<=500m / <=1km / on-site)'. Include excluded or duplicate candidates if checked, and finish with a summary result row."
+ },
+ "outputs": {
+  "spec": "specs/drafts/TRA03/spec.json",
+  "comment": "specs/drafts/TRA03/comment.txt",
+  "notes": "specs/drafts/TRA03/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

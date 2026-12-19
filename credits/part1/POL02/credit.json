@@ -1,0 +1,178 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "POL 02",
+ "title": "Chemical storage",
+ "category": "POL",
+ "max_credits": 2,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "single",
+ "manual": {
+  "section": "Pol 02 Chemical storage",
+  "manual_pages": "242-243",
+  "find_in_text_file": "Pol 02 Chemical storage",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Contain hazardous chemical spills so other building areas stay protected.",
+ "question": "Are all hazardous chemicals stored with containment for at least 110% volume?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Yes",
+   "credits": 2
+  }
+ ],
+ "answer_rule": "Yes (C, 2 credits) only if all hazardous chemicals stored at the asset have adequate spill containment sized for ≥110% of the stored chemicals, supported by photos and capacity confirmation. Otherwise B (No, 0 credits). If no hazardous chemicals are stored in the asset, the issue can be filtered out (criterion 1). Answer letters are A, B, C: Yes is C, not A.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "All",
+   "summary": "Filtering: where no hazardous chemicals are stored in the asset, this issue can be filtered out of the assessment."
+  },
+  {
+   "n": 2,
+   "applies": "C",
+   "summary": "Spill containment may be one mitigation measure or a combination (such as double-skin tanks, drip trays, non-permeable membranes in tank rooms, or bunding). Containment sizing for ≥110% of stored chemicals is specified in the manual Question (p. 242)."
+  }
+ ],
+ "asset_type_note": "If no hazardous chemicals are stored in the asset, this issue can be filtered out of the assessment (manual criterion 1).",
+ "evidence_required": [
+  "Photographic evidence of chemical storage (manual, Evidence table).",
+  "Confirmation that facilities are appropriate to the area they serve (manual, Evidence table, p. 243) and handle ≥110% of stored chemicals (manual Question, p. 242; kit note)."
+ ],
+ "inputs_required": [
+  {
+   "item": "List of every area where hazardous chemicals are stored (room, floor, chemical type, container volume) or dated assessor confirmation that no hazardous chemicals are stored in the asset.",
+   "if_missing": "Do not draft an answer or assume the issue is filtered out. Write notes.md listing what is missing and stop."
+  },
+  {
+   "item": "For each storage area: spill containment measure (double-skin tank, drip tray, non-permeable membrane, bunding) and confirmation it holds ≥110% of the stored chemicals.",
+   "if_missing": "Treat containment as unverified. If hazardous chemicals are present without verified ≥110% containment, answer B (No)."
+  },
+  {
+   "item": "Photos of each hazardous chemical storage area showing containers and containment, with photo number, area and floor.",
+   "if_missing": "Cite only what is photographed or confirmed by dated assessor inspection. Never answer C without photographic evidence."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Without the assessor's chemical storage inventory or dated confirmation that none are stored, stop and ask.",
+  "If the assessor confirms with an inspection date that no hazardous chemicals are stored anywhere in the asset, record that confirmation and recommend filtering out POL 02 (criterion 1).",
+  "Otherwise, list every storage location and its hazardous chemicals (check plant rooms, cleaner stores, maintenance workshops, fuel/oil tanks, and external compounds; see manual Definitions for hazardous chemicals).",
+  "For each area, check for containment measures (criterion 2: double-skin tanks, drip trays, non-permeable membranes, bunding, or equivalent) and verify confirmation that capacity is ≥110% of the chemicals stored.",
+  "Answer C (2 credits) only if every hazardous chemical storage area meets criterion 2 with photos and capacity confirmation. Otherwise answer B (No).",
+  "State in the comment which areas were checked, what containment was found, and the source of each (photo number, specification/document and page, or assessor inspection and date)."
+ ],
+ "traps": [
+  {
+   "text": "Every hazardous chemical store counts, including hazardous chemicals found in the Hazardous Waste List (HWL) of the European Waste Catalogue (EWC) as well as cleaning chemicals, maintenance solvents, water-treatment dosing drums, and fuel/oil tanks.",
+   "source": "manual question and Definitions, p. 243"
+  },
+  {
+   "text": "Containment must hold ≥110% of the chemicals stored. A tray or bund without capacity confirmation relative to stored volume is not enough for C.",
+   "source": "manual question and evidence table"
+  },
+  {
+   "text": "Do not filter the issue out just because no chemical photos exist; filtering requires confirmed absence of hazardous chemicals in the asset.",
+   "source": "manual criterion 1"
+  },
+  {
+   "text": "The Yes option is C (2 credits). Answer A is 'Question not answered' and B is 'No'. Use the letters from credit.json, not from memory.",
+   "source": "manual answer table"
+  },
+  {
+   "text": "A prior answer in a photo index, tracker sheet or earlier register row is not evidence. Work from photos, documents and dated assessor statements only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Are any hazardous chemicals stored anywhere in the asset (plant rooms, cleaner stores, maintenance workshops, external stores, fuel or dosing tanks)? If none, confirm in writing with the inspection date.",
+  "For each storage area, what chemicals and container volumes are stored?",
+  "What spill containment is installed (double-skin tank, drip tray, non-permeable room membrane, bunding), and is its capacity confirmed at ≥110% of the stored chemicals?",
+  "Photograph each chemical storage area showing both the chemical containers and the containment arrangement."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Hazardous chemical storage locations, stored substances and absence confirmation",
+   "owner": "POL 02",
+   "used_by": [
+    "POL 01"
+   ],
+   "rule": "Use the same storage area names, tank or container descriptions, and presence/absence wording across POL 02 and POL 01."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "POL 01",
+   "title": "Minimising watercourse pollution",
+   "kind": "distinguish",
+   "why": "POL 01 addresses pollution control on site drainage to watercourses; POL 02 addresses ≥110% secondary containment for stored hazardous chemicals."
+  },
+  {
+   "code": "RSL 02",
+   "title": "Surface water run-off impact mitigation",
+   "kind": "distinguish",
+   "why": "RSL 02 covers surface water run-off attenuation and discharge, not secondary spill containment for stored chemicals.",
+   "one_way": true,
+   "one_way_reason": "Bunded chemical storage prevents spills reaching RSL 02 surface runoff drainage; RSL 02 assesses runoff rate not chemical bunds."
+  },
+  {
+   "code": "RSC 02",
+   "title": "Reuse and recycling facilities",
+   "kind": "distinguish",
+   "why": "RSC 02 covers waste and recycling facilities; keep general waste storage distinct from hazardous chemical containment areas.",
+   "one_way": true,
+   "one_way_reason": "Hazardous chemical storage is distinct from operational waste/recycling storage in RSC 02; RSC 02 assesses waste facilities not chemical bunds."
+  },
+  {
+   "code": "POL 07",
+   "title": "Inspection of watercourse pollution prevention features",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 POL 07: Part 1 POL 02 identifies stored chemicals/liquids requiring bunded storage; this governs whether bunded areas (option C) apply or can be filtered out under Criterion 1."
+  },
+  {
+   "code": "POL 09",
+   "title": "Land contamination mitigation",
+   "kind": "distinguish",
+   "why": "Cross-part link with Part 2 POL 09: POL 02 addresses safe chemical containment on site; inadequate storage or past leaks identified under POL 02 may indicate potential ground contamination to consider under POL 09."
+  },
+  {
+   "code": "POL 10",
+   "title": "Response to pollution incidents",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 POL 10: Stored chemicals, oils, and fuels identified in POL 02 are potential pollution sources; if present, POL 10 cannot be filtered out and the response plan must address them."
+  },
+  {
+   "code": "RSL 09",
+   "title": "Fire risk management",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 RSL 09: Storage of flammable or hazardous chemicals is a fire hazard that should align with criterion 5(a) (fire hazards and their elimination or control)."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row per storage area: item = 'area: chemical/containers, containment type, source', value = '≥110% verified / unverified / none'. The last row is the result (or 'Filtered out: no hazardous chemicals stored')."
+ },
+ "outputs": {
+  "spec": "specs/drafts/POL02/spec.json",
+  "comment": "specs/drafts/POL02/comment.txt",
+  "notes": "specs/drafts/POL02/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

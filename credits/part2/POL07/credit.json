@@ -1,0 +1,205 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 2,
+  "part_name": "Management Performance"
+ },
+ "code": "POL 07",
+ "title": "Inspection of watercourse pollution prevention features",
+ "category": "POL",
+ "max_credits": 3,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "multi",
+ "manual": {
+  "section": "Pol 07 Inspection of watercourse pollution prevention features",
+  "manual_pages": "371-372",
+  "find_in_text_file": "Pol 07 Inspection of watercourse pollution prevention features",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Keep watercourse pollution-prevention devices maintained and effective.",
+ "question": "Are bunds, light-liquid separators, and grease traps effectively maintained?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Yes, the maintenance policy covers inspection and maintenance of bunded areas",
+   "credits": 1
+  },
+  {
+   "letter": "D",
+   "label": "Yes, the maintenance policy covers light-liquid separators and detailed inspection and maintenance is carried out",
+   "credits": 1
+  },
+  {
+   "letter": "E",
+   "label": "Yes, the maintenance policy covers grease separators and detailed inspection and maintenance is carried out",
+   "credits": 1
+  }
+ ],
+ "answer_rule": "Multi-select (Select all answers that apply). Award 1 credit for each applicable Yes option (C, D, E) demonstrated by both a maintenance policy/contract and an inspection logbook or schedule, up to 3 credits total. Do not combine C, D, or E with A or B. If applicable features exist and none of C, D, or E are achieved, select B (0 credits); select A only when unanswered. Under Criterion 1, any feature not required on site may be filtered out.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "All",
+   "summary": "Filtering: credits for bunded areas, light-liquid separators, or grease separators may be filtered out of the assessment if no liquids requiring bunded storage are stored on site or if the asset does not require those separators."
+  }
+ ],
+ "asset_type_note": "Criterion 1 (Filtering): where no liquids requiring bunded storage are stored on site, or the asset does not require light-liquid separators or grease separators, the associated credit(s) can be filtered out. Confirm non-requirement with Part 1 (POL 01, POL 02) and site/FM evidence before filtering.",
+ "evidence_required": [
+  "Copy of the maintenance policy or contract highlighting the sections relevant to bunding, light-liquid separators and grease separators (manual, Evidence table).",
+  "Copy of logbook or inspection schedule (manual, Evidence table).",
+  "Refer also to the BREEAM evidential requirements section in the Guidance scope where other appropriate evidence types are used."
+ ],
+ "documents_required": [
+  {
+   "document": "Maintenance policy or FM/specialist maintenance contract",
+   "must_show": "Highlighted sections explicitly covering inspection and maintenance of each applicable feature on site (bunded areas, light-liquid separators, and/or grease separators), with current effective/contract dates."
+  },
+  {
+   "document": "Inspection logbook, inspection schedule, or contractor service/emptying records",
+   "must_show": "Dated entries confirming that inspection and maintenance are actually carried out for each applicable feature during the assessment reporting period."
+  },
+  {
+   "document": "Site drainage / chemical storage confirmation (only when filtering out a feature under Criterion 1)",
+   "must_show": "Confirmation that no liquids requiring bunded storage are stored on site and/or that light-liquid separators or grease separators are not required at the asset."
+  }
+ ],
+ "interview_questions": [
+  "Which bunded areas, light-liquid separators (oil/petrol interceptors), and grease separators are installed on site, and where are they located?",
+  "Are any liquids requiring bunded storage kept on site (in plant rooms, external stores, fuel/generator areas, or tenant spaces)? If none, confirm so bunded-area filtering can be verified.",
+  "Who inspects and maintains the bunded areas, light-liquid separators, and grease separators (in-house FM or specialist contractor), and at what scheduled frequency?",
+  "Where are the inspection logbooks, schedules, or contractor service/emptying sheets held, and when was each feature last inspected and maintained?",
+  "If these features fall under a broader FM maintenance contract, how are bund integrity checks and separator inspections/emptying verified in practice?"
+ ],
+ "dating_rules": {
+  "how_dated": "Maintenance policy or contract must carry an issue, review, or contract term date; logbook entries or inspection schedules must record specific inspection and maintenance dates.",
+  "period_covered": "Must cover the current assessment reporting period and active asset operation; the manual does not state a fixed numeric frequency here, so verify logbook entries against the policy/contract schedule and reporting period.",
+  "out_of_date": "An expired maintenance contract, a superseded policy not valid during the assessment period, or a logbook/schedule with no dated entries within the assessment reporting period is out of date and cannot support C, D, or E."
+ },
+ "inputs_required": [
+  {
+   "item": "Confirmed inventory of which features are present or required on site (bunded areas / liquids requiring bunded storage, light-liquid separators, grease separators), aligned with Part 1 (POL 01, POL 02) and site survey.",
+   "if_missing": "Do not filter out any option (C, D, or E) without confirmed Part 1 or site evidence that the feature is not required. Log the missing inventory as a doubt in notes.md."
+  },
+  {
+   "item": "Maintenance policy or FM/specialist contract covering the assessment reporting period.",
+   "if_missing": "Do not award C, D, or E for any feature lacking policy/contract coverage; answer B (No) if applicable features exist and log the gap in notes.md."
+  },
+  {
+   "item": "Dated logbook, inspection schedule, or contractor maintenance records for each applicable feature.",
+   "if_missing": "Do not award C, D, or E on policy wording alone. Answer B (No) for features without execution records and log the gap in notes.md."
+  },
+  {
+   "item": "Notes from FM/building-management interview or site inspection confirming actual inspection and maintenance practice.",
+   "if_missing": "Rely strictly on dated policies, contracts, and logbooks/schedules; log unverified claims in notes.md."
+  }
+ ],
+ "method": [
+  "Check inputs_required and confirm from Part 1 (POL 01, POL 02) and site/FM evidence which of the three features apply to the asset: bunded areas (liquids requiring bunded storage), light-liquid separators, and grease separators.",
+  "Apply Criterion 1 (Filtering): mark a feature as filtered out only if evidence confirms no liquids requiring bunded storage are stored on site or the asset does not require light-liquid or grease separators.",
+  "For each applicable feature, check the maintenance policy or contract (valid for the assessment reporting period) for explicit provisions covering inspection and maintenance of that feature.",
+  "For each applicable feature, check the logbook or inspection schedule for dated records confirming inspection and maintenance are carried out in practice (never accept a policy alone).",
+  "Select all applicable Yes options (C for bunded areas, D for light-liquid separators, E for grease separators) supported by both policy/contract and logbook/schedule evidence (1 credit each). Select B (No) if applicable features exist and none of C, D, or E are achieved.",
+  "Write comment.txt stating which features are present or filtered out, what the policy/contract and logbook/schedule show with dates, and citing exact files and page or section references."
+ ],
+ "traps": [
+  {
+   "text": "Policy alone is not enough: even though option C's label mentions the maintenance policy, the Evidence table for All requires a logbook or inspection schedule in addition to the policy or contract, and options D and E explicitly require detailed inspection and maintenance to be carried out.",
+   "source": "manual Evidence table (page 372); answers D and E"
+  },
+  {
+   "text": "Do not filter out bunded areas (C), light-liquid separators (D), or grease separators (E) without evidence. Criterion 1 permits filtering only where no liquids requiring bunded storage are stored on site or the asset does not require those separators.",
+   "source": "manual criterion 1 (Filtering)"
+  },
+  {
+   "text": "Document dates and the assessment reporting period are critical: an expired contract, an undated policy, or a logbook with no entries in the reporting period cannot support C, D, or E.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "A generic FM maintenance policy that does not specifically mention bunded areas, light-liquid separators, or grease separators does not prove coverage; verify the highlighted clauses in the policy or specialist service contract.",
+   "source": "manual Evidence table (page 372)"
+  },
+  {
+   "text": "Distinguish light-liquid separators (surface water drainage vessels retaining light liquids by gravity/coalescence) from grease separators; assess option D and option E separately.",
+   "source": "manual Definitions (page 372); answers D and E"
+  },
+  {
+   "text": "Never write 'the policy says there are no bunds or separators' when the document simply does not mention them; state only what each document actually says.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Confirm on site whether any liquids requiring bunded storage are kept (oil/fuel tanks, chemical drums, generator/plant rooms) and whether bunded areas are present.",
+  "Check drainage plans and car parks, loading bays, or plant yards for light-liquid separators (oil/petrol interceptors), and photograph covers or inspection chambers.",
+  "Check kitchens, catering units, or food-service areas for grease separators/traps and confirm whether any are installed or required.",
+  "Inspect bunded areas and separator access points for condition, cleanliness, and any on-site inspection tags or logbooks."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Presence and requirement of watercourse pollution prevention features on site (bunded areas, light-liquid separators, grease separators)",
+   "owner": "POL 01",
+   "used_by": [
+    "POL 07"
+   ],
+   "rule": "POL 07 uses the same feature inventory as Part 1 POL 01 to determine which options (C, D, E) apply and which may be filtered out under Criterion 1."
+  },
+  {
+   "fact": "Presence of stored chemicals/liquids requiring bunded storage and bunded areas on site",
+   "owner": "POL 02",
+   "used_by": [
+    "POL 07"
+   ],
+   "rule": "POL 07 aligns with Part 1 POL 02 on whether liquids requiring bunded storage exist on site before filtering out or assessing option C."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "POL 01",
+   "title": "Minimising watercourse pollution",
+   "kind": "shared_fact",
+   "why": "Part 1 POL 01 identifies installed watercourse pollution prevention features (bunds, light-liquid separators, grease separators); POL 07 checks whether those features are covered by maintenance policies and inspection/maintenance logbooks."
+  },
+  {
+   "code": "POL 02",
+   "title": "Chemical storage",
+   "kind": "shared_fact",
+   "why": "Part 1 POL 02 identifies stored chemicals/liquids requiring bunded storage; this governs whether bunded areas (option C) apply or can be filtered out under Criterion 1."
+  },
+  {
+   "code": "POL 10",
+   "title": "Response to pollution incidents",
+   "kind": "distinguish",
+   "why": "POL 07 covers preventive inspection and maintenance of bunded areas and separators, whereas POL 10 covers emergency procedures and equipment for responding to pollution incidents."
+  },
+  {
+   "code": "MAN 03",
+   "title": "Maintenance policies and procedures",
+   "kind": "distinguish",
+   "why": "MAN 03 covers general building maintenance policies and procedures, whereas POL 07 specifically verifies policy/contract coverage and inspection logbooks for bunded areas, light-liquid separators, and grease separators."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file (e.g. highlighted policy clauses, contract scope, dated logbook entries) and why it matters to C, D, E, or filtering. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row per feature (Bunded areas -> C; Light-liquid separators -> D; Grease separators -> E): item = 'feature: applicable/filtered, policy/contract ref, logbook/schedule ref & dates', value = '1 credit' | '0 credits' | 'filtered out'. Final row = total credits (0-3) and selected answer letter(s).",
+  "part2_pack_spec_note": "Part 2 pack spec note: build_credit_doc.py has no dedicated fields for document issue/review dates, period covered, interview records, or separate exemplary credits. Put each document's title, date, and period covered, plus interviewee name/role and interview date, in calc_rows as [item, value] pairs and in why; attach every policy, record, or interview note in files[] with kind='doc'; and record any exemplary credits in answer_label, answer_text, and calc_result while keeping credits_expected as standard credits only."
+ },
+ "outputs": {
+  "spec": "specs/drafts/POL07/spec.json",
+  "comment": "specs/drafts/POL07/comment.txt",
+  "notes": "specs/drafts/POL07/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

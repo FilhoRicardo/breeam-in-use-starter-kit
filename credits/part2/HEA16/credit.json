@@ -1,0 +1,301 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 2,
+  "part_name": "Management Performance"
+ },
+ "code": "HEA 16",
+ "title": "Indoor air quality management",
+ "category": "HEA",
+ "max_credits": 6,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "multi",
+ "manual": {
+  "section": "Hea 16 Indoor air quality management",
+  "manual_pages": "278-282",
+  "find_in_text_file": "Hea 16 Indoor air quality management",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Maintain healthy indoor air via ongoing management procedures.",
+ "question": "Are management processes in place to help maintain good indoor air quality?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Yes, provision of information or training to asset users on how to operate and manage the asset's ventilation systems",
+   "credits": 1
+  },
+  {
+   "letter": "D",
+   "label": "Yes, procedures and plans for cleaning the interior of the asset",
+   "credits": 1
+  },
+  {
+   "letter": "E",
+   "label": "Yes, procedures and plans for inspecting the cleanliness of and for cleaning ventilation system components",
+   "credits": 1
+  },
+  {
+   "letter": "F",
+   "label": "Yes, procurement policies and operation and maintenance procedures specify products that have low or no emissions of pollutants to air",
+   "credits": 1
+  },
+  {
+   "letter": "G",
+   "label": "Yes, procedures and plans for regularly monitoring indoor air quality in occupied spaces",
+   "credits": 1
+  },
+  {
+   "letter": "H",
+   "label": "Yes, procedures or plans that minimise the impacts on the asset's indoor air quality during maintenance, redecoration, refurbishment or construction activities on the asset",
+   "credits": 1
+  }
+ ],
+ "answer_rule": "Select all answers that apply. Each option C to H awards 1 credit (maximum 6 credits) only when every requirement of its own criterion and Criterion 7 (annual review) is met across all areas within assessment scope. Select B (0 credits) if none of C to H is fully met, or A (0 credits) if unassessed.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "C",
+   "summary": "General asset users receive written information (in the Man 01 Building User Guide or equivalent user documentation) on operating ventilation controls including openable windows and reporting IAQ issues, while asset management staff and relevant contractors receive information and training on operating and maintaining all ventilation systems and responding to IAQ problems."
+  },
+  {
+   "n": 2,
+   "applies": "D",
+   "summary": "Interior cleaning procedures and plans define daily, weekly, and monthly tasks with dated cleaning records, regular deep cleaning of high-use flooring and mats, appropriate low-impact cleaning equipment and materials (such as HEPA vacuums, lint-free cloths, and suitable chemicals), and training requirements with records for cleaning personnel."
+  },
+  {
+   "n": 3,
+   "applies": "E",
+   "summary": "Inspection and cleaning procedures and plans cover all applicable ventilation components present (AHUs, ductwork, filters, humidifiers, heating and cooling coils, heat recovery units, air intakes/extracts/exhausts, terminal units, and decentralised units such as fan-coil or induction units) at frequencies complying with EN 15780:2011, Table 8.2 of ANSI/ASHRAE Standard 62.1-2016, or an equivalent local standard."
+  },
+  {
+   "n": 4,
+   "applies": "F",
+   "summary": "Procurement policies and operation and maintenance procedures cover products such as interior paints and coatings, adhesives and sealants, flooring and carpet, furniture, and cleaning products, addressing at minimum VVOCs (including formaldehyde) and VOCs and setting selection criteria referencing active local or international low-emission standards, testing protocols, or labels."
+  },
+  {
+   "n": 5,
+   "applies": "G",
+   "summary": "Indoor air quality monitoring procedures and plans incorporate at least annual pollutant measurements (CO2 plus at least two other pollutants such as PM, TVOC, formaldehyde, CO, NOx, or radon via representative sampling or real-time sensor networks), occupant IAQ perception surveys, moisture and condensation inspections of the envelope, plumbing, and HVAC, ventilation rate and intake/exhaust airflow evaluations, plus a user IAQ complaint log and corrective action procedures."
+  },
+  {
+   "n": 6,
+   "applies": "H",
+   "summary": "Procedures and plans for maintenance, redecoration, refurbishment, or construction works include appropriate IAQ protection measures such as shutting off ventilation, closing intakes and sealing ductwork, using dust-guarded or HEPA-filtered tools, regular and enhanced cleaning, post-work duct cleaning and filter changes, work scheduling and physical isolation, positive pressurisation of occupied spaces, and dirt-tracking controls."
+  },
+  {
+   "n": 7,
+   "applies": "C-H",
+   "summary": "All policies, procedures, and plans are reviewed at least annually, or sooner following significant changes to occupant numbers, working practices, or space use."
+  }
+ ],
+ "evidence_required": [
+  "Copies of relevant policies, procedures, and plans and associated records (manual Evidence table, page 282)."
+ ],
+ "documents_required": [
+  {
+   "document": "Building User Guide (Man 01) or written occupant guidance, plus staff and contractor ventilation O&M training materials and records",
+   "must_show": "Guidance for general users on ventilation controls (including openable windows) and reporting IAQ issues, plus technical O&M training and IAQ incident response procedures for staff and contractors (Criterion 1)."
+  },
+  {
+   "document": "Interior cleaning procedures, plans, equipment/chemical specifications, dated cleaning records, and cleaner training records",
+   "must_show": "Daily, weekly, and monthly task frequencies with dated execution logs, deep cleaning schedules for high-use flooring, low-impact equipment and product specs (e.g. HEPA vacuums, lint-free cloths), and cleaning staff training records (Criterion 2)."
+  },
+  {
+   "document": "Ventilation system inspection and cleaning procedures, schedules, and maintenance logs",
+   "must_show": "Coverage of all ventilation components present in the asset and inspection/cleaning frequencies aligned with EN 15780:2011, ANSI/ASHRAE 62.1-2016 Table 8.2, or an equivalent local standard (Criterion 3)."
+  },
+  {
+   "document": "Procurement policies and operation and maintenance procedures for low-emission products",
+   "must_show": "Coverage of interior paints/coatings, adhesives/sealants, flooring/carpet, furniture, and cleaning products (not exhaustive), explicit limits/criteria for VVOCs (including formaldehyde) and VOCs, and references to active local or international low-emission standards, testing protocols, or labels (Criterion 4)."
+  },
+  {
+   "document": "IAQ monitoring procedures and plans plus annual monitoring, survey, inspection, airflow, and complaint records",
+   "must_show": "Annual results for CO2 and at least two other pollutants (representative sampling or real-time sensor networks), occupant IAQ perception survey outputs, envelope/plumbing/HVAC moisture inspections, intake/exhaust airflow and ventilation rate evaluations, a user complaint log, and problem-response actions (Criterion 5)."
+  },
+  {
+   "document": "Maintenance, redecoration, refurbishment, and construction IAQ management procedures or plans",
+   "must_show": "Asset-specific dust, ventilation-isolation, sealing, cleaning, filter-replacement, pressurisation, and dirt-tracking controls (e.g. referencing SMACNA IAQ Guidelines for Occupied Buildings Under Construction where applicable) (Criterion 6)."
+  },
+  {
+   "document": "Document-control headers or annual review logs for all IAQ policies, procedures, and plans",
+   "must_show": "Dated evidence that every relied-upon policy, procedure, and plan was reviewed within the last 12 months, or sooner if occupant numbers, working practices, or space use changed significantly (Criterion 7)."
+  }
+ ],
+ "interview_questions": [
+  "When was each IAQ policy, procedure, and plan last reviewed, and have there been significant changes in occupant numbers, working practices, or space use since that review?",
+  "How do building users receive instructions on operating ventilation controls or openable windows, and how do they report IAQ issues in practice?",
+  "What training do FM staff and external HVAC contractors receive on operating and maintaining the asset's ventilation systems and acting on IAQ problems?",
+  "Which cleaning equipment and chemicals are used on site, and where are the dated daily/weekly/monthly cleaning logs and cleaner training records held?",
+  "Which standard (EN 15780:2011, ANSI/ASHRAE 62.1-2016 Table 8.2, or local equivalent) governs your ventilation ductwork and AHU inspection/cleaning frequencies, and when were components last inspected or cleaned?",
+  "How do procurement and FM teams enforce low-VOC and low-VVOC selection criteria when purchasing paints, adhesives, flooring, furniture, and cleaning products?",
+  "How is annual IAQ monitoring conducted (point sampling or real-time sensors, which pollutants beyond CO2), when were occupant surveys, moisture checks, and airflow checks last completed, and what actions followed any complaints or exceedances?",
+  "During recent maintenance, redecoration, or refurbishment works, which IAQ controls (vent sealing, HEPA extraction, barrier isolation, extra cleaning, filter changes) were implemented in practice?"
+ ],
+ "dating_rules": {
+  "how_dated": "Every policy, procedure, plan, cleaning log, training record, monitoring report, occupant survey, moisture/airflow inspection report, and IAQ complaint log must carry an explicit issue, review, or execution date.",
+  "period_covered": "Criterion 7 requires policies, procedures, and plans to be reviewed at least every 12 months (or sooner upon significant changes in occupancy, working practices, or space use); Criterion 5 requires IAQ monitoring, occupant surveys, moisture inspections, and airflow evaluations at least annually; Criterion 2 requires dated cleaning logs spanning the assessment reporting period.",
+  "out_of_date": "Any policy, procedure, or plan lacking evidence of review within the 12 months prior to assessment (or since a significant change), or any annual IAQ monitoring, survey, moisture, or airflow record older than 12 months or undated, cannot support an affirmative answer."
+ },
+ "inputs_required": [
+  {
+   "item": "Assessment scope (all areas under asset management control) and the asset's ventilation strategy and installed ventilation components (from ENE 08, HEA 08, and the Facts sheet).",
+   "if_missing": "Stop and log missing scope or ventilation details in notes.md before deciding options C, E, or G; do not assume components are absent without assessor confirmation."
+  },
+  {
+   "item": "Assessment reporting period dates and confirmation of whether occupant numbers, working practices, or space use changed significantly during the period.",
+   "if_missing": "Log the missing reporting period or change status in notes.md; do not confirm Criterion 7 compliance without verifying the 12-month review window."
+  },
+  {
+   "item": "Copies of all relevant IAQ policies, procedures, plans, Building User Guide / user guidance, staff/contractor training materials, and procurement specs, each dated with last review date.",
+   "if_missing": "Omit any option whose governing document or review date is missing and record the gap in notes.md."
+  },
+  {
+   "item": "Dated operational records for the reporting period (cleaning logs and cleaner training records, ventilation inspection/cleaning logs, annual IAQ pollutant/survey/moisture/airflow/complaint records) and FM interview notes.",
+   "if_missing": "Do not accept an unverified policy or procedure as proof of practice; omit any option lacking required operational records and log the gap in notes.md."
+  }
+ ],
+ "method": [
+  "Check inputs_required and the assessment scope (Methodology, page 282): confirm all areas under asset management control and the asset's ventilation systems from ENE 08, HEA 08, and the Facts sheet.",
+  "Check Criterion 7 first for every submitted document: verify explicit issue and review dates within the last 12 months (or since any significant change in occupancy, working practices, or space use). Exclude undated or expired documents.",
+  "Evaluate options C to H independently using documents_required, dated operational records, interview notes, and site photos; never infer missing sub-criteria from document titles.",
+  "Verify that policies and procedures are tailored to the asset's characteristics (location, layout, usage, external air quality, internal pollutant sources, ventilation strategy) and cover all in-scope areas.",
+  "Select every option C to H whose criterion and Criterion 7 are completely met (1 credit each, up to 6). If none is met, select B (0 credits).",
+  "Record in comment.txt exactly what each cited document states, its date/review date, and the associated records/photos; log all doubts or missing items in notes.md."
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file, the document or review date it bears, and which option (C-H) or criterion it supports. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. Include one row per option C through H: item = 'Option <letter> (<topic>): evidence and records verified, document/review dates, source', value = 'met (1)' or 'not met (0)'. Add a row for Criterion 7 review check and a final row 'Total HEA 16 credits (selected options)' with the integer sum (0 to 6).",
+  "part2_pack_spec_note": "Part 2 pack spec note: build_credit_doc.py has no dedicated fields for document issue/review dates, period covered, interview records, or separate exemplary credits. Put each document's title, date, and period covered, plus interviewee name/role and interview date, in calc_rows as [item, value] pairs and in why; attach every policy, record, or interview note in files[] with kind='doc'; and record any exemplary credits in answer_label, answer_text, and calc_result while keeping credits_expected as standard credits only."
+ },
+ "traps": [
+  {
+   "text": "Criterion 7 applies to all options C to H: an undated policy/plan, or one not reviewed within the last 12 months (or sooner after significant changes to occupant numbers, working practices, or space use), disqualifies every option relying on it.",
+   "source": "manual criterion 7 (page 281)"
+  },
+  {
+   "text": "Written procedures alone are not enough where execution or provision is required: Option C requires information/training actually provided to users and staff/contractors; Option D requires dated cleaning logs and cleaner training records; Option G requires documented annual monitoring, surveys, moisture checks, airflow evaluations, and a complaint log.",
+   "source": "manual criteria 1, 2, 5 and Evidence table (pages 279-282)"
+  },
+  {
+   "text": "Each option C to H is all-or-nothing: for example, Option G cannot be awarded if CO2 is monitored without at least two additional pollutants, or if pollutant testing lacks occupant IAQ surveys, moisture/condensation inspections, or intake/exhaust airflow evaluations.",
+   "source": "manual criteria 1-6 (pages 279-281)"
+  },
+  {
+   "text": "For Option E, procedures must cover every listed ventilation component present in the asset (cross-checked with ENE 08 and HEA 08) and specify frequencies compliant with EN 15780:2011, ASHRAE 62.1-2016 Table 8.2, or an equivalent local standard; generic PPM schedules without standard-aligned frequencies fail.",
+   "source": "manual criterion 3 (pages 279-280)"
+  },
+  {
+   "text": "For Option F, policies and O&M procedures must explicitly address VVOCs (including formaldehyde) and VOCs and specify selection criteria referencing active standards, testing protocols, or ecolabels; vague sustainability statements fail.",
+   "source": "manual criterion 4 and Methodology (pages 280-282)"
+  },
+  {
+   "text": "Procedures and plans must be asset-specific and cover all areas within assessment scope under asset management control, not only a subset of floors or common areas.",
+   "source": "manual Methodology (page 282)"
+  },
+  {
+   "text": "Never write that a document 'says there is no X' when it simply does not mention X; state only what each document actually contains, and treat prior register or tracker answers as non-evidence.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Check whether written ventilation control instructions (including openable windows) and IAQ reporting instructions are accessible to building users (e.g. Building User Guide or notices) and photograph an example.",
+  "Verify which ventilation system components exist on site (AHUs, ductwork, filters, humidifiers, heating/cooling coils, heat recovery units, air intakes/extracts/exhausts, fan-coil/terminal units) and whether occupied spaces have openable windows.",
+  "Inspect cleaning stores to check whether HEPA vacuums, lint-free cloths, and low-emission cleaning products are actually in use, and photograph product labels and on-site cleaning sign-off logs.",
+  "Check occupied spaces for real-time IAQ sensors (identifying which pollutants beyond CO2 are monitored) and check HVAC units, plumbing, and the building envelope for signs of moisture or condensation.",
+  "If any maintenance, redecoration, or refurbishment works are underway during the visit, photograph whether IAQ controls (sealed vents/ducts, physical barriers, HEPA dust extraction, entrance mats) are implemented."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Asset ventilation strategy and installed ventilation components (AHUs, ductwork, heat recovery, terminal/fan-coil units, air intakes/exhausts, openable windows)",
+   "owner": "ENE 08",
+   "used_by": [
+    "HEA 16",
+    "HEA 08"
+   ],
+   "rule": "HEA 16 Criteria 1, 3, 5, and 6 must match the ventilation strategy and components recorded under ENE 08 and HEA 08."
+  },
+  {
+   "fact": "Installed CO2 sensors in occupied spaces (locations and logging capability)",
+   "owner": "HEA 09",
+   "used_by": [
+    "HEA 16"
+   ],
+   "rule": "CO2 sensors recorded in HEA 09 may satisfy the CO2 element of HEA 16 Criterion 5 if part of documented annual/real-time monitoring, but cannot replace the two additional pollutants, occupant surveys, moisture checks, or airflow evaluations."
+  },
+  {
+   "fact": "Part 2 assessment reporting period (12-month window for annual policy reviews and operational records)",
+   "owner": "MAN 03",
+   "used_by": [
+    "HEA 16",
+    "HEA 14"
+   ],
+   "rule": "All Part 2 credits evaluate document review dates and annual operational records against the same assessment reporting period."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "ENE 08",
+   "title": "Ventilation",
+   "kind": "shared_fact",
+   "why": "Defines the asset's ventilation strategy and installed mechanical/natural ventilation components that HEA 16 Criteria 1, 3, 5, and 6 must cover."
+  },
+  {
+   "code": "HEA 08",
+   "title": "Ventilation system air intakes and exhausts",
+   "kind": "shared_fact",
+   "why": "Air intakes, extracts, and exhausts assessed in HEA 08 must be included in HEA 16 Criterion 3 cleaning plans, Criterion 5 airflow evaluations, and Criterion 6 works isolation."
+  },
+  {
+   "code": "HEA 09",
+   "title": "Carbon dioxide sensors",
+   "kind": "shared_fact",
+   "why": "Real-time CO2 sensor networks verified in HEA 09 can support HEA 16 Criterion 5 CO2 monitoring, but Criterion 5 also requires at least two other pollutants, surveys, moisture inspections, and airflow checks."
+  },
+  {
+   "code": "HEA 10",
+   "title": "Carbon monoxide detection",
+   "kind": "distinguish",
+   "why": "HEA 10 covers life-safety CO detection near combustion sources or enclosed car parks, whereas HEA 16 Criterion 5 concerns annual IAQ pollutant monitoring across representative occupied spaces."
+  },
+  {
+   "code": "MAN 03",
+   "title": "Maintenance policies and procedures",
+   "kind": "distinguish",
+   "why": "MAN 03 covers general building maintenance policies and procedures; generic PPM schedules do not satisfy HEA 16 unless they meet specific IAQ cleaning standards, low-emission product rules, monitoring, and works controls.",
+   "one_way": true,
+   "one_way_reason": "Distinguishes IAQ management plans from general building maintenance; MAN 03 does not assess IAQ monitoring."
+  },
+  {
+   "code": "HEA 14",
+   "title": "Thermal comfort",
+   "kind": "shared_fact",
+   "why": "Both Part 2 IEQ credits share the assessment reporting period and often use combined annual occupant perception surveys; keep thermal comfort findings distinct from IAQ pollutant and ventilation findings."
+  },
+  {
+   "code": "POL 03",
+   "title": "Local air quality",
+   "kind": "distinguish",
+   "why": "POL 03 addresses local/external air quality, whereas HEA 16 addresses indoor air quality management; HEA 16 methodology notes external air quality only as context for tailoring IAQ plans."
+  }
+ ],
+ "outputs": {
+  "spec": "specs/drafts/HEA16/spec.json",
+  "comment": "specs/drafts/HEA16/comment.txt",
+  "notes": "specs/drafts/HEA16/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

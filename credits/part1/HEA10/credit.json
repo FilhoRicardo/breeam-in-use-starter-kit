@@ -1,0 +1,225 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "HEA 10",
+ "title": "Carbon monoxide detection",
+ "category": "HEA",
+ "max_credits": 2,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "multi",
+ "manual": {
+  "section": "Hea 10 Carbon monoxide detection",
+  "manual_pages": "69-71",
+  "find_in_text_file": "Hea 10 Carbon monoxide detection",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Protect occupants from carbon monoxide near combustion plant or garages.",
+ "question": "Are CO detectors and alarms fitted in combustion spaces and enclosed parking?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Yes, in all spaces containing combustion appliances",
+   "credits": 1
+  },
+  {
+   "letter": "D",
+   "label": "Yes, in all enclosed parking areas",
+   "credits": 1
+  }
+ ],
+ "answer_rule": "Select all answers that apply (C = 1 credit, D = 1 credit, maximum 2 credits; A or B = 0 credits). Award C only if every space with a combustion appliance and any sleeping room with a passing flue meets all criteria. Award D only if every enclosed parking area in scope meets all criteria. If either or both are absent (confirmed in writing), the associated credit(s) can be filtered out under criterion 1. Partial coverage never earns a credit; select B if neither applies.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "C, D",
+   "summary": "Filtering: where the asset has no combustion appliances or no enclosed parking areas, the associated credit(s) can be filtered out of the assessment."
+  },
+  {
+   "n": 2,
+   "applies": "C, D",
+   "summary": "Systems must alert users to acute carbon monoxide levels (not merely monitor low levels) across every space containing a combustion appliance (such as heating, water heating, or cooking), every sleeping room traversed by a combustion flue, and all enclosed parking areas in scope."
+  },
+  {
+   "n": 3,
+   "applies": "C, D",
+   "summary": "Detectors and alarms must be permanently installed (sealed life-long battery or mains-connected with a built-in sounder or central panel link) and incorporate a working-life expiry warning or, if mains-connected, a sensor failure warning."
+  },
+  {
+   "n": 4,
+   "applies": "C, D",
+   "summary": "Systems must be installed and maintained per manufacturer instructions and suitable for the commercial asset type and space; domestic models are allowed only where manufacturer instructions explicitly permit commercial use in that asset type."
+  },
+  {
+   "n": 5,
+   "applies": "C, D",
+   "summary": "Detectors in spaces not normally frequented by asset users, such as boiler rooms or car parks, should be linked to a visual or audible alarm or control panel at a staffed location such as reception."
+  },
+  {
+   "n": 6,
+   "applies": "C",
+   "summary": "Providing carbon monoxide detection does not substitute for correct installation and regular servicing of combustion appliances."
+  }
+ ],
+ "asset_type_note": "If no combustion appliances or enclosed parking areas are present in the asset, the associated credit(s) can be filtered out of the assessment (manual criterion 1).",
+ "evidence_required": [
+  "Photographic evidence of the detection and alarm system(s) (manual, Evidence table).",
+  "Specifications, procedures or monitoring logs for the detection and alarm system(s) (manual, Evidence table).",
+  "Diagrams, photographs or plans indicating location of combustion appliances and enclosed car parks and associated carbon monoxide detectors (manual, Evidence table).",
+  "Confirmation from the asset owner or management team where no combustion appliances are installed or where there are no enclosed parking areas (manual, Evidence table)."
+ ],
+ "inputs_required": [
+  {
+   "item": "List of every space containing a combustion appliance (heating, hot water, cooking, plant) and any sleeping accommodation with a passing flue, OR written confirmation from the asset owner or management team that no combustion appliances exist.",
+   "if_missing": "Do not draft C or claim filtering for C. Write notes.md listing the missing combustion inventory or confirmation."
+  },
+  {
+   "item": "List of every enclosed parking area within assessment scope (e.g. underground or enclosed car parks), OR written confirmation from the asset owner or management team that none exist.",
+   "if_missing": "Do not draft D or claim filtering for D. Write notes.md listing the missing parking scope confirmation."
+  },
+  {
+   "item": "For each applicable space or car park: detector photos, manufacturer specifications (power, permanent installation, end-of-life or sensor-failure warning, commercial suitability), location plans/diagrams, maintenance logs, and evidence of staffed-location alarm linkage for infrequently occupied spaces.",
+   "if_missing": "Award C or D only where every required criterion is evidenced across all spaces in that category; otherwise give B and record gaps in notes.md."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Verify the combustion-appliance space list and enclosed parking scope (or written absence confirmations).",
+  "Check filtering (criterion 1): if written owner/management confirmation shows no combustion appliances, note C as filtered out; if none for enclosed parking, note D as filtered out.",
+  "For C (combustion appliances): check that every space with a combustion appliance and any sleeping room crossed by a flue has a permanently installed acute-level CO detector/alarm (criteria 2a, 2b, 3), suitable for commercial use and maintained per manufacturer instructions (criterion 4), and should be linked to a staffed-location panel if in an infrequently occupied space such as a boiler room (criterion 5).",
+  "For D (enclosed parking): check that all enclosed parking areas in scope have permanently installed acute-level CO detectors/alarms (criteria 2c, 3), suitable and maintained per manufacturer instructions (criterion 4), and should be linked to a visual/audible alarm or control panel at a staffed location (criterion 5).",
+  "Select all applicable answers: C (1 credit) and/or D (1 credit) only where full compliance is evidenced; otherwise B (0 credits).",
+  "State in comment.txt what spaces were assessed or confirmed absent, detector installation and panel-link details, and exact evidence sources."
+ ],
+ "traps": [
+  {
+   "text": "Carbon dioxide (CO2) ventilation sensors or low-level air-quality monitors do not detect acute carbon monoxide levels and do not count for HEA 10.",
+   "source": "manual criterion 2"
+  },
+  {
+   "text": "Non-permanent or replaceable-battery units fail criterion 3. Detectors must be permanently installed (sealed life-long battery or mains-wired) with an end-of-life or sensor-failure warning.",
+   "source": "manual criterion 3"
+  },
+  {
+   "text": "Domestic CO detectors cannot be accepted in commercial spaces unless manufacturer instructions explicitly allow commercial application in that asset type.",
+   "source": "manual criterion 4"
+  },
+  {
+   "text": "Detectors in boiler rooms, plant rooms, or enclosed car parks should be linked to a visual/audible alarm or control panel at a staffed location (such as reception) (manual criterion 5).",
+   "source": "manual criterion 5"
+  },
+  {
+   "text": "Check all combustion appliances (including hot water and cooking) and any flues passing through sleeping rooms, not only the main space-heating boiler room.",
+   "source": "manual criterion 2"
+  },
+  {
+   "text": "Do not claim filtering out C or D without written confirmation from the asset owner or management team.",
+   "source": "manual criterion 1 and Evidence table"
+  },
+  {
+   "text": "Appliance servicing records alone do not replace CO detection, and prior answers in a tracker sheet or register row are not evidence.",
+   "source": "manual criterion 6; kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "List every space containing a combustion appliance (heating, hot water, cooking, generators) and check if any flue passes through sleeping accommodation. If none exist, obtain written confirmation from the owner or management team.",
+  "Confirm whether any enclosed or underground parking areas exist within the assessment scope. If none exist, obtain written confirmation from the owner or management team.",
+  "In each combustion space and enclosed parking area, photograph the permanently installed CO detector, its mounting/power connection, and any warning indicators.",
+  "For detectors in boiler rooms, plant rooms, or car parks, verify and photograph the linked visual/audible alarm or control panel at a staffed location (e.g. reception).",
+  "Collect detector specifications/datasheets (confirming acute CO alerting, end-of-life/failure warning, and commercial suitability), location plans, and maintenance logs."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Inventory of spaces containing combustion appliances (heating, hot water, cooking, plant) and flues through sleeping areas",
+   "owner": "HEA 10",
+   "used_by": [
+    "HEA 10",
+    "ENE 06",
+    "ENE 09",
+    "POL 03"
+   ],
+   "rule": "Combustion heating or hot-water equipment recorded in ENE 06, ENE 09, or POL 03 must match HEA 10; electric-only claims must be consistent across all four."
+  },
+  {
+   "fact": "Presence and scope of enclosed parking areas",
+   "owner": "HEA 10",
+   "used_by": [
+    "HEA 10"
+   ],
+   "rule": "Record whether enclosed parking is present in scope, or cite written owner/management confirmation if absent."
+  },
+  {
+   "fact": "Distinction between CO detectors, CO2 sensors, and general building alarm panels",
+   "owner": "HEA 10",
+   "used_by": [
+    "HEA 10",
+    "HEA 09",
+    "RSL 05"
+   ],
+   "rule": "Do not count CO2 sensors (HEA 09) or general/security alarms (RSL 05) as CO detection unless dedicated acute CO detectors are confirmed."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "ENE 06",
+   "title": "Heating",
+   "kind": "shared_fact",
+   "why": "Combustion space-heating equipment identified in ENE 06 defines spaces requiring CO detection under criterion 2a (or confirms non-combustion heating if filtering C)."
+  },
+  {
+   "code": "ENE 09",
+   "title": "Hot water",
+   "kind": "shared_fact",
+   "why": "Combustion water-heating appliances identified in ENE 09 define spaces requiring CO detection under criterion 2a (or confirm electric-only hot water if filtering C)."
+  },
+  {
+   "code": "HEA 09",
+   "title": "Carbon dioxide sensors",
+   "kind": "distinguish",
+   "why": "CO2 sensors monitor indoor ventilation levels and do not detect acute carbon monoxide; never count CO2 sensors toward HEA 10."
+  },
+  {
+   "code": "POL 03",
+   "title": "Local air quality",
+   "kind": "shared_fact",
+   "why": "Combustion plant recorded for local air quality emissions must match the combustion appliance spaces assessed in HEA 10."
+  },
+  {
+   "code": "RSL 05",
+   "title": "Alarm systems",
+   "kind": "distinguish",
+   "why": "General security or emergency alarm systems do not substitute for acute CO detection, though staffed control panels (criterion 5) should align with asset alarm descriptions."
+  },
+  {
+   "code": "HEA 16",
+   "title": "Indoor air quality management",
+   "kind": "distinguish",
+   "why": "Cross-part link with Part 2 HEA 16: HEA 10 covers life-safety CO detection near combustion sources or enclosed car parks, whereas HEA 16 Criterion 5 concerns annual IAQ pollutant monitoring across representative occupied spaces."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. Include rows for combustion appliance spaces (covered vs total, or confirmed absent/filtered), enclosed parking areas (covered vs total, or confirmed absent/filtered), detector compliance (permanent/warning/commercial suitability and staffed-panel link), and a final result row showing selected letter(s) and total credits."
+ },
+ "outputs": {
+  "spec": "specs/drafts/HEA10/spec.json",
+  "comment": "specs/drafts/HEA10/comment.txt",
+  "notes": "specs/drafts/HEA10/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

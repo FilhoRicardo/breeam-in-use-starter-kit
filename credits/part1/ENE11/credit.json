@@ -1,0 +1,464 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "ENE 11",
+ "title": "Installed controls",
+ "category": "ENE",
+ "max_credits": 4,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "points",
+ "manual": {
+  "section": "Ene 11 Installed controls",
+  "manual_pages": "131-133",
+  "find_in_text_file": "Ene 11 Installed controls",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Cut wasted operational energy and carbon using effective HVAC controls.",
+ "question": "Which zoning, modulation, interlock, airflow, temp, and humidity controls exist?",
+ "answers": [
+  {
+   "letter": "A",
+   "sub_question": 1,
+   "label": "Asset does not have both heating and cooling",
+   "points_awarded": 0,
+   "points_available": 0,
+   "filtered": true,
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "sub_question": 1,
+   "label": "Yes, with communication between controllers",
+   "points_awarded": 3,
+   "points_available": 3,
+   "filtered": false,
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "sub_question": 1,
+   "label": "Yes, by thermostatic values or an electronic controller",
+   "points_awarded": 2,
+   "points_available": 3,
+   "filtered": false,
+   "credits": 0
+  },
+  {
+   "letter": "D",
+   "sub_question": 1,
+   "label": "No",
+   "points_awarded": 0,
+   "points_available": 3,
+   "filtered": false,
+   "credits": 0
+  },
+  {
+   "letter": "E",
+   "sub_question": 2,
+   "label": "Asset does not have both heating and cooling",
+   "points_awarded": 0,
+   "points_available": 0,
+   "filtered": true,
+   "credits": 0
+  },
+  {
+   "letter": "F",
+   "sub_question": 2,
+   "label": "Indoor temperature control",
+   "points_awarded": 3,
+   "points_available": 3,
+   "filtered": false,
+   "credits": 0
+  },
+  {
+   "letter": "G",
+   "sub_question": 2,
+   "label": "Outside temperature compensation control",
+   "points_awarded": 2,
+   "points_available": 3,
+   "filtered": false,
+   "credits": 0
+  },
+  {
+   "letter": "H",
+   "sub_question": 2,
+   "label": "No control",
+   "points_awarded": 0,
+   "points_available": 3,
+   "filtered": false,
+   "credits": 0
+  },
+  {
+   "letter": "I",
+   "sub_question": 3,
+   "label": "Asset does not have both heating and cooling",
+   "points_awarded": 0,
+   "points_available": 0,
+   "filtered": true,
+   "credits": 0
+  },
+  {
+   "letter": "J",
+   "sub_question": 3,
+   "label": "Total interlock",
+   "points_awarded": 3,
+   "points_available": 3,
+   "filtered": false,
+   "credits": 0
+  },
+  {
+   "letter": "K",
+   "sub_question": 3,
+   "label": "Partial interlock",
+   "points_awarded": 2,
+   "points_available": 3,
+   "filtered": false,
+   "credits": 0
+  },
+  {
+   "letter": "L",
+   "sub_question": 3,
+   "label": "No interlock",
+   "points_awarded": 0,
+   "points_available": 3,
+   "filtered": false,
+   "credits": 0
+  },
+  {
+   "letter": "M",
+   "sub_question": 4,
+   "label": "No mechanical ventilation or heating or cooling distributed by air",
+   "points_awarded": 0,
+   "points_available": 0,
+   "filtered": true,
+   "credits": 0
+  },
+  {
+   "letter": "N",
+   "sub_question": 4,
+   "label": "Demand or presence dependent air flow control at room level",
+   "points_awarded": 3,
+   "points_available": 3,
+   "filtered": false,
+   "credits": 0
+  },
+  {
+   "letter": "O",
+   "sub_question": 4,
+   "label": "Time dependent air flow control at room level",
+   "points_awarded": 2,
+   "points_available": 3,
+   "filtered": false,
+   "credits": 0
+  },
+  {
+   "letter": "P",
+   "sub_question": 4,
+   "label": "No air flow control at room level",
+   "points_awarded": 0,
+   "points_available": 3,
+   "filtered": false,
+   "credits": 0
+  },
+  {
+   "letter": "Q",
+   "sub_question": 5,
+   "label": "No heating or cooling distributed by air",
+   "points_awarded": 0,
+   "points_available": 0,
+   "filtered": true,
+   "credits": 0
+  },
+  {
+   "letter": "R",
+   "sub_question": 5,
+   "label": "Variable set point with load compensation of supply air temperature",
+   "points_awarded": 3,
+   "points_available": 3,
+   "filtered": false,
+   "credits": 0
+  },
+  {
+   "letter": "S",
+   "sub_question": 5,
+   "label": "Variable set point with outdoor temperature compensation of supply air temperature",
+   "points_awarded": 2,
+   "points_available": 3,
+   "filtered": false,
+   "credits": 0
+  },
+  {
+   "letter": "T",
+   "sub_question": 5,
+   "label": "Constant set point for supply air temperature",
+   "points_awarded": 1,
+   "points_available": 3,
+   "filtered": false,
+   "credits": 0
+  },
+  {
+   "letter": "U",
+   "sub_question": 5,
+   "label": "No control of air supply temperature",
+   "points_awarded": 0,
+   "points_available": 3,
+   "filtered": false,
+   "credits": 0
+  },
+  {
+   "letter": "V",
+   "sub_question": 6,
+   "label": "No humidification provided in the asset",
+   "points_awarded": 0,
+   "points_available": 0,
+   "filtered": true,
+   "credits": 0
+  },
+  {
+   "letter": "W",
+   "sub_question": 6,
+   "label": "Room or exhaust or supply air humidity control",
+   "points_awarded": 3,
+   "points_available": 3,
+   "filtered": false,
+   "credits": 0
+  },
+  {
+   "letter": "X",
+   "sub_question": 6,
+   "label": "Supply air humidity limitation",
+   "points_awarded": 2,
+   "points_available": 3,
+   "filtered": false,
+   "credits": 0
+  },
+  {
+   "letter": "Y",
+   "sub_question": 6,
+   "label": "No air humidity control",
+   "points_awarded": 0,
+   "points_available": 3,
+   "filtered": false,
+   "credits": 0
+  }
+ ],
+ "answer_rule": "Select one option for each of sub-questions 1-6. Filtered sub-questions have 0 points available. Sum points awarded across non-filtered sub-questions, divide by total points available, multiply by 100, and read credits from Table 22: >=20% = 1 credit, >=40% = 2 credits, >=60% = 3 credits, >=80% = 4 credits. Never round across a threshold.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "A-D",
+   "summary": "Sub-question 1 awards 3 points if room or zone internal temperature controllers communicate, 2 points for thermostatic valves or electronic controllers without communication, and 0 for none; filtered if the asset does not have both heating and cooling (manual pp. 131, 133)."
+  },
+  {
+   "n": 2,
+   "applies": "E-H",
+   "summary": "Sub-question 2 awards 3 points for indoor temperature control modulating heat and cooling generator output, 2 points for outside temperature compensation control, and 0 for no control; filtered if the asset does not have both heating and cooling (manual pp. 131, 133)."
+  },
+  {
+   "n": 3,
+   "applies": "I-L",
+   "summary": "Sub-question 3 awards 3 points for total interlock and 2 points for partial interlock preventing heating and cooling from operating simultaneously, and 0 for no interlock; filtered if the asset does not have both heating and cooling (manual pp. 131-133, Definitions)."
+  },
+  {
+   "n": 4,
+   "applies": "M-P",
+   "summary": "Sub-question 4 awards 3 points for demand or presence dependent room-level air flow control, 2 points for time dependent room-level control, and 0 for none; filtered if there is no mechanical ventilation and no air-distributed heating or cooling (manual pp. 132-133)."
+  },
+  {
+   "n": 5,
+   "applies": "Q-U",
+   "summary": "Sub-question 5 awards 3 points for load-compensated variable supply air temperature set point, 2 for outdoor-compensated variable set point, 1 for constant set point, and 0 for none; filtered if heating or cooling is not distributed by air (manual pp. 132-133)."
+  },
+  {
+   "n": 6,
+   "applies": "V-Y",
+   "summary": "Sub-question 6 awards 3 points for room, exhaust, or supply air humidity control, 2 points for supply air humidity limitation, and 0 for none; filtered if no humidification is provided in the asset (manual pp. 132-133)."
+  },
+  {
+   "n": 7,
+   "applies": "All",
+   "summary": "Table 22 awards 1 credit for >=20%, 2 credits for >=40%, 3 credits for >=60%, and 4 credits for >=80% of available points achieved across non-filtered sub-questions (manual p. 133)."
+  }
+ ],
+ "asset_type_note": "Sub-questions filter out when systems are absent: Q1-Q3 filter if the asset does not have both heating and cooling; Q4 filters if there is no mechanical ventilation and no air-distributed heating or cooling; Q5 filters if there is no air-distributed heating or cooling; Q6 filters if no humidification is provided (manual Credits table, pp. 131-132).",
+ "evidence_required": [
+  "Visual inspection and verification through photographic evidence of controls.",
+  "Extract of relevant O&M manuals or a copy of manufacturer information."
+ ],
+ "inputs_required": [
+  {
+   "item": "Building services scope from the assessor and Facts sheet: whether heating and cooling are both present, whether heating or cooling is distributed by air, whether mechanical ventilation exists, and whether humidification is provided.",
+   "if_missing": "Stop and request the building services scope before filtering any sub-question. Log missing facts in notes.md."
+  },
+  {
+   "item": "For each non-filtered sub-question: description of installed controls across the served zones or plant (controller communication, generator modulation, interlock scope, room air flow control, supply air temperature control, humidity control) with inspection date.",
+   "if_missing": "Select the lower confirmed option or 0 points for any sub-question lacking evidence, and log the gap in notes.md."
+  },
+  {
+   "item": "Photographs of installed controls (room/zone thermostats, BMS graphics, generator/AHU control panels, VAV/damper controllers, humidifiers) and extracts from O&M manuals or manufacturer specifications.",
+   "if_missing": "Cite only what is evidenced in photos, O&M manuals, manufacturer documents, or dated assessor inspection statements."
+  }
+ ],
+ "method": [
+  "Check inputs_required and confirm HVAC, ventilation, and humidification systems against the Facts sheet and ENE 01, ENE 02, ENE 05, ENE 06, and ENE 08.",
+  "For sub-questions 1 to 6, check whether the manual filtering condition applies. Filtered sub-questions contribute 0 to both points awarded and points available.",
+  "For each non-filtered sub-question, select the single answer option supported by visual inspection photos and O&M manual or manufacturer extracts. If control levels vary across systems or zones without full coverage, take the lower confirmed option.",
+  "Sum points awarded and points available across non-filtered sub-questions, calculate the exact percentage without rounding up, and read credits from Table 22 (1 for >=20%, 2 for >=40%, 3 for >=60%, 4 for >=80%).",
+  "State each sub-question's result (filtered or option and points), the total percentage, and the Table 22 credit score in the comment, citing every photo, O&M manual page, and manufacturer document."
+ ],
+ "traps": [
+  {
+   "text": "Do not filter Q1-Q3 unless the asset does not have both heating and cooling, Q4 unless both mechanical ventilation and air-distributed heating/cooling are absent, Q5 unless air-distributed heating/cooling is absent, or Q6 unless humidification is absent.",
+   "source": "manual Credits table, pp. 131-132"
+  },
+  {
+   "text": "Interlock control (Q3) specifically prevents the heating system operating when the cooling system is operating and vice versa. Do not confuse general time schedules with heating/cooling interlock.",
+   "source": "manual Definitions, p. 133"
+  },
+  {
+   "text": "Sub-question 1 option C prints 'thermostatic values' in the manual text; keep exact manual wording where quoting option labels while understanding it covers thermostatic valves or standalone electronic controllers.",
+   "source": "manual Credits table, p. 131"
+  },
+  {
+   "text": "Never round a percentage up across a Table 22 threshold (for example, 79.9% achieves 3 credits, not 4).",
+   "source": "manual Table 22, p. 133"
+  },
+  {
+   "text": "Where different zones or plant have unequal controls, do not award the highest option unless evidence confirms it across the relevant systems; use the lower confirmed option and log differences in notes.md.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "A prior answer in a photo index, tracker sheet, or earlier register row is not evidence. Work from photos, O&M/manufacturer documents, and dated assessor statements only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Confirm which building services exist: both heating and cooling? Air-distributed heating or cooling? Mechanical ventilation? Humidification?",
+  "In rooms or zones, what internal temperature controllers are installed (thermostatic valves, standalone electronic thermostats, or networked controllers that communicate with plant or a BMS)? Photograph them.",
+  "How is output from the heat and cooling generators modulated (indoor temperature control, outside temperature compensation, or no control)? Photograph generator control panels or BMS screens and collect O&M or manufacturer sheets.",
+  "Is there a total or partial interlock preventing simultaneous heating and cooling? Photograph BMS interlock settings or control schematics.",
+  "Where mechanical ventilation or air-distributed heating/cooling exists, can room air flow be controlled (demand/presence sensors such as CO2 or occupancy, time schedules, or none), and how is supply air temperature controlled (load-compensated variable, outdoor-compensated variable, constant set point, or none)?",
+  "Where humidification is installed, is air humidity controlled at room/exhaust/supply level, limited at supply air only, or uncontrolled? Photograph the controller and collect O&M details."
+ ],
+ "shared_facts": [
+  {
+   "fact": "HVAC, ventilation, air distribution, and humidification systems installed in the asset",
+   "owner": "ENE 01",
+   "used_by": [
+    "ENE 02",
+    "ENE 05",
+    "ENE 06",
+    "ENE 08",
+    "ENE 11"
+   ],
+   "rule": "Use the same system presence and distribution facts across ENE 01, ENE 02, ENE 05, ENE 06, ENE 08, and ENE 11 filtering."
+  },
+  {
+   "fact": "Room or zone temperature controllers (type, coverage, and communication)",
+   "owner": "ENE 11",
+   "used_by": [
+    "HEA 07",
+    "ENE 11"
+   ],
+   "rule": "Controller descriptions and zone coverage in ENE 11 (Q1) must match HEA 07."
+  },
+  {
+   "fact": "CO2 or presence sensors controlling room-level ventilation air flow",
+   "owner": "HEA 09",
+   "used_by": [
+    "ENE 08",
+    "ENE 11"
+   ],
+   "rule": "If CO2 or occupancy sensors regulate room air flow, describe the same sensors and locations in HEA 09, ENE 08, and ENE 11 (Q4)."
+  },
+  {
+   "fact": "Lighting controls vs HVAC/electrical BMS controls",
+   "owner": "ENE 11",
+   "used_by": [
+    "HEA 04",
+    "ENE 10",
+    "ENE 11"
+   ],
+   "rule": "Do not count lighting controls (HEA 04) or electrical demand-side management (ENE 10) as HVAC controls under ENE 11, while keeping shared BMS descriptions consistent."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "ENE 01",
+   "title": "Building services",
+   "kind": "shared_fact",
+   "why": "Defines which heating, cooling, ventilation, and air-conditioning services exist, governing ENE 11 sub-question filtering."
+  },
+  {
+   "code": "ENE 02",
+   "title": "Percentage of mechanical ventilation",
+   "kind": "shared_fact",
+   "why": "Confirms whether mechanical ventilation is installed and its coverage, governing ENE 11 sub-question 4."
+  },
+  {
+   "code": "ENE 05",
+   "title": "Cooling",
+   "kind": "shared_fact",
+   "why": "Confirms cooling presence, plant type, and air distribution, governing ENE 11 sub-questions 1-3 and 5."
+  },
+  {
+   "code": "ENE 06",
+   "title": "Heating",
+   "kind": "shared_fact",
+   "why": "Confirms heating presence, plant type, and air distribution, governing ENE 11 sub-questions 1-3 and 5."
+  },
+  {
+   "code": "ENE 08",
+   "title": "Ventilation",
+   "kind": "shared_fact",
+   "why": "Covers ventilation system attributes and controls that must match ENE 11 sub-questions 4-6."
+  },
+  {
+   "code": "ENE 10",
+   "title": "Demand side management (DSM) capabilities for electricity",
+   "kind": "distinguish",
+   "why": "ENE 10 assesses electricity demand-side load management; ENE 11 assesses installed HVAC, airflow, temperature, and humidity controls."
+  },
+  {
+   "code": "HEA 04",
+   "title": "Lighting control",
+   "kind": "distinguish",
+   "why": "Lighting zoning and presence sensors belong to HEA 04, not thermal or airflow controls in ENE 11."
+  },
+  {
+   "code": "HEA 07",
+   "title": "User comfort control",
+   "kind": "shared_fact",
+   "why": "Room and zone temperature and ventilation controls assessed in ENE 11 share physical controller facts with HEA 07."
+  },
+  {
+   "code": "HEA 09",
+   "title": "Carbon dioxide sensors",
+   "kind": "shared_fact",
+   "why": "CO2 sensors verified in HEA 09 may drive demand-controlled room air flow under ENE 11 sub-question 4."
+  },
+  {
+   "code": "HEA 14",
+   "title": "Thermal comfort",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 HEA 14: Real-time BMS or zone temperature sensors claimed for HEA 14 Criterion 1 must be consistent with the controls recorded in Part 1 ENE 11."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row per sub-question (Q1-Q6): item = 'Q#: topic (selected option or Filtered, source)', value = 'p of a pts' (or 'Filtered (0 of 0)'). Add a totals row 'Total points (%)' and final row 'Table 22 credits'."
+ },
+ "outputs": {
+  "spec": "specs/drafts/ENE11/spec.json",
+  "comment": "specs/drafts/ENE11/comment.txt",
+  "notes": "specs/drafts/ENE11/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

@@ -1,0 +1,210 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "ENE 18",
+ "title": "Energy efficient transport systems",
+ "category": "ENE",
+ "max_credits": 2,
+ "answer_mode": "multi",
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "manual": {
+  "section": "Ene 18 Energy efficient transport systems",
+  "manual_pages": "150-152",
+  "find_in_text_file": "Ene 18 Energy efficient transport systems",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Lower energy use and carbon from lifts, escalators, and moving walks.",
+ "question": "Do installed vertical and horizontal transport systems run efficiently?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "All lifts are energy efficient",
+   "credits": 1
+  },
+  {
+   "letter": "C",
+   "label": "All escalators and moving walks are energy efficient",
+   "credits": 1
+  }
+ ],
+ "answer_rule": "Select all that apply. Select B (1 credit) only if every non-excluded lift meets criterion 2 (using representative sampling under criterion 4 or supplier expected calculation if <5 years old under criterion 5 where applicable). Select C (1 credit) only if every non-excluded escalator and moving walk meets criterion 3 (applying criteria 4 and 5 where applicable). Both B and C may be selected for 2 credits total. If neither category meets all criteria, 0 credits apply (manual table lists A as 'Question not answered', B as lifts, and C as escalators/moving walks, with no separate 'No' option). If no non-excluded systems are present, filter the credit out (criterion 1).",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "All",
+   "summary": "If no lifts, escalators, or moving walks are present in the building, the credit can be filtered out of the assessment (manual p. 150)."
+  },
+  {
+   "n": 2,
+   "applies": "B",
+   "summary": "A lift is energy efficient when it achieves energy efficiency class C or above under ISO 25745-2 (2a) and the measurement was carried out by an independent organisation within the last 5 years (2b) (manual p. 150)."
+  },
+  {
+   "n": 3,
+   "applies": "C",
+   "summary": "Escalators and moving walks are energy efficient when they achieve class C or above under ISO 25745-3 (3a), measured by an independent organisation within the last 5 years (3b), and either have an automatic stand-by shutdown system (3c) or, for frequently used systems, run at a slower speed (3d) (manual pp. 150-151)."
+  },
+  {
+   "n": 4,
+   "applies": "B, C",
+   "summary": "Where several lifts, escalators, or moving walks have the same type and year of manufacture, a representative sample accepted by the Assessor may be measured instead of every unit, provided the lift with the shortest floor distance is included at a minimum (manual p. 151)."
+  },
+  {
+   "n": 5,
+   "applies": "B, C",
+   "summary": "For systems less than 5 years old, an original supplier calculation of the expected energy label may be used instead of on-site measurement (manual p. 151)."
+  }
+ ],
+ "asset_type_note": "If no lifts, escalators, or moving walks are present, the credit can be filtered out (criterion 1). Excluded system types (manual Methodology, p. 151) do not count toward compliance or filtering: cable installations/funicular railways, military lifts, mining lifts, stage lifting devices, vehicle lifts, cogwheel tracks, construction-site lifts, wheelchair lifts, and historical lifts (including those installed pre-1970 which are predominantly in their original state).",
+ "evidence_required": [
+  "Building plans showing locations of lifts, escalators, and moving walks (manual p. 151).",
+  "Documentation identifying the type of lifts, escalators, and/or moving walks installed (manual p. 151).",
+  "Measured power consumption and energy efficiency class calculated under ISO 25745-2 for lifts, or ISO 25745-3 for escalators/moving walks (or original supplier expected-label calculation if under 5 years old) (manual pp. 151-152).",
+  "Supplier documentation of stand-by systems for escalators/moving walks where not apparent from inspection (manual p. 152).",
+  "Assessor visual inspection record with photographic evidence (manual p. 152)."
+ ],
+ "inputs_required": [
+  {
+   "item": "Complete inventory of all lifts, escalators, and moving walks on site (type, model, year of manufacture/age, floors served, location on plans, and whether any fall under excluded types), or assessor confirmation that none exist.",
+   "if_missing": "Stop and list what is missing in notes.md. Never filter out the credit or award B or C without a complete inventory."
+  },
+  {
+   "item": "Building plans showing vertical transport locations and equipment documentation (manufacturer specs, installation/manufacture dates).",
+   "if_missing": "Cannot confirm inventory completeness or eligibility for criterion 4 (same type and year) or criterion 5 (system less than 5 years old)."
+  },
+  {
+   "item": "For lifts (answer B): ISO 25745-2 measurement reports by an independent organisation dated within the last 5 years (or original supplier expected energy label calculation if under 5 years old), plus assessor acceptance and shortest-distance check if sampling under criterion 4.",
+   "if_missing": "Do not select B. Record missing measurement or calculation evidence in notes.md."
+  },
+  {
+   "item": "For escalators and moving walks (answer C): ISO 25745-3 measurement reports by an independent organisation dated within the last 5 years (or supplier expected label calculation if under 5 years old), plus evidence of automatic stand-by shutdown or slower-speed operation for frequently used systems.",
+   "if_missing": "Do not select C. Record missing ISO 25745-3 or stand-by/speed evidence in notes.md."
+  },
+  {
+   "item": "Assessor visual inspection notes and photographs of the installed lifts, escalators, and moving walks.",
+   "if_missing": "Cite only what is inspected and photographed; treat unverified features as unconfirmed."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Verify all installed lifts, escalators, and moving walks against building plans, equipment documentation, and the assessor's site inspection.",
+  "Separate any excluded system types listed in the manual Methodology (p. 151), and verify goods lifts and fixed-course lifts faster than 0.15 m/s (such as scissor lifts) against the manual Definitions (p. 152).",
+  "If no non-excluded lifts, escalators, or moving walks exist, record that the credit can be filtered out under criterion 1.",
+  "Evaluate lifts for B (1 credit): confirm every non-excluded lift (or an assessor-accepted representative sample of identical type and year including the shortest floor distance under criterion 4) achieves ISO 25745-2 class C or above via independent measurement within the last 5 years, or original supplier expected-label calculation if under 5 years old (criteria 2, 5).",
+  "Evaluate escalators and moving walks for C (1 credit): confirm every non-excluded unit (or representative sample per criterion 4) achieves ISO 25745-3 class C or above via independent measurement within the last 5 years (or supplier calculation if under 5 years old), AND has an automatic stand-by shutdown system or runs at slower speed when frequently used (criteria 3, 5).",
+  "Select B, C, or both only when every unit in the respective category complies. Cite plans, report standard/date/class, supplier stand-by docs, and photo numbers in the comment."
+ ],
+ "inventory_rules": [
+  {
+   "rule": "Exclude cable installations, military lifts, mining lifts, stage lifting devices, vehicle lifts, cogwheel tracks, construction-site lifts, wheelchair lifts, and pre-1970 historical lifts predominantly in their original state from the ENE 18 compliance count, and note them in notes.md.",
+   "source": "manual Methodology: Excluded system types (p. 151)"
+  },
+  {
+   "rule": "Include goods-only lifts if the cage is reachable and controls are inside or within reach, and include fixed-course lifts with lifting speed over 0.15 m/s without rigid guides (e.g. scissor lifts).",
+   "source": "manual Definitions: Lift (p. 152)"
+  },
+  {
+   "rule": "Apply representative sampling only across units of the same type AND same year of manufacture, with assessor acceptance recorded and the lift with the shortest floor distance included.",
+   "source": "manual criterion 4 (p. 151)"
+  },
+  {
+   "rule": "Accept an original supplier expected energy label calculation in place of independent measurement only where the system is less than 5 years old.",
+   "source": "manual criterion 5 (p. 151)"
+  }
+ ],
+ "traps": [
+  {
+   "text": "Both B and C require 'All' non-excluded units in that group to comply. One non-compliant unit (or unit lacking measurement/valid representative sampling under criterion 4/supplier calculation under criterion 5 for systems <5 years old) prevents selecting that answer.",
+   "source": "manual answer table and criteria 2, 3"
+  },
+  {
+   "text": "A generic brochure or design specification is not enough for systems 5 years old or older: independent measurement within the last 5 years under ISO 25745-2 or ISO 25745-3 is required.",
+   "source": "manual criteria 2, 3 and 5"
+  },
+  {
+   "text": "Representative sampling (criterion 4) requires the same type and year of manufacture, assessor acceptance, and inclusion of the lift with the shortest floor distance.",
+   "source": "manual criterion 4"
+  },
+  {
+   "text": "Escalators and moving walks need both ISO 25745-3 class C or above AND either an automatic stand-by shutdown system or slower-speed operation for frequently used systems.",
+   "source": "manual criterion 3"
+  },
+  {
+   "text": "Wheelchair lifts, vehicle lifts, stage lifts, and pre-1970 historical lifts predominantly in their original state are excluded, whereas reachable goods lifts with car controls and fixed-course lifts faster than 0.15 m/s are included.",
+   "source": "manual methodology and definitions (pp. 151-152)"
+  },
+  {
+   "text": "Do not confuse ENE 18 with ENE 15 or HEA 12: sub-metering lift power (ENE 15) does not prove ISO 25745 class C efficiency, and wheelchair lifts belong to HEA 12 accessibility rather than ENE 18.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "A prior answer in a photo index, tracker sheet, or earlier register row is not evidence. Work from plans, ISO 25745 reports, supplier calculations (< 5 years), and assessor inspection/photos only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Check building plans and walk the asset to list every lift, escalator, and moving walk, including goods lifts, scissor lifts, vehicle lifts, and wheelchair lifts.",
+  "Record the type, manufacturer, model, year of manufacture, and floors served for each unit, and photograph each installation and data plate.",
+  "For escalators and moving walks, observe on site and confirm via supplier docs whether they shut down automatically on stand-by or run at a slower speed when frequently used.",
+  "Obtain independent ISO 25745-2 / ISO 25745-3 measurement reports dated within the last 5 years, or original supplier expected energy label calculations for systems under 5 years old."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Inventory of lifts, escalators, and moving walks (unit types, counts, locations, and excluded systems)",
+   "owner": "ENE 18",
+   "used_by": [
+    "ENE 01",
+    "ENE 15",
+    "HEA 12"
+   ],
+   "rule": "Keep the vertical transport inventory consistent across ENE 01 (building services), ENE 15 (energy end-use monitoring), and HEA 12 (inclusive design), clearly separating ENE 18 excluded types such as wheelchair lifts."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "ENE 01",
+   "title": "Building services",
+   "kind": "shared_fact",
+   "why": "Lifts, escalators, and moving walks are building services; the vertical transport inventory must match ENE 01.",
+   "one_way": true,
+   "one_way_reason": "ENE 18 checks vertical transport systems while ENE 01 covers heating/cooling/hot water services."
+  },
+  {
+   "code": "ENE 15",
+   "title": "Monitoring energy end uses",
+   "kind": "distinguish",
+   "why": "ENE 15 covers sub-metering of lift and escalator energy use, which does not demonstrate ISO 25745 class C efficiency in ENE 18.",
+   "one_way": true,
+   "one_way_reason": "Lifts/escalators can be a significant energy end use in ENE 15; ENE 15 assesses metering not motor efficiency."
+  },
+  {
+   "code": "HEA 12",
+   "title": "Inclusive design",
+   "kind": "distinguish",
+   "why": "Lifts and wheelchair/platform lifts relate to accessible design in HEA 12, while wheelchair lifts are excluded from ENE 18 and ENE 18 assesses energy efficiency only.",
+   "one_way": true,
+   "one_way_reason": "Lifts checked for energy efficiency in ENE 18 also appear in HEA 12 accessibility; HEA 12 assesses access not energy."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. Include rows for non-excluded lifts (count, age, ISO 25745-2 class and report/supplier-calc date), non-excluded escalators and moving walks (count, age, ISO 25745-3 class, date, stand-by/speed mode), any excluded systems noted, and a final result row showing selected options (B, C, or both) and credits (0, 1, or 2)."
+ },
+ "outputs": {
+  "spec": "specs/drafts/ENE18/spec.json",
+  "comment": "specs/drafts/ENE18/comment.txt",
+  "notes": "specs/drafts/ENE18/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

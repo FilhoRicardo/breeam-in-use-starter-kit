@@ -1,0 +1,223 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "POL 05",
+ "title": "Refrigerant leak detection systems",
+ "category": "POL",
+ "max_credits": 4,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "single",
+ "manual": {
+  "section": "Pol 05 Refrigerant leak detection systems",
+  "manual_pages": "250-251",
+  "find_in_text_file": "Pol 05 Refrigerant leak detection systems",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Cut greenhouse emissions caused by undetected refrigerant leaks.",
+ "question": "Is automated leak detection fitted on all equipment using refrigerants?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No leak detection system in place",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Yes, warning alarm or lighting only",
+   "credits": 3
+  },
+  {
+   "letter": "D",
+   "label": "Yes, warning alarm or lighting, automatic shutdown and pump down of refrigerants",
+   "credits": 4
+  },
+  {
+   "letter": "E",
+   "label": "Only environmentally benign refrigerants (GWP ≤1, or solid-state) are used",
+   "credits": 4
+  }
+ ],
+ "answer_rule": "First check filtering (criterion 1): filter out if no refrigerants are used or only small hermetic systems (≤5kg charge per system) are installed. Otherwise check all non-excluded on-site refrigerant-using equipment: E (4 credits) if only GWP ≤1 or solid-state refrigerants are used; D (4 credits) if all systems have warning alarm/lighting plus automatic shutdown and refrigerant pump down; C (3 credits) if all systems have warning alarm or lighting only; otherwise B (0 credits). Where different systems have different levels of protection, the lowest level governs.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "All",
+   "summary": "Filtering: this issue can be filtered out if no refrigerants are used or if only small hermetic systems (refrigerant charge ≤5kg per system) are installed in the asset."
+  },
+  {
+   "n": 2,
+   "applies": "All",
+   "summary": "Leak detection must cover installed building systems (including, but not limited to) cold storage (including commercial food/drink display cabinets, excluding residential-scale white goods like fridges and freezers), comfort cooling and heating (e.g. heat pumps), and process cooling (e.g. servers/IT)."
+  },
+  {
+   "n": 3,
+   "applies": "E",
+   "summary": "Table 27 in Pol 04 (Checklist and Tables) provides a list of typical low-GWP refrigerants."
+  },
+  {
+   "n": 4,
+   "applies": "All",
+   "summary": "Only refrigerants used in equipment installed on-site are assessed."
+  }
+ ],
+ "asset_type_note": "If the asset uses no refrigerants or only small hermetic systems (each with refrigerant charge ≤5kg), filter POL 05 out of the assessment with a building manager statement confirming this (manual criterion 1 and Evidence table). Residential-scale white goods (e.g. domestic fridges and freezers) are excluded (criterion 2b).",
+ "evidence_required": [
+  "Non-exhaustive manual list (refer also to the 'BREEAM evidential requirements' section in the Guidance scope for appropriate evidence types).",
+  "Operation and maintenance manuals detailing installation of the leak detection system, or a site inspection (manual Evidence table, All).",
+  "For environmentally benign refrigerants (answer E): manufacturer's confirmation of either minimal risk of leaks or minimal impact of leaks (manual Evidence table, All).",
+  "For filtering (criterion 1): statement from the building manager confirming the asset contains no refrigerant systems or that total charge is ≤5kg in any systems present (manual Evidence table, 1)."
+ ],
+ "inputs_required": [
+  {
+   "item": "Inventory of all on-site refrigerant-using equipment (system name/type, location, hermetic status, refrigerant type, charge in kg) matching ENE 05 and POL 04, with inspection date.",
+   "if_missing": "Do not draft a compliant answer or filtering claim. Write notes.md listing the missing equipment details."
+  },
+  {
+   "item": "Filtering confirmation (if applicable): building manager statement confirming no refrigerants are present or all installed hermetic systems have a charge ≤5kg each.",
+   "if_missing": "Do not filter the issue out; assess installed systems from inspection and O&M records."
+  },
+  {
+   "item": "Leak detection details for each non-excluded system: O&M manual extracts or dated site inspection notes and photos showing warning alarm/lighting, automatic shutdown, and refrigerant pump down.",
+   "if_missing": "Where leak detection features are unconfirmed for any system, treat that system as having no leak detection (lower option wins) and log the gap in notes.md."
+  },
+  {
+   "item": "If answer E is claimed: refrigerant GWP (≤1 or solid-state per POL 04 Table 27) and manufacturer confirmation of minimal leak risk or minimal leak impact.",
+   "if_missing": "Do not select E without manufacturer confirmation and verified GWP ≤1 (or solid-state); assess against C/D/B instead."
+  }
+ ],
+ "method": [
+  "Check inputs_required and confirm the on-site refrigerant equipment inventory matches ENE 05 and POL 04.",
+  "Check filtering first (criterion 1): if a building manager statement confirms no refrigerants or only small hermetic systems (≤5kg charge each), recommend filtering out.",
+  "Exclude off-site equipment (criterion 4) and residential-scale white goods such as domestic fridges and freezers (criterion 2b).",
+  "For all remaining installed systems (cold storage, commercial display cabinets, comfort cooling/heating, heat pumps, process/IT cooling), check whether only environmentally benign refrigerants (GWP ≤1 or solid-state per POL 04 Table 27) are used with manufacturer confirmation of minimal leak risk or impact (answer E).",
+  "Otherwise check automated leak detection on every system: answer D requires warning alarm/lighting AND automatic shutdown AND refrigerant pump down; answer C applies if only warning alarm or lighting is present. If any required system lacks leak detection, answer B.",
+  "State every system checked, its refrigerant/charge, its leak detection capability, and the source (O&M manual page, manufacturer document, building manager statement, photo number, or dated site inspection)."
+ ],
+ "inventory_rules": [
+  {
+   "rule": "Exclude residential-scale white goods (such as domestic fridges and freezers) from the leak detection scope, but include walk-in cold storage and commercial food/drink display cabinets.",
+   "source": "manual criterion 2"
+  },
+  {
+   "rule": "Exclude off-site equipment; assess only refrigerant-using equipment installed on-site.",
+   "source": "manual criterion 4"
+  },
+  {
+   "rule": "Small hermetic systems (≤5kg refrigerant charge per system) qualify for filtering only when all systems on-site meet the criterion and a building manager statement confirms it.",
+   "source": "manual criterion 1 and Evidence table"
+  },
+  {
+   "rule": "Every non-excluded system must meet the selected answer; if one system has shutdown and pump down and another has alarm only, the lower option (C) governs. If one lacks any leak detection, answer B.",
+   "source": "manual Question ('for all equipment') and kit lower-option rule"
+  },
+  {
+   "rule": "An assessor inspection statement without a photo is valid evidence when dated and specific to the systems inspected; never imply a photo exists if none is held.",
+   "source": "manual Evidence table and kit evidence rule"
+  }
+ ],
+ "traps": [
+  {
+   "text": "Do not answer B or E when the asset qualifies for filtering (no refrigerants, or only small hermetic systems ≤5kg charge each supported by a building manager statement).",
+   "source": "manual criterion 1"
+  },
+  {
+   "text": "Residential-scale white goods (e.g. domestic fridges and freezers) are excluded, whereas walk-in cold storage and commercial food/drink display cabinets are in scope.",
+   "source": "manual criterion 2"
+  },
+  {
+   "text": "Answer D requires all three functions: warning alarm or lighting, automatic shutdown, and pump down of refrigerants. Warning alarm/lighting alone (or shutdown without pump down) is C.",
+   "source": "manual Credits table"
+  },
+  {
+   "text": "Answer E requires both GWP ≤1 (or solid-state; see POL 04 Table 27 for typical low-GWP refrigerants) across all relevant systems AND manufacturer confirmation of minimal leak risk or minimal leak impact.",
+   "source": "manual criterion 3 and Evidence table"
+  },
+  {
+   "text": "Do not include off-site equipment; only refrigerants in equipment installed on-site apply.",
+   "source": "manual criterion 4"
+  },
+  {
+   "text": "General building or security alarm systems (RSL 05) do not count as automated refrigerant leak detection.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "A prior answer in a photo index, tracker sheet or earlier register row is not evidence. Work from O&M manuals, manufacturer confirmations, building manager statements, photos and dated assessor inspections only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "List every on-site system containing refrigerants (chillers, heat pumps, VRF/split AC, server/IT cooling, walk-in cold rooms, commercial display cabinets), with location, refrigerant type, charge (kg), and whether it is hermetic.",
+  "If only hermetic systems ≤5kg charge (or no refrigerants) are present, obtain a signed building manager statement confirming this.",
+  "For each system in scope, is an automated refrigerant leak detection system installed? Does it provide warning alarm/lighting only, or also automatic shutdown and refrigerant pump down?",
+  "Photograph leak detection control panels, sensors, alarm beacons/sounders, and equipment nameplates (showing refrigerant type and charge). Obtain relevant O&M manual pages.",
+  "If any system uses a refrigerant with GWP ≤1 or solid-state cooling, obtain manufacturer confirmation of minimal risk or minimal impact of leaks."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Refrigerant equipment inventory (installed on-site systems, locations, refrigerant types, charge in kg, hermetic status)",
+   "owner": "POL 04",
+   "used_by": [
+    "ENE 05",
+    "POL 04",
+    "POL 05"
+   ],
+   "rule": "Use the exact same list of on-site cooling and refrigerant-using systems across ENE 05, POL 04 and POL 05."
+  },
+  {
+   "fact": "Refrigerant GWP values (including ≤1 or solid-state per POL 04 Table 27)",
+   "owner": "POL 04",
+   "used_by": [
+    "POL 05"
+   ],
+   "rule": "POL 05 answer E uses the same refrigerant identification and GWP values recorded in POL 04."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "ENE 05",
+   "title": "Cooling",
+   "kind": "shared_fact",
+   "why": "Cooling plant and HVAC inventory in ENE 05 must match the comfort and process cooling systems assessed for refrigerants in POL 05."
+  },
+  {
+   "code": "POL 04",
+   "title": "Global warming potential of refrigerants",
+   "kind": "shared_fact",
+   "why": "Same on-site refrigerant equipment inventory and GWP values; POL 04 Table 27 defines low-GWP refrigerants relevant to answer E."
+  },
+  {
+   "code": "RSL 05",
+   "title": "Alarm systems",
+   "kind": "distinguish",
+   "why": "RSL 05 covers security and emergency alarms, whereas POL 05 requires automated refrigerant leak detection systems."
+  },
+  {
+   "code": "POL 08",
+   "title": "Refrigerant replacement",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 POL 08: Shares the refrigerant plant list and system charge sizes (kg) across the asset."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row per on-site refrigerant system (or filtering check): item = 'system name and location, refrigerant, charge (kg), source', value = 'leak detection type (alarm/lighting only, alarm + shutdown + pump down, benign GWP <=1, none, or filtered <=5kg hermetic)'. The last row is the result."
+ },
+ "outputs": {
+  "spec": "specs/drafts/POL05/spec.json",
+  "comment": "specs/drafts/POL05/comment.txt",
+  "notes": "specs/drafts/POL05/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

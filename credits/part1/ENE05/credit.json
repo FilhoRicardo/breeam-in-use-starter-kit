@@ -1,0 +1,277 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "ENE 05",
+ "title": "Cooling",
+ "category": "ENE",
+ "max_credits": 0,
+ "answer_mode": "calculator",
+ "energy_calculator_pool": 40,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "manual": {
+  "section": "Ene 05 Cooling",
+  "manual_pages": "113-115",
+  "find_in_text_file": "Ene 05 Cooling",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Cut energy use and carbon via efficient fabric and cooling services.",
+ "question": "What on-site or district space cooling systems, EER, and losses apply?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "Asset is not cooled",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Localised (room) air conditioning unit",
+   "credits": 0
+  },
+  {
+   "letter": "D",
+   "label": "Chiller",
+   "credits": 0
+  },
+  {
+   "letter": "E",
+   "label": "On-site cogeneration",
+   "credits": 0
+  },
+  {
+   "letter": "F",
+   "label": "Renewable cooling source",
+   "credits": 0
+  },
+  {
+   "letter": "G",
+   "label": "Other (user defined)",
+   "credits": 0
+  }
+ ],
+ "answer_rule": "ENE 05 contributes to the 40-credit Asset Energy Calculator pool (max_credits = 0 here). The answers array lists Q2 options A-G (matching manual 2a-2g). In addition, record single-select answers for Q1 (Yes/No), Q4 (Central/Local), Q5 (Yes/No), and district cooling Q7a (Yes/No) and Q7b (Cooling source 1..n), plus numeric values for Q3 (EER), Q6 (year replaced), and Q7c (% distribution losses). Leave undocumented numeric values blank so the calculator applies its pessimistic default rather than guessing.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "Q1",
+   "summary": "Q1 records whether space cooling is generated on-site (Yes or No), verified by visual inspection, photos, and O&M or manufacturer records (manual pages 113, 115)."
+  },
+  {
+   "n": 2,
+   "applies": "A-G",
+   "summary": "Q2 identifies the main on-site cooling system type (options B-G); where more than one system type is installed, the main type is determined by respective system cooling output capacities (manual pages 113-114)."
+  },
+  {
+   "n": 3,
+   "applies": "Q3",
+   "summary": "Q3 enters the Energy Efficiency Ratio (EER) of the main on-site cooling generator; where multiple units serve the main cooling system, calculate the average EER weighted by their respective cooling generation capacities (manual pages 113-114)."
+  },
+  {
+   "n": 4,
+   "applies": "D",
+   "summary": "For CCHP or absorption chillers, select Chiller (option D) for Q2 and calculate EER as rated absorption chiller COP x 2 (or enter the tool minimum if the result is below it) to offset the electrical chiller primary energy factor; COP may be interchanged with EER for CCHP/absorption (manual page 114)."
+  },
+  {
+   "n": 5,
+   "applies": "Q4",
+   "summary": "Q4 records whether the on-site cooling system is Central or Local, verified by visual inspection, photos, and O&M or manufacturer documentation (manual pages 114-115)."
+  },
+  {
+   "n": 6,
+   "applies": "Q5",
+   "summary": "Q5 records whether cooling is distributed around the building via air (Yes or No), verified by visual inspection, photos, and O&M or manufacturer documentation (manual pages 114-115)."
+  },
+  {
+   "n": 7,
+   "applies": "Q6",
+   "summary": "Q6 records the year the main chiller or cooling system was installed or replaced, supported by O&M manuals, manufacturer information, or installation, service, or maintenance records (manual pages 114-115)."
+  },
+  {
+   "n": 8,
+   "applies": "Q7a-7c",
+   "summary": "For district cooling only, Q7a-7c record whether network cooling generation types are known, the main cooling generation sources (1..n), and percentage distribution losses using district cooling operator documentation; in SD6063 these sit in ENE 05, while the online platform enters them under Ene 9a (manual pages 114-115). Note: manual Evidence table numbers Q4-Q7 as rows 4-7."
+  },
+  {
+   "n": 9,
+   "applies": "A-G",
+   "summary": "To maximise credits in the Asset Energy Calculator, enter as much verified data as possible; where a value is not entered, the calculator assumes a pessimistic default value (manual page 115)."
+  }
+ ],
+ "evidence_required": [
+  "Visual inspection and photographic evidence of the installed cooling system(s) (criteria 1, 3, 4, 5).",
+  "Extract of relevant O&M manuals or copy of manufacturer information (all criteria).",
+  "Documentation showing when the cooling system was installed or replaced: O&M manual extract, manufacturer information, service records, installation records, or maintenance records (criterion 6).",
+  "Copy of documentation provided by the district cooling operator (criterion 7)."
+ ],
+ "inputs_required": [
+  {
+   "item": "Schedule of all space cooling systems serving the asset (or confirmation that the asset is not cooled): on-site vs district cooling, system type(s), rated cooling output capacity per unit, central vs local arrangement, and air vs non-air distribution.",
+   "if_missing": "Stop and ask the assessor. Do not guess system type or assume the asset is uncooled."
+  },
+  {
+   "item": "O&M manual extracts or manufacturer datasheets showing rated EER (or COP for CCHP/absorption chillers) and cooling output capacity for each unit of the main cooling system.",
+   "if_missing": "Leave Q3 blank (the calculator applies a pessimistic default per manual page 115) and log the missing EER/COP data in notes.md."
+  },
+  {
+   "item": "Installation, replacement, service, or maintenance records (or O&M/manufacturer records) proving the installation or replacement year of the main chiller or cooling system.",
+   "if_missing": "Leave Q6 blank (pessimistic default applies) and log the missing replacement year in notes.md."
+  },
+  {
+   "item": "Site inspection photos of installed cooling generators, nameplates, and distribution equipment, with photo numbers and locations.",
+   "if_missing": "Cite only what is photographed or documented; log missing visual verification in notes.md."
+  },
+  {
+   "item": "For district cooling only: documentation from the district cooling operator covering network cooling generation types, main sources, and percentage distribution losses.",
+   "if_missing": "Select No for Q7a if generation types are unknown or undocumented, leave Q7c blank if losses are unknown, and log missing operator records in notes.md."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Confirm whether space cooling is generated on-site (Q1), supplied by district cooling (Q7), or absent (Q2 option B).",
+  "For on-site cooling, select the main system type for Q2 (options C-G). If more than one cooling system type exists, compare cooling output capacities and choose the type with the highest output capacity (manual page 114).",
+  "For Q3, record the EER of the main cooling generator. If multiple units serve the main cooling system, calculate the capacity-weighted average EER. If the main generator is a CCHP or absorption chiller, set Q2 to D (Chiller) and enter EER = rated absorption chiller COP x 2 (or the tool minimum if lower).",
+  "Determine Q4 (Central or Local) and Q5 (air distribution Yes or No) from visual inspection photos and O&M or manufacturer records.",
+  "Enter Q6 (year replaced/installed) from O&M, manufacturer, installation, service, or maintenance records. Never guess a year; leave blank if undocumented.",
+  "If district cooling serves the asset, complete Q7a-7c from district cooling operator documentation. Note that in SD6063 district cooling (Q7) lives in ENE 05 (there is no separate ENE 09a manual section), though the BREEAM In-Use Online Platform enters Q7a-7c under Ene 9a.",
+  "Document all selected options, calculations, and exact file/photo citations in spec.json, comment.txt, and notes.md."
+ ],
+ "traps": [
+  {
+   "text": "SD6063 has no separate ENE 09a manual section: district cooling (Q7a-7c) lives here in ENE 05, while the manual notes that Q7a-7c are entered under Ene 9a in the BREEAM In-Use Online Platform (linked via ENE 09a stub folder).",
+   "source": "manual credits table, page 114; kit note (not BRE)"
+  },
+  {
+   "text": "For CCHP or absorption chillers, do not enter raw COP as EER and do not select 'Other': select Chiller (option D) in Q2 and calculate EER = rated absorption chiller COP x 2 (or tool minimum if lower).",
+   "source": "manual methodology, page 114"
+  },
+  {
+   "text": "Where multiple cooling system types exist, select the main system type for Q2 by cooling output capacity, not by unit count or floor area.",
+   "source": "manual methodology, page 114"
+  },
+  {
+   "text": "Where multiple cooling units serve the main cooling system, calculate the capacity-weighted average EER across units rather than a simple average or single-unit rating.",
+   "source": "manual methodology, page 114"
+  },
+  {
+   "text": "Leaving Q3, Q6, or Q7c blank causes the Asset Energy Calculator to assume a pessimistic default value, reducing potential credits from the 40-credit pool.",
+   "source": "manual additional information, page 115"
+  },
+  {
+   "text": "Do not confuse Q2 option B ('Asset is not cooled') with leaving Q2 as A ('Question not answered'), and note Q1 is No when cooling comes solely from a district cooling network.",
+   "source": "manual credits table, pages 113-114"
+  },
+  {
+   "text": "Do not guess an installation/replacement year, EER, or network loss percentage from memory; leave undocumented numeric fields blank and log the gap in notes.md.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "A prior answer in a photo index, tracker sheet or earlier register row is not evidence. Work from photos, documents and the assessor's statements only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Is space cooling generated on-site, supplied by a district cooling network, or is the building uncooled?",
+  "What cooling generators or units exist (chillers, local room AC, CCHP/absorption, renewable, other), and what is each unit's rated cooling output capacity?",
+  "Photograph each cooling generator/unit and its nameplate showing manufacturer, model, capacity, and EER/COP.",
+  "Is the on-site cooling system central or local, and is cooling distributed around the building via air? Photograph air-handling/ductwork or local units.",
+  "In what year was the main chiller or cooling system installed or replaced, and which O&M, installation, service, or maintenance document confirms it?",
+  "If district cooling is connected, obtain documentation from the district cooling operator showing network generation sources and percentage distribution losses."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Cooling plant schedule (whether cooled, on-site vs district, system types, unit output capacities, EER/COP, central/local, air distribution, replacement year)",
+   "owner": "ENE 05",
+   "used_by": [
+    "ENE 05",
+    "ENE 01",
+    "ENE 06",
+    "ENE 11",
+    "POL 04",
+    "POL 05"
+   ],
+   "rule": "Record the verified cooling plant details and sources in the Facts sheet so ENE 05 and all linked credits describe the exact same equipment."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "ENE 01",
+   "title": "Building services",
+   "kind": "shared_fact",
+   "why": "ENE 01 and ENE 05 both feed the Asset Energy Calculator and must reflect the same installed HVAC and cooling services."
+  },
+  {
+   "code": "ENE 06",
+   "title": "Heating",
+   "kind": "distinguish",
+   "why": "ENE 06 covers space heating and district heating, while ENE 05 covers space cooling and district cooling (Q7); reversible or CCHP systems must be recorded consistently without mixing heating and cooling inputs."
+  },
+  {
+   "code": "ENE 11",
+   "title": "Installed controls",
+   "kind": "shared_fact",
+   "why": "Cooling plant and distribution types recorded in ENE 05 must match the cooling equipment assessed for controls in ENE 11."
+  },
+  {
+   "code": "POL 04",
+   "title": "Global warming potential of refrigerants",
+   "kind": "shared_fact",
+   "why": "The cooling equipment schedule established in ENE 05 identifies which refrigerant-containing systems exist for POL 04."
+  },
+  {
+   "code": "POL 05",
+   "title": "Refrigerant leak detection systems",
+   "kind": "shared_fact",
+   "why": "The chillers and cooling systems identified in ENE 05 establish the systems checked for leak detection in POL 05."
+  },
+  {
+   "code": "ENE 09a",
+   "title": "District cooling",
+   "kind": "feeds",
+   "why": "Question 7a-7c in ENE 05 feeds the Ene 9a District cooling platform entry."
+  },
+  {
+   "code": "ENE 20",
+   "title": "Carbon intensity district heating and cooling",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 ENE 20: Part 1 ENE 05 identifies whether cooling is supplied by a district cooling network; align with Question 2."
+  },
+  {
+   "code": "HEA 14",
+   "title": "Thermal comfort",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 HEA 14: Presence of mechanical cooling determines which Criterion 4 thermal comfort standard category (mechanically cooled vs. without mechanical cooling / adaptive) applies."
+  },
+  {
+   "code": "MAN 03",
+   "title": "Maintenance policies and procedures",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 MAN 03: Establishes whether cooling systems are installed for MAN 03 criterion 1 filtering, O&M manual scope (B), and HVAC maintenance coverage (E)."
+  },
+  {
+   "code": "POL 08",
+   "title": "Refrigerant replacement",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 POL 08: Comfort cooling and process cooling plant recorded in ENE 05 must be accounted for in POL 08 if they use refrigerants."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to ENE 05 sub-questions Q1-Q7c. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. Use one row per sub-question (Q1 on-site cooling, Q2 main system type, Q3 EER with any capacity-weighted or COP x 2 calculation, Q4 central/local, Q5 air distribution, Q6 year replaced, and Q7a-7c district cooling under Ene 9a if applicable), citing the source. Last row states: feeds 40-credit Asset Energy Calculator pool."
+ },
+ "outputs": {
+  "spec": "specs/drafts/ENE05/spec.json",
+  "comment": "specs/drafts/ENE05/comment.txt",
+  "notes": "specs/drafts/ENE05/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

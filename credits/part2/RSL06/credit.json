@@ -1,0 +1,316 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 2,
+  "part_name": "Management Performance"
+ },
+ "code": "RSL 06",
+ "title": "Emergency plans and climate-related physical risks",
+ "category": "RSL",
+ "max_credits": 6,
+ "minimum_standard": false,
+ "exemplary_credit": true,
+ "exemplary_credits": 2,
+ "answer_mode": "multi",
+ "manual": {
+  "section": "Rsl 06 Emergency plans and climate-related physical risks",
+  "manual_pages": "341-343",
+  "find_in_text_file": "Rsl 06 Emergency plans and climate-related physical risks",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Broaden emergency planning and assess physical climate risk exposure.",
+ "question": "What do emergency plans cover, and were physical climate risks assessed?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0,
+   "sub_question": "What is included within the scope of the Emergency plans?",
+   "options_note": "Select all answers that apply (B-D), or A if unanswered."
+  },
+  {
+   "letter": "B",
+   "label": "The emergency plan includes protection of property",
+   "credits": 2,
+   "sub_question": "What is included within the scope of the Emergency plans?"
+  },
+  {
+   "letter": "C",
+   "label": "The emergency plan includes environmental impacts",
+   "credits": 2,
+   "sub_question": "What is included within the scope of the Emergency plans?"
+  },
+  {
+   "letter": "D",
+   "label": "The plans must detail how the asset provides a community space for emergencies and how this is coordinated with the community",
+   "credits": 0,
+   "exemplary": true,
+   "sub_question": "What is included within the scope of the Emergency plans?"
+  },
+  {
+   "letter": "E",
+   "label": "Question not answered",
+   "credits": 0,
+   "sub_question": "Has the asset been assessed for climate-related physical risks?",
+   "options_note": "Select a single answer option (E-H)."
+  },
+  {
+   "letter": "F",
+   "label": "No",
+   "credits": 0,
+   "sub_question": "Has the asset been assessed for climate-related physical risks?"
+  },
+  {
+   "letter": "G",
+   "label": "Yes",
+   "credits": 2,
+   "sub_question": "Has the asset been assessed for climate-related physical risks?"
+  },
+  {
+   "letter": "H",
+   "label": "Yes, and the risks posed to the asset value and the community have been identified",
+   "credits": 0,
+   "exemplary": true,
+   "sub_question": "Has the asset been assessed for climate-related physical risks?"
+  }
+ ],
+ "answer_rule": "Two independent sub-questions. For Q1 (emergency plan scope), select all that apply from B, C and D (or A if unanswered): B awards 2 credits, C awards 2 credits, and D awards exemplary credit (0 standard credits). For Q2 (climate-related physical risk assessment), select a single option from E-H: F awards 0 credits, G awards 2 standard credits, and H awards exemplary credit (marked Exemplary in the manual table, recorded here as exemplary: true and credits: 0; it requires meeting 'Yes' plus identifying risks to both asset value and the community). Total standard max_credits is 6 (4 from Q1 + 2 from Q2), plus up to 2 exemplary credits across D and H (per manual Table 10).",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "B - D",
+   "summary": "The emergency plan must set out a coherent emergency strategy covering all relevant natural hazards, fire risks and security risks for the specified time period."
+  },
+  {
+   "n": 2,
+   "applies": "B - D",
+   "summary": "Responsibility for emergency plans must be delegated to relevant individuals within the asset's organisation and communicated appropriately to building users."
+  },
+  {
+   "n": 3,
+   "applies": "B - D",
+   "summary": "The plan's depth of detail must reflect the specific risks to which the site is exposed and the complexity of mitigating those risks."
+  },
+  {
+   "n": 4,
+   "applies": "D",
+   "summary": "Community emergency spaces (such as emergency shelters, heat-wave cooling centres, kitchens or meeting spaces) must suit surrounding community needs, existing local spaces and foreseeable emergencies."
+  },
+  {
+   "n": 5,
+   "applies": "G - H",
+   "summary": "The climate-related physical risk assessment must address both acute risks (extreme weather events) and chronic risks (longer-term climate shifts)."
+  },
+  {
+   "n": 6,
+   "applies": "G - H",
+   "summary": "The climate-related physical risk assessment must have been carried out within the last five years by a competent person or organisation, preferably independent (third-party) from the asset owner or manager."
+  }
+ ],
+ "evidence_required": [
+  "Risk assessment on which the emergency plan is based, covering relevant natural hazards, fire and security risks (criteria 1-3).",
+  "Emergency plan containing sections relating to protection of property and/or environmental impacts, delegated responsibilities and user communication (criteria 1-3).",
+  "Evidence of coordination with civic or community leaders to offer a community emergency space, plus community communications on space availability and emergency use (criterion 4, for Option D).",
+  "Report detailing the climate-related physical risks (acute and chronic) and opportunities identified, the assessment methodology, key metrics where applicable, and—for Option H—risks posed to asset value and the community (criteria 5-6).",
+  "Evidence of the competence of the individual(s) or organisation that undertook the climate-related physical risk assessment (criterion 6)."
+ ],
+ "documents_required": [
+  {
+   "document": "Risk assessment underlying the emergency plan",
+   "must_show": "Assessment of all relevant site natural hazards (considering local geography, geology, hydrology and climate), fire risks and security risks on which the emergency plan is based."
+  },
+  {
+   "document": "Asset Emergency Plan",
+   "must_show": "Issue/review date and specified validity period; coherent strategy for natural hazards, fire and security; dedicated sections covering protection of property (for B) and/or environmental impacts (for C); and delegated organisational responsibilities."
+  },
+  {
+   "document": "Building user communication records",
+   "must_show": "Evidence that delegated emergency responsibilities and emergency procedures are communicated to building users (for example tenant guides, briefings, inductions or posted notices)."
+  },
+  {
+   "document": "Community space coordination and outreach records (for Option D)",
+   "must_show": "Coordination with civic or community leaders offering a designated emergency community space and communications to the community explaining availability and emergency use."
+  },
+  {
+   "document": "Climate-related physical risk assessment report (for Options G-H)",
+   "must_show": "Assessment completion date (within the last five years), methodology, key metrics where applicable, coverage of both acute and chronic physical climate risks (and opportunities), and—for Option H—identification of risks to asset value and the community."
+  },
+  {
+   "document": "Competency evidence for climate risk assessor (for Options G-H)",
+   "must_show": "Technical and professional experience suitable to determine regional natural hazards, site/building/locality impacts and mitigation measures, adherence to a professional code of conduct, and whether third-party to owner/manager."
+  }
+ ],
+ "interview_questions": [
+  "Which specific natural hazards, fire risks and security risks are covered by the asset's emergency plan, and when was the plan last reviewed or tested?",
+  "Who at the asset has delegated responsibility for the emergency plan, and how is it actually communicated to tenants and other building users?",
+  "What practical measures in the plan protect property and mitigate environmental impacts beyond statutory life-safety evacuation?",
+  "If a community emergency space is offered (Option D), which civic or community leaders were consulted, what facilities are offered, and how is the local community informed?",
+  "Who conducted the climate-related physical risk assessment, when was it completed, and how were both acute and chronic risks—plus risks to asset value and the community—assessed?"
+ ],
+ "dating_rules": {
+  "how_dated": "The emergency plan and underlying risk assessment must state an issue or review date and the specified time period covered (criterion 1). The climate-related physical risk assessment report must state its completion or issue date (criterion 6).",
+  "period_covered": "The emergency plan must cover the assessment reporting period / specified time period. The climate-related physical risk assessment must have been carried out within the last five years.",
+  "out_of_date": "An undated emergency plan, a plan whose specified time period has expired prior to the assessment period, or a climate-related physical risk assessment completed more than five years ago is out of date and cannot be credited."
+ },
+ "inputs_required": [
+  {
+   "item": "Assessment date / reporting period, plus copies of the asset emergency plan, underlying risk assessment(s), and user communication records.",
+   "if_missing": "Do not award B or C. Log missing documents in notes.md and record the lower verified option."
+  },
+  {
+   "item": "If Option D is claimed: evidence of civic/community leader coordination and community communications for the emergency space.",
+   "if_missing": "Do not award D; evaluate only B and C from the available emergency plan evidence."
+  },
+  {
+   "item": "If Option G or H is claimed: climate-related physical risk assessment report (dated within the last five years) and assessor competency evidence.",
+   "if_missing": "Do not award G or H; answer F (No) if confirmed absent, or log missing evidence in notes.md."
+  },
+  {
+   "item": "Linked credit context from RSL 01, RSL 03, RSL 07, RSL 09, MAN 01, MAN 04 and POL 10.",
+   "if_missing": "Check available risk and policy documents in the evidence folder and note unverified cross-credit alignments in notes.md."
+  }
+ ],
+ "method": [
+  "Verify inputs_required and establish the assessment reporting period and date so document currency and the five-year climate assessment window can be checked.",
+  "For Q1 (A-D): confirm the emergency plan sets out a coherent strategy covering all relevant natural hazards, fire and security risks for the specified time period (criterion 1), delegates responsibility and is communicated to building users (criterion 2), and is proportionate to site risks (criterion 3).",
+  "Inspect the risk assessment and emergency plan for explicit sections on protection of property (Option B) and environmental impacts (Option C) beyond statutory life-safety evacuation; select each applicable option independently.",
+  "Only if criteria 1-3 are met and Option D is evidenced: verify written coordination with civic/community leaders offering a community emergency space and community communications detailing availability and use (criterion 4).",
+  "For Q2 (E-H, single-select): check whether a climate-related physical risk assessment was completed within the last five years (criterion 6) by a competent individual or organisation (preferably third-party) covering both acute and chronic risks (criterion 5).",
+  "Award G ('Yes') only when criteria 5 and 6 are demonstrated; award H ('Exemplary') only when criteria 5 and 6 are met and the report explicitly identifies risks posed to both asset value and the community. Otherwise award F ('No') or E if unanswered.",
+  "Cross-check linked credits (RSL 01, RSL 03, RSL 07, RSL 09, MAN 01, MAN 04, POL 10) for consistent hazard, procedure and communication facts, and record any doubts in notes.md."
+ ],
+ "traps": [
+  {
+   "text": "Document dates and reporting period: the emergency plan must specify a valid time period covering the assessment period (criterion 1), and the climate-related physical risk assessment must be dated within the last five years (criterion 6). Undated or expired documents cannot be credited.",
+   "source": "manual criteria 1 and 6"
+  },
+  {
+   "text": "A statutory fire evacuation plan addressing only life safety does not earn B or C. The plan must explicitly address protection of property (B) and/or environmental impacts (C), supported by a risk assessment covering relevant natural hazards, fire and security risks.",
+   "source": "manual aim, criteria 1-3 and Evidence table"
+  },
+  {
+   "text": "A written corporate policy or generic template without site-specific risk assessment, asset-level delegation of responsibility, and actual communication to building users does not satisfy criterion 2.",
+   "source": "manual criterion 2; kit note (not BRE)"
+  },
+  {
+   "text": "A climate assessment covering only acute extreme weather events without chronic climate shifts (or vice versa), or lacking proof of the author's competence (who should abide by a professional code of conduct or similar), does not satisfy G or H.",
+   "source": "manual criteria 5-6 and Definitions (p. 343)"
+  },
+  {
+   "text": "Do not confuse physical climate risks (RSL 06 Q2) with transition risks (RSL 07). A report addressing only transition risks does not qualify for G or H here.",
+   "source": "manual criterion 5; RSL 07"
+  },
+  {
+   "text": "Option H requires identifying risks posed to BOTH asset value and the community (alongside criteria 5-6). Also note Q2 is single-select and H is marked Exemplary in the manual table (recorded as exemplary: true, credits: 0 per Table 10).",
+   "source": "manual answer table and criteria 5-6"
+  },
+  {
+   "text": "Merely naming an internal room as an emergency space does not earn Option D; coordination with civic or community leaders and community-facing communications are required.",
+   "source": "manual criterion 4 and Evidence table"
+  },
+  {
+   "text": "If a document omits protection of property, environmental impacts, chronic risks, or asset value/community impacts, state what the document does not mention rather than claiming it states none exist, and apply the lower option where evidence falls short.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Inspect and photograph where emergency procedures, site hazard plans or property/environmental emergency instructions are posted or communicated to building users.",
+  "Confirm with site management who holds delegated responsibility for emergency plans and how building users are briefed on natural hazard, fire and security procedures.",
+  "If Option D is claimed, inspect and photograph the designated community emergency space (shelter, cooling centre, kitchen or meeting space) and any signage/access provisions."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Site natural hazards and flood risk profile addressed in emergency plans and physical risk assessments",
+   "owner": "RSL 03",
+   "used_by": [
+    "RSL 01",
+    "RSL 06"
+   ],
+   "rule": "Natural hazards and flood risks covered in the RSL 06 emergency plan and climate physical risk assessment must match the hazards identified in RSL 03 and RSL 01."
+  },
+  {
+   "fact": "Climate-related risk assessment report scope, date (within 5 years) and physical vs transition split",
+   "owner": "RSL 06",
+   "used_by": [
+    "RSL 07"
+   ],
+   "rule": "Where a single TCFD or climate risk report covers both physical and transition risks, record the report date once in the Facts sheet and keep physical risk findings (RSL 06) distinct from transition risk findings (RSL 07)."
+  },
+  {
+   "fact": "Delegated emergency responsibilities and user communication of emergency procedures",
+   "owner": "RSL 06",
+   "used_by": [
+    "MAN 01",
+    "RSL 09"
+   ],
+   "rule": "Emergency communication channels (such as building user guides in MAN 01) and fire emergency roles (RSL 09) must be consistent with the RSL 06 emergency plan."
+  },
+  {
+   "fact": "Environmental emergency and pollution incident response measures",
+   "owner": "POL 10",
+   "used_by": [
+    "RSL 06",
+    "MAN 04"
+   ],
+   "rule": "Environmental impact measures in the RSL 06 emergency plan (Option C) must align with pollution response procedures (POL 10) and environmental policies/procedures (MAN 04)."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "RSL 01",
+   "title": "Flood risk assessment",
+   "kind": "shared_fact",
+   "why": "Flooding is a key natural hazard and acute/chronic physical climate risk; flood risks in RSL 01 should align with the RSL 06 emergency plan and physical risk assessment."
+  },
+  {
+   "code": "RSL 03",
+   "title": "Natural hazard risk assessment",
+   "kind": "shared_fact",
+   "why": "RSL 06 criterion 1 requires the emergency plan to cover all relevant natural hazards; the hazard profile in RSL 03 must be consistent with RSL 06."
+  },
+  {
+   "code": "RSL 07",
+   "title": "Climate-related transition risks and opportunities",
+   "kind": "distinguish",
+   "why": "RSL 06 Q2 covers climate-related physical risks (acute and chronic), whereas RSL 07 covers climate-related transition risks and opportunities (often within the same TCFD report)."
+  },
+  {
+   "code": "RSL 09",
+   "title": "Fire risk management",
+   "kind": "shared_fact",
+   "why": "RSL 06 criterion 1 requires the emergency plan to cover fire risks; fire procedures and delegated responsibilities should align with RSL 09."
+  },
+  {
+   "code": "MAN 01",
+   "title": "Building user guide",
+   "kind": "shared_fact",
+   "why": "RSL 06 criterion 2 requires emergency plans to be communicated to building users, which may be evidenced through the building user guide in MAN 01."
+  },
+  {
+   "code": "MAN 04",
+   "title": "Environmental policies and procedures",
+   "kind": "shared_fact",
+   "why": "Environmental protection in the RSL 06 emergency plan (Option C) should align with the organisation's environmental policies and procedures in MAN 04."
+  },
+  {
+   "code": "POL 10",
+   "title": "Response to pollution incidents",
+   "kind": "shared_fact",
+   "why": "RSL 06 Option C addresses environmental impacts in emergency plans, which aligns directly with spill and pollution incident response procedures in POL 10."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line stating what the reader will see in that file (e.g. emergency plan section, risk assessment date, community outreach, climate report or competency record) and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. Include one row per Q1 requirement (natural hazards/fire/security & delegation/communication, property protection B, environmental impacts C, community space coordination D) and one row per Q2 requirement (acute & chronic physical risk report within 5 years, assessor competency, asset value & community risk identification for H), with source/date in item and 'met' or 'not met' in value. Final rows state Q1 options, Q2 option, standard credits and exemplary credits.",
+  "part2_pack_spec_note": "Part 2 pack spec note: build_credit_doc.py has no dedicated fields for document issue/review dates, period covered, interview records, or separate exemplary credits. Put each document's title, date, and period covered, plus interviewee name/role and interview date, in calc_rows as [item, value] pairs and in why; attach every policy, record, or interview note in files[] with kind='doc'; and record any exemplary credits in answer_label, answer_text, and calc_result while keeping credits_expected as standard credits only."
+ },
+ "outputs": {
+  "spec": "specs/drafts/RSL06/spec.json",
+  "comment": "specs/drafts/RSL06/comment.txt",
+  "notes": "specs/drafts/RSL06/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

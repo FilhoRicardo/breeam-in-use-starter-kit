@@ -1,0 +1,155 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "ENE 14",
+ "title": "Solar thermal panels",
+ "category": "ENE",
+ "max_credits": 1,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "single",
+ "manual": {
+  "section": "Ene 14 Solar thermal panels",
+  "manual_pages": "139",
+  "find_in_text_file": "Ene 14 Solar thermal panels",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Lower carbon emissions by producing hot water with on-site solar thermal.",
+ "question": "Are solar thermal collectors installed on the asset?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Yes",
+   "credits": 1
+  }
+ ],
+ "answer_rule": "Yes (C, 1 credit) only if on-site solar thermal panels are confirmed by photographic evidence and O&M or manufacturer information. Otherwise B (No, 0 credits). Check criterion 1 to see if the issue can be filtered out. Answer letters are A, B, C: Yes is C, not A.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "All",
+   "summary": "Filtering: the issue can be filtered out if the asset has no accessible roof, or has no significant hot water usage, or hot water is supplied by district heating."
+  }
+ ],
+ "asset_type_note": "This issue can be filtered out if the asset has no accessible roof, no significant hot water usage, or hot water supplied by district heating (manual criterion 1).",
+ "evidence_required": [
+  "Extract of relevant O&M manuals or a copy of manufacturer information.",
+  "Photographic evidence of solar thermal panels."
+ ],
+ "inputs_required": [
+  {
+   "item": "Assessor confirmation (with inspection date) of whether the asset has on-site solar thermal panels, and whether filtering applies (roof accessibility, significant hot water usage, or district heating supply).",
+   "if_missing": "Do not guess. Return notes.md stating what is missing and give no answer."
+  },
+  {
+   "item": "Photos of any solar thermal panels (with photo number and location), or roof inspection photos confirming none exist.",
+   "if_missing": "Do not answer C without photographic evidence of the panels."
+  },
+  {
+   "item": "Extract of relevant O&M manuals or manufacturer information for any solar thermal panels present.",
+   "if_missing": "If roof panels are photographed without documentation confirming they are solar thermal rather than solar PV, log in notes.md and do not answer C."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Without assessor confirmation of the roof inspection and hot water supply context, stop and ask.",
+  "Check criterion 1 filtering first: if the asset has no accessible roof, no significant hot water usage, or hot water supplied by district heating, record that filtering applies.",
+  "If not filtered out, inspect site photos and O&M or manufacturer documentation for on-site solar thermal panels.",
+  "Verify that any panels found are solar thermal (heating water or fluid) and not solar PV (generating electricity, assessed in ENE 13).",
+  "Answer C (1 credit) only if both photographic evidence and O&M or manufacturer information confirm solar thermal panels. Otherwise answer B (0 credits).",
+  "State in the comment what was checked, what was found (or why filtering applies), and the source of each item (photo numbers, document and page, or assessor inspection and date)."
+ ],
+ "traps": [
+  {
+   "text": "Do not confuse solar thermal panels (heating water or fluid, ENE 14) with solar photovoltaic (PV) panels (generating electricity, ENE 13).",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "Check criterion 1 filtering before scoring B: an asset with no accessible roof, no significant hot water usage, or district heating hot water can be filtered out.",
+   "source": "manual criterion 1"
+  },
+  {
+   "text": "The Yes option is C (1 credit). Answer A is 'Question not answered'. Use the letters from credit.json, not from memory.",
+   "source": "manual answer table"
+  },
+  {
+   "text": "Both O&M/manufacturer information and photographic evidence are listed in the manual Evidence table. Confirm panel type from documentation, not from a roof photo alone.",
+   "source": "manual Evidence table"
+  },
+  {
+   "text": "A prior answer in a photo index, tracker sheet or earlier register row is not evidence. Work from photos, documents and the assessor's statements only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Does the asset have an accessible roof?",
+  "Does the asset have significant hot water usage, and is hot water supplied by district heating?",
+  "Are any solar thermal panels installed on the roof or elsewhere on site? Photograph the panels, or photograph the roof area showing none are installed.",
+  "Obtain an extract of the O&M manual or manufacturer datasheet confirming the panels are solar thermal rather than solar PV."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Hot water supply source, significant hot water usage, and whether district heating supplies hot water",
+   "owner": "ENE 09",
+   "used_by": [
+    "ENE 14"
+   ],
+   "rule": "Use the same hot water system description and district heating status as ENE 09 when checking ENE 14 criterion 1 filtering."
+  },
+  {
+   "fact": "On-site solar panel installations (solar PV vs solar thermal)",
+   "owner": "ENE 13",
+   "used_by": [
+    "ENE 14"
+   ],
+   "rule": "Keep solar PV (ENE 13) and solar thermal (ENE 14) distinct in the Facts sheet so panels are not misclassified or double-counted."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "ENE 13",
+   "title": "Solar photovoltaic (PV) panels",
+   "kind": "distinguish",
+   "why": "Solar PV generates electricity (ENE 13) while solar thermal heats water (ENE 14). Confirm panel type from O&M or manufacturer records so PV is not credited here."
+  },
+  {
+   "code": "ENE 09",
+   "title": "Hot water",
+   "kind": "shared_fact",
+   "why": "ENE 14 can be filtered out if hot water usage is not significant or is supplied by district heating. Hot water supply facts must match ENE 09."
+  },
+  {
+   "code": "ENE 06",
+   "title": "Heating",
+   "kind": "shared_fact",
+   "why": "District heating supply status must be consistent across ENE 06, ENE 09 and ENE 14.",
+   "one_way": true,
+   "one_way_reason": "Distinguishes solar thermal domestic hot water from space heating; ENE 06 focuses on space heating."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. Include rows for accessible roof, hot water / district heating status, solar thermal panels found (with source), and the final result row."
+ },
+ "outputs": {
+  "spec": "specs/drafts/ENE14/spec.json",
+  "comment": "specs/drafts/ENE14/comment.txt",
+  "notes": "specs/drafts/ENE14/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

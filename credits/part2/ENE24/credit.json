@@ -1,0 +1,250 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 2,
+  "part_name": "Management Performance"
+ },
+ "code": "ENE 24",
+ "title": "Reduction of carbon emissions",
+ "category": "ENE",
+ "max_credits": 0,
+ "minimum_standard": false,
+ "exemplary_credit": true,
+ "exemplary_credits": 3,
+ "answer_mode": "points",
+ "manual": {
+  "section": "Ene 24 Reduction of carbon emissions",
+  "manual_pages": "313-315",
+  "find_in_text_file": "Ene 24 Reduction of carbon emissions",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Reward verified multi-year cuts in operational carbon emissions.",
+ "question": "What was the average annual CO2 reduction over the last three years?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "≥5%",
+   "credits": 1,
+   "exemplary": true
+  },
+  {
+   "letter": "B",
+   "label": "≥10%",
+   "credits": 2,
+   "exemplary": true
+  },
+  {
+   "letter": "C",
+   "label": "≥15%",
+   "credits": 3,
+   "exemplary": true
+  }
+ ],
+ "answer_rule": "All 3 credits are Exemplary Credits (max_credits is 0; A awards 1 exemplary credit for >=5%, B awards 2 for >=10%, C awards 3 for >=15%). The platform compares annual CO2 emissions per m2 between two reporting periods 3 years apart using current V6.0.0 CO2 emission factors and adjusts for asset subtype mix changes. Never round across a threshold. If reduction is <5%, evidence is missing, or either reporting period falls outside 11-13 months, 0 exemplary credits are scored.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "A-C",
+   "summary": "Assets not previously certified with BREEAM In-Use must provide annual energy consumption data for an earlier period within 4 years prior to the current assessment; for previously certified assets, credits are calculated automatically without re-entering prior data."
+  },
+  {
+   "n": 2,
+   "applies": "A-C",
+   "summary": "If the mix of asset subtypes differs between the two reporting periods, the asset subtype mix for the earlier reporting period must also be entered."
+  },
+  {
+   "n": 3,
+   "applies": "A-C",
+   "summary": "For both the current and earlier reporting periods, each energy source must cover 11 to 13 months (334 to 397 days) and the time span from the earliest start date to the latest end date across all fuels must not exceed 14 months (428 days)."
+  },
+  {
+   "n": 4,
+   "applies": "A-C",
+   "summary": "Consumption data for all energy sources must relate specifically to the assessed GIA entered under Asset Dimensions."
+  },
+  {
+   "n": 5,
+   "applies": "A-C",
+   "summary": "Consumption data must be entered for every energy source used in the asset, and BRE must be contacted for guidance if an unlisted energy source is used."
+  },
+  {
+   "n": 6,
+   "applies": "A-C",
+   "summary": "Where the Energy Allocation method is employed, it must be used consistently for both reporting periods."
+  }
+ ],
+ "evidence_required": [
+  "Calculations based on inventory data.",
+  "Copies of energy bills or verified meter readings or photographic evidence of meters for the beginning and end of each reporting period.",
+  "Where the Energy Allocation method is used, a copy of the completed BREEAM In-Use International Energy Allocation Calculator."
+ ],
+ "documents_required": [
+  {
+   "document": "Energy bills, verified meter readings, or start/end meter photographs (current and earlier reporting periods)",
+   "must_show": "Exact start and end dates (11-13 months per fuel, max 14 months across all fuels), fuel type, and consumption quantities covering all energy sources serving the assessed GIA for both periods (unless prior period data is already in the BREEAM In-Use platform from a previous certification)."
+  },
+  {
+   "document": "Inventory-based CO2 reduction calculation or BREEAM In-Use platform calculation summary",
+   "must_show": "Annual energy consumption per m2 for both reporting periods (3 years apart), asset subtype mix for both periods if changed, and the resulting average annual CO2 emissions reduction percentage calculated using current V6.0.0 CO2 emission factors."
+  },
+  {
+   "document": "BREEAM In-Use International Energy Allocation Calculator (if Energy Allocation method is used)",
+   "must_show": "Consistent Energy Allocation calculations applied to both the current and earlier reporting periods for the assessed GIA."
+  },
+  {
+   "document": "Asset Dimensions (GIA) and asset subtype mix record (plus prior BREEAM In-Use certification details, if applicable)",
+   "must_show": "Assessed GIA matching energy data scope and whether the asset subtype mix changed between the earlier and current reporting periods."
+  }
+ ],
+ "interview_questions": [
+  "Was the asset previously certified under BREEAM In-Use with prior energy data stored on the platform, or is historical energy data for an earlier period within the last 4 years available from bills and meter records?",
+  "Did the assessed GIA, tenant/asset subtype mix, metering arrangement, or fuel types change between the earlier reporting period and the current reporting period?",
+  "Were start and end dates for all fuels aligned within 11-13 months (and within 14 months across all fuels) in both periods, and if Energy Allocation was used, was the exact same methodology applied in both periods?"
+ ],
+ "dating_rules": {
+  "how_dated": "Every utility bill, verified meter reading, or meter photograph must show explicit start and end reading dates; prior-certification claims must identify the previous BREEAM In-Use assessment period on the platform.",
+  "period_covered": "Two annual reporting periods 3 years apart (earlier period within 4 years prior to the current assessment per Criterion 1). Both periods target 365 days and must fall within 11-13 months (334-397 days) per fuel, with no more than 14 months (428 days) between earliest start date and latest end date across all fuels.",
+  "out_of_date": "Any reporting period outside 11-13 months (334-397 days), any multi-fuel window exceeding 14 months (428 days), or earlier consumption data more than 4 years prior to the current assessment is invalid and results in zero credits."
+ },
+ "inputs_required": [
+  {
+   "item": "Confirmation of whether the asset was previously certified with BREEAM In-Use (with prior energy data already entered on the platform) or requires manual earlier-period data entry.",
+   "if_missing": "Do not assume prior platform data exists; treat as requiring verified earlier-period energy evidence and log the missing status in notes.md."
+  },
+  {
+   "item": "Current reporting period energy consumption data from ENE 19 / ENE 21 (all fuels, quantities, start/end dates, and assessed GIA).",
+   "if_missing": "Stop and request the completed current-period energy inventory; log the gap in notes.md."
+  },
+  {
+   "item": "Earlier reporting period energy bills, verified meter readings, or start/end meter photographs (3 years prior / within 4 years prior to current assessment) for all energy sources.",
+   "if_missing": "If not previously certified on the platform, cannot award exemplary credits; record 0 exemplary credits and list missing earlier-period fuels/dates in notes.md."
+  },
+  {
+   "item": "Asset subtype mix for both periods (if changed) and Energy Allocation Calculator for both periods (if Energy Allocation method is used).",
+   "if_missing": "Log the missing subtype mix or Energy Allocation consistency check in notes.md and do not award exemplary credits until resolved."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Confirm whether the asset was previously certified with BREEAM In-Use (automatic platform lookup) or requires earlier-period energy data entry within 4 years prior to the current assessment (Criterion 1).",
+  "Verify dating_rules for every fuel in both the current and earlier reporting periods: each fuel must cover 11 to 13 months (334 to 397 days) and the span from earliest start date to latest end date across all fuels must be no greater than 14 months (428 days) (Criterion 3). If any period is outside 11 to 13 months, score zero exemplary credits.",
+  "Confirm that every energy source used by the asset is included and that consumption relates specifically to the assessed GIA entered under Asset Dimensions (Criteria 4 and 5). Flag any unlisted energy source in notes.md for BRE guidance.",
+  "Check whether the asset subtype mix changed between the two reporting periods; if it did, confirm the earlier period's subtype mix is provided (Criterion 2).",
+  "If the Energy Allocation method is used, verify that the completed BREEAM In-Use International Energy Allocation Calculator is provided and applied consistently to both reporting periods (Criterion 6).",
+  "Review the inventory-based CO2 reduction calculation (using current V6.0.0 CO2 emission factors for both periods so external grid decarbonisation is excluded, and adjusting for subtype mix changes). Select A (>=5%, 1 exemplary credit), B (>=10%, 2 exemplary credits), or C (>=15%, 3 exemplary credits). If reduction is <5% or evidence is incomplete, record 0 exemplary credits and explain the shortfall in notes.md."
+ ],
+ "traps": [
+  {
+   "text": "Any fuel reporting period outside 11-13 months (334-397 days), or an overall multi-fuel span exceeding 14 months (428 days), in either the current or earlier period invalidates the assessment and scores zero credits.",
+   "source": "manual criterion 3 and Methodology (p. 314)"
+  },
+  {
+   "text": "Do not calculate the 3-year CO2 reduction using historical vs current grid emission factors; both periods are evaluated using current V6.0.0 CO2 emission factors to exclude external grid decarbonisation.",
+   "source": "manual Methodology (p. 314)"
+  },
+  {
+   "text": "Where the Energy Allocation method is used, it must be applied to both reporting periods rather than only one.",
+   "source": "manual criterion 6"
+  },
+  {
+   "text": "All 3 credits under ENE 24 are Exemplary Credits (max_credits is 0); do not record A, B, or C as standard credits.",
+   "source": "manual Credits table (p. 313)"
+  },
+  {
+   "text": "Comparing mismatched floor areas or omitting a change in asset subtype mix between the two periods invalidates the comparison.",
+   "source": "manual criteria 2 and 4"
+  },
+  {
+   "text": "Missing bill/meter dates or an earlier reporting period older than 4 years prior to the current assessment invalidates the comparison; always verify dates against both reporting periods.",
+   "source": "manual criteria 1 and 3; kit note (not BRE)"
+  },
+  {
+   "text": "A summary spreadsheet or prior register/tracker entry alone is not evidence; bills, verified meter readings, or start/end meter photographs are required unless previously entered on the platform.",
+   "source": "manual Evidence table (p. 315); kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Confirm all utility meters, sub-meters, and energy sources serving the assessed GIA, and whether any fuels or metered areas changed over the last 3-4 years.",
+  "Verify whether the assessed GIA or asset subtype mix changed between the earlier reporting period and the current period.",
+  "Check and photograph current meter readings and verify how start/end readings for the earlier reporting period were captured."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Current reporting period dates (11-13 months per fuel, max 14 months overall) and fuel inventory for the assessed GIA",
+   "owner": "ENE 19",
+   "used_by": [
+    "ENE 21",
+    "ENE 23",
+    "ENE 24"
+   ],
+   "rule": "ENE 24 uses the exact same current reporting period dates, fuel list, and assessed GIA as ENE 19, and applies the same 11-13 month / 14-month date rules to the earlier reporting period (3 years prior, within 4 years of the current assessment)."
+  },
+  {
+   "fact": "Assessed GIA and asset subtype mix (current and earlier reporting periods)",
+   "owner": "ENE 19",
+   "used_by": [
+    "ENE 24"
+   ],
+   "rule": "Consumption data in both periods must match the assessed GIA under Asset Dimensions; if the subtype mix changed, record the earlier mix in ENE 24."
+  },
+  {
+   "fact": "Use of the Energy Allocation method and completed Energy Allocation Calculator",
+   "owner": "ENE 19",
+   "used_by": [
+    "ENE 24"
+   ],
+   "rule": "If Energy Allocation is used in ENE 19, it must also be applied consistently to the earlier reporting period in ENE 24."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "ENE 19",
+   "title": "Energy consumption",
+   "kind": "feeds",
+   "why": "Provides current-period energy consumption, fuel list, GIA scope, and Energy Allocation inputs, and defines the data requirements also applied to the earlier reporting period."
+  },
+  {
+   "code": "ENE 21",
+   "title": "Renewable electricity generated",
+   "kind": "feeds",
+   "why": "Manual methodology references ENE 19 - ENE 21 for data requirements and methodology; on-site renewable generation affects operational energy and carbon performance."
+  },
+  {
+   "code": "ENE 22",
+   "title": "Energy audit",
+   "kind": "shared_fact",
+   "why": "Energy audit findings and implemented efficiency measures corroborate verified operational energy and carbon reductions across the 3-year window."
+  },
+  {
+   "code": "ENE 23",
+   "title": "Energy consumption reporting",
+   "kind": "shared_fact",
+   "why": "Shares the assessed GIA, fuel inventory, and current reporting period consumption data used for carbon reporting and reduction tracking."
+  },
+  {
+   "code": "MAN 04",
+   "title": "Environmental policies and procedures",
+   "kind": "shared_fact",
+   "why": "Environmental objectives and energy/carbon management procedures often track the same multi-year emissions baseline and reporting scope."
+  },
+  {
+   "code": "RSL 07",
+   "title": "Climate-related transition risks and opportunities",
+   "kind": "shared_fact",
+   "why": "Transition risk metrics and decarbonisation pathways in RSL 07 align with carbon reduction tracking in ENE 24."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file (e.g. energy bills or meter readings for current and earlier periods, Energy Allocation Calculator, or prior certification record) and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. Include rows for: prior BREEAM In-Use certification status, assessed GIA and subtype mix comparison, current reporting period dates and total energy by fuel, earlier reporting period dates and total energy by fuel, Energy Allocation consistency check, calculated average annual CO2 reduction percentage (V6.0.0 emission factors), and the final result (A/B/C exemplary credits or none).",
+  "part2_pack_spec_note": "Part 2 pack spec note: build_credit_doc.py has no dedicated fields for document issue/review dates, period covered, interview records, or separate exemplary credits. Put each document's title, date, and period covered, plus interviewee name/role and interview date, in calc_rows as [item, value] pairs and in why; attach every policy, record, or interview note in files[] with kind='doc'; and record any exemplary credits in answer_label, answer_text, and calc_result while keeping credits_expected as standard credits only."
+ },
+ "outputs": {
+  "spec": "specs/drafts/ENE24/spec.json",
+  "comment": "specs/drafts/ENE24/comment.txt",
+  "notes": "specs/drafts/ENE24/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

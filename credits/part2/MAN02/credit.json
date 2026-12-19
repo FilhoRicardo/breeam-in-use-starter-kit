@@ -1,0 +1,289 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 2,
+  "part_name": "Management Performance"
+ },
+ "code": "MAN 02",
+ "title": "Management engagement and feedback",
+ "category": "MAN",
+ "max_credits": 9,
+ "minimum_standard": true,
+ "exemplary_credit": false,
+ "answer_mode": "multi",
+ "manual": {
+  "section": "Man 02 Management engagement and feedback",
+  "manual_pages": "258-260",
+  "find_in_text_file": "Man 02 Management engagement and feedback",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Improve building operation via structured feedback and engagement.",
+ "question": "How do managers engage building users and neighbours for feedback?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "Formal communications between building management and building users",
+   "credits": 1
+  },
+  {
+   "letter": "C",
+   "label": "Regular meetings between building management and building users",
+   "credits": 2
+  },
+  {
+   "letter": "D",
+   "label": "Building users are provided with information relating to environmental policies and performance of the asset",
+   "credits": 1
+  },
+  {
+   "letter": "E",
+   "label": "Proactive engagement with neighbours and community, including a procedure that deals with any complaints relating to the asset and associated operations (e.g. noise, odour, and light)",
+   "credits": 1
+  },
+  {
+   "letter": "F",
+   "label": "Occupant satisfaction surveys conducted by building management",
+   "credits": 2,
+   "note": "Mutually exclusive with G."
+  },
+  {
+   "letter": "G",
+   "label": "Occupant satisfaction surveys conducted by a third party",
+   "credits": 4,
+   "note": "Mutually exclusive with F."
+  }
+ ],
+ "answer_rule": "Select all applicable options from B to E (1 + 2 + 1 + 1 = up to 5 credits), plus either F (2 credits) or G (4 credits), for a maximum of 9 credits. Answer A (0 credits) applies only when no process is evidenced or the question is unanswered; although the manual text prints 'Select all answers from A - E that apply, select either answer F or G', A is 'Question not answered' and cannot be combined with B-G.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "B, C",
+   "summary": "Formal communications and regular meetings should be scheduled at appropriate intervals and locations, as well as when new procedures are adopted or systems and controls are installed."
+  },
+  {
+   "n": 2,
+   "applies": "D",
+   "summary": "Information provided to building users may cover health, safety and environmental policies, building or organisational operating procedures, asset or organisational environmental performance, public transport, environmental best practice topics, or accessibility and equity."
+  },
+  {
+   "n": 3,
+   "applies": "E",
+   "summary": "Proactive engagement with neighbours and the community may include online feedback opportunities, on- or off-site neighbour surveys, public engagement events or meetings, participation in existing neighbourhood groups or activities, or a standing community input committee."
+  },
+  {
+   "n": 4,
+   "applies": "E",
+   "summary": "The complaints procedure should detail how complaints relating to the asset and associated operations are handled quickly and impartially."
+  },
+  {
+   "n": 5,
+   "applies": "F, G",
+   "summary": "Occupant satisfaction surveys and feedback must be carried out at least once every three years and whenever major changes in facility planning or building services have occurred."
+  },
+  {
+   "n": 6,
+   "applies": "F, G",
+   "summary": "Surveys should be designed to cover internal environmental conditions, internal environmental controls, internal fit-out and contents, and communal facilities as a minimum, with targets set for all occupant-highlighted issues, results and targets shared with all building users, and progress on targets reviewed annually."
+  }
+ ],
+ "evidence_required": [
+  "Non-exhaustive manual list (refer also to the 'BREEAM evidential requirements' section in the Guidance scope for appropriate evidence types).",
+  "Criterion 3: Records demonstrating community engagement or positive/proactive engagement with neighbours.",
+  "Criterion 4: Copy of relevant complaints procedure.",
+  "Criteria 5, 6: Copy of the building occupants' satisfaction feedback forms and a sample of completed forms.",
+  "Criteria 5, 6: Records of how information on target setting and procedure development has been communicated with building occupants."
+ ],
+ "documents_required": [
+  {
+   "document": "Formal communication channel evidence and schedule (for B)",
+   "must_show": "Active formal communication mechanism (such as standard feedback forms, dedicated email address, intranet feedback forms, or forms in staff-accessible areas per manual Definitions) and schedule or trigger showing operation at appropriate intervals and when new procedures or systems/controls are introduced."
+  },
+  {
+   "document": "Building management and user meeting records (for C)",
+   "must_show": "Dated meeting schedules, agendas, and minutes or attendance logs showing regular meetings at appropriate intervals and locations, including sessions when new procedures or systems/controls were adopted."
+  },
+  {
+   "document": "Building user environmental and operational communications (for D)",
+   "must_show": "Dated materials issued to building users (such as induction packs, intranet pages, newsletters, or noticeboards) covering environmental policies and asset environmental performance or other criterion 2 topics, with evidence of distribution."
+  },
+  {
+   "document": "Proactive neighbour and community engagement records (for E)",
+   "must_show": "Dated records of active engagement (such as online feedback channels, neighbour survey results, public meeting minutes, neighbourhood group participation, or standing community committee records)."
+  },
+  {
+   "document": "Neighbour and community complaints procedure (for E)",
+   "must_show": "Current procedure explaining how complaints about the asset and its operations (e.g. noise, odour, light) are dealt with quickly and impartially."
+  },
+  {
+   "document": "Occupant satisfaction survey questionnaire, completed sample, and analysis (for F or G)",
+   "must_show": "Blank feedback form covering all four minimum topics (internal environmental conditions, internal environmental controls, internal fit-out and contents, communal facilities), a sample of completed forms, survey date, major-change check, and independent third-party identity if claiming G."
+  },
+  {
+   "document": "Survey targets, user dissemination, and annual review records (for F or G)",
+   "must_show": "Targets set for every issue highlighted by occupants, dated records showing results and targets were disseminated to all building users, and dated annual progress reviews on those targets."
+  }
+ ],
+ "interview_questions": [
+  "What formal channels can building users use to send feedback to management (dedicated email, intranet form, standard paper forms), and how are submissions logged and answered?",
+  "How frequently do scheduled meetings between building management and building users take place, where are they held, and were extra briefings held after new procedures or building systems were installed?",
+  "How are building users actively informed about the asset's environmental policies and environmental performance, and when was that information last updated and issued?",
+  "What proactive outreach to neighbours or the local community took place during the assessment reporting period, and how are external complaints handled quickly and impartially?",
+  "When was the most recent occupant satisfaction survey carried out, who conducted it (building management or an independent third party), and have any major facility-planning or building-services changes happened since?",
+  "Which issues did occupants flag in the survey, what targets were set for each issue, how were results and targets distributed to all users, and when was progress last reviewed?"
+ ],
+ "dating_rules": {
+  "how_dated": "Meeting minutes, user communications, engagement logs, survey forms/reports, dissemination notices, and annual target reviews must carry clear activity or issue dates. Procedures must show version or review dates and current applicability to the asset.",
+  "period_covered": "Formal communications (B), regular meetings (C), user information (D), and neighbour engagement/complaints handling (E) must be active within the assessment reporting period. Occupant satisfaction surveys (F or G) must have been conducted at least within the last three years (and after any major changes to facility planning or building services), with target-progress reviews conducted annually.",
+  "out_of_date": "A survey older than three years (or predating major facility-planning or building-services changes without a follow-up survey), an annual target review older than 12 months, or undated/superseded policies, minutes, or engagement logs outside the reporting period cannot be credited."
+ },
+ "inputs_required": [
+  {
+   "item": "Assessment reporting period dates and confirmation of current building management structure and any major facility-planning or building-services changes in the last three years.",
+   "if_missing": "Do not assume currency. Record the missing dates or major-change status as a doubt in notes.md and withhold any option whose validity window cannot be confirmed."
+  },
+  {
+   "item": "Evidence files and dated records for each claimed engagement channel (B, C, D, E, and F or G) plus notes from management interviews.",
+   "if_missing": "Assess only the options supported by submitted, dated evidence; do not credit an option from policy wording or verbal claims alone."
+  }
+ ],
+ "method": [
+  "Check inputs_required and confirm the assessment reporting period and whether major facility-planning or building-services changes occurred in the last three years.",
+  "Evaluate B and C independently using criterion 1 and the manual definition of formal communications (standard feedback forms, dedicated email, intranet forms, or forms in staff-accessible areas): check that each claimed process is scheduled at appropriate intervals and locations and triggered on new procedures or system/control installations. A written policy without proof of active operation does not pass.",
+  "Evaluate D using criterion 2: confirm that building users actually receive information on environmental policies and asset performance (or the other listed topics), not merely that a policy exists internally.",
+  "Evaluate E using criteria 3 and 4: both proactive neighbour/community engagement records AND an impartial, rapid complaints procedure are required. Having only a complaints procedure without proactive engagement records (or vice versa) scores 0 for E.",
+  "Evaluate F and G using criteria 5 and 6: check survey date (within 3 years and after any major changes), all four mandatory survey topics, completed form sample, targets set for every occupant-highlighted issue, dissemination of results and targets to all building users, and annual progress reviews. Select G (4 credits) only if conducted by an independent third party; otherwise F (2 credits) if conducted by building management and all criteria 5-6 steps are met.",
+  "If a claimed survey lacks targets, user-wide dissemination, or annual progress reviews, do not award F or G; log the gap in notes.md.",
+  "Sum the earned credits from B-E plus F or G (or select A if none apply), verify consistency with linked credits, and cite exact document titles, pages, and dates in comment.txt."
+ ],
+ "traps": [
+  {
+   "text": "The manual answer table prints 'Select all answers from A - E that apply, select either answer F or G', but A is 'Question not answered' (0 credits) and cannot be combined with B-G.",
+   "source": "manual answer table, p. 258"
+  },
+  {
+   "text": "A policy or procedure alone does not demonstrate B, C, D, or active neighbour engagement in E. Actual dated records (minutes, distributed notices, completed forms, engagement logs) are required.",
+   "source": "manual criteria 1-6; kit note (not BRE)"
+  },
+  {
+   "text": "Option E requires BOTH proactive engagement with neighbours/community (criterion 3) AND a complaints procedure detailing quick and impartial handling (criterion 4). Missing either half means E is not achieved.",
+   "source": "manual criteria 3 and 4, pp. 258-259"
+  },
+  {
+   "text": "Option F or G fails completely if the survey omits any of the four mandatory topics (conditions, controls, fit-out/contents, communal facilities), if no targets were set for highlighted issues, if results and targets were not shared with all building users, or if annual target reviews are missing.",
+   "source": "manual criterion 6, p. 259"
+  },
+  {
+   "text": "Dates and reporting periods are critical: a survey older than three years, a survey predating major facility-planning or building-services changes, an annual target review older than 12 months, or records outside the current reporting period cannot be credited.",
+   "source": "manual criteria 5-6; kit note (not BRE)"
+  },
+  {
+   "text": "Do not award G (third party) if the survey was designed, issued, or analysed in-house by building management or a group entity without third-party independence; drop to F if criteria 5-6 are otherwise met.",
+   "source": "manual answer table, p. 258; kit note (not BRE)"
+  },
+  {
+   "text": "Do not describe a document that fails to mention a requirement (for example, impartiality or communal facilities) as stating that it does not exist; record strictly what the document says and what it omits.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "A prior answer in a tracker sheet or register row is not evidence. Work strictly from dated documents, records, and verified interview statements.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Check noticeboards, reception desks, and staff-accessible areas for posted environmental policies, performance displays, or physical feedback forms and collection boxes.",
+  "Ask site staff or occupants whether they know how to submit formal feedback and whether management holds regular occupant/tenant meetings.",
+  "Check whether a Building User Guide or tenant welcome display is visible and current on site."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Occupant satisfaction survey date, provider (building management or third party), topics covered, and latest annual target review date",
+   "owner": "MAN 02",
+   "used_by": [
+    "MAN 02",
+    "HEA 14"
+   ],
+   "rule": "Record exact survey date, provider type, major-change check, and latest annual review date in the Facts sheet so thermal comfort feedback and survey currency align."
+  },
+  {
+   "fact": "Active management engagement and feedback reporting period",
+   "owner": "MAN 02",
+   "used_by": [
+    "MAN 02",
+    "MAN 01",
+    "MAN 04",
+    "MAN 05",
+    "RSL 08"
+   ],
+   "rule": "Ensure all engagement logs, meeting minutes, user notices, and policies cited across these credits fall within the same current reporting period and management regime."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "MAN 01",
+   "title": "Building user guide",
+   "kind": "distinguish",
+   "why": "A static Building User Guide assessed in MAN 01 does not prove ongoing formal feedback (B), regular meetings (C), or occupant surveys (F/G) in MAN 02, though distributing it may support user information topics under D."
+  },
+  {
+   "code": "MAN 04",
+   "title": "Environmental policies and procedures",
+   "kind": "shared_fact",
+   "why": "Option D in MAN 02 relies on communicating environmental policies and performance to building users; the policy referenced must match the active policy assessed in MAN 04."
+  },
+  {
+   "code": "ENE 23",
+   "title": "Energy consumption reporting",
+   "kind": "shared_fact",
+   "why": "Any asset energy performance figures shared with building users under MAN 02 option D must align with the reporting scope and period evidenced in ENE 23."
+  },
+  {
+   "code": "WAT 13",
+   "title": "Water consumption reporting",
+   "kind": "shared_fact",
+   "why": "Any asset water performance figures shared with building users under MAN 02 option D must align with the reporting scope and period evidenced in WAT 13."
+  },
+  {
+   "code": "HEA 14",
+   "title": "Thermal comfort",
+   "kind": "shared_fact",
+   "why": "MAN 02 occupant satisfaction surveys (F/G) must cover internal environmental conditions and controls; occupant thermal comfort feedback and follow-up actions should align with HEA 14."
+  },
+  {
+   "code": "MAN 05",
+   "title": "Green lease",
+   "kind": "shared_fact",
+   "why": "Where green leases establish landlord-tenant communication or data-sharing obligations, verify actual implementation rather than crediting an unimplemented lease clause under MAN 02."
+  },
+  {
+   "code": "RSL 08",
+   "title": "Social risks and opportunities",
+   "kind": "distinguish",
+   "why": "MAN 02 option E requires active neighbour/community engagement records plus a complaints procedure; do not substitute a high-level social risk assessment from RSL 08 for active engagement evidence."
+  },
+  {
+   "code": "MAN 03",
+   "title": "Maintenance policies and procedures",
+   "kind": "shared_fact",
+   "why": "Maintenance feedback and contractor management procedures interface with occupant/FM engagement in MAN 02."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line stating what the reader will see in that file, its date or period, and which option (B, C, D, E, F, or G) it substantiates. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. Use one row per option B through G: item = 'Option <letter>: <short process name>, key document and date/period', value = 'met (N cr)' or 'not met (0 cr)'. Add a final row for total credits and selected answer letters.",
+  "part2_pack_spec_note": "Part 2 pack spec note: build_credit_doc.py has no dedicated fields for document issue/review dates, period covered, interview records, or separate exemplary credits. Put each document's title, date, and period covered, plus interviewee name/role and interview date, in calc_rows as [item, value] pairs and in why; attach every policy, record, or interview note in files[] with kind='doc'; and record any exemplary credits in answer_label, answer_text, and calc_result while keeping credits_expected as standard credits only."
+ },
+ "outputs": {
+  "spec": "specs/drafts/MAN02/spec.json",
+  "comment": "specs/drafts/MAN02/comment.txt",
+  "notes": "specs/drafts/MAN02/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

@@ -1,0 +1,192 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "RSL 03",
+ "title": "Natural hazard risk assessment",
+ "category": "RSL",
+ "max_credits": 4,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "single",
+ "manual": {
+  "section": "Rsl 03 Natural hazard risk assessment",
+  "manual_pages": "222-223",
+  "find_in_text_file": "Rsl 03 Natural hazard risk assessment",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Help assets identify natural hazard exposure and recover more quickly.",
+ "question": "Has a risk assessment evaluated exposure to current natural hazards?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Yes, and emergency plans have been developed for all relevant Natural Hazards",
+   "credits": 2
+  },
+  {
+   "letter": "D",
+   "label": "The asset is in an area where no risks exist",
+   "credits": 4
+  }
+ ],
+ "answer_rule": "D (4 credits) only with documented confirmation from a relevant authority, agency or expert that no natural hazard risks exist at the asset (criterion 4). C (2 credits) only if a competent individual or relevant authority/organisation assessed all locally relevant natural hazards AND a coherent emergency strategy covers all of them for the specified time period with named delegated individuals and proof of communication to building users (criteria 1-3). Otherwise B (0 credits). Lower option wins where any required element is missing.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "C",
+   "summary": "A relevant organisation, authority, or competent individual (with local hazard expertise and adherence to a professional code of conduct or similar) must undertake the natural hazard risk assessment."
+  },
+  {
+   "n": 2,
+   "applies": "C",
+   "summary": "The emergency plan must include a coherent emergency strategy covering all relevant natural hazards for the specified time period."
+  },
+  {
+   "n": 3,
+   "applies": "C",
+   "summary": "Responsibility for emergency plans must be delegated to named individuals within the organisation at the asset and communicated appropriately to building users."
+  },
+  {
+   "n": 4,
+   "applies": "D",
+   "summary": "Where no perceived threat from natural hazards exists, appropriate documentation from a relevant authority or expert must state this."
+  }
+ ],
+ "evidence_required": [
+  "Criteria 1-3: Copy of the natural hazard risk policy or strategy including evidence of competence of the organisation or individual, the names of the individuals with delegated responsibility, and evidence of communication to building users.",
+  "Criterion 4: Documented confirmation from a relevant agency or experts that the asset is in an area where no natural hazard risk exists."
+ ],
+ "inputs_required": [
+  {
+   "item": "Natural hazard risk assessment and emergency policy/strategy document (or documented confirmation from a relevant authority, agency, or expert that no natural hazard risks exist), with date and scope of hazards reviewed.",
+   "if_missing": "Do not award C or D. Answer B if the assessor confirms no assessment or confirmation exists; otherwise stop and list what is missing in notes.md."
+  },
+  {
+   "item": "Competence evidence for the organisation, authority, or individual that prepared the assessment (qualifications, local/regional hazard experience, professional code of conduct or statutory remit).",
+   "if_missing": "Do not award C without competence evidence (or D without agency/expert confirmation). Give B and log the gap in notes.md."
+  },
+  {
+   "item": "Evidence of named individuals at the asset with delegated emergency plan responsibility, plus evidence showing how the plan is communicated to building users (notices, handbook, briefing records, or dated assessor confirmation).",
+   "if_missing": "If C is otherwise met but named delegation or user communication evidence is missing, give B and log the missing item in notes.md."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Without the risk assessment/strategy or a no-risk confirmation, stop and ask (or answer B if confirmed absent).",
+  "If claiming D (4 credits), check criterion 4: verify documented confirmation from a relevant authority, agency, or expert explicitly states the asset is in an area of no natural hazard risk.",
+  "If natural hazards apply or no authoritative no-risk confirmation exists, test criteria 1-3 for C (2 credits).",
+  "For criterion 1, verify the assessor can rely on the author's competence or authority and confirm all locally relevant hazards were screened (floods, geological events, climatic/meteorological events, wildfires, and any other local hazards per manual Definitions).",
+  "For criterion 2, verify a coherent emergency strategy covers all relevant natural hazards for the specified time period.",
+  "For criterion 3, verify the individuals with delegated responsibility at the asset are named and verify evidence that the plan was communicated to building users.",
+  "Apply the lower-option rule: if any of criteria 1-3 is unproven, answer B. State in comment.txt what was reviewed, who prepared it, hazards covered, delegation/communication status, and exact document/page citations."
+ ],
+ "traps": [
+  {
+   "text": "A flood-only risk assessment does not satisfy C unless evidence shows all other locally relevant natural hazards (geological, climatic/meteorological, wildfires) were also assessed or confirmed not relevant.",
+   "source": "manual criteria 1 and 2; Definitions (Natural hazards)"
+  },
+  {
+   "text": "A risk assessment without a coherent emergency strategy for all relevant hazards, or an emergency plan without a competent-party risk assessment, does not meet C.",
+   "source": "manual criteria 1 and 2"
+  },
+  {
+   "text": "Corporate policy templates that do not name the delegated individuals at the asset or lack evidence of communication to building users fail criterion 3 and score B.",
+   "source": "manual criterion 3; Evidence table"
+  },
+  {
+   "text": "Do not select D (4 credits) based on informal local knowledge or absence of past incidents. Criterion 4 requires documented confirmation from a relevant authority, agency, or expert.",
+   "source": "manual criterion 4; Evidence table"
+  },
+  {
+   "text": "Competent individuals must have relevant technical and professional experience for regional hazard potential, site impacts, and mitigation, and abide by a professional code of conduct or similar.",
+   "source": "manual criterion 1; Definitions (Competent individual)"
+  },
+  {
+   "text": "Answer C gives 2 credits and D gives 4 credits; A and B give 0 credits. Do not mix up the letters.",
+   "source": "manual answer table"
+  },
+  {
+   "text": "A prior answer in a tracker sheet or earlier register row is not evidence. Work from submitted reports, plans, competence records, and communication evidence only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Is there a natural hazard risk assessment or an official agency/expert confirmation that no natural hazard risks exist? Collect the full report and competence/authority details.",
+  "Which natural hazards apply to the site (floods, earthquakes, landslides, volcanoes, tsunamis, windstorms, droughts, wildfires, or other local hazards)?",
+  "Does the emergency plan cover every relevant hazard for a defined time period and name the individuals at the asset responsible for executing it?",
+  "How are building users informed of the emergency plan? Photograph posted notices or collect copies of handbooks, intranet pages, or briefing logs."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Flood risk status and flood risk assessment for the asset",
+   "owner": "RSL 01",
+   "used_by": [
+    "RSL 03"
+   ],
+   "rule": "Floods are part of Natural hazards in RSL 03. Do not record flood risk in RSL 01 while claiming D (no natural hazard risks exist) in RSL 03."
+  },
+  {
+   "fact": "Natural hazard risk assessment scope, author competence, and emergency plan details",
+   "owner": "RSL 03",
+   "used_by": [
+    "RSL 01",
+    "RSL 03"
+   ],
+   "rule": "Keep the competent organisation or individual, assessment date, and identified hazard profile consistent with RSL 01."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "RSL 01",
+   "title": "Flood risk assessment",
+   "kind": "shared_fact",
+   "why": "Floods are a core natural hazard in RSL 03; flood exposure and competent assessor findings must align across both credits."
+  },
+  {
+   "code": "RSL 04",
+   "title": "Durable and resilient features",
+   "kind": "distinguish",
+   "why": "RSL 03 assesses hazard identification and emergency planning; RSL 04 assesses physical durable and resilient features.",
+   "one_way": true,
+   "one_way_reason": "RSL 03 natural hazard risks relate to physical resilience in RSL 04; RSL 04 assesses impact/traffic protection features."
+  },
+  {
+   "code": "RSC 01",
+   "title": "Condition survey",
+   "kind": "distinguish",
+   "why": "A building condition survey is not a natural hazard risk assessment or emergency plan, though site condition facts should not conflict.",
+   "one_way": true,
+   "one_way_reason": "Hazard exposure context complements RSC 01 condition surveys; RSC 01 assesses building defect surveys not hazard plans."
+  },
+  {
+   "code": "RSL 06",
+   "title": "Emergency plans and climate-related physical risks",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 RSL 06: RSL 06 criterion 1 requires the emergency plan to cover all relevant natural hazards; the hazard profile in RSL 03 must be consistent with RSL 06."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row per requirement (authoritative no-risk confirmation for D; or risk assessment & competence, hazards covered, emergency strategy & time period, named delegated individuals, user communication for C), value = 'Met / Not met / Not applicable (source)'. The last row is the result."
+ },
+ "outputs": {
+  "spec": "specs/drafts/RSL03/spec.json",
+  "comment": "specs/drafts/RSL03/comment.txt",
+  "notes": "specs/drafts/RSL03/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

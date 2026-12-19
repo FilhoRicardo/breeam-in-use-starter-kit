@@ -1,0 +1,208 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "HEA 07",
+ "title": "User comfort control",
+ "category": "HEA",
+ "max_credits": 4,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "manual": {
+  "section": "Hea 07 User comfort control",
+  "manual_pages": "60-62",
+  "find_in_text_file": "Hea 07 User comfort control",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Support thermal comfort by giving occupants local climate controls.",
+ "question": "Can users adjust heating, cooling, or ventilation inside occupied spaces?",
+ "answer_mode": "multi",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Yes, at least one compliant form of temperature control",
+   "credits": 2
+  },
+  {
+   "letter": "D",
+   "label": "Yes, at least one compliant form of ventilation control",
+   "credits": 2
+  }
+ ],
+ "answer_rule": "Select all answers that apply. C (2 credits) applies if all required occupied spaces have a compliant fixed, local, accessible temperature control. D (2 credits) applies if all required occupied spaces have a compliant fixed, local, accessible ventilation control. Both C and D (4 credits total) apply only if openable windows, doors, or roof lights are NOT used for both: another compliant control must cover either temperature or ventilation. Answer B if neither C nor D is met across all required spaces.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "C, D",
+   "summary": "Independent user controls for heating, cooling, or ventilation are required in owned spaces (1-2 person rooms such as cellular offices or consulting rooms), shared spaces (multi-occupied areas such as open-plan offices, workshops, or hospital wards), and temporarily owned spaces (such as meeting rooms, hotel bedrooms, or classrooms)."
+  },
+  {
+   "n": 2,
+   "applies": "C, D",
+   "summary": "User controls are not required in occasionally visited spaces (such as storerooms, library shelving, warehouse aisles, toilets, or plant rooms), unowned spaces (such as circulation areas), managed spaces (where a designated person controls conditions, such as atria, cinemas, concourses, entrance halls, lecture theatres, libraries, restaurants, shops, sports halls, or theatres), or spaces requiring fixed conditions (such as industrial operational/storage areas, laboratories, or museum displays)."
+  },
+  {
+   "n": 3,
+   "applies": "C",
+   "summary": "Compliant temperature controls include room thermostats, thermostatic radiator valves (TRVs), openable windows/doors/roof lights, ceiling fans, user-controlled fan coil units, and BMS set points with limited-range local override. Openable windows, doors, or roof lights may count for either temperature or ventilation, not both."
+  },
+  {
+   "n": 4,
+   "applies": "D",
+   "summary": "Compliant ventilation controls include openable windows/doors/roof lights, trickle ventilators, user-controlled ventilation fans (including fan coil units with ventilation control), and BMS set points with limited-range local override. Openable windows, doors, or roof lights may count for either ventilation or temperature, not both."
+  },
+  {
+   "n": 5,
+   "applies": "C, D",
+   "summary": "Portable equipment, such as electric desk fans or portable fan heaters, does not comply."
+  },
+  {
+   "n": 6,
+   "applies": "C, D",
+   "summary": "User controls must be located near the zone or space they control and be easily accessible to space users."
+  }
+ ],
+ "evidence_required": [
+  "Photographic evidence of controls (manual, Evidence table).",
+  "Building plans illustrating location of controls and zoning (manual, Evidence table)."
+ ],
+ "inputs_required": [
+  {
+   "item": "Schedule of occupied spaces (continuously occupied for 30 minutes or more per day per manual Definitions) classified as required (owned, shared, temporarily owned) or exempt (criterion 2), with building plans showing zoning and control locations.",
+   "if_missing": "Stop and ask in notes.md. Do not award C or D without verifying which occupied spaces require user controls."
+  },
+  {
+   "item": "List of installed temperature and ventilation controls for each required space/zone (including whether controls are fixed, local to the zone, easily accessible, and any BMS override set-point range).",
+   "if_missing": "Treat undocumented spaces as lacking compliant control; if any required space lacks compliant control, do not award that option."
+  },
+  {
+   "item": "Photos of each control type in situ in the occupied spaces, linked to floor and space name.",
+   "if_missing": "Cite only what is photographed or confirmed by a dated assessor inspection; log unverified spaces as doubts in notes.md."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Without the occupied space schedule and control zoning plans, stop and ask in notes.md.",
+  "Filter spaces using the manual occupied-space definition (30 minutes or more per day) and exclude exempt spaces listed in criterion 2.",
+  "For every remaining required occupied space, check for a compliant fixed, local, accessible temperature control (criteria 3, 5, 6). Exclude portable heaters or fans.",
+  "For every remaining required occupied space, check for a compliant fixed, local, accessible ventilation control (criteria 4, 5, 6). Exclude portable fans.",
+  "Apply the non-duplication rule (criteria 3 and 4): if openable windows, doors, or roof lights are used as the control, count them for C or D only, never both. Award both C and D only if another compliant control covers at least one of temperature or ventilation across all required spaces.",
+  "Select all applicable answers (C, D, C+D, or B). Record the evidence source (photo numbers, plan sheets, or dated assessor inspection) for every space group."
+ ],
+ "traps": [
+  {
+   "text": "Counting openable windows, doors, or roof lights for both temperature control (C) and ventilation control (D) is prohibited. Another compliant control type is required to earn both.",
+   "source": "manual criteria 3 and 4"
+  },
+  {
+   "text": "Portable equipment such as desk fans or plug-in heaters does not comply.",
+   "source": "manual criterion 5"
+  },
+  {
+   "text": "Missing a required owned, shared, or temporarily owned occupied space invalidates C or D; conversely, exempt spaces like toilets, circulation, storerooms, and managed spaces do not need user controls.",
+   "source": "manual criteria 1 and 2"
+  },
+  {
+   "text": "BMS controls without a local user override (with a set range) or controls locked away outside the zone are not user controls.",
+   "source": "manual criteria 3, 4 and 6"
+  },
+  {
+   "text": "This question allows multiple answers (C and D together give 4 credits). Do not treat it as single-select.",
+   "source": "manual answer table"
+  },
+  {
+   "text": "A prior answer in a photo index, tracker sheet, or earlier register row is not evidence. Work from photos, zoning plans, and dated assessor statements only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "List every occupied space (continuously occupied 30+ minutes/day) and classify it as owned, shared, temporarily owned, or exempt (occasionally visited, unowned, managed, process-controlled).",
+  "In each required space, what fixed temperature controls are provided (TRVs, room thermostats, FCU user controls, BMS local override with set range, ceiling fans, openable windows)? Can users reach and adjust them locally?",
+  "In each required space, what fixed ventilation controls are provided (openable windows/doors/roof lights, trickle vents, user-controlled ventilation fans/FCUs, BMS local override)?",
+  "Where openable windows/doors/roof lights exist, is there also a separate compliant temperature or ventilation control so windows are not double-counted?",
+  "Photograph each control type in situ in the occupied zones and collect floor plans showing control locations and zoning."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Occupied space list and zoning (owned, shared, temporarily owned vs exempt spaces)",
+   "owner": "HEA 07",
+   "used_by": [
+    "HEA 07",
+    "ENE 02",
+    "HEA 09"
+   ],
+   "rule": "Use consistent space classifications and ventilation zoning across HEA 07, ENE 02, and HEA 09."
+  },
+  {
+   "fact": "Installed HVAC and user control hardware (TRVs, thermostats, FCUs, BMS local overrides, openable windows, trickle vents)",
+   "owner": "ENE 01",
+   "used_by": [
+    "HEA 07",
+    "ENE 11"
+   ],
+   "rule": "Use identical descriptions of heating, cooling, ventilation, and local control equipment across ENE 01, ENE 11, and HEA 07."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "ENE 01",
+   "title": "Building services",
+   "kind": "shared_fact",
+   "why": "Heating, cooling, and ventilation systems described in ENE 01 must match the control types assessed in HEA 07."
+  },
+  {
+   "code": "ENE 02",
+   "title": "Percentage of mechanical ventilation",
+   "kind": "shared_fact",
+   "why": "Mechanical versus natural ventilation zones and occupied spaces must align across ENE 02 and HEA 07."
+  },
+  {
+   "code": "ENE 11",
+   "title": "Installed controls",
+   "kind": "distinguish",
+   "why": "Installed HVAC/BMS hardware descriptions must match, while distinguishing automated energy controls (ENE 11) from user-accessible local comfort controls (HEA 07)."
+  },
+  {
+   "code": "HEA 08",
+   "title": "Ventilation system air intakes and exhausts",
+   "kind": "distinguish",
+   "why": "HEA 08 assesses intake/exhaust separation and contamination avoidance; HEA 07 assesses occupant ventilation and temperature controls on the same systems."
+  },
+  {
+   "code": "HEA 09",
+   "title": "Carbon dioxide sensors",
+   "kind": "distinguish",
+   "why": "Occupied spaces and ventilation controls overlap, but automated CO2 sensors are not user comfort controls unless users have local override/control."
+  },
+  {
+   "code": "HEA 14",
+   "title": "Thermal comfort",
+   "kind": "distinguish",
+   "why": "Cross-part link with Part 2 HEA 14: HEA 07 (Part 1) assesses physical user comfort controls, whereas HEA 14 (Part 2) assesses ongoing thermal comfort monitoring, surveys, and management response."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row per occupied zone/space group: item = 'zone/space type (classification): temp control, vent control, source', value = 'C / D / both / neither'. Add a row noting openable-window allocation if applicable. The last row states the selected answer letters and total credits."
+ },
+ "outputs": {
+  "spec": "specs/drafts/HEA07/spec.json",
+  "comment": "specs/drafts/HEA07/comment.txt",
+  "notes": "specs/drafts/HEA07/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

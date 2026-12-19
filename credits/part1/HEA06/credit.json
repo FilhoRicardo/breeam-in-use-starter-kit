@@ -1,0 +1,186 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "HEA 06",
+ "title": "View out",
+ "category": "HEA",
+ "max_credits": 4,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "single",
+ "manual": {
+  "section": "Hea 06 View out",
+  "manual_pages": "57-59",
+  "find_in_text_file": "Hea 06 View out",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Give users visual relaxation via a change of scene from workstation focus.",
+ "question": "Do relevant workstation spaces provide users an adequate outdoor window view?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Yes, ≥ 80% of the net internal area within each relevant space provides an adequate view out in ≥ 50% of all relevant spaces within the asset",
+   "credits": 1
+  },
+  {
+   "letter": "D",
+   "label": "Yes, ≥ 95% of the net internal area within each relevant space provides an adequate view out in ≥ 50% of all relevant spaces within the asset",
+   "credits": 2
+  },
+  {
+   "letter": "E",
+   "label": "Yes, ≥ 80% of the net internal area within each relevant space provides an adequate view out in ≥ 80% of all relevant spaces within the asset",
+   "credits": 3
+  },
+  {
+   "letter": "F",
+   "label": "Yes, ≥ 95% of the net internal area within each relevant space provides an adequate view out in ≥ 80% of all relevant spaces within the asset",
+   "credits": 4
+  }
+ ],
+ "answer_rule": "Two percentages apply: compliant net internal area (NIA) within each relevant space (>= 80% for C/E, >= 95% for D/F) and percentage of all relevant spaces by count meeting that threshold (>= 50% for C/D, >= 80% for E/F). Never round across a threshold; choose the lower option where evidence is incomplete or borderline.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "C-F",
+   "summary": "Credits depend on the percentage of relevant spaces by count that achieve a compliant view out across the required share of their net internal area (manual criterion 1, Methodology p. 59)."
+  },
+  {
+   "n": 2,
+   "applies": "C-F",
+   "summary": "A compliant view out requires the space to be within 8m horizontal distance of a window or permanent opening whose area is at least 20% of the surrounding wall area, giving a view of landscape or buildings (not sky alone) at seated eye level (1.2-1.3m), or into an internal courtyard or atrium at least 10m from the opening to the back wall."
+  },
+  {
+   "n": 3,
+   "applies": "C-F",
+   "summary": "Relevant spaces are those with fixed workstations, or spaces where close work is performed or visual aids are used by regular users for 30 minutes or more per day, or where occupants spend significant time; excluded spaces include central nurse bases, secure/private courts and interview rooms, clinical areas where control of environmental or operational conditions prevents a view out, conference rooms, lecture theatres, sports halls, cinemas, acute SEN spaces, functional light-restricted rooms (such as labs and media spaces), and short-term isolated workstations (such as server rooms)."
+  }
+ ],
+ "asset_type_note": "Supportive housing and Educational Halls of Residence: living rooms in self-contained flats, communal lounges, individual bedrooms and bedsits must be within 5m of a wall with a window or opening >= 20% of the surrounding wall area (specific note 1, p. 58). Healthcare buildings: patient-occupied inpatient spaces must meet criterion 2 plus >= 10m between the window wall and the nearest external solid object (specific note 2, p. 58).",
+ "evidence_required": [
+  "Photographic evidence (manual Evidence table, p. 59).",
+  "Floor plans illustrating the room depths and window areas for each relevant space (manual Evidence table, p. 59)."
+ ],
+ "inputs_required": [
+  {
+   "item": "Schedule of asset spaces identifying every relevant space under criterion 3 (use, fixed workstations, close work or visual aids, regular occupancy >= 30 min/day, and excluded spaces) with each space's total net internal area (NIA).",
+   "if_missing": "Do not guess which rooms are relevant or invent NIA figures. Stop, write notes.md listing the missing schedule or NIA data, and give no answer."
+  },
+  {
+   "item": "Dimensioned floor plans (and window schedules or elevations if needed) showing horizontal room depths from windows/openings, window/opening area vs surrounding wall area (>= 20%), and courtyard/atrium depth (>= 10m) or healthcare external clearance (>= 10m) where applicable.",
+   "if_missing": "Treat spaces lacking verifiable depth or >= 20% wall-area glazing evidence as non-compliant and log the gap in notes.md."
+  },
+  {
+   "item": "Dated photographs or assessor inspection notes at seated eye level (1.2-1.3m) confirming each qualifying window provides a view of landscape or buildings rather than sky only.",
+   "if_missing": "Do not assume an adequate view from a floor plan alone; count unverified spaces as non-compliant and log in notes.md."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Confirm the relevant-space schedule (aligned with HEA 01 and HEA 02), dimensioned floor plans with window areas, and dated view photographs or inspection notes.",
+  "Apply criterion 3 to separate relevant spaces (fixed workstations, desks, close work, or visual aids >= 30 min/day; significant occupancy) from excluded spaces (such as conference rooms, server rooms, and laboratories).",
+  "For each relevant space, determine the net internal area within 8m horizontal distance of a qualifying window or permanent opening (or 5m for applicable supportive housing/halls spaces) whose area is >= 20% of the surrounding wall area.",
+  "Confirm from photos or assessor inspection that the view at seated eye level (1.2-1.3m) shows landscape or buildings (not sky only), and check the >= 10m distance rule for any courtyard/atrium or healthcare inpatient space.",
+  "Calculate each space's compliant NIA percentage = (compliant NIA / total NIA of that space) x 100, and check whether it meets >= 80% or >= 95%.",
+  "Calculate the percentage of all relevant spaces complying at the >= 80% NIA tier and at the >= 95% NIA tier = (qualifying relevant spaces / total relevant spaces) x 100, select the highest fully evidenced option (B-F), and cite all plans, measurements, and photos in the comment."
+ ],
+ "traps": [
+  {
+   "text": "The window or permanent opening must be at least 20% of the surrounding wall area, and the view at seated eye level (1.2-1.3m) must show landscape or buildings, not sky alone.",
+   "source": "manual criterion 2"
+  },
+  {
+   "text": "A view into an internal courtyard or atrium only complies if the distance from the opening to the back wall is at least 10m.",
+   "source": "manual criterion 2"
+  },
+  {
+   "text": "Conference rooms, lecture theatres, laboratories, media spaces, and isolated short-term workstations such as server rooms are excluded from relevant spaces.",
+   "source": "manual criterion 3"
+  },
+  {
+   "text": "Both thresholds apply together: compliant NIA within each space (>= 80% or >= 95%) and share of relevant spaces by count (>= 50% or >= 80%).",
+   "source": "manual answer table and Methodology (p. 59)"
+  },
+  {
+   "text": "Manual Methodology text on p. 59 states 'At least 85%' in one line, which conflicts with the Credits table (>= 50% and >= 80%) and the worked example (10/20 and 16/20). Follow the Credits table thresholds and log any case between 50%/80% and 85% in notes.md.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "Do not copy HEA 01 daylighting compliance straight into HEA 06: HEA 06 has its own 8m depth rule, 20% wall-area rule, seated eye-level view check, and criterion 3 exclusions.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "A prior answer in a photo index, tracker sheet or earlier register row is not evidence. Work from plans, window schedules, photos and the assessor's dated statements only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "List every room with fixed workstations, desks or close work used >= 30 minutes per day, and identify excluded rooms (conference rooms, server rooms, labs) so the denominator is unambiguous.",
+  "For each relevant space, verify room depth from each window/opening and the ratio of window area to surrounding wall area.",
+  "Take seated eye-level (1.2-1.3m) photographs facing each relevant window to confirm a view of landscape or buildings rather than sky alone.",
+  "For any relevant space overlooking an internal courtyard or atrium, measure the distance from the window to the opposite wall (must be >= 10m)."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Occupied spaces schedule and net internal areas (with per-credit exclusion flags)",
+   "owner": "HEA 01",
+   "used_by": [
+    "HEA 01",
+    "HEA 02",
+    "HEA 06"
+   ],
+   "rule": "Keep the building room list and net internal areas consistent with HEA 01 and HEA 02, while applying HEA 06 criterion 3 exclusions explicitly."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "HEA 01",
+   "title": "Daylighting",
+   "kind": "shared_fact",
+   "why": "Shares the occupied room schedule, floor plans and window measurements, though HEA 06 applies its own 8m depth, 20% wall-area and criterion 3 exclusions."
+  },
+  {
+   "code": "HEA 02",
+   "title": "Control of glare from sunlight",
+   "kind": "distinguish",
+   "why": "Assesses glare control on the same workstation windows; confirm shading/blinds are operable and do not permanently block the external view out."
+  },
+  {
+   "code": "HEA 11",
+   "title": "Provision of rest areas",
+   "kind": "distinguish",
+   "why": "Rest areas are assessed separately from workstation spaces; do not mix rest-area requirements with HEA 06 relevant workstation spaces."
+  },
+  {
+   "code": "HEA 17",
+   "title": "Acoustic conditions",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 HEA 17: Both assess occupied spaces (occupied 30 minutes or more) by net internal floor area; the occupied-space list and total NIA should be consistent."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row per relevant space: item = 'space name, total NIA, window/wall % and max depth, source', value = 'compliant NIA / total NIA (%)', followed by summary rows for >= 80% and >= 95% tiers and the final answer."
+ },
+ "outputs": {
+  "spec": "specs/drafts/HEA06/spec.json",
+  "comment": "specs/drafts/HEA06/comment.txt",
+  "notes": "specs/drafts/HEA06/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

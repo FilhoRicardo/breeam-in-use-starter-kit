@@ -1,0 +1,217 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 2,
+  "part_name": "Management Performance"
+ },
+ "code": "POL 09",
+ "title": "Land contamination mitigation",
+ "category": "POL",
+ "max_credits": 4,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "single",
+ "manual": {
+  "section": "Pol 09 Land contamination mitigation",
+  "manual_pages": "375-377",
+  "find_in_text_file": "Pol 09 Land contamination mitigation",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Confirm there are no land contamination issues on the asset site.",
+ "question": "Has the site been assessed for potential land contamination risks?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Yes, land contamination issues have been identified that require further investigation or remediation",
+   "credits": 2
+  },
+  {
+   "letter": "D",
+   "label": "Yes, no land contamination issues have been identified",
+   "credits": 4
+  },
+  {
+   "letter": "E",
+   "label": "Yes, all land contamination issues have been remediated",
+   "credits": 4
+  }
+ ],
+ "answer_rule": "Select a single answer option. C (2 credits) applies when a qualifying assessment identifies contamination issues requiring further investigation or remediation and written owner confirmation shows those works are planned. D (4 credits) applies when a qualifying assessment concludes no land contamination issues were identified. E (4 credits) applies when all identified issues have been remediated and verified. Otherwise B (0 credits). Where qualification evidence, 5-year currency or review, planned-works confirmation, or remediation verification is missing, assign the lower option.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "C-E",
+   "summary": "A risk assessment of potential land contamination at the asset site has been performed by, or under the supervision of, a qualified contaminated land professional within the last 5 years."
+  },
+  {
+   "n": 2,
+   "applies": "C-E",
+   "summary": "Appropriate to site conditions, the assessment reviews or compiles Phase I preliminary investigation, Phase II intrusive investigation, a remediation strategy or action plan, and verification of implemented remediation; prior construction or due diligence reports older than 5 years may be used only if a contaminated land professional reviews them and confirms they remain valid."
+  }
+ ],
+ "evidence_required": [
+  "Report(s) from contaminated land professional(s).",
+  "Written confirmation from the asset or site owner that further intrusive investigation and/or remedial works have been planned (required for option C)."
+ ],
+ "documents_required": [
+  {
+   "document": "Land contamination assessment report(s) (Phase I desk study and site reconnaissance, Phase II intrusive investigation, remediation strategy/action plan, and/or remediation verification report as appropriate to site condition)",
+   "must_show": "Assessment scope for the asset site, author or supervisor name, issue date, and explicit conclusions on whether contamination issues exist, require further work, or have been remediated and verified."
+  },
+  {
+   "document": "Validity review confirmation (required if any underlying Phase I, Phase II, or remediation report is older than 5 years)",
+   "must_show": "Dated confirmation within the last 5 years from a contaminated land professional stating they reviewed the status of the prior information and confirmed the assessment remains valid."
+  },
+  {
+   "document": "Qualification and experience record for the contaminated land professional (within the report or as a separate CV/accreditation)",
+   "must_show": "A degree or equivalent in chemistry, environmental science or management, earth sciences, civil engineering, or a related subject, plus at least 3 years of relevant experience within the last 5 years in site investigation, risk assessment, appraisal, remediation techniques, and national legislation."
+  },
+  {
+   "document": "Written confirmation from the asset or site owner (required when answering C)",
+   "must_show": "Dated written commitment from the asset or site owner confirming that further intrusive investigation and/or remedial works have been planned."
+  }
+ ],
+ "interview_questions": [
+  "Have there been any changes in site use, spills, leaks, chemical storage, or groundworks since the latest land contamination report or validity review?",
+  "Who conducted, supervised, or reviewed the assessment, and are their qualification and recent experience records available if not in the report?",
+  "Where the Phase I or Phase II assessment flagged potential contamination, were intrusive investigation, remediation, and post-remediation verification completed, or are further works formally planned by the owner?"
+ ],
+ "dating_rules": {
+  "how_dated": "Every assessment report, validity review statement, and owner confirmation letter must bear a clear issue or sign-off date; the professional's profile must show at least 3 years of relevant experience within the last 5 years.",
+  "period_covered": "The land contamination assessment—or a formal validity review by a contaminated land professional confirming prior reports remain valid—must be dated within 5 years of the assessment date.",
+  "out_of_date": "Any Phase I, Phase II, or remediation report older than 5 years is out of date and cannot earn credits C–E unless supported by a dated review within the last 5 years from a contaminated land professional confirming it is still valid."
+ },
+ "inputs_required": [
+  {
+   "item": "Assessment reference date to test the 5-year currency window.",
+   "if_missing": "Stop and ask the orchestrator for the assessment reference date before evaluating report currency."
+  },
+  {
+   "item": "Land contamination assessment report(s) for the asset site (Phase I, Phase II, remediation strategy, and/or verification report) and any validity review if prior reports exceed 5 years.",
+   "if_missing": "Answer B (No) if no qualifying report is available, and record what was checked and missing in notes.md."
+  },
+  {
+   "item": "Evidence that the author, supervisor, or reviewer meets the manual definition of a contaminated land professional.",
+   "if_missing": "Do not assume professional competence. Log the gap in notes.md and assign B unless verified."
+  },
+  {
+   "item": "If contamination issues requiring further investigation or remediation are identified: written confirmation from the asset or site owner that further works are planned.",
+   "if_missing": "Cannot award C without written owner confirmation; assign B and log the missing confirmation in notes.md."
+  }
+ ],
+ "method": [
+  "Check inputs_required and confirm the assessment reference date.",
+  "Verify that the report author, supervisor, or reviewer meets the manual's contaminated land professional definition (relevant degree/equivalent and at least 3 years of relevant experience within the last 5 years).",
+  "Check report dates against the 5-year window. If underlying construction or due diligence reports are older than 5 years, verify a dated review within the last 5 years by a contaminated land professional confirms they remain valid.",
+  "Check that the assessment stages match site conditions (Phase I desk study and reconnaissance, and where needed, Phase II intrusive investigation, remediation strategy, and verification of implemented remediation).",
+  "Select the single qualifying answer: D if no land contamination issues are identified; E if all identified issues are remediated and verified; C only if issues requiring further work are identified and written owner confirmation states those works are planned; otherwise B.",
+  "Draft comment.txt stating only what each dated document explicitly concludes, without inferring absence of contamination from silence."
+ ],
+ "traps": [
+  {
+   "text": "Construction-stage or due diligence reports older than 5 years do not comply on their own; a contaminated land professional must review them within the last 5 years and confirm the assessment is still valid.",
+   "source": "manual criteria 1 and 2, pp. 375-376"
+  },
+  {
+   "text": "Assess the author against the manual definition of a contaminated land professional: both a relevant degree/equivalent and at least 3 years of relevant experience within the last 5 years are required.",
+   "source": "manual Definitions, p. 376"
+  },
+  {
+   "text": "Identifying issues in a report does not by itself earn option C; written confirmation from the asset or site owner that further intrusive investigation and/or remedial works have been planned is also required.",
+   "source": "manual Evidence table, p. 376"
+  },
+  {
+   "text": "A remediation strategy or action plan alone does not earn option E; verification that the remedial actions have actually been implemented is required.",
+   "source": "manual criterion 2c-2d, p. 375"
+  },
+  {
+   "text": "Check report dates carefully against the assessment date: a report that was within 5 years during an earlier pre-assessment may have expired by the current assessment date.",
+   "source": "manual criterion 1; kit note on dating"
+  },
+  {
+   "text": "Never state that a report 'says there is no contamination' when the document simply does not mention contamination testing or leaves risks uninvestigated; report only what the document explicitly concludes.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "A prior answer in a tracker sheet or earlier register row is not evidence. Work only from dated reports, professional credentials, and owner confirmation.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Are there any signs of historical or current spills, leaks, underground storage tanks, industrial activities, or ground disturbance on or adjacent to the site?",
+  "Are remediation features or monitoring infrastructure (such as groundwater monitoring wells or vapour barriers) visible on site?",
+  "Does site management hold Phase I/II environmental site assessments, remediation verification records, or a recent validity review?"
+ ],
+ "shared_facts": [
+  {
+   "fact": "Site land contamination assessment status, latest report/review date, and conclusion",
+   "owner": "POL 09",
+   "used_by": [
+    "POL 09",
+    "LUE 03"
+   ],
+   "rule": "POL 09 records the exact report dates, validity review date, and contamination conclusion in the Facts sheet; LUE 03 checks consistency with site ecological constraints."
+  },
+  {
+   "fact": "Recorded site spills, leaks, or ground pollution incidents",
+   "owner": "POL 10",
+   "used_by": [
+    "POL 09",
+    "POL 10"
+   ],
+   "rule": "Incidents involving spills or leaks to ground recorded under POL 10 must be checked in POL 09 because recent events can affect whether an existing contamination assessment remains valid."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "POL 01",
+   "title": "Minimising watercourse pollution",
+   "kind": "distinguish",
+   "why": "POL 01 covers surface-water runoff pollution controls, whereas POL 09 covers ground/land contamination assessment and remediation; surface runoff issues can still inform site contamination risks."
+  },
+  {
+   "code": "POL 02",
+   "title": "Chemical storage",
+   "kind": "distinguish",
+   "why": "POL 02 addresses safe chemical containment on site; inadequate storage or past leaks identified under POL 02 may indicate potential ground contamination to consider under POL 09."
+  },
+  {
+   "code": "POL 10",
+   "title": "Response to pollution incidents",
+   "kind": "shared_fact",
+   "why": "Recent ground spills or pollution incidents logged under POL 10 can affect whether an earlier land contamination assessment or validity review remains current."
+  },
+  {
+   "code": "LUE 03",
+   "title": "Ecology report",
+   "kind": "distinguish",
+   "why": "LUE 03 evaluates an ecology report by a suitably qualified ecologist, whereas POL 09 requires a land contamination assessment by a contaminated land professional; one report cannot substitute for the other.",
+   "one_way": true,
+   "one_way_reason": "Distinguishes land contamination assessment from ecological surveys; LUE 03 assesses biodiversity only."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line stating what the reader will see in that file (such as report scope and date, professional credentials, validity review, or owner confirmation) and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. Suggested rows: ['Assessment reference date', '<date>'], ['Latest Phase I/II/remediation report (scope and date)', '<scope, date>'], ['Contaminated land professional verified', '<yes/no, source>'], ['Validity review if report >5 years', '<date / not required / missing>'], ['Owner confirmation of planned works (option C only)', '<date / not applicable / missing>'], ['Result', '<answer letter and credits>'].",
+  "part2_pack_spec_note": "Part 2 pack spec note: build_credit_doc.py has no dedicated fields for document issue/review dates, period covered, interview records, or separate exemplary credits. Put each document's title, date, and period covered, plus interviewee name/role and interview date, in calc_rows as [item, value] pairs and in why; attach every policy, record, or interview note in files[] with kind='doc'; and record any exemplary credits in answer_label, answer_text, and calc_result while keeping credits_expected as standard credits only."
+ },
+ "outputs": {
+  "spec": "specs/drafts/POL09/spec.json",
+  "comment": "specs/drafts/POL09/comment.txt",
+  "notes": "specs/drafts/POL09/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

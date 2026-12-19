@@ -1,0 +1,279 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 2,
+  "part_name": "Management Performance"
+ },
+ "code": "MAN 04",
+ "title": "Environmental policies and procedures",
+ "category": "MAN",
+ "max_credits": 6,
+ "minimum_standard": true,
+ "exemplary_credit": true,
+ "exemplary_credits": 1,
+ "answer_mode": "multi",
+ "manual": {
+  "section": "Man 04 Environmental policies and procedures",
+  "manual_pages": "264-265",
+  "find_in_text_file": "Man 04 Environmental policies and procedures",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Encourage active environmental policies backed by regular reviews.",
+ "question": "Has the managing organisation developed an environmental policy or plan?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "The building management organisation has developed and implemented an environmental policy or plan",
+   "credits": 2
+  },
+  {
+   "letter": "C",
+   "label": "The environmental management policy or plan has been accredited to ISO 14001 or equivalent standards",
+   "credits": 2
+  },
+  {
+   "letter": "D",
+   "label": "Improvement targets have been set for energy, water and waste/recycling",
+   "credits": 2
+  },
+  {
+   "letter": "E",
+   "label": "The environmental management policy or plan addresses resilience and climate risks",
+   "credits": 0,
+   "exemplary": true
+  }
+ ],
+ "answer_rule": "Select all answers that apply (B, C, D up to 6 standard credits, plus E for 1 exemplary credit). Select A only if the question is not answered. Each selected option must independently satisfy its applicable manual criteria (Criterion 1 for B and D; Criterion 2 for C; Criterion 3 for E). If evidence for an option is incomplete, leave that option unselected.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "B, D",
+   "summary": "The environmental management policy or plan must be approved by the board of directors or senior managers, include scope, objectives and targets, be available and accessible to all building users, and be implemented with a review process ensuring targets are set and action plans are completed (with detail proportional to asset size and complexity)."
+  },
+  {
+   "n": 2,
+   "applies": "C",
+   "summary": "Where the environmental management policy or plan is certified to ISO 14001 (or a recognised equivalent: EU EMAS or Eco-Lighthouse/Miljøfyrtårn), the assessor does not need to check its content or structure."
+  },
+  {
+   "n": 3,
+   "applies": "E",
+   "summary": "The environmental management policy or plan must identify which senior employee is responsible for climate risk and other resilience-related issues for the asset."
+  }
+ ],
+ "evidence_required": [
+  "Copy of the environmental policy or plan document highlighting areas where improvement targets have been set (manual Evidence 1).",
+  "Evidence of implementation, management review, action-plan completion, board/senior-manager approval, and building-user accessibility (manual Criterion 1).",
+  "Valid third-party Environmental Management System certificate for ISO 14001 or a recognised equivalent standard where Option C is claimed (manual Evidence 2 and Additional information)."
+ ],
+ "documents_required": [
+  {
+   "document": "Environmental management policy or plan",
+   "must_show": "Building management organisation authorship, board or senior-manager approval and date, scope, objectives, targets (specifically covering energy, water, and waste/recycling for Option D), and—for Option E—resilience and climate risk provisions naming the responsible senior employee for the asset."
+  },
+  {
+   "document": "Management review and action-plan records",
+   "must_show": "Dated review minutes, action plans, and completion/progress records demonstrating that the policy or plan is implemented in practice, targets are reviewed, and action plans are completed."
+  },
+  {
+   "document": "Building-user accessibility evidence",
+   "must_show": "Proof that the current policy or plan is available and accessible to all building users (for example, intranet/tenant portal screenshots, noticeboard photos, or Building User Guide distribution)."
+  },
+  {
+   "document": "Third-party Environmental Management System (EMS) certificate (if claiming Option C)",
+   "must_show": "Valid ISO 14001, EU EMAS, or Eco-Lighthouse/Miljøfyrtårn certification covering the building management organisation and the assessed asset, with issue and expiry dates."
+  }
+ ],
+ "interview_questions": [
+  "How is the environmental management policy or plan implemented in day-to-day operations, and when did senior management last review it?",
+  "Which action plans have been completed under the current review cycle, and how are energy, water, and waste/recycling targets tracked?",
+  "How can all building users (staff, tenants, and occupants) access the current policy or plan?",
+  "Which senior employee is responsible for climate risk and resilience-related issues for this asset, and how is that responsibility reflected in practice?",
+  "If claiming ISO 14001 or an equivalent EMS certification, does the certificate explicitly cover this asset's building management scope and remain valid at the assessment date?"
+ ],
+ "dating_rules": {
+  "how_dated": "The environmental policy or plan must show an issue/approval date and board or senior-manager sign-off; review records and action plans must be dated; any EMS certificate must show valid issue and expiry dates.",
+  "period_covered": "The policy or plan, its review cycle/completed action plans, and any EMS certificate must be active and current at the assessment date and cover the assessment reporting period.",
+  "out_of_date": "An unapproved or superseded draft policy, review/action records predating the current cycle with no evidence of ongoing implementation, or an expired EMS certificate cannot be used to award credits."
+ },
+ "inputs_required": [
+  {
+   "item": "The building management organisation's environmental management policy or plan (with approval signature/date and target sections).",
+   "if_missing": "Do not claim B, D, or E unless Option C is independently evidenced by a valid ISO 14001 or equivalent certificate. Log the missing policy in notes.md."
+  },
+  {
+   "item": "Dated management review records, action plans, and evidence of building-user accessibility.",
+   "if_missing": "Do not claim B or D based on a policy document alone; log the missing implementation/accessibility evidence as a doubt in notes.md."
+  },
+  {
+   "item": "Valid ISO 14001, EU EMAS, or Eco-Lighthouse/Miljøfyrtårn certificate (if claiming Option C) and interview notes confirming asset coverage.",
+   "if_missing": "Leave Option C unselected and record what was checked in notes.md."
+  }
+ ],
+ "method": [
+  "Check inputs_required and documents_required against the assessment date and dating_rules.",
+  "Check Option C first if a third-party EMS certificate is provided: verify it is ISO 14001, EU EMAS, or Eco-Lighthouse/Miljøfyrtårn, valid at the assessment date, and covers the building management organisation/asset (Criterion 2; Evidence 2). Under Criterion 2, policy content/structure does not need checking for Option C.",
+  "For Option B, verify all four sub-criteria of Criterion 1 (1a-1d): board/senior-manager approval, scope/objectives/targets, accessibility to all building users, and actual implementation with a review process ensuring targets are set and action plans completed. A written policy alone is insufficient.",
+  "For Option D, verify that Criterion 1 (1a-1d) is met AND that explicit improvement targets are set for all three areas: energy, water, and waste/recycling.",
+  "For Option E (Exemplary), verify that the policy or plan addresses resilience and climate risks AND identifies which senior employee is responsible for climate risk and other resilience-related issues for the asset (Criterion 3).",
+  "Record the exact evidence checked, document dates, and what each document actually states (do not equate omission with non-existence). Select all supported options; if none are evidenced and the question cannot be answered, select A."
+ ],
+ "traps": [
+  {
+   "text": "A written environmental policy or plan alone does not satisfy Option B or D. Criterion 1a requires evidence of implementation and a review process ensuring targets are set and action plans are completed, Criterion 1b requires board/senior-manager approval, and Criterion 1d requires availability to all building users.",
+   "source": "manual criterion 1"
+  },
+  {
+   "text": "Option D requires improvement targets for all three areas: energy, water, and waste/recycling. Targets covering only one or two of those areas do not meet Option D.",
+   "source": "manual answer table; criterion 1c"
+  },
+  {
+   "text": "Document dates and validity windows directly determine compliance: check policy approval dates, latest management review/action-plan completion dates within the current reporting period, and EMS certificate expiry dates against the assessment date.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "For Option C, only ISO 14001 and the listed equivalent standards (EU EMAS and Eco-Lighthouse/Miljøfyrtårn) are recognised in the manual. An expired certificate or one not covering the assessed asset's management organisation does not qualify.",
+   "source": "manual criterion 2; evidence 2; additional information"
+  },
+  {
+   "text": "Criterion 2 waives content/structure checks only for Option C. Options B and D still reference Criterion 1, and Option E references Criterion 3.",
+   "source": "manual criteria 1, 2 and 3"
+  },
+  {
+   "text": "Option E (Exemplary) requires both addressing resilience/climate risks and identifying the specific senior employee responsible for climate risk and resilience-related issues for the asset. General climate statements without a named/designated senior employee for the asset do not qualify.",
+   "source": "manual criterion 3"
+  },
+  {
+   "text": "Report only what a document actually states: if a policy does not mention water targets or climate risk, write that it does not mention them—never state that the organisation has none.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "A prior answer in a tracker sheet or register row is not evidence. Assess directly from the policy, review/action records, accessibility evidence, certificates, and FM interview records.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Is the current environmental management policy or plan visibly displayed or accessible to all building users (noticeboards, reception, tenant portal, or intranet)? Photograph or capture a screenshot.",
+  "Confirm on site or with building management where action-plan progress and environmental review records are maintained.",
+  "If an ISO 14001, EMAS, or Eco-Lighthouse certificate is displayed, photograph it showing the certified scope, address/asset coverage, and validity dates."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Environmental management policy/plan title, approval date, review date, and stated targets for energy, water, and waste/recycling",
+   "owner": "MAN 04",
+   "used_by": [
+    "MAN 04",
+    "ENE 23",
+    "ENE 24",
+    "WAT 13",
+    "WAT 14",
+    "RSC 06"
+   ],
+   "rule": "Use the exact same policy title, approval/review dates, and stated targets across MAN 04 and the linked consumption-reporting, reduction, water-strategy, and resource-use credits."
+  },
+  {
+   "fact": "Assessment date and current policy/EMS certificate validity window",
+   "owner": "MAN 04",
+   "used_by": [
+    "MAN 04",
+    "MAN 01",
+    "MAN 03",
+    "RSC 05"
+   ],
+   "rule": "Check all management policies, guides, and certificates against the same assessment date and reporting period recorded in the Facts sheet."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "MAN 01",
+   "title": "Building user guide",
+   "kind": "shared_fact",
+   "why": "The Building User Guide is a common way to make the environmental policy available and accessible to all building users under Criterion 1d."
+  },
+  {
+   "code": "MAN 02",
+   "title": "Management engagement and feedback",
+   "kind": "distinguish",
+   "why": "Feedback and engagement mechanisms support implementation, but are assessed separately from the environmental policy and review criteria in MAN 04."
+  },
+  {
+   "code": "MAN 03",
+   "title": "Maintenance policies and procedures",
+   "kind": "distinguish",
+   "why": "Maintenance policies and procedures are assessed under MAN 03 and do not substitute for an approved environmental management policy or plan in MAN 04."
+  },
+  {
+   "code": "MAN 05",
+   "title": "Green lease",
+   "kind": "distinguish",
+   "why": "Green lease clauses with tenants complement environmental management but do not replace the building management organisation's own policy or plan required by MAN 04."
+  },
+  {
+   "code": "ENE 23",
+   "title": "Energy consumption reporting",
+   "kind": "shared_fact",
+   "why": "Energy improvement targets claimed under MAN 04 Option D should align with the energy consumption reporting and periods tracked in ENE 23."
+  },
+  {
+   "code": "ENE 24",
+   "title": "Reduction of carbon emissions",
+   "kind": "shared_fact",
+   "why": "Carbon and energy reduction targets in MAN 04 Option D should be consistent with the emissions-reduction targets and performance reported in ENE 24."
+  },
+  {
+   "code": "WAT 13",
+   "title": "Water consumption reporting",
+   "kind": "shared_fact",
+   "why": "Water improvement targets claimed under MAN 04 Option D should align with the water consumption reporting in WAT 13."
+  },
+  {
+   "code": "WAT 14",
+   "title": "Water strategy",
+   "kind": "shared_fact",
+   "why": "Water targets in the environmental policy (MAN 04 Option D) should align with the building's water strategy in WAT 14."
+  },
+  {
+   "code": "RSC 05",
+   "title": "Sustainable procurement",
+   "kind": "distinguish",
+   "why": "Sustainable procurement has its own dedicated policy and implementation requirements under RSC 05; a general environmental policy in MAN 04 does not automatically satisfy RSC 05."
+  },
+  {
+   "code": "RSC 06",
+   "title": "Optimising resource use, reuse and recycling",
+   "kind": "shared_fact",
+   "why": "Waste and recycling improvement targets claimed under MAN 04 Option D should align with the waste/recycling targets and initiatives in RSC 06."
+  },
+  {
+   "code": "LUE 04",
+   "title": "Biodiversity management plan",
+   "kind": "distinguish",
+   "why": "Biodiversity management plans are assessed separately under LUE 04 rather than under MAN 04."
+  },
+  {
+   "code": "RSL 06",
+   "title": "Emergency plans and climate-related physical risks",
+   "kind": "shared_fact",
+   "why": "Environmental emergency planning in RSL 06 aligns with environmental policy and climate-risk scope in MAN 04."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line stating what the file shows (for example approved policy, review/action-plan record, accessibility proof, or valid EMS certificate) and its date. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row per answer option B, C, D, E: item = 'Option <letter>: criterion check and cited source/date', value = 'met' or 'not met' (plus credits awarded). The last row is the total standard and exemplary credits awarded.",
+  "part2_pack_spec_note": "Part 2 pack spec note: build_credit_doc.py has no dedicated fields for document issue/review dates, period covered, interview records, or separate exemplary credits. Put each document's title, date, and period covered, plus interviewee name/role and interview date, in calc_rows as [item, value] pairs and in why; attach every policy, record, or interview note in files[] with kind='doc'; and record any exemplary credits in answer_label, answer_text, and calc_result while keeping credits_expected as standard credits only."
+ },
+ "outputs": {
+  "spec": "specs/drafts/MAN04/spec.json",
+  "comment": "specs/drafts/MAN04/comment.txt",
+  "notes": "specs/drafts/MAN04/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

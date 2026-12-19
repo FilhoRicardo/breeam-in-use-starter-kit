@@ -1,0 +1,197 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "HEA 11",
+ "title": "Provision of rest areas",
+ "category": "HEA",
+ "max_credits": 3,
+ "answer_mode": "multi",
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "manual": {
+  "section": "Hea 11 Provision of rest areas",
+  "manual_pages": "72-74",
+  "find_in_text_file": "Hea 11 Provision of rest areas",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Support occupant wellbeing by providing dedicated break and rest spaces.",
+ "question": "Does the asset offer indoor or outdoor rest areas for users?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "No",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Yes, indoor seated rest areas",
+   "credits": 1
+  },
+  {
+   "letter": "D",
+   "label": "Yes, facilities to prepare food and drinks",
+   "credits": 1
+  },
+  {
+   "letter": "E",
+   "label": "Yes, dedicated outdoor space with seating",
+   "credits": 1
+  }
+ ],
+ "answer_rule": "Multi-select: select all answers that apply among C, D, and E (1 credit each, up to 3 credits total). Select B (0 credits) if none of C, D, or E are met. Each selected option must satisfy all general criteria (1 and, if off-site, 5) plus its specific criterion (2 for C, 3 for D, 4 for E). If evidence is missing or thin for an option, do not select it.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "C-E",
+   "summary": "All rest areas and facilities must be sized and numbered appropriately for asset users (with no evidence of insufficient space), accessible to all regular users including people with disabilities, freely accessible during operational hours without dual use such as meeting rooms, and strictly non-smoking and non-vaping."
+  },
+  {
+   "n": 2,
+   "applies": "C",
+   "summary": "Compliant indoor seated rest areas include lounges, contemplation or mindfulness spaces, dining areas, canteens with seating, and food outlets with seating (list is not exhaustive)."
+  },
+  {
+   "n": 3,
+   "applies": "D",
+   "summary": "Food and drink preparation facilities must provide at least a refrigerator, a microwave, and a sink, and must be located close to (for example adjacent to) a compliant indoor seated rest area; primarily for staff, though visitors may also have access."
+  },
+  {
+   "n": 4,
+   "applies": "E",
+   "summary": "Dedicated outdoor space with seating (primarily for staff, optionally open to visitors) must be a landscaped outdoor area with a view of the sky (such as a garden, balcony, or terrace), offer some shelter from wind, rain, and sun, and sit as far as possible from noise and air pollution sources."
+  },
+  {
+   "n": 5,
+   "applies": "C-E",
+   "summary": "Facilities may be outside or unrelated to the asset (such as an adjacent building or local park) provided users have free, unrestricted access during operational hours via safe pedestrian routes within 250 metres or 3 minutes' walk of the main entrance."
+  }
+ ],
+ "asset_type_note": "Assets with large numbers of visitors (for example shopping centres and malls): to achieve C or E, indoor seated rest areas and dedicated outdoor spaces with seating must be available to visitors as well as regular asset users, either via shared facilities or separate provision (manual specific note 1).",
+ "evidence_required": [
+  "Photographic evidence demonstrating provisions available to asset staff and visitors (manual, Evidence table).",
+  "Plans illustrating location of facilities (manual, Evidence table)."
+ ],
+ "inputs_required": [
+  {
+   "item": "List of indoor rest areas, food and drink preparation facilities, and outdoor rest spaces (floor/location, inside or outside the asset, whether visitors are also served where relevant), with inspection date.",
+   "if_missing": "Do not guess provision. Stop, write notes.md listing the missing facility details, and give no compliant answer."
+  },
+  {
+   "item": "Floor or site plans showing the location of each facility (and for off-site facilities, route and distance or walking time from the main entrance).",
+   "if_missing": "Cite only facilities confirmed by assessor inspection and photos; do not claim unlocated or unverified off-site facilities."
+  },
+  {
+   "item": "Photos of each facility showing seating, food/drink appliances (refrigerator, microwave, sink), or outdoor landscaping, sky view, and shelter, plus confirmation of operational-hour access, disabled access, non-smoking/vaping status, and adequacy of size.",
+   "if_missing": "Do not award C, D, or E for any facility lacking evidence against criterion 1 and its specific criterion (2, 3, or 4)."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Without a confirmed facility inventory, plans, and photos or dated assessor inspection statements, stop and document gaps in notes.md.",
+  "Check whether the asset receives large numbers of visitors (specific note 1). If so, verify that compliant indoor and outdoor rest facilities are available to visitors as well as staff before awarding C or E.",
+  "Check every candidate facility against criterion 1: adequate size/capacity for user demand, disabled accessibility, unrestricted operational-hour access without other uses (such as meeting rooms), and smoking/vaping prohibition.",
+  "If a facility is off-site, verify criterion 5: free unrestricted access during asset operational hours, safe pedestrian routes (pavements and safe/dedicated crossing points), and location within 250 metres or 3 minutes' walk from the main entrance.",
+  "Evaluate C (indoor seated rest area per criterion 2), D (refrigerator, microwave, and sink close to a compliant indoor seated rest area per criterion 3), and E (outdoor landscaped space with seating, sky view, wind/rain/sun shelter, and separation from noise/air pollution per criterion 4).",
+  "Select all compliant answers among C, D, and E (or B if none comply). Record sources (photo numbers, plan sheets, or dated assessor statements) in the comment and spec."
+ ],
+ "traps": [
+  {
+   "text": "Meeting rooms, workspaces, or multi-purpose areas used for other functions during operational hours do not qualify as rest areas.",
+   "source": "manual criterion 1c"
+  },
+  {
+   "text": "Food and drink preparation facilities (D) must have at least a refrigerator, a microwave, and a sink, AND be close to a compliant indoor seated rest area (C). Missing any appliance or lacking nearby compliant seating means D cannot be awarded.",
+   "source": "manual criterion 3"
+  },
+  {
+   "text": "Smoking or vaping is prohibited in all compliant rest areas. An outdoor smoking shelter or unshielded yard next to car parks, delivery bays, busy roads, or plant noise fails criteria 1d and 4.",
+   "source": "manual criteria 1d and 4"
+  },
+  {
+   "text": "Off-site facilities such as a local park only count if access is free and unrestricted during operational hours via a safe pedestrian route within 250 metres or 3 minutes' walk of the main entrance.",
+   "source": "manual criterion 5 and Definitions"
+  },
+  {
+   "text": "In high-visitor assets such as shopping centres or malls, staff-only rest areas do not achieve C or E unless visitors also have access to compliant indoor and outdoor rest areas.",
+   "source": "manual specific note 1"
+  },
+  {
+   "text": "A prior answer in a photo index, tracker sheet, or earlier register row is not evidence. Work from photos, plans, documents, and dated assessor statements only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "List every indoor rest area, staff kitchen/tea point, and outdoor rest space, noting floor/location and whether it is dedicated solely to rest.",
+  "Confirm whether each space is large enough for current user demand, accessible to users with disabilities, freely open during all operational hours, and non-smoking/non-vaping.",
+  "For food and drink preparation areas, check and photograph the refrigerator, microwave, and sink, and note the proximity to the nearest compliant indoor seated rest area.",
+  "For outdoor rest spaces, photograph seating, landscaping, sky view, and shelter from wind, rain, and sun, and note distance from roads, car parks, deliveries, or building plant.",
+  "If any facility is off-site, check and document free operational-hour access, safe pedestrian routes/crossings, and distance/walking time from the main entrance.",
+  "If the asset receives large numbers of visitors, confirm whether visitors can also use the indoor and outdoor seated rest areas (shared or separate)."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Outdoor landscaped spaces and terraces on site used for occupant rest",
+   "owner": "HEA 11",
+   "used_by": [
+    "HEA 11",
+    "LUE 01"
+   ],
+   "rule": "Use the same site plan location and outdoor area description in HEA 11 and LUE 01."
+  },
+  {
+   "fact": "Disabled accessibility of shared occupant areas and rest facilities",
+   "owner": "HEA 12",
+   "used_by": [
+    "HEA 11",
+    "HEA 12"
+   ],
+   "rule": "Accessibility statements for rest areas in HEA 11 must be consistent with HEA 12."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "HEA 06",
+   "title": "View out",
+   "kind": "distinguish",
+   "why": "HEA 06 assesses internal window views from workspaces/breakout spaces; HEA 11 assesses dedicated rest areas, food prep facilities, and outdoor sky-view spaces."
+  },
+  {
+   "code": "LUE 01",
+   "title": "Planted area",
+   "kind": "shared_fact",
+   "why": "Landscaped outdoor rest areas credited under HEA 11 (E) may overlap physically with planted areas mapped in LUE 01."
+  },
+  {
+   "code": "HEA 12",
+   "title": "Inclusive design",
+   "kind": "shared_fact",
+   "why": "HEA 11 criterion 1b requires rest areas and facilities to be accessible to all regular users including those with disabilities."
+  },
+  {
+   "code": "HEA 17",
+   "title": "Acoustic conditions",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 HEA 17: Staffrooms and rest areas are occupied spaces listed in Table 29 for indoor ambient noise limits and share building occupancy assumptions."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. Use one row per option (C indoor seated rest areas, D food/drink prep facilities, E dedicated outdoor space) naming the facility, location, and source in item, and 'Compliant (1)' or 'Not compliant (0)' in value. Add rows for visitor access or off-site route checks where relevant, and a final result row showing selected letters and total credits."
+ },
+ "outputs": {
+  "spec": "specs/drafts/HEA11/spec.json",
+  "comment": "specs/drafts/HEA11/comment.txt",
+  "notes": "specs/drafts/HEA11/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

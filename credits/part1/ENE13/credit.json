@@ -1,0 +1,180 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "ENE 13",
+ "title": "Solar photovoltaic (PV) panels",
+ "category": "ENE",
+ "max_credits": 4,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "points",
+ "manual": {
+  "section": "Ene 13 Solar photovoltaic (PV) panels",
+  "manual_pages": "137-138",
+  "find_in_text_file": "Ene 13 Solar photovoltaic (PV) panels",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Lower carbon emissions by generating electricity with on-site PV arrays.",
+ "question": "How much accessible shaded or unshaded area has installed PV panels?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": ">10%",
+   "credits": 1,
+   "note": "(% of accessible area covered by PV panels (standard)) / >30% (significant over shading)"
+  },
+  {
+   "letter": "B",
+   "label": ">30%",
+   "credits": 2,
+   "note": "(% of accessible area covered by PV panels (standard)) / >70% (significant over shading)"
+  },
+  {
+   "letter": "C",
+   "label": ">50%",
+   "credits": 3,
+   "note": "(% of accessible area covered by PV panels (standard)); significant over shading: - (not achievable)"
+  },
+  {
+   "letter": "D",
+   "label": ">70%",
+   "credits": 4,
+   "note": "(% of accessible area covered by PV panels (standard)); significant over shading: - (not achievable)"
+  }
+ ],
+ "answer_rule": "Answer Q1, Q4, Q5 and Q8 as Yes/No and Q2, Q3, Q6 and Q7 in m2. Calculate percentage covered = installed PV panel area (Q3 + Q7) / accessible area (Q2 + Q6) x 100 (note the manual page 138 formula misprints these as (Q2+Q5)/(Q1+Q4)). Never round across a threshold (kit conservative rule, not BRE). Use the standard thresholds (>10% = 1, >30% = 2, >50% = 3, >70% = 4) when there is no significant over shading, or the significant over shading thresholds (>30% = 1, >70% = 2, max 2 credits) when significant over shading applies. Award 0 credits if thresholds are not exceeded, or filter out under criterion 1 if no accessible roof or suitable site area exists.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "All",
+   "summary": "Filtering: if the asset has no accessible roof area and no suitable on-site areas for PV installation, this issue can be filtered out of the assessment."
+  }
+ ],
+ "asset_type_note": "If the asset has no accessible roof or suitable site areas, ENE 13 can be filtered out (manual criterion 1, page 138). Accessible area elsewhere on-site is within the asset perimeter and excludes car parking areas, landscaping, and other non-building facilities (manual Definitions, page 138).",
+ "evidence_required": [
+  "Extract of relevant O&M manuals or a copy of manufacturer information (manual Evidence table, page 138).",
+  "Visual inspection and verification through photographic evidence of the PV panels (manual Evidence table, page 138)."
+ ],
+ "inputs_required": [
+  {
+   "item": "Answers to Q1 and Q5 (Yes/No) confirming whether accessible roof area or suitable on-site areas (excluding car parks, landscaping, and non-building facilities) exist for PV installation.",
+   "if_missing": "Stop and ask the assessor. Record missing site feasibility details in notes.md and do not filter out without confirmation."
+  },
+  {
+   "item": "Measured or drawn areas in m2 for Q2 (accessible roof area), Q3 (PV panels installed on roofs), Q6 (accessible areas elsewhere on-site), and Q7 (PV panels installed elsewhere on-site), with document or survey sources.",
+   "if_missing": "Cannot calculate percentage covered. Award 0 credits (or stop and ask if no measurements exist) and log missing areas in notes.md."
+  },
+  {
+   "item": "Overshading assessment (Yes/No) for Q4 (roof PV) and Q8 (elsewhere on-site PV), stating whether 60% or more of the sky is blocked from the panels by obstacles.",
+   "if_missing": "Treat overshading as Yes (significant over shading) where obstacles are visible or unverified (lower option wins) and log the doubt in notes.md."
+  },
+  {
+   "item": "Photographic evidence of the roof, on-site areas, and any installed PV panels (with photo numbers and dates), plus O&M manual extracts or manufacturer datasheets.",
+   "if_missing": "Do not credit unverified PV panels. Cite only photographed and documented installations."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Confirm whether accessible roof area (Q1) or accessible on-site area (Q5) exists; if neither exists, verify whether criterion 1 filtering applies.",
+  "Verify feasible accessible roof area (Q2, m2) and accessible area elsewhere on-site (Q6, m2), excluding car parking areas, landscaping, and other non-building facilities from Q6 (manual Definitions, page 138).",
+  "Verify installed PV panel area on roofs (Q3, m2) and elsewhere on-site (Q7, m2) from O&M manuals or manufacturer information and site photographs (manual Evidence, page 138).",
+  "Confirm significant over shading status on the roof (Q4) and elsewhere on-site (Q8), checking whether 60% or more of the sky is blocked by obstacles (manual Definitions, page 138).",
+  "Calculate percentage covered = (Q3 + Q7) / (Q2 + Q6) x 100, noting the manual page 138 formula prints (Q2+Q5)/(Q1+Q4). Never round across a threshold (kit conservative rule, not BRE).",
+  "Select the credit tier from the Methodology table (page 138): standard thresholds (A=1 to D=4) without significant over shading, or significant over shading thresholds (max 2 credits: >30% = 1, >70% = 2). Award 0 credits if below threshold.",
+  "State all eight sub-question answers, area sources, photo numbers, and O&M/manufacturer references in the comment and pack."
+ ],
+ "traps": [
+  {
+   "text": "Manual Methodology on page 138 prints the ratio as '(Q2+Q5)/(Q1+Q4)', which mislabels the question numbers because Q1, Q4, and Q5 are Yes/No questions. Use installed PV area (Q3+Q7) divided by accessible area (Q2+Q6), and log the manual ambiguity in notes.md.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "Accessible area elsewhere on-site excludes car parking areas, landscaping, and other non-building facilities. Do not include car parks or grounds in Q6.",
+   "source": "manual Definitions (page 138)"
+  },
+  {
+   "text": "Accessible roof area means only the roof area where it is feasible to install PV panels, not automatically the gross roof area.",
+   "source": "manual Definitions (page 138)"
+  },
+  {
+   "text": "Significant over shading applies when 60% or more of the sky is blocked from the panel by obstacles, capping credits at 2 (>70%) and raising the 1-credit threshold to >30%.",
+   "source": "manual Methodology and Definitions (page 138)"
+  },
+  {
+   "text": "Do not confuse solar PV panels (electricity generation, ENE 13) with solar thermal panels (hot water or heating, ENE 14).",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "A prior answer in a tracker sheet or earlier register row is not evidence. Verify PV panels and areas from O&M/manufacturer documents and photos only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Is there any accessible roof area where PV panels could feasibly be installed (Q1)? If yes, record the feasible area in m2 (Q2) and how it was measured.",
+  "Are there any accessible areas elsewhere within the asset perimeter (excluding car parks, landscaping, and non-building facilities) where PV panels could be installed (Q5)? If yes, record the area in m2 (Q6).",
+  "Are solar PV panels installed on the roof (Q3) or elsewhere on-site (Q7)? Photograph the panels and surroundings, and obtain O&M manuals or manufacturer specifications showing panel area.",
+  "Are any installed PV panels affected by significant over shading (60% or more of the sky blocked by obstacles) on the roof (Q4) or elsewhere on-site (Q8)? Photograph any nearby obstructions."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Accessible roof area and installed solar array layout (PV vs solar thermal)",
+   "owner": "ENE 13",
+   "used_by": [
+    "ENE 14"
+   ],
+   "rule": "Identify PV panels and solar thermal collectors separately from O&M/manufacturer specs so arrays are not confused or double-counted."
+  },
+  {
+   "fact": "Presence and area of on-site solar PV panels",
+   "owner": "ENE 13",
+   "used_by": [
+    "ENE 10",
+    "ENE 15"
+   ],
+   "rule": "Record whether on-site PV is installed and its m2 area in the Facts sheet for electricity monitoring and DSM consistency."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "ENE 14",
+   "title": "Solar thermal panels",
+   "kind": "distinguish",
+   "why": "Both use accessible roof or site areas and look similar on roof plans or photos; verify from specs whether panels are PV (ENE 13) or solar thermal (ENE 14)."
+  },
+  {
+   "code": "ENE 15",
+   "title": "Monitoring energy end uses",
+   "kind": "shared_fact",
+   "why": "Installed on-site PV generation must be consistent with energy end-use sub-metering and generation monitoring.",
+   "one_way": true,
+   "one_way_reason": "PV generation may require metering context checked in ENE 15, whereas ENE 15 only tracks end-use sub-metering."
+  },
+  {
+   "code": "ENE 10",
+   "title": "Demand side management (DSM) capabilities for electricity",
+   "kind": "shared_fact",
+   "why": "On-site PV generation is part of the building's electrical supply profile relevant to electricity DSM."
+  },
+  {
+   "code": "ENE 21",
+   "title": "Renewable electricity generated",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 ENE 21: Part 1 ENE 13 establishes whether solar PV panels are installed on the asset; metered generation in ENE 21 must align with the physical system and private-wire arrangement."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. Include rows for Q1-Q8 (Yes/No and m2 inputs with sources), total installed PV area (m2), total accessible area (m2), percentage covered, overshading status, and the resulting credit tier."
+ },
+ "outputs": {
+  "spec": "specs/drafts/ENE13/spec.json",
+  "comment": "specs/drafts/ENE13/comment.txt",
+  "notes": "specs/drafts/ENE13/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

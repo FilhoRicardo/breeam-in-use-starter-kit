@@ -1,0 +1,199 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "LUE 01",
+ "title": "Planted area",
+ "category": "LUE",
+ "max_credits": 4,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "single",
+ "manual": {
+  "section": "Lue 01 Planted area",
+  "manual_pages": "230-232",
+  "find_in_text_file": "Lue 01 Planted area",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Encourage on-site planting to boost biodiversity and occupant wellbeing.",
+ "question": "What percentage of the asset's footprint has planted areas?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "<5%",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "≥5% to ≤20%",
+   "credits": 1
+  },
+  {
+   "letter": "D",
+   "label": ">20% to ≤40%",
+   "credits": 2
+  },
+  {
+   "letter": "E",
+   "label": ">40% to ≤70%",
+   "credits": 3
+  },
+  {
+   "letter": "F",
+   "label": ">70% or more",
+   "credits": 4
+  }
+ ],
+ "answer_rule": "percentage = (total external planted area (m2) + total qualifying vertical planted area (m2)) / asset footprint (m2) x 100. For a building without a site, asset footprint is the building ground floor area; for a building on a site, use the demarcated ownership/management site boundary (manual Methodology, p. 231). The percentage may exceed 100% when vertical planted walls are included. Never round up across a band boundary (20.0% is C, >20% is D; 40.0% is D, >40% is E; 70.0% is E, >70% is F).",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "B-F",
+   "summary": "Planted area may be horizontal planting (including intensive or extensive green roofs per Definitions, pp. 231-232), vertical planting, or a mix of both."
+  },
+  {
+   "n": 2,
+   "applies": "B-F",
+   "summary": "Vertical habitats or green walls (free standing or part of the building) within the asset footprint qualify only if vegetated (typically with soil, water, or inorganic growing medium and integrated irrigation where needed) and plug planted; climbing plants merely supported by a wall do not count."
+  }
+ ],
+ "evidence_required": [
+  "Visual inspection of ecological features (criteria 1, 2).",
+  "Photographic evidence of installed ecological features (criteria 1, 2).",
+  "Written evidence that the percentage planted area calculation has been carried out (criteria 1, 2)."
+ ],
+ "inputs_required": [
+  {
+   "item": "Asset footprint definition and area (m2): whether the asset is building-only (ground floor area) or building-on-site (demarcated site boundary where ownership/management changes or multi-asset boundary applies), with source.",
+   "if_missing": "Do not draft an answer. Return notes.md stating the footprint definition or area is missing."
+  },
+  {
+   "item": "Measured horizontal external planted area (m2) within the asset footprint (ground planting, planters, intensive or extensive green roofs) and written calculation evidence.",
+   "if_missing": "Do not guess unmeasured areas. If visual inspection and photos confirm no planted areas exist, record 0 m2 (B) and log missing calculation in notes.md; otherwise stop and request measurements."
+  },
+  {
+   "item": "For any green walls or vertical habitats: measured vegetated vertical area (m2), location within the asset footprint, and confirmation that the system is plug planted with growing medium rather than climbing plants on a wall.",
+   "if_missing": "Exclude unverified vertical planting from the numerator and log the gap in notes.md."
+  },
+  {
+   "item": "Photos and dated visual inspection confirmation covering all counted planted areas.",
+   "if_missing": "Count only areas supported by visual inspection, photos, and calculation evidence; log any unverified areas in notes.md."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Confirm the asset footprint boundary and area (m2) per manual Methodology (p. 231) and check it matches the Facts sheet.",
+  "List every horizontal planted area (including green roofs per Definitions, pp. 231-232) within the asset footprint using plans, calculation records, photos, and dated inspection notes. Exclude areas outside the boundary or non-vegetated hardstanding.",
+  "Assess any green walls against criterion 2 and the Green Walls definition (pp. 230, 232). Include vertical area only where plug-planted construction within the asset footprint is evidenced; exclude climbing plants supported by a wall.",
+  "Verify written calculation evidence is present and recompute: (horizontal planted area + qualifying vertical planted area) / asset footprint x 100. Values above 100% are permitted when vertical planting is included.",
+  "Select the single answer band from the Credits table without rounding up across thresholds. Where evidence is thin or uncertain, choose the lower band.",
+  "State the footprint area, horizontal and vertical planted areas, calculated percentage, and sources (calculation file, plans, photo numbers, inspection date) in the comment."
+ ],
+ "traps": [
+  {
+   "text": "Climbing plants growing up a wall or trellis where the wall acts only as support do not count; green walls must be plug planted and meet the manual definition.",
+   "source": "manual criterion 2"
+  },
+  {
+   "text": "Using the building ground floor area when the asset has an associated site, or including landscaping outside the ownership, management, or asset demarcation boundary.",
+   "source": "manual Methodology (p. 231)"
+  },
+  {
+   "text": "Misreading exact band boundaries: 20.0% is C (<=20%), 40.0% is D (<=40%), 70.0% is E (<=70%), and <5% is B (0 credits).",
+   "source": "manual Credits table (p. 230)"
+  },
+  {
+   "text": "Capping the calculation at 100% when vertical green walls are present; the manual allows values above 100% when vertical plus horizontal planted area exceeds the asset footprint.",
+   "source": "manual Methodology (p. 231)"
+  },
+  {
+   "text": "Counting paved outdoor rest areas or permeable hard surfacing as planted area; only vegetated planted areas count here (rest areas are HEA 11; permeable hardstanding is RSL 02).",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "A prior answer in a photo index, tracker sheet, or earlier register row is not evidence. Work from plans, written calculation evidence, photos, and dated assessor statements only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Is the asset a building only (no external site) or a building on a site? Identify the exact boundary where ownership, management, or multi-asset demarcation changes.",
+  "What is the asset footprint area (m2), and what is the measured area (m2) of every horizontal planted area and green roof within that boundary?",
+  "Are there any green walls within the asset footprint? Confirm whether they are plug planted with a growing medium (not climbing plants on a wall), whether they have integrated irrigation if required, and their vegetated area (m2).",
+  "Photograph all planted areas, green roofs, and green walls (including close-ups of plug-planted construction where present), and record the inspection date."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Asset footprint area (m2) and site boundary definition (building-only vs demarcated site)",
+   "owner": "LUE 01",
+   "used_by": [
+    "LUE 01",
+    "LUE 02",
+    "HEA 11",
+    "RSL 02"
+   ],
+   "rule": "Use the same site boundary and asset footprint area (m2) across LUE 01, LUE 02, HEA 11, and RSL 02. Record the definition and area in the Facts sheet."
+  },
+  {
+   "fact": "External horizontal planted area (m2), qualifying vertical planted area (m2), and planted percentage",
+   "owner": "LUE 01",
+   "used_by": [
+    "LUE 01",
+    "LUE 02",
+    "HEA 11",
+    "RSL 02"
+   ],
+   "rule": "Record measured horizontal planted area (including green roofs), qualifying plug-planted vertical area, and calculated percentage in the Facts sheet so linked credits stay consistent."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "HEA 11",
+   "title": "Provision of rest areas",
+   "kind": "shared_fact",
+   "why": "HEA 11 assesses dedicated outdoor rest areas against the site and planted areas; site boundary and external planted area wording must match LUE 01."
+  },
+  {
+   "code": "LUE 02",
+   "title": "Ecological features of planted area",
+   "kind": "feeds",
+   "why": "LUE 01 establishes whether planted area exists within the asset footprint and its extent; LUE 02 evaluates the ecological features within that planted area."
+  },
+  {
+   "code": "RSL 02",
+   "title": "Surface water run-off impact mitigation",
+   "kind": "distinguish",
+   "why": "Planted areas and green roofs contribute to permeable surface area in RSL 02, but RSL 02 also counts permeable hard surfacing whereas LUE 01 counts vegetated planted areas only."
+  },
+  {
+   "code": "LUE 03",
+   "title": "Ecology report",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 LUE 03: Establishes whether outdoor space exists (Specific Note 1) and the site boundary / asset footprint used for the >60% off-site enhancement check (Criterion 3)."
+  },
+  {
+   "code": "LUE 04",
+   "title": "Biodiversity management plan",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 LUE 04: Defines the on-site planted area covered by landscaping and flora/fauna enhancement actions in the biodiversity management plan."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. Include rows for asset footprint (m2), each horizontal planted area or green roof (m2), any qualifying vertical planted area (m2), total planted area (m2), planted percentage (%), and the final result."
+ },
+ "outputs": {
+  "spec": "specs/drafts/LUE01/spec.json",
+  "comment": "specs/drafts/LUE01/comment.txt",
+  "notes": "specs/drafts/LUE01/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

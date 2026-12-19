@@ -1,0 +1,250 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "WAT 01",
+ "title": "Water monitoring",
+ "category": "WAT",
+ "max_credits": 6,
+ "minimum_standard": true,
+ "exemplary_credit": true,
+ "answer_mode": "single",
+ "exemplary_credits": 1,
+ "manual": {
+  "section": "Wat 01 Water monitoring",
+  "manual_pages": "175-177",
+  "find_in_text_file": "Wat 01 Water monitoring",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Cut water waste through effective utility and end-use metering.",
+ "question": "At what level (site, building, or end use) is water metered?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "Not metered",
+   "credits": 0
+  },
+  {
+   "letter": "C",
+   "label": "Site – where water consumption is metered for the whole site",
+   "credits": 2
+  },
+  {
+   "letter": "D",
+   "label": "Building – where water consumption is metered at the whole building level",
+   "credits": 4
+  },
+  {
+   "letter": "E",
+   "label": "All water-consuming plant or building areas that consume 10% or more of the building’s total water demand are either fitted with sub-meters or have water monitoring equipment integral to the plant or area AND Where the building is multi tenanted: water consumption is metered per tenanted area",
+   "credits": 6
+  },
+  {
+   "letter": "F",
+   "label": "All the requirements for answer option E are met, but sub-meters also have a pulsed output connected to a Building Management System (BMS)",
+   "credits": 0,
+   "exemplary": true
+  }
+ ],
+ "answer_rule": "Single-select: choose the highest level fully evidenced across all applicable criteria (C=2, D=4, E=6, F=exemplary +1). Every claimed meter must provide instantaneous reading capability and enable BMS connection (criterion 3); F also requires sub-meters to have a pulsed output actively connected to a BMS. Where evidence does not reach a higher option, give the lower verified option (B if no compliant meter is evidenced).",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "C, D",
+   "summary": "A water meter is installed on the utility-supplied water to the site or building (as applicable), including supply from a borehole or other private source."
+  },
+  {
+   "n": 2,
+   "applies": "C-E",
+   "summary": "Evidence demonstrates that a water meter is installed on all relevant water supplies corresponding to the selected answer option."
+  },
+  {
+   "n": 3,
+   "applies": "C-E",
+   "summary": "Each water meter can provide instantaneous readings (such as a pulsed output) and enables connection to a Building Management System (BMS), though live BMS connection is not required unless claiming F."
+  },
+  {
+   "n": 4,
+   "applies": "C",
+   "summary": "Where metered and monitored at site level, meters must measure all water used on-site, including utility supply, rainwater harvesting, and greywater harvesting."
+  },
+  {
+   "n": 5,
+   "applies": "E",
+   "summary": "Sub-meters may be omitted under E if the assessor confirms no additional monitoring benefit because the building has only one or two small water demands (such as sanitary fittings and a small kitchen), or two demands where one is much larger and masks the smaller demand."
+  }
+ ],
+ "evidence_required": [
+  "Copies of site, building, or asset plans showing where water meters are located.",
+  "Photographic evidence of installed water meters.",
+  "Copy of most current water meter readings confirming that all meters are working.",
+  "Manufacturer product details of installed meters or BMS screenshots confirming how meters enable connection to a Building Management System (criterion 3)."
+ ],
+ "inputs_required": [
+  {
+   "item": "Site, building, or asset plans showing all water supply sources (utility, borehole/private, rainwater, greywater), meter locations, and tenancy boundaries if multi-tenanted.",
+   "if_missing": "Do not claim C, D, E, or F without confirming all water supplies and meter locations. Stop and log missing plans or supply information in notes.md."
+  },
+  {
+   "item": "Photos of every installed water meter (location and meter face/label) plus recent meter readings showing each meter is working.",
+   "if_missing": "Do not count an unphotographed or unread meter. Award only the lower level backed by photographed working meters, or B if none."
+  },
+  {
+   "item": "Manufacturer datasheets/details for each meter confirming pulsed output or BMS-compatible instantaneous reading capability (criterion 3), plus BMS screenshots if claiming F.",
+   "if_missing": "If BMS capability is not evidenced, meters fail criterion 3; award B (or drop from F to E if only live sub-meter BMS connection is missing) and log the gap in notes.md."
+  },
+  {
+   "item": "For E or F: list of water-consuming plant or areas >=10% of total demand with sub-meter/monitoring evidence (and per-tenanted-area metering if multi-tenanted), or dated assessor confirmation of criterion 5 exemption.",
+   "if_missing": "Do not claim E or F; drop to D (if whole-building metering is verified) or C/B."
+  }
+ ],
+ "method": [
+  "Check inputs_required. Confirm all water supply sources serving the site and building and whether the building is single- or multi-tenanted.",
+  "Verify each meter against criteria 1 and 2 using plans, photographs, and recent meter readings confirming operation.",
+  "Verify criterion 3 for every claimed meter using manufacturer specifications, meter output details, or BMS screenshots confirming instantaneous reading and BMS connection capability.",
+  "Select the highest fully verified answer: C if whole-site meters measure all on-site water uses (criterion 4); D if metered at whole-building level; E if all plant or areas >=10% of total demand and all tenanted areas (when multi-tenanted) are sub-metered or monitored (or criterion 5 exemption is confirmed); F only if E is met and sub-meters have a pulsed output actively connected to a BMS.",
+  "If evidence is incomplete or fails criterion 3 for a higher tier, award the lower verified option (or B if no compliant meter exists).",
+  "State in the comment which supplies and meters were checked, the verified tier, and the exact source for each item (plan, photo number, meter reading, datasheet, or BMS screenshot)."
+ ],
+ "traps": [
+  {
+   "text": "A utility meter lacking BMS connection / instantaneous reading capability (e.g. a pulsed output or other open protocol output) fails criterion 3, even if whole-site or whole-building metering exists.",
+   "source": "manual criterion 3"
+  },
+  {
+   "text": "At site level (C), metering only the utility supply is insufficient if rainwater or greywater harvesting is also used on-site without metering.",
+   "source": "manual criterion 4"
+  },
+  {
+   "text": "A multi-tenanted building cannot achieve E or F unless water consumption is metered per tenanted area, even when major plant/areas are sub-metered.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "Criterion 5 exempts sub-meters under E only for one or two small water demands or one dominant demand masking a smaller one; it does not waive criterion 3 BMS capability or multi-tenant metering.",
+   "source": "manual criterion 5"
+  },
+  {
+   "text": "Exemplary answer F requires sub-meters to have a pulsed output actively connected to a BMS, whereas C-E only require meters to enable future BMS connection.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "A meter shown on a plan alone requires verifiable proof (e.g. photos and recent working readings) that it is installed and operating to satisfy criterion 2; the manual Evidence table is not exhaustive.",
+   "source": "manual Evidence table (not exhaustive); kit note (not BRE)"
+  },
+  {
+   "text": "A prior answer in a photo index, tracker sheet or earlier register row is not evidence. Work from plans, photos, readings, datasheets and dated assessor statements only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "What water sources supply the site and building (utility mains, borehole/private source, rainwater harvesting, greywater harvesting)?",
+  "Where are all site, building, and sub-meters located? Mark each on a plan and photograph every meter clearly showing its dial and label.",
+  "Are recent readings available for every meter to prove each meter is operational?",
+  "What is the meter make and model, does it have a pulsed output or BMS-compatible instantaneous reading capability, and are sub-meters connected to a BMS?",
+  "Is the building single-tenanted or multi-tenanted? If multi-tenanted, is water consumption metered for every tenanted area?",
+  "Which plant or building areas consume 10% or more of total water demand, and are they sub-metered or fitted with integral water monitoring?"
+ ],
+ "shared_facts": [
+  {
+   "fact": "Water supply sources serving the site and building (utility, borehole/private, rainwater, greywater)",
+   "owner": "WAT 01",
+   "used_by": [
+    "WAT 01",
+    "WAT 07"
+   ],
+   "rule": "Record all active water supply sources and their source files in the Facts sheet so metering and leak-detection scope stay consistent."
+  },
+  {
+   "fact": "Building tenancy status and water meter hierarchy (site, building, sub-meters, BMS connection)",
+   "owner": "WAT 01",
+   "used_by": [
+    "WAT 01"
+   ],
+   "rule": "Record tenancy status, verified meter locations, reading dates, and BMS capability/connection status in the Facts sheet."
+  },
+  {
+   "fact": "Operational assessment reporting period (11-13 months) and assessed GIA boundary",
+   "owner": "ENE 19",
+   "used_by": [
+    "ENE 19",
+    "ENE 15",
+    "ENE 16",
+    "WAT 01",
+    "WAT 11"
+   ],
+   "rule": "Part 1 sub-metering and Part 2 operational energy/water consumption must align to the same reporting period and assessed GIA."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "WAT 07",
+   "title": "Leak detection system",
+   "kind": "distinguish",
+   "why": "Consumption water meters (WAT 01) do not automatically count as a leak detection system (WAT 07); verify separately whether leak detection alarms or flow-anomaly controls are installed."
+  },
+  {
+   "code": "WAT 09",
+   "title": "Isolation valves",
+   "kind": "distinguish",
+   "why": "A main isolation valve at the incoming water meter does not qualify as a fixture or area isolation valve in WAT 09, even when documented in the same meter-room photos.",
+   "one_way": true,
+   "one_way_reason": "WAT 01 uses the equipment list to spot >=10% demand areas, while WAT 09 only checks isolation valves."
+  },
+  {
+   "code": "WAT 10",
+   "title": "Reducing utility-supplied water consumption",
+   "kind": "shared_fact",
+   "why": "Criterion 4 requires metering of harvested rainwater or greywater systems assessed under WAT 10."
+  },
+  {
+   "code": "MAN 05",
+   "title": "Green lease",
+   "kind": "feeds",
+   "why": "Cross-part link with Part 2 MAN 05: Water metering/sub-metering enables accurate measurement of tenant water performance data for green lease sharing."
+  },
+  {
+   "code": "WAT 11",
+   "title": "Water consumption",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 WAT 11: Incoming utility water meters identified under WAT 01 define the meters whose bills or verified readings are summed in WAT 11."
+  },
+  {
+   "code": "WAT 12",
+   "title": "Water recycling",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 WAT 12: Sub-metering under WAT 01 may provide the verified meter readings used for alternative water supplies in WAT 12."
+  },
+  {
+   "code": "WAT 13",
+   "title": "Water consumption reporting",
+   "kind": "shared_fact",
+   "why": "Cross-part link with Part 2 WAT 13: Part 1 water meters and sub-meters provide the underlying consumption data reported in WAT 13."
+  },
+  {
+   "code": "WAT 14",
+   "title": "Water strategy",
+   "kind": "feeds",
+   "why": "Cross-part link with Part 2 WAT 14: Part 1 water meters/monitoring in WAT 01 provide the operational monitoring data referenced by WAT 14 Evidence row 3."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row per supply/metering level checked (supplies, site/building meters, readings, BMS capability/connection, >=10% sub-meters, tenant meters) with source; last row is the verified answer and credits."
+ },
+ "outputs": {
+  "spec": "specs/drafts/WAT01/spec.json",
+  "comment": "specs/drafts/WAT01/comment.txt",
+  "notes": "specs/drafts/WAT01/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

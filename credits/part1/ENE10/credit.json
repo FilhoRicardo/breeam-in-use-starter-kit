@@ -1,0 +1,223 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 1,
+  "part_name": "Asset Performance"
+ },
+ "code": "ENE 10",
+ "title": "Demand side management (DSM) capabilities for electricity",
+ "category": "ENE",
+ "max_credits": 4,
+ "minimum_standard": false,
+ "exemplary_credit": true,
+ "exemplary_credits": 4,
+ "answer_mode": "points",
+ "manual": {
+  "section": "Ene 10 Demand side management (DSM) capabilities for electricity",
+  "manual_pages": "128-130",
+  "find_in_text_file": "Ene 10 Demand side management (DSM) capabilities for electricity",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Align asset electricity demand with renewable grid supply to cut carbon.",
+ "question": "What share of electricity DSM points across Q1-Q7 is achieved?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "≥ 25%",
+   "credits": 1
+  },
+  {
+   "letter": "B",
+   "label": "≥ 50%",
+   "credits": 2
+  },
+  {
+   "letter": "C",
+   "label": "≥ 75%",
+   "credits": 3
+  },
+  {
+   "letter": "D",
+   "label": "100%",
+   "credits": 4
+  }
+ ],
+ "answer_rule": "Score each of the 7 sub-questions from its Credits table (pages 128-129). Filtered answers ('No cogeneration', 'No electric heating', 'No electric cooling', 'No electric vehicle or other charging loads', 'No HVAC system') award 0 points and set Points available to 0 (total available points range from 2 to 8). Percentage = (sum of points awarded / sum of points available) x 100. Map the percentage via Table 21 (page 129): < 25% = 0 credits; ≥ 25% = 1 credit (A); ≥ 50% = 2 credits (B); ≥ 75% = 3 credits (C); 100% = 4 credits (D). Never round across a threshold.",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "A-D",
+   "summary": "Sub-question 1 (pages 128, 130): Does the asset have any electric storage capacity? Yes = 1/1 point; No = 0/1 point. Electricity storage technologies support DSM."
+  },
+  {
+   "n": 2,
+   "applies": "A-D",
+   "summary": "Sub-question 2 (page 128): Is cogeneration optimised to coordinate with local renewable energy generation and local energy demand profiles? No cogeneration = Filtered (0 available); Yes = 1/1 point; No = 0/1 point."
+  },
+  {
+   "n": 3,
+   "applies": "A-D",
+   "summary": "Sub-question 3 (pages 128, 130): Are electric smart appliances or electric domestic hot water (DHW) subject to DSM control? Yes = 1/1 point; No = 0/1 point. DSM shifts or reduces demand in response to electricity generation."
+  },
+  {
+   "n": 4,
+   "applies": "A-D",
+   "summary": "Sub-question 4 (pages 128, 130): Is electric heating subject to DSM control? No electric heating = Filtered (0 available); Yes = 1/1 point; No = 0/1 point."
+  },
+  {
+   "n": 5,
+   "applies": "A-D",
+   "summary": "Sub-question 5 (pages 128-130): Is electric cooling subject to DSM control? No electric cooling = Filtered (0 available); Yes = 1/1 point; No = 0/1 point."
+  },
+  {
+   "n": 6,
+   "applies": "A-D",
+   "summary": "Sub-question 6 (pages 128-130): Does electric vehicle charging or other charging loads include grid balancing? No electric vehicle or other charging loads = Filtered (0 available); No = 0/2 points; 'On-way grid balancing controlled charging' = 1/2 points; 'Two-way grid balancing controlled charging and electric vehicle to grid' = 2/2 points."
+  },
+  {
+   "n": 7,
+   "applies": "A-D",
+   "summary": "Sub-question 7 (pages 128-130): Does the HVAC system have run time management? No HVAC system = Filtered (0 available); Yes = 1/1 point; No = 0/1 point. Run time management limits operating hours via a predefined time schedule including fixed preconditioning phases."
+  }
+ ],
+ "asset_type_note": "Sub-questions 2 (cogeneration), 4 (electric heating), 5 (electric cooling), 6 (EV or other charging loads) and 7 (HVAC system) are Filtered (0 points available) when that system is absent. Sub-questions 1 and 3 have no Filtered option.",
+ "evidence_required": [
+  "Extract of relevant O&M manuals OR a copy of manufacturer information linked to the project assessed (manual Evidence table, page 130).",
+  "Visual inspection and verification (manual Evidence table, page 130).",
+  "Other appropriate evidence types listed in the 'BREEAM evidential requirements' section of the Guidance (manual Evidence table, page 129)."
+ ],
+ "inputs_required": [
+  {
+   "item": "Building services inventory confirming presence or absence (and energy source) of electric storage, cogeneration, electric smart appliances or electric DHW, electric heating, electric cooling, EV or other charging loads, and HVAC systems, cross-checked against ENE 01, ENE 05, ENE 06, ENE 11 and ENE 13.",
+   "if_missing": "Do not draft an answer. Return notes.md listing the missing system confirmations."
+  },
+  {
+   "item": "O&M manual extracts, manufacturer specifications, or BMS/controller documentation showing DSM control, grid-balancing mode (one-way vs two-way/V2G), or predefined HVAC run time schedules for each present system.",
+   "if_missing": "Score 0 points for the unverified sub-question (do not treat a system as Filtered unless confirmed absent)."
+  },
+  {
+   "item": "Dated assessor visual inspection notes and photos showing each present system, its controller/BMS schedule screen, and any EV chargers.",
+   "if_missing": "Cite only what is photographed or verified by dated assessor inspection; score unverified DSM claims as No (0 points)."
+  }
+ ],
+ "method": [
+  "Check inputs_required and confirm system presence against the Facts sheet and linked credits (ENE 01, ENE 05, ENE 06, ENE 11, ENE 13).",
+  "For sub-questions 2, 4, 5, 6 and 7, mark Filtered (0 of 0) only when the system is confirmed absent from the asset.",
+  "For each applicable sub-question, verify both documentary evidence (O&M extract or manufacturer data) and visual inspection/photos.",
+  "For sub-questions 3, 4 and 5, accept DSM control only where demand responds to electricity generation, grid signals, or time-of-use control, not mere manual switches.",
+  "For sub-question 6, distinguish uncontrolled charging (0 of 2), one-way grid balancing (1 of 2), and two-way V2G grid balancing (2 of 2).",
+  "For sub-question 7, confirm predefined HVAC operating schedules (including fixed preconditioning phases) on the controller or BMS.",
+  "Sum points awarded and points available, calculate the percentage without rounding across thresholds, and determine credits from Table 21."
+ ],
+ "traps": [
+  {
+   "text": "Marking a present system as Filtered shrinks the denominator and inflates the percentage; marking an absent system as No lowers the score unfairly. Match system presence to ENE 01, ENE 05, ENE 06 and ENE 13.",
+   "source": "manual sub-questions 2, 4, 5, 6, 7; kit note (not BRE)"
+  },
+  {
+   "text": "Sub-questions 1 (electric storage) and 3 (electric smart appliances or electric DHW) have no Filtered option, so both always add 1 point to Points available.",
+   "source": "manual Credits table, page 128"
+  },
+  {
+   "text": "A basic timer or manual thermostat does not equal DSM control for sub-questions 3, 4 or 5. Fixed operating schedules for HVAC belong in sub-question 7 (run time management).",
+   "source": "manual Definitions, page 130; kit note (not BRE)"
+  },
+  {
+   "text": "Sub-question 6 awards 2 points only for two-way grid balancing with vehicle-to-grid capability; standard one-way controlled charging awards 1 point, and uncontrolled charging awards 0 points.",
+   "source": "manual sub-question 6, page 129"
+  },
+  {
+   "text": "Both O&M/manufacturer documentation linked to the asset AND visual inspection/verification are required across all criteria.",
+   "source": "manual Evidence table, page 130"
+  },
+  {
+   "text": "A prior answer in a photo index, tracker sheet or earlier register row is not evidence. Work from photos, documents and the assessor's statements only.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Does the asset have any battery/electric storage or cogeneration (CHP) plant? Photograph the equipment, nameplate, and any control interface coordinating with local renewables or demand.",
+  "Is domestic hot water (DHW) electric, or are electric smart appliances installed? Photograph controllers and check for any DSM or time-of-use capability.",
+  "Is space heating or cooling electric? Photograph plant nameplates and BMS/controller screens showing whether they respond to DSM signals.",
+  "Are there EV chargers or charging rooms on site? Count them, photograph unit labels, and verify whether charging is uncontrolled, one-way grid-balanced, or two-way (V2G).",
+  "Does the asset have an HVAC system? Photograph the BMS or time-clock schedule showing predefined operating hours and fixed preconditioning phases."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Presence and energy source of HVAC, space heating, space cooling, cogeneration and DHW systems",
+   "owner": "ENE 01",
+   "used_by": [
+    "ENE 05",
+    "ENE 06",
+    "ENE 10",
+    "ENE 11"
+   ],
+   "rule": "System presence and fuel type (electric vs non-electric) must match across ENE 01, ENE 05, ENE 06, ENE 10 and ENE 11."
+  },
+  {
+   "fact": "Installed HVAC controls and time schedules",
+   "owner": "ENE 11",
+   "used_by": [
+    "ENE 10"
+   ],
+   "rule": "HVAC run time management control descriptions in ENE 10 sub-question 7 must match ENE 11."
+  },
+  {
+   "fact": "On-site solar PV / renewable electricity generation",
+   "owner": "ENE 13",
+   "used_by": [
+    "ENE 10"
+   ],
+   "rule": "Renewable generation facts in ENE 13 must align with cogeneration/storage coordination checks in ENE 10."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "ENE 01",
+   "title": "Building services",
+   "kind": "shared_fact",
+   "why": "Confirms building services systems (HVAC, cogeneration, DHW) used to determine Filtered vs applicable sub-questions."
+  },
+  {
+   "code": "ENE 05",
+   "title": "Cooling",
+   "kind": "shared_fact",
+   "why": "Confirms whether electric cooling is present for sub-question 5 (Filtered vs Yes/No).",
+   "one_way": true,
+   "one_way_reason": "ENE 10 checks DSM control on cooling equipment recorded in ENE 05; ENE 05 only records system specs."
+  },
+  {
+   "code": "ENE 06",
+   "title": "Heating",
+   "kind": "shared_fact",
+   "why": "Confirms whether electric heating is present for sub-question 4 (Filtered vs Yes/No).",
+   "one_way": true,
+   "one_way_reason": "ENE 10 checks DSM control on electric heating recorded in ENE 06; ENE 06 only records system specs."
+  },
+  {
+   "code": "ENE 11",
+   "title": "Installed controls",
+   "kind": "distinguish",
+   "why": "ENE 11 assesses installed HVAC/lighting controls generally; ENE 10 sub-question 7 uses HVAC run time schedules while sub-questions 3-5 require DSM control."
+  },
+  {
+   "code": "ENE 13",
+   "title": "Solar photovoltaic (PV) panels",
+   "kind": "shared_fact",
+   "why": "On-site renewable generation facts align with sub-question 2 cogeneration coordination and electric storage context."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. One row per sub-question 1-7: item = 'Q<n>: <topic> (<option>, <source>)', value = '<awarded> of <available>' (or 'Filtered (0 of 0)'). Add summary rows for total points ('n of m'), percentage ('x%'), and Table 21 credits."
+ },
+ "outputs": {
+  "spec": "specs/drafts/ENE10/spec.json",
+  "comment": "specs/drafts/ENE10/comment.txt",
+  "notes": "specs/drafts/ENE10/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}

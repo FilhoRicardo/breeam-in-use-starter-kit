@@ -1,0 +1,205 @@
+{
+ "schema_version": "0.2",
+ "scheme": {
+  "name": "BREEAM In-Use International Commercial",
+  "version": "V6",
+  "manual": "SD6063",
+  "part": 2,
+  "part_name": "Management Performance"
+ },
+ "code": "WAT 11",
+ "title": "Water consumption",
+ "category": "WAT",
+ "max_credits": 4,
+ "minimum_standard": false,
+ "exemplary_credit": false,
+ "answer_mode": "points",
+ "manual": {
+  "section": "Wat 11 Water consumption",
+  "manual_pages": "318-319",
+  "find_in_text_file": "Wat 11 Water consumption",
+  "note": "Cite the manual, never copy its text into packs."
+ },
+ "aim": "Ensure management tracks yearly utility-supplied water consumption.",
+ "question": "What is the annual utility-supplied water volume in m3?",
+ "answers": [
+  {
+   "letter": "A",
+   "label": "Question not answered",
+   "credits": 0
+  },
+  {
+   "letter": "B",
+   "label": "m3",
+   "credits": 4,
+   "sub_question": "Enter volume in m3"
+  }
+ ],
+ "answer_rule": "Select B (4 credits) and enter the verified annual volume in m3 only when utility water bills or verified opening and closing meter readings cover all utility-supplied water drawn into the asset over a valid 12-month reporting period whose start date is no more than one year prior to assessment start (creation of a measurement). Otherwise select A (Question not answered, 0 credits).",
+ "criteria": [
+  {
+   "n": 1,
+   "applies": "B",
+   "summary": "Include the sum of all utility-supplied water drawn into the asset for any use across the annual reporting period."
+  },
+  {
+   "n": 2,
+   "applies": "B",
+   "summary": "Ensure all submitted consumption data satisfies the Methodology validity rules requiring the reporting period start date to be within one year prior to assessment start (measurement creation)."
+  }
+ ],
+ "evidence_required": [
+  "Copies of utility water bills or verified meter readings covering the beginning and end of the annual reporting period (manual Evidence table, p. 319)."
+ ],
+ "documents_required": [
+  {
+   "document": "Utility water bills for the annual reporting period",
+   "must_show": "Supplier name, account/meter reference, volume of utility-supplied water in m3, and exact billing period start and end dates covering a full 12-month period."
+  },
+  {
+   "document": "Verified opening and closing meter reading logs (where bills do not align with the reporting period or are estimated)",
+   "must_show": "Meter identifier, unit (m3), exact dates of opening and closing readings matching the reporting period boundaries, and verification confirming the meter measures incoming utility-supplied water."
+  },
+  {
+   "document": "Water consumption reconciliation schedule (where multiple incoming utility accounts or meters serve the asset)",
+   "must_show": "List of all incoming utility meters/accounts, individual volumes in m3 for the same reporting period, and total annual sum without double-counting downstream sub-meters."
+  }
+ ],
+ "interview_questions": [
+  "Which incoming utility-supplied (mains) water meters and accounts serve the entire asset, and are any tenant or ancillary supplies billed separately?",
+  "Are there any non-utility water sources (such as rainwater harvesting, greywater recycling, or borehole water) on site, and how are they kept separate from the WAT 11 utility consumption total?",
+  "Where utility bills use estimated readings or billing cycles do not match the assessment reporting period, how were opening and closing meter readings recorded and verified?"
+ ],
+ "dating_rules": {
+  "how_dated": "Water bills and verified meter logs must show exact start and end dates of the consumption period (and reading/issue dates).",
+  "period_covered": "One annual (12-month) reporting period whose start date is no more than one year prior to the start of the assessment (creation of a measurement on the BREEAM In-Use Online Platform), or a more recent verified period.",
+  "out_of_date": "Any consumption dataset whose reporting period start date is more than one year before the assessment start date (measurement creation), or any incomplete/estimated period lacking verified boundary readings."
+ },
+ "inputs_required": [
+  {
+   "item": "Assessment start date (creation of a measurement) and the chosen 12-month reporting period start and end dates.",
+   "if_missing": "Stop and request the assessment start date and reporting period dates; do not verify compliance or select B without confirming the reporting period start date is within one year prior to assessment start."
+  },
+  {
+   "item": "Complete list of incoming utility-supplied water meters and accounts serving the asset (aligned with WAT 01 and the Facts sheet).",
+   "if_missing": "Request the incoming meter/account list from building management/assessor; log missing scope as a doubt in notes.md and do not answer B."
+  },
+  {
+   "item": "Copies of utility water bills or verified opening and closing meter readings in m3 covering the start and end of the reporting period for every incoming utility supply.",
+   "if_missing": "Select A (Question not answered, 0 credits) and document the missing bills or readings in notes.md."
+  }
+ ],
+ "method": [
+  "Check inputs_required: confirm the assessment start date (measurement creation) and verify that the 12-month reporting period start date is no more than one year prior to that date (or a more recent verified period).",
+  "Identify all incoming utility-supplied water meters and accounts serving the asset using WAT 01 and the Facts sheet so no supply is omitted and downstream sub-meters are not double-counted.",
+  "Verify that only utility-supplied water (public service supply regulated by government, such as mains water) is included; exclude recycled, rainwater, or other non-utility water tracked under WAT 12.",
+  "Check every bill or meter log for verified opening and closing readings in m3 covering the exact reporting period; do not accept estimated bills unless verified boundary meter readings confirm actual consumption.",
+  "Sum the verified m3 volumes across all incoming utility supplies for the annual reporting period.",
+  "Select B (4 credits) with the total annual m3 volume only if all incoming utility supplies are verified for a valid reporting period; otherwise select A (0 credits) and record gaps in notes.md."
+ ],
+ "traps": [
+  {
+   "text": "Reporting period validity trap: the reporting period start date must be no more than one year prior to the start of the assessment (creation of a measurement). Data starting earlier than that window is invalid.",
+   "source": "manual Criterion 2 and Methodology, p. 318"
+  },
+  {
+   "text": "Non-utility water trap: only utility-supplied water counts in WAT 11. Recycled water, harvested rainwater, or unregulated private water must not be added to the WAT 11 volume.",
+   "source": "manual Criterion 1 and Definitions, pp. 318-319"
+  },
+  {
+   "text": "Estimated bills without verified opening and closing meter readings do not meet the Evidence requirement for the start and end of the reporting period.",
+   "source": "manual Evidence table, p. 319; kit note (not BRE)"
+  },
+  {
+   "text": "Double-counting sub-meters or omitting separate landlord/tenant incoming mains accounts will distort the asset total.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "A water monitoring policy, strategy (WAT 14), or prior tracker/register value is not consumption evidence; calculate only from actual bills or verified meter readings.",
+   "source": "kit note (not BRE)"
+  },
+  {
+   "text": "Check date and reporting-period alignment against ENE 19, WAT 12, and WAT 13 so all operational consumption credits reference consistent reporting dates.",
+   "source": "kit note (not BRE)"
+  }
+ ],
+ "site_questions": [
+  "Confirm all incoming mains/utility water meters serving the asset and photograph each meter's serial number, unit (m3), and current reading with date.",
+  "Confirm with site staff whether any sub-meters sit downstream of a main utility meter and whether any non-utility water sources (rainwater, greywater, borehole) are metered separately."
+ ],
+ "shared_facts": [
+  {
+   "fact": "Assessment start date (measurement creation) and annual operational reporting period (start and end dates)",
+   "owner": "ENE 19",
+   "used_by": [
+    "ENE 19",
+    "WAT 11",
+    "WAT 12",
+    "WAT 13"
+   ],
+   "rule": "Use the same assessment start date and 12-month reporting period window across operational consumption credits; confirm the reporting period start date is within one year prior to assessment start."
+  },
+  {
+   "fact": "Annual utility-supplied water consumption (m3) and list of incoming utility water meters/accounts",
+   "owner": "WAT 11",
+   "used_by": [
+    "WAT 11",
+    "WAT 13",
+    "WAT 14"
+   ],
+   "rule": "Record the verified annual m3 total, reporting dates, and incoming meter/account list in the Facts sheet so WAT 13 and WAT 14 reference the exact same baseline."
+  },
+  {
+   "fact": "Water metering arrangement on incoming supplies",
+   "owner": "WAT 01",
+   "used_by": [
+    "WAT 01",
+    "WAT 11"
+   ],
+   "rule": "Meter identifiers and supply boundaries in WAT 11 must match the incoming utility meters documented in WAT 01."
+  }
+ ],
+ "linked_credits": [
+  {
+   "code": "WAT 01",
+   "title": "Water monitoring",
+   "kind": "shared_fact",
+   "why": "Incoming utility water meters identified under WAT 01 define the meters whose bills or verified readings are summed in WAT 11."
+  },
+  {
+   "code": "WAT 12",
+   "title": "Water recycling",
+   "kind": "distinguish",
+   "why": "WAT 11 covers utility-supplied water only; recycled or reused non-utility water belongs to WAT 12 and must not be mixed into the WAT 11 figure."
+  },
+  {
+   "code": "WAT 13",
+   "title": "Water consumption reporting",
+   "kind": "feeds",
+   "why": "The verified annual consumption volume in m3 from WAT 11 underpins water consumption reporting in WAT 13 for the same reporting period."
+  },
+  {
+   "code": "WAT 14",
+   "title": "Water strategy",
+   "kind": "feeds",
+   "why": "WAT 11 provides the verified annual water consumption baseline used to set and monitor targets in the asset's water strategy."
+  },
+  {
+   "code": "ENE 19",
+   "title": "Energy consumption",
+   "kind": "shared_fact",
+   "why": "Shares the Methodology validity rule requiring the reporting period start date to be within one year prior to assessment start (measurement creation)."
+  }
+ ],
+ "pack_spec_note": {
+  "files_why": "In spec.json each files[] entry has a short 'why': one line saying what the reader will see in that file (utility bills, meter readings, reporting dates, m3 volume) and why it matters to the answer. Do not put doubts in it.",
+  "calc_rows": "Pack builder takes two-element rows [item, value]. Include one row for reporting-period validity (reporting period start/end dates vs assessment start date), one row per incoming utility water meter/account (item = 'meter/account reference, period covered, source (bill or verified opening/closing readings)', value = '<volume> m3'), and a final total row ['Total annual utility-supplied water consumption', '<total> m3'].",
+  "part2_pack_spec_note": "Part 2 pack spec note: build_credit_doc.py has no dedicated fields for document issue/review dates, period covered, interview records, or separate exemplary credits. Put each document's title, date, and period covered, plus interviewee name/role and interview date, in calc_rows as [item, value] pairs and in why; attach every policy, record, or interview note in files[] with kind='doc'; and record any exemplary credits in answer_label, answer_text, and calc_result while keeping credits_expected as standard credits only."
+ },
+ "outputs": {
+  "spec": "specs/drafts/WAT11/spec.json",
+  "comment": "specs/drafts/WAT11/comment.txt",
+  "notes": "specs/drafts/WAT11/notes.md",
+  "note": "Default path. The orchestrator may name another folder in the hand-off."
+ }
+}
